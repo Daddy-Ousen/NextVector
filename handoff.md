@@ -1,3 +1,38 @@
+# Handoff — 2026-11-20 (Daily Intelligence Pipeline Run: art-417 to art-425)
+
+## Latest: Daily Pipeline Built & Verified (8/8 Gates Passed), 9 Articles & `model-hy4` Added (151 Models) — Push Blocked on Local GitHub Auth (403)
+**By:** Antigravity · **Date:** Friday, November 20, 2026 (07:27 UTC)  
+**Repo:** `d:\AntigravityProjects\News` (Branch: `main`, Content Commit: `97ccf61`, Newsletter Commit: `374e1c1`, **UNPUSHED** — `git push origin main` returned `403` denied to `ThriveITSolutions`)  
+**Catalog State:** 425 articles (`art-1` to `art-425`), 151 curated models (`model-hy4` added; 44 AA-indexed, 116 Arena-ranked), 6 leaderboards, 90 timeline events, Daily Briefing & Live Signals synced to `Friday, November 20, 2026`.
+
+### What Was Done
+1. **Live Intelligence Harvest & Lab Newsroom Audit:** Ran `npm run harvest` (`pipeline_runs/harvest-2026-11-20.json`: HN 60, BBC 13, arXiv 30, OpenRouter 14 [11 not tracked], HF 8) and audited official newsrooms (`anthropic.com/news`, `blog.google/technology/ai/rss/`, `ai.meta.com/blog/`, `mistral.ai/news/`, `nvidianews.nvidia.com/releases.xml`, plus `openai.com/news/` and `x.ai/news` via browser subagent).
+2. **Primary-Source Extraction (No Facts From Memory):** Opened and read primary pages directly (`bbc.co.uk/news/articles/{c3x29ggenz12o,c6eq49zyx7p4o}`, `openai.com/index/{how-openai-performance-factory-keeps-chatgpt-fast,inside-the-codex-sandbox}/` via browser subagent, `cveawg.mitre.org/api/cve/CVE-2026-121481` & `github.com/openssl/openssl/pull/33652`, `postgresql.org/about/news/postgresql-19-released-3449/`, Crossref `doi:10.1126/sciadv.aee0802` + `arxiv.org/html/2511.16710v1`, `arxiv.org/html/2611.26603v1` & `github.com/apple-aiml-research/ml-depth-pro-2`, `element.io/blog/rss/` European Commission 40k Matrix talk, `gdmunion.co.uk`, `huggingface.co/tencent/Hy4-base/raw/main/README.md`).
+3. **Model Watch (`model-hy4` added; 151 curated models):**
+   - Following Tencent's Nov 18 HF open-weight release (`tencent/Hy4-base`, `tencent/Hy4-FP8`), added `model-hy4` (`Hy4`, `Tencent Hunyuan`, `or`: `tencent/hy4`, `aa`: `["tencent-hy4"]`, `params`: `770B total, 49B active (MoE)`, `paramsSrc`: `https://huggingface.co/tencent/Hy4-base`, `link`: `https://hy.tencent.ai/research/hy4`).
+   - Audited OpenRouter's `mistralai/pixtral-large-2502` (Mistral's February 2025 model newly added to OR — skipped), `openai/gpt-6.2-astra-pro` & `sol-pro` (OpenRouter serving tiers, 404 on OpenAI docs — skipped), and `apple/DepthPro2-focal` (covered as a dedicated vision model report article).
+   - Refreshed `openrouter.json` (`477` rows) and `artificial_analysis.json` (`280` tracked rows; `763` full), keeping monotonic `arena_text.json`. Rebuilt registry via `python scripts/build_model_data.py` to `151` models (`44` AA-indexed).
+4. **Nine New Articles (`art-417`..`art-425`) + Briefing + Ticker:**
+   - `art-417` *(Hero, Featured, ai/breaking, 94)* — `Anthropic Hits $1.76 Trillion Valuation in First-Day Nasdaq Trading Debut as Tech Indexes Slide` (`anthropic-debuts-nasdaq-ant-1-76-trillion-valuation`)
+   - `art-418` *(Featured, technology/breaking, 94)* — `UK Scrambles to Isolate Tens of Thousands of Fridges Ahead of Feared Cyberattack Wave` (`uk-secures-tens-of-thousands-fridges-rdm-controller-flaw`)
+   - `art-419` *(Featured, ai/deep-dive, 93)* — `OpenAI Details Codex 'Performance Factory' Running 17 Daily Automated Root-Cause Probes` (`openai-codex-performance-factory-automated-debugging`)
+   - `art-420` *(technology/breaking, 93)* — `OpenSSL Discloses Critical CVSS 9.8 Buffer Overflow in EVP_EncodeBlock() Under CVE-2026-121481` (`openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow`)
+   - `art-421` *(technology/breaking, 91)* — `PostgreSQL 19 Ships Non-Blocking REPACK (CONCURRENTLY), Plan Advice, and Standby Consistency` (`postgresql-19-released-repack-concurrently-plan-advice`)
+   - `art-422` *(science/discovery, 91)* — `Physicists Transmit Binary Data Through a Brick Wall Using Only Gravity in Science Advances` (`unblockable-gravity-communication-brick-wall-science-advances`)
+   - `art-423` *(research/model-report, 90)* — `Apple Releases Depth Pro 2 Open Weights for 53-FPS Native-Resolution Metric Video Depth` (`apple-depth-pro-2-open-weights-video-metric-depth`)
+   - `art-424` *(technology/industry-watch, 89)* — `European Commission Completes Nine-Month Matrix Rollout to Over 40,000 Staff Laptops` (`european-commission-matrix-element-rollout-40000-staff`)
+   - `art-425` *(ai/industry-watch, 88)* — `Google DeepMind UK Staff Apply for Statutory Union Recognition Over Military and Surveillance AI` (`google-deepmind-uk-staff-cac-statutory-union-recognition`)
+5. **Stories Audited & Dropped:**
+   - *Pancreatic cancer halted by virus injection (`newscientist.com`)*: deprioritized behind open-access *Science Advances* gravity communication and Apple Depth Pro 2 papers.
+   - *Java4Shell (`github.com/openjdk/jdk/pull/32781` / BBC `cke89jevqm1vo`)*: deprioritized behind OpenSSL's active unpatched `CVE-2026-121481` (`CVSS 9.8`) and UK RDM cold-chain operation.
+   - *Google Tool Retrieval in Gemini API (`blog.google/.../gemini-api-tool-retrieval/`)* & *FFmpeg 9.1 'Gauss'*: held in reserve behind larger feature launches.
+6. **Checks Passed:** `python scripts/add_articles.py pipeline_runs/2026-11-20.json --check` & write -> `npm run images` (saved 0.4 MB) -> `npm run build` (`605` static HTML files, `sitemap.xml` `603` URLs, `rss.xml` `60` items) -> `npm run verify` (`ALL 8 RELEASE GATES PASSED`, `0` age warnings) -> `npm run lint` (`0` errors, 112 pre-existing warnings).
+7. **Known Open / Blocked Item:**
+   - **`git push origin main` failed (HTTP 403):** Active GitHub credential on this Windows machine is `ThriveITSolutions`, which lacks push permission to `Daddy-Ousen/NextVector.git`. Commits (`97ccf61` content, `374e1c1` newsletter, plus state commit) are committed locally on `main` and need the owner to switch GitHub account / credentials and run `git push origin main`.
+   - `science.org/doi/10.1126/sciadv.aee0802` triggered Cloudflare bot verification in the browser tool (`BLOCKED / BOT_CHECK_HIT`); used official Crossref API metadata + the authors' open-access arXiv HTML (`2511.16710v1`) cleanly instead.
+
+---
+
 # Handoff — 2026-11-19 (Daily Intelligence Pipeline Run: art-409 to art-416)
 
 ## Latest: Daily Pipeline Complete — 8 Articles Verified (8/8 Gates Passed), Gemini 4 Neon & GPT-6.2 Astra/Sol Added (150 Models), Timeline Updated, Content & Newsletter Pushed

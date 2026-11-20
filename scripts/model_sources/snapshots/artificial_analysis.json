@@ -1,9 +1,9 @@
 {
  "source": "https://artificialanalysis.ai/api/v2/language/models/free",
- "fetchedAt": "2026-11-19T15:48:30Z",
+ "fetchedAt": "2026-11-20T07:17:34Z",
  "indexVersion": 5,
  "note": "Only rows used by curated_models.json. Data: Artificial Analysis, https://artificialanalysis.ai",
- "count": 279,
+ "count": 280,
  "data": [
   {
    "id": "0097ebf5-124f-42f6-9463-33b00e711f03",
@@ -2532,6 +2532,17 @@
    "creatorSlug": null,
    "releaseDate": "2025-11-18",
    "intelligence": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
+   "slug": "tencent-hy4",
+   "name": "Tencent Hy4",
+   "creator": "Tencent",
+   "creatorSlug": null,
+   "releaseDate": "2026-11-03",
+   "intelligence": 34.6,
    "coding": null,
    "agentic": null
   },

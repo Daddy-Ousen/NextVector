@@ -9,21 +9,21 @@ NextVector evaluates foundation models and technical breakthroughs through an em
 Each pick comes from a stated rule over public data: arena.ai text leaderboard, OSWorld-Verified, SWE-bench Verified and list prices. NextVector does not run these tests.
 - Highest Arena score (released models): Gemini 4 Argon (Google DeepMind) — Arena 1530 (±5, #1); list price $2.00 / $10.00 per 1M tokens. Rule: Highest arena.ai text score among generally released models we track.
 - Best Arena score under $1 blended: MiMo-V2.6-Pro (Xiaomi AI) — Arena 1492 at $0.54 blended; list price $0.435 / $0.87 per 1M tokens. Rule: Highest Arena score with a blended list price under $1 per 1M tokens (3 input : 1 output).
-- Best Arena score under $0.20 blended: DeepSeek-V4.1-Flash (DeepSeek) — Arena 1475 at $0.09 blended; list price $0.051 / $0.203 per 1M tokens. Rule: Highest Arena score with a blended list price under $0.20 per 1M tokens.
+- Best Arena score under $0.20 blended: GLM-5.3-Flash (Zhipu AI) — Arena 1471 at $0.05 blended; list price $0.040 / $0.078 per 1M tokens. Rule: Highest Arena score with a blended list price under $0.20 per 1M tokens.
 - Best open-weights model: MiMo-V2.6-Pro (Xiaomi AI) — Arena 1492 · MIT; list price $0.435 / $0.87 per 1M tokens. Rule: Highest Arena score among models with downloadable weights.
 - Computer use: Claude Fable 5 (Anthropic) — OSWorld-Verified 86.0%; list price $10.00 / $50.00 per 1M tokens. Rule: Highest OSWorld-Verified success rate (General model runs) among models we track.
 - Coding (shared-harness SWE-bench runs): Claude Opus 4.5 (Anthropic) — SWE-bench Verified 76.8%; list price $5.00 / $25.00 per 1M tokens. Rule: Highest SWE-bench Verified score in mini-SWE-agent runs. These runs stop in early 2026, so newer models are missing.
 - Highest Artificial Analysis Intelligence Index: GPT-6.2 Astra (OpenAI) — AA Intelligence Index 62.1; list price $8.00 / $40.00 per 1M tokens. Rule: Highest Artificial Analysis Intelligence Index among generally released models we track (best setting per model).
 - Largest context window: Grok 4.20 (xAI) — 2M tokens · Arena 1445; list price $1.25 / $2.50 per 1M tokens. Rule: Largest listed context window among Arena-ranked models; ties go to the higher Arena score.
 
-## AI Models Directory (150 Models, sourced data)
+## AI Models Directory (151 Models, sourced data)
 ### Gemini 4 Argon (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-4-argon
 - Release Date: October 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #1 (score 1530 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 50.4 (Artificial Analysis v5 · best setting: Gemini 4 Argon (High) · checked 2026-11-19)
+- AA Intelligence Index: 50.4 (Artificial Analysis v5 · best setting: Gemini 4 Argon (High) · checked 2026-11-20)
 - Summary: Proprietary model from Google DeepMind, listed October 2026. Arena text score 1530 (#1 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/, https://openrouter.ai/google/gemini-4-argon, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-4-argon
 
@@ -33,7 +33,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #2 (score 1513 ±6)
 - API list price (input / output per 1M tokens): $4.00 / $20.00
-- AA Intelligence Index: 59.1 (Artificial Analysis v5 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-11-19)
+- AA Intelligence Index: 59.1 (Artificial Analysis v5 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-11-20)
 - Summary: Proprietary model from Anthropic, listed September 2026. Arena text score 1513 (#2 of 414 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/claude-opus-5-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-opus-5.5, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/claude-opus-5-5
 
@@ -43,7 +43,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #3 (score 1512 ±6)
 - API list price (input / output per 1M tokens): $10.00 / $50.00
-- AA Intelligence Index: 50 (Artificial Analysis v5 · best setting: Claude Fable 5.1 (Xhigh, Default Fallback) · checked 2026-11-19)
+- AA Intelligence Index: 50 (Artificial Analysis v5 · best setting: Claude Fable 5.1 (Xhigh, Default Fallback) · checked 2026-11-20)
 - Summary: Proprietary model from Anthropic, listed September 2026. Arena text score 1512 (#3 of 414 entries). $10.00 input / $50.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/claude-fable-and-mythos-5-1, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-fable-5.1, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/claude-fable-5-1-xhigh
 
@@ -54,7 +54,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - arena.ai text leaderboard: #5 (score 1502 ±4)
 - API list price (input / output per 1M tokens): $5.00 / $25.00
 - OSWorld-Verified: 83.4% (Success rate · 100 steps · tested 2026-08-01)
-- AA Intelligence Index: 44.2 (Artificial Analysis v5 · best setting: Claude Opus 5 (Max) · checked 2026-11-19)
+- AA Intelligence Index: 44.2 (Artificial Analysis v5 · best setting: Claude Opus 5 (Max) · checked 2026-11-20)
 - Summary: Proprietary model from Anthropic, listed July 2026. Arena text score 1502 (#5 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/news/claude-opus-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-opus-5, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://artificialanalysis.ai/models/claude-opus-5
 
@@ -74,7 +74,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #7 (score 1500 ±4)
 - API list price (input / output per 1M tokens): $0.75 / $3.75
-- AA Intelligence Index: 30.8 (Artificial Analysis v5 · best setting: Gemini 3.8 Flash (High) · checked 2026-11-19)
+- AA Intelligence Index: 30.8 (Artificial Analysis v5 · best setting: Gemini 3.8 Flash (High) · checked 2026-11-20)
 - Summary: Proprietary model from Google DeepMind, listed September 2026. Arena text score 1500 (#7 of 414 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3.8-flash, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-3-8-flash
 
@@ -84,7 +84,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not listed in our sources | Context Window: 1.05M tokens | License: MIT
 - arena.ai text leaderboard: #9 (score 1492 ±9)
 - API list price (input / output per 1M tokens): $0.435 / $0.87
-- AA Intelligence Index: 29.9 (Artificial Analysis v5 · best setting: MiMo-V2.6-Pro · checked 2026-11-19)
+- AA Intelligence Index: 29.9 (Artificial Analysis v5 · best setting: MiMo-V2.6-Pro · checked 2026-11-20)
 - Summary: Open Weights model from Xiaomi AI, listed September 2026. Arena text score 1492 (#9 of 414 entries). $0.43 input / $0.87 output per 1M tokens. 1.05M tokens context.
 - Sources: https://mimo.xiaomi.com/mimo-v2-6, https://openrouter.ai/xiaomi/mimo-v2.6-pro, https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/mimo-v2-6-pro
 
@@ -104,7 +104,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #11 (score 1491 ±5)
 - API list price (input / output per 1M tokens): $1.25 / $4.25
-- AA Intelligence Index: 36.6 (Artificial Analysis v5 · best setting: Muse Spark 1.3 (Max) · checked 2026-11-19)
+- AA Intelligence Index: 36.6 (Artificial Analysis v5 · best setting: Muse Spark 1.3 (Max) · checked 2026-11-20)
 - Summary: Proprietary model from Meta AI, listed September 2026. Arena text score 1491 (#11 of 414 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.
 - Sources: https://developer.meta.com/ai/models/muse-spark/, https://openrouter.ai/meta/muse-spark-1.3, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/muse-spark-1-3
 
@@ -132,7 +132,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #14 (score 1485 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $6.00
-- AA Intelligence Index: 33.7 (Artificial Analysis v5 · best setting: Qwen3.8 Max (0902) · checked 2026-11-19)
+- AA Intelligence Index: 33.7 (Artificial Analysis v5 · best setting: Qwen3.8 Max (0902) · checked 2026-11-20)
 - Summary: Proprietary model from Alibaba Cloud, listed September 2026. Arena text score 1485 (#14 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.qwencloud.com/models/qwen3.8-max, https://openrouter.ai/qwen/qwen3.8-max-0902, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/qwen3-8-max
 
@@ -198,7 +198,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
 - arena.ai text leaderboard: #23 (score 1476 ±5)
 - API list price (input / output per 1M tokens): $0.070 / $1.40
-- AA Intelligence Index: 31.7 (Artificial Analysis v5 · best setting: GLM-5.3 (Max) · checked 2026-11-19)
+- AA Intelligence Index: 31.7 (Artificial Analysis v5 · best setting: GLM-5.3 (Max) · checked 2026-11-20)
 - Summary: Open Weights model from Zhipu AI, listed August 2026. Arena text score 1476 (#23 of 414 entries). $0.07 input / $1.40 output per 1M tokens. 1M tokens context.
 - Sources: https://z.ai/blog/glm-5.3, https://openrouter.ai/z-ai/glm-5.3, https://huggingface.co/zai-org/GLM-5.3, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/glm-5-3
 
@@ -225,8 +225,8 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: September 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
 - arena.ai text leaderboard: #26 (score 1475 ±7)
-- API list price (input / output per 1M tokens): $0.051 / $0.203
-- Summary: Open Weights model from DeepSeek, listed September 2026. Arena text score 1475 (#26 of 414 entries). $0.05 input / $0.20 output per 1M tokens. 1M tokens context.
+- API list price (input / output per 1M tokens): $0.30 / $1.20
+- Summary: Open Weights model from DeepSeek, listed September 2026. Arena text score 1475 (#26 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 1M tokens context.
 - Sources: https://www.deepseek.com/en/news/deepseek-v4-1-flash/, https://openrouter.ai/deepseek/deepseek-v4.1-flash, https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash, https://arena.ai/leaderboard/text
 
 ### Kimi K3 (Moonshot AI)
@@ -235,7 +235,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: Kimi K3 license
 - arena.ai text leaderboard: #27 (score 1474 ±4)
 - API list price (input / output per 1M tokens): $0.192 / $16.00
-- AA Intelligence Index: 17.4 (Artificial Analysis v5 · best setting: Kimi K3 (Low) · checked 2026-11-19)
+- AA Intelligence Index: 17.4 (Artificial Analysis v5 · best setting: Kimi K3 (Low) · checked 2026-11-20)
 - Summary: Open Weights model from Moonshot AI, listed July 2026. Arena text score 1474 (#27 of 414 entries). $0.19 input / $16.00 output per 1M tokens. 1M tokens context.
 - Sources: https://platform.kimi.ai/docs/guide/kimi-k3-quickstart, https://openrouter.ai/moonshotai/kimi-k3, https://huggingface.co/moonshotai/Kimi-K3, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/kimi-k3-low
 
@@ -272,9 +272,9 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: August 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
 - arena.ai text leaderboard: #33 (score 1471 ±4)
-- API list price (input / output per 1M tokens): $0.15 / $0.50
-- AA Intelligence Index: 27.8 (Artificial Analysis v5 · best setting: GLM-5.3-Flash · checked 2026-11-19)
-- Summary: Open Weights model from Zhipu AI, listed August 2026. Arena text score 1471 (#33 of 414 entries). $0.15 input / $0.50 output per 1M tokens. 1M tokens context.
+- API list price (input / output per 1M tokens): $0.040 / $0.078
+- AA Intelligence Index: 27.8 (Artificial Analysis v5 · best setting: GLM-5.3-Flash · checked 2026-11-20)
+- Summary: Open Weights model from Zhipu AI, listed August 2026. Arena text score 1471 (#33 of 414 entries). $0.04 input / $0.08 output per 1M tokens. 1M tokens context.
 - Sources: https://z.ai/blog/glm-5.3, https://openrouter.ai/z-ai/glm-5.3-flash, https://huggingface.co/zai-org/GLM-5.3-Flash, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/glm-5-3-flash
 
 ### GLM-5.2 (Zhipu AI)
@@ -301,7 +301,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #36 (score 1469 ±6)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 54.5 (Artificial Analysis v5 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-11-19)
+- AA Intelligence Index: 54.5 (Artificial Analysis v5 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-11-20)
 - Summary: Proprietary model from Anthropic, listed September 2026. Arena text score 1469 (#36 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/claude-sonnet-5-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-sonnet-5.5, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/claude-sonnet-5-5
 
@@ -444,7 +444,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
 - arena.ai text leaderboard: #59 (score 1449 ±4)
 - API list price (input / output per 1M tokens): $2.00 / $12.00
-- AA Intelligence Index: 32.3 (Artificial Analysis v5 · best setting: GPT-5.6 Terra (Max) · checked 2026-11-19)
+- AA Intelligence Index: 32.3 (Artificial Analysis v5 · best setting: GPT-5.6 Terra (Max) · checked 2026-11-20)
 - Summary: Proprietary model from OpenAI, listed July 2026. Arena text score 1449 (#59 of 414 entries). $2.00 input / $12.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/gpt-5-6/, https://openrouter.ai/openai/gpt-5.6-terra, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-5-6-terra
 
@@ -482,7 +482,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
 - arena.ai text leaderboard: #65 (score 1446 ±6)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 54.6 (Artificial Analysis v5 · best setting: GPT-6.1 Sol (Max) · checked 2026-11-19)
+- AA Intelligence Index: 54.6 (Artificial Analysis v5 · best setting: GPT-6.1 Sol (Max) · checked 2026-11-20)
 - Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1446 (#65 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/introducing-gpt-6-1-sol/, https://openrouter.ai/openai/gpt-6.1-sol, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-1-sol
 
@@ -492,7 +492,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: 550B total, 55B active (MoE) | Context Window: 256K tokens | License: OpenMDW-1.1
 - arena.ai text leaderboard: #66 (score 1445 ±7)
 - API list price (input / output per 1M tokens): $0.50 / $2.20
-- AA Intelligence Index: 11.8 (Artificial Analysis v5 · best setting: Nemotron 3 Ultra 550B A55B (Reasoning) · checked 2026-11-19)
+- AA Intelligence Index: 11.8 (Artificial Analysis v5 · best setting: Nemotron 3 Ultra 550B A55B (Reasoning) · checked 2026-11-20)
 - Summary: Open Weights model from NVIDIA, listed June 2026. Arena text score 1445 (#66 of 414 entries). $0.50 input / $2.20 output per 1M tokens. 256K tokens context.
 - Sources: https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16, https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b
 
@@ -501,9 +501,9 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: August 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
 - arena.ai text leaderboard: #67 (score 1445 ±7)
-- API list price (input / output per 1M tokens): $0.111 / $4.44
-- AA Intelligence Index: 23.1 (Artificial Analysis v5 · best setting: DeepSeek V4 Pro 0813 (Max) · checked 2026-11-19)
-- Summary: Open Weights model from DeepSeek, listed August 2026. Arena text score 1445 (#67 of 414 entries). $0.11 input / $4.44 output per 1M tokens. 1M tokens context.
+- API list price (input / output per 1M tokens): $1.32 / $3.96
+- AA Intelligence Index: 23.1 (Artificial Analysis v5 · best setting: DeepSeek V4 Pro 0813 (Max) · checked 2026-11-20)
+- Summary: Open Weights model from DeepSeek, listed August 2026. Arena text score 1445 (#67 of 414 entries). $1.32 input / $3.96 output per 1M tokens. 1M tokens context.
 - Sources: https://api-docs.deepseek.com/updates/#date-2026-08-13, https://openrouter.ai/deepseek/deepseek-v4-pro-0813, https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/deepseek-v4-pro
 
 ### Kimi K2.5 (Moonshot AI)
@@ -541,7 +541,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not listed in our sources | Context Window: 512K tokens | License: Apache 2.0
 - arena.ai text leaderboard: #71 (score 1444 ±4)
 - API list price (input / output per 1M tokens): $1.00 / $4.05
-- AA Intelligence Index: 12.5 (Artificial Analysis v5 · best setting: Inkling (Xhigh) · checked 2026-11-19)
+- AA Intelligence Index: 12.5 (Artificial Analysis v5 · best setting: Inkling (Xhigh) · checked 2026-11-20)
 - Summary: Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1444 (#71 of 414 entries). $1.00 input / $4.05 output per 1M tokens. 512K tokens context.
 - Sources: https://thinkingmachines.ai/news/introducing-inkling/, https://openrouter.ai/thinkingmachines/inkling, https://huggingface.co/thinkingmachines/Inkling, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/inkling
 
@@ -551,7 +551,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #72 (score 1443 ±6)
 - API list price (input / output per 1M tokens): $1.00 / $2.70
-- AA Intelligence Index: 28.5 (Artificial Analysis v5 · best setting: Step 5 Preview · checked 2026-11-19)
+- AA Intelligence Index: 28.5 (Artificial Analysis v5 · best setting: Step 5 Preview · checked 2026-11-20)
 - Summary: Open Weights model from StepFun, listed October 2026. Arena text score 1443 (#72 of 414 entries). $1.00 input / $2.70 output per 1M tokens. 1M tokens context.
 - Sources: https://stepfun.ai/, https://openrouter.ai/stepfun/step-5-preview, https://huggingface.co/stepfun-ai/Step-5-Preview, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/step-5
 
@@ -571,7 +571,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: 31B (dense) | Context Window: 256K tokens | License: Apache 2.0
 - arena.ai text leaderboard: #75 (score 1443 ±7)
 - API list price (input / output per 1M tokens): $0.20 / $0.40
-- AA Intelligence Index: 4.4 (Artificial Analysis v5 · best setting: Gemma 4 31B (Reasoning) · checked 2026-11-19)
+- AA Intelligence Index: 4.4 (Artificial Analysis v5 · best setting: Gemma 4 31B (Reasoning) · checked 2026-11-20)
 - Summary: Open Weights model from Google DeepMind, listed April 2026. Arena text score 1443 (#75 of 414 entries). $0.20 input / $0.40 output per 1M tokens. 256K tokens context.
 - Sources: https://aistudio.google.com/app/prompts/new_chat?model=gemma-4-31b-it, https://openrouter.ai/google/gemma-4-31b-it, https://huggingface.co/google/gemma-4-31B-it, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemma-4-31b
 
@@ -600,7 +600,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
 - arena.ai text leaderboard: #78 (score 1440 ±6)
 - API list price (input / output per 1M tokens): $10.00 / $50.00
-- AA Intelligence Index: 56.9 (Artificial Analysis v5 · best setting: GPT-6 Astra (Max) · checked 2026-11-19)
+- AA Intelligence Index: 56.9 (Artificial Analysis v5 · best setting: GPT-6 Astra (Max) · checked 2026-11-20)
 - Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1440 (#78 of 414 entries). $10.00 input / $50.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/gpt-6-astra/, https://openrouter.ai/openai/gpt-6-astra, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-astra
 
@@ -664,7 +664,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: 27B (dense) | Context Window: 1.02M tokens | License: Apache 2.0
 - arena.ai text leaderboard: #90 (score 1436 ±5)
 - API list price (input / output per 1M tokens): $0.06 / $2.20
-- AA Intelligence Index: 20.1 (Artificial Analysis v5 · best setting: Qwen3.8 27B (Xhigh) · checked 2026-11-19)
+- AA Intelligence Index: 20.1 (Artificial Analysis v5 · best setting: Qwen3.8 27B (Xhigh) · checked 2026-11-20)
 - Summary: Open Weights model from Alibaba Cloud, listed August 2026. Arena text score 1436 (#90 of 414 entries). $0.06 input / $2.20 output per 1M tokens. 1.02M tokens context.
 - Sources: https://huggingface.co/Qwen/Qwen3.8-27B, https://openrouter.ai/qwen/qwen3.8-27b, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/qwen3-8-27b
 
@@ -683,7 +683,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #92 (score 1435 ±4)
 - API list price (input / output per 1M tokens): $0.30 / $2.50
-- AA Intelligence Index: 11.7 (Artificial Analysis v5 · best setting: Gemini 3.5 Flash-Lite · checked 2026-11-19)
+- AA Intelligence Index: 11.7 (Artificial Analysis v5 · best setting: Gemini 3.5 Flash-Lite · checked 2026-11-20)
 - Summary: Proprietary model from Google DeepMind, listed July 2026. Arena text score 1435 (#92 of 414 entries). $0.30 input / $2.50 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3.5-flash-lite, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-3-5-flash-lite
 
@@ -711,7 +711,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
 - arena.ai text leaderboard: #95 (score 1431 ±4)
 - API list price (input / output per 1M tokens): $0.20 / $1.20
-- AA Intelligence Index: 23.8 (Artificial Analysis v5 · best setting: GPT-5.6 Luna (Max) · checked 2026-11-19)
+- AA Intelligence Index: 23.8 (Artificial Analysis v5 · best setting: GPT-5.6 Luna (Max) · checked 2026-11-20)
 - Summary: Proprietary model from OpenAI, listed July 2026. Arena text score 1431 (#95 of 414 entries). $0.20 input / $1.20 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/gpt-5-6/, https://openrouter.ai/openai/gpt-5.6-luna, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-5-6-luna
 
@@ -731,7 +731,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 500K tokens | License: Proprietary
 - arena.ai text leaderboard: #97 (score 1430 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $6.00
-- AA Intelligence Index: 31 (Artificial Analysis v5 · best setting: Grok 4.6 (Xhigh) · checked 2026-11-19)
+- AA Intelligence Index: 31 (Artificial Analysis v5 · best setting: Grok 4.6 (Xhigh) · checked 2026-11-20)
 - Summary: Proprietary model from xAI, listed August 2026. Arena text score 1430 (#97 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.
 - Sources: https://docs.x.ai/developers/models/grok-4.6, https://openrouter.ai/x-ai/grok-4.6, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/grok-4-6-xhigh
 
@@ -751,7 +751,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - arena.ai text leaderboard: #101 (score 1428 ±4)
 - API list price (input / output per 1M tokens): $0.30 / $1.20
 - OSWorld-Verified: 75.2% (Success rate · 100 steps · tested 2026-06-08)
-- AA Intelligence Index: 18.9 (Artificial Analysis v5 · best setting: MiniMax-M3 · checked 2026-11-19)
+- AA Intelligence Index: 18.9 (Artificial Analysis v5 · best setting: MiniMax-M3 · checked 2026-11-20)
 - Summary: Open Weights model from MiniMax, listed May 2026. Arena text score 1428 (#101 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 1M tokens context.
 - Sources: https://www.minimax.io/models/text/m3, https://openrouter.ai/minimax/minimax-m3, https://huggingface.co/MiniMaxAI/Minimax-M3, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://artificialanalysis.ai/models/minimax-m3
 
@@ -845,7 +845,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #132 (score 1416 ±4)
 - API list price (input / output per 1M tokens): $0.25 / $1.50
-- AA Intelligence Index: 6.2 (Artificial Analysis v5 · best setting: Gemini 3.1 Flash-Lite · checked 2026-11-19)
+- AA Intelligence Index: 6.2 (Artificial Analysis v5 · best setting: Gemini 3.1 Flash-Lite · checked 2026-11-20)
 - Summary: Proprietary model from Google DeepMind, listed May 2026. Arena text score 1416 (#132 of 414 entries). $0.25 input / $1.50 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3.1-flash-lite, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-3-1-flash-lite-preview
 
@@ -874,7 +874,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: #136 (score 1414 ±9)
 - API list price (input / output per 1M tokens): $0.70 / $2.10
-- AA Intelligence Index: 26.1 (Artificial Analysis v5 · best setting: Mistral Large 4 (High) · checked 2026-11-19)
+- AA Intelligence Index: 26.1 (Artificial Analysis v5 · best setting: Mistral Large 4 (High) · checked 2026-11-20)
 - Summary: Open Weights model from Mistral AI, listed October 2026. Arena text score 1414 (#136 of 414 entries). $0.70 input / $2.10 output per 1M tokens. 1M tokens context.
 - Sources: https://mistral.ai/news/mistral-large-4/, https://openrouter.ai/mistralai/mistral-large-4-0, https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/mistral-large-4
 
@@ -884,7 +884,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not listed in our sources | Context Window: 512K tokens | License: Apache 2.0
 - arena.ai text leaderboard: #137 (score 1414 ±5)
 - API list price (input / output per 1M tokens): $0.45 / $1.20
-- AA Intelligence Index: 12.9 (Artificial Analysis v5 · best setting: Inkling Small · checked 2026-11-19)
+- AA Intelligence Index: 12.9 (Artificial Analysis v5 · best setting: Inkling Small · checked 2026-11-20)
 - Summary: Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1414 (#137 of 414 entries). $0.45 input / $1.20 output per 1M tokens. 512K tokens context.
 - Sources: https://thinkingmachines.ai/news/inkling-small/, https://openrouter.ai/thinkingmachines/inkling-small, https://huggingface.co/thinkingmachines/Inkling-Small, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/inkling-small
 
@@ -922,8 +922,8 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: February 2026 | Architecture Type: Open Weights
 - Parameters: 27B (dense) | Context Window: 256K tokens | License: Apache 2.0
 - arena.ai text leaderboard: #145 (score 1409 ±4)
-- API list price (input / output per 1M tokens): $0.195 / $1.56
-- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1409 (#145 of 414 entries). $0.20 input / $1.56 output per 1M tokens. 256K tokens context.
+- API list price (input / output per 1M tokens): $0.26 / $2.60
+- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1409 (#145 of 414 entries). $0.26 input / $2.60 output per 1M tokens. 256K tokens context.
 - Sources: https://huggingface.co/Qwen/Qwen3.5-27B, https://openrouter.ai/qwen/qwen3.5-27b, https://arena.ai/leaderboard/text
 
 ### GPT-5 (OpenAI)
@@ -969,7 +969,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 500K tokens | License: Proprietary
 - arena.ai text leaderboard: #159 (score 1398 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $6.00
-- AA Intelligence Index: 35.5 (Artificial Analysis v5 · best setting: Grok 4.7 (Xhigh) · checked 2026-11-19)
+- AA Intelligence Index: 35.5 (Artificial Analysis v5 · best setting: Grok 4.7 (Xhigh) · checked 2026-11-20)
 - Summary: Proprietary model from xAI, listed September 2026. Arena text score 1398 (#159 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.
 - Sources: https://docs.x.ai/developers/models/grok-4.7, https://openrouter.ai/x-ai/grok-4.7, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/grok-4-7
 
@@ -988,7 +988,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
 - arena.ai text leaderboard: #162 (score 1397 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 44.2 (Artificial Analysis v5 · best setting: GPT-6 Sol (Max) · checked 2026-11-19)
+- AA Intelligence Index: 44.2 (Artificial Analysis v5 · best setting: GPT-6 Sol (Max) · checked 2026-11-20)
 - Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1397 (#162 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/introducing-gpt-6-sol-and-luna/, https://openrouter.ai/openai/gpt-6-sol, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-sol
 
@@ -999,7 +999,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - arena.ai text leaderboard: #163 (score 1397 ±2)
 - API list price (input / output per 1M tokens): $1.00 / $5.00
 - SWE-bench Verified: 66.6% (mini-SWE-agent (bash only) · run 'Claude 4.5 Haiku (high)' · 2026-02-17)
-- AA Intelligence Index: 7.4 (Artificial Analysis v5 · best setting: Claude 4.5 Haiku (Reasoning) · checked 2026-11-19)
+- AA Intelligence Index: 7.4 (Artificial Analysis v5 · best setting: Claude 4.5 Haiku (Reasoning) · checked 2026-11-20)
 - Summary: Proprietary model from Anthropic, listed October 2025. Arena text score 1397 (#163 of 414 entries). $1.00 input / $5.00 output per 1M tokens. 200K tokens context.
 - Sources: https://www.anthropic.com/news/claude-haiku-4-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-haiku-4.5, https://arena.ai/leaderboard/text, https://www.swebench.com/, https://artificialanalysis.ai/models/claude-4-5-haiku-reasoning
 
@@ -1036,7 +1036,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not listed in our sources | Context Window: 128K tokens | License: Apache-2.0
 - arena.ai text leaderboard: #169 (score 1389 ±10)
 - API list price (input / output per 1M tokens): $0.35 / $1.50
-- AA Intelligence Index: 6.3 (Artificial Analysis v5 · best setting: Muse Glimmer (High) · checked 2026-11-19)
+- AA Intelligence Index: 6.3 (Artificial Analysis v5 · best setting: Muse Glimmer (High) · checked 2026-11-20)
 - Summary: Open Weights model from Meta AI, listed August 2026. Arena text score 1389 (#169 of 414 entries). $0.35 input / $1.50 output per 1M tokens. 128K tokens context.
 - Sources: https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model, https://openrouter.ai/meta/muse-glimmer-30b, https://huggingface.co/meta-models/Muse-Glimmer-30B, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/muse-glimmer
 
@@ -1046,7 +1046,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
 - arena.ai text leaderboard: #170 (score 1388 ±4)
 - API list price (input / output per 1M tokens): $0.10 / $0.50
-- AA Intelligence Index: 27.9 (Artificial Analysis v5 · best setting: GPT-6 Luna (Max) · checked 2026-11-19)
+- AA Intelligence Index: 27.9 (Artificial Analysis v5 · best setting: GPT-6 Luna (Max) · checked 2026-11-20)
 - Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1388 (#170 of 414 entries). $0.10 input / $0.50 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/introducing-gpt-6-sol-and-luna/, https://openrouter.ai/openai/gpt-6-luna, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-luna
 
@@ -1056,7 +1056,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 512K tokens | License: Proprietary
 - arena.ai text leaderboard: #172 (score 1388 ±5)
 - API list price (input / output per 1M tokens): $0.15 / $0.60
-- AA Intelligence Index: 14.2 (Artificial Analysis v5 · best setting: Solar Pro 4 · checked 2026-11-19)
+- AA Intelligence Index: 14.2 (Artificial Analysis v5 · best setting: Solar Pro 4 · checked 2026-11-20)
 - Summary: Proprietary model from Upstage, listed August 2026. Arena text score 1388 (#172 of 414 entries). $0.15 input / $0.60 output per 1M tokens. 512K tokens context.
 - Sources: https://www.upstage.ai/blog/en/solar-pro-4, https://openrouter.ai/upstage/solar-pro4, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/solar-pro4
 
@@ -1084,10 +1084,10 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: August 2025 | Architecture Type: Open Weights
 - Parameters: 117B total, 5.1B active (MoE) | Context Window: 128K tokens | License: Apache 2.0
 - arena.ai text leaderboard: #192 (score 1365 ±4)
-- API list price (input / output per 1M tokens): $0.15 / $0.60
+- API list price (input / output per 1M tokens): $0.09 / $0.36
 - SWE-bench Verified: 26.0% (mini-SWE-agent (bash only) · run 'gpt-oss-120b' · 2025-08-07)
-- AA Intelligence Index: 3.8 (Artificial Analysis v5 · best setting: gpt-oss-120b (High) · checked 2026-11-19)
-- Summary: Open Weights model from OpenAI, listed August 2025. Arena text score 1365 (#192 of 414 entries). $0.15 input / $0.60 output per 1M tokens. 128K tokens context.
+- AA Intelligence Index: 3.8 (Artificial Analysis v5 · best setting: gpt-oss-120b (High) · checked 2026-11-20)
+- Summary: Open Weights model from OpenAI, listed August 2025. Arena text score 1365 (#192 of 414 entries). $0.09 input / $0.36 output per 1M tokens. 128K tokens context.
 - Sources: https://openai.com/index/introducing-gpt-oss/, https://openrouter.ai/openai/gpt-oss-120b, https://huggingface.co/openai/gpt-oss-120b, https://arena.ai/leaderboard/text, https://www.swebench.com/, https://artificialanalysis.ai/models/gpt-oss-120b
 
 ### MiniMax M2.5 (MiniMax)
@@ -1144,7 +1144,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $0.10 / $0.50
-- AA Intelligence Index: 36.5 (Artificial Analysis v5 · best setting: Claude Haiku 5.5 (Max) · checked 2026-11-19)
+- AA Intelligence Index: 36.5 (Artificial Analysis v5 · best setting: Claude Haiku 5.5 (Max) · checked 2026-11-20)
 - Summary: Proprietary model from Anthropic, listed October 2026. $0.10 input / $0.50 output per 1M tokens. 1M tokens context.
 - Sources: https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-haiku-5.5, https://artificialanalysis.ai/models/claude-haiku-5-5
 
@@ -1154,7 +1154,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $8.00 / $40.00
-- AA Intelligence Index: 62.1 (Artificial Analysis v5 · best setting: GPT-6.2 Astra (Max) · checked 2026-11-19)
+- AA Intelligence Index: 62.1 (Artificial Analysis v5 · best setting: GPT-6.2 Astra (Max) · checked 2026-11-20)
 - Summary: Proprietary model from OpenAI, listed November 2026. $8.00 input / $40.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://developers.openai.com/api/docs/models/gpt-6.2-astra, https://openrouter.ai/openai/gpt-6.2-astra, https://artificialanalysis.ai/models/gpt-6-2-astra
 
@@ -1164,7 +1164,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 57.3 (Artificial Analysis v5 · best setting: GPT-6.2 Sol (Max) · checked 2026-11-19)
+- AA Intelligence Index: 57.3 (Artificial Analysis v5 · best setting: GPT-6.2 Sol (Max) · checked 2026-11-20)
 - Summary: Proprietary model from OpenAI, listed November 2026. $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://developers.openai.com/api/docs/models/gpt-6.2-sol, https://openrouter.ai/openai/gpt-6.2-sol, https://artificialanalysis.ai/models/gpt-6-2-sol
 
@@ -1230,7 +1230,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $3.00 / $15.00
-- AA Intelligence Index: 61.4 (Artificial Analysis v5 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-11-19)
+- AA Intelligence Index: 61.4 (Artificial Analysis v5 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-11-20)
 - Summary: Proprietary model from Google DeepMind, listed November 2026. $3.00 input / $15.00 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-4-neon, https://artificialanalysis.ai/models/gemini-4-neon
 
@@ -1240,7 +1240,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 60 (Artificial Analysis v5 · best setting: Gemini 4 Carbon (High) · checked 2026-11-19)
+- AA Intelligence Index: 60 (Artificial Analysis v5 · best setting: Gemini 4 Carbon (High) · checked 2026-11-20)
 - Summary: Proprietary model from Google DeepMind, listed November 2026. $2.00 input / $10.00 output per 1M tokens. 1M tokens context.
 - Sources: https://ai.google.dev/gemini-api/docs/pricing, https://artificialanalysis.ai/models/gemini-4-carbon
 
@@ -1250,7 +1250,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $1.50 / $7.50
-- AA Intelligence Index: 53.9 (Artificial Analysis v5 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-11-19)
+- AA Intelligence Index: 53.9 (Artificial Analysis v5 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-11-20)
 - Summary: Proprietary model from Google DeepMind, listed November 2026. $1.50 input / $7.50 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/, https://ai.google.dev/gemini-api/docs/pricing, https://artificialanalysis.ai/models/gemini-4-hydrogen
 
@@ -1296,7 +1296,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $0.253 / $8.80
-- AA Intelligence Index: 46.5 (Artificial Analysis v5 · best setting: Kimi K3.1 Pro · checked 2026-11-19)
+- AA Intelligence Index: 46.5 (Artificial Analysis v5 · best setting: Kimi K3.1 Pro · checked 2026-11-20)
 - Summary: Open Weights model from Moonshot AI, listed October 2026. $0.25 input / $8.80 output per 1M tokens. 1M tokens context.
 - Sources: https://openrouter.ai/moonshotai/kimi-k3.1-pro, https://huggingface.co/moonshotai/Kimi-K3.1-Pro, https://artificialanalysis.ai/models/kimi-k3-1-pro
 
@@ -1305,8 +1305,8 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: June 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 256K tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $0.65 / $3.50
-- Summary: Open Weights model from Moonshot AI, listed June 2026. $0.65 input / $3.50 output per 1M tokens. 256K tokens context.
+- API list price (input / output per 1M tokens): $0.60 / $3.00
+- Summary: Open Weights model from Moonshot AI, listed June 2026. $0.60 input / $3.00 output per 1M tokens. 256K tokens context.
 - Sources: https://openrouter.ai/moonshotai/kimi-k2.7-code, https://huggingface.co/moonshotai/Kimi-K2.7-Code
 
 ### DeepSeek-V4.1-Flash-1017 (DeepSeek)
@@ -1314,8 +1314,8 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: October 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $0.15 / $0.60
-- Summary: Open Weights model from DeepSeek, listed October 2026. $0.15 input / $0.60 output per 1M tokens. 1M tokens context.
+- API list price (input / output per 1M tokens): $0.30 / $1.20
+- Summary: Open Weights model from DeepSeek, listed October 2026. $0.30 input / $1.20 output per 1M tokens. 1M tokens context.
 - Sources: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017, https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
 
 ### DeepSeek-V4-Flash-Vision-Exp (DeepSeek)
@@ -1332,8 +1332,8 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: July 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $0.062 / $0.30
-- Summary: Open Weights model from DeepSeek, listed July 2026. $0.06 input / $0.30 output per 1M tokens. 1M tokens context.
+- API list price (input / output per 1M tokens): $0.047 / $0.30
+- Summary: Open Weights model from DeepSeek, listed July 2026. $0.05 input / $0.30 output per 1M tokens. 1M tokens context.
 - Sources: https://openrouter.ai/deepseek/deepseek-v4-flash-0731, https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731
 
 ### Qwen4 Max (Alibaba Cloud)
@@ -1342,7 +1342,7 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: 2.4T backbone (+328B N-gram), 71B active (MoE) | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $1.425 / $4.275
-- AA Intelligence Index: 42.9 (Artificial Analysis v5 · best setting: Qwen4 Max · checked 2026-11-19)
+- AA Intelligence Index: 42.9 (Artificial Analysis v5 · best setting: Qwen4 Max · checked 2026-11-20)
 - Summary: Proprietary model from Alibaba Cloud, listed November 2026. $1.43 input / $4.28 output per 1M tokens. 1M tokens context.
 - Sources: https://qwen.ai/blog?id=qwen4-max, https://openrouter.ai/qwen/qwen4-max, https://artificialanalysis.ai/models/qwen4-max
 
@@ -1372,6 +1372,16 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - API list price (input / output per 1M tokens): $0.10 / $0.90
 - Summary: Open Weights model from Alibaba Cloud, listed April 2026. $0.10 input / $0.90 output per 1M tokens. 256K tokens context.
 - Sources: https://openrouter.ai/qwen/qwen3.6-35b-a3b, https://huggingface.co/Qwen/Qwen3.6-35B-A3B
+
+### Hy4 (Tencent Hunyuan)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-hy4
+- Release Date: November 2026 | Architecture Type: Open Weights
+- Parameters: 770B total, 49B active (MoE) | Context Window: 1M tokens | License: Open weights (see Hugging Face)
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $0.417 / $1.250
+- AA Intelligence Index: 34.6 (Artificial Analysis v5 · best setting: Tencent Hy4 · checked 2026-11-20)
+- Summary: Open Weights model from Tencent Hunyuan, listed November 2026. $0.42 input / $1.25 output per 1M tokens. 1M tokens context.
+- Sources: https://hy.tencent.ai/research/hy4, https://openrouter.ai/tencent/hy4, https://huggingface.co/tencent/Hy4, https://artificialanalysis.ai/models/tencent-hy4, https://huggingface.co/tencent/Hy4-base
 
 ### Hy4 Flash (Tencent Hunyuan)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-hy4-flash
@@ -1432,8 +1442,8 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: October 2026 | Architecture Type: Open Weights
 - Parameters: 501B total, 23B active (MoE) | Context Window: 1M tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $0.30 / $1.00
-- Summary: Open Weights model from Reflection AI, listed October 2026. $0.30 input / $1.00 output per 1M tokens. 1M tokens context.
+- API list price (input / output per 1M tokens): $0.25 / $1.00
+- Summary: Open Weights model from Reflection AI, listed October 2026. $0.25 input / $1.00 output per 1M tokens. 1M tokens context.
 - Sources: https://openrouter.ai/reflection/beam-1.0-501b-a23b, https://huggingface.co/reflection/Beam-1.0-501B-A23B
 
 ### Glimpse (Elorian)
@@ -1446,6 +1456,322 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Sources: https://openrouter.ai/elorian/glimpse
 
 ## Published Intelligence Reports (Full Text Corpus)
+### Anthropic Hits $1.76 Trillion Valuation in First-Day Nasdaq Trading Debut as Tech Indexes Slide
+- Canonical URL: https://nextvector.rhasan.online/article/anthropic-debuts-nasdaq-ant-1-76-trillion-valuation
+- Published: 2026-11-20 | Category: AI | Signal Rating: 94/100
+- Executive Summary: Shares spiked from $83 to $111.53 before closing at $97.17 (~17% day-one gain) while Alphabet fell 2.9% and Amazon dropped nearly 3.9%.
+
+**What Happened?**
+Anthropic shares began public Nasdaq trading on November 19, 2026, surging from their $83 IPO price to $111.53 (nearly $2 trillion implied value) before settling at a $97.17 close and $1.76 trillion (£1.34 trillion) valuation.
+
+**Why It Matters:**
+Strong day-one demand (+17%) contrasted sharply with declines across major hyperscalers (Alphabet -2.9%, Amazon -3.9%, Nasdaq Composite -2.3%) as investors weighed $1 trillion+ annual AI capital outlays.
+
+**What Could Happen Next:**
+Public shareholders now test whether Anthropic sustains its $1.76 trillion multiple amid growing regulatory friction ahead of 2027 U.S. congressional shifts and comparisons with SpaceX's post-IPO pullback.
+
+**Key Takeaways:**
+- Closed Thursday's maiden session at $97.17 per share (roughly +17% over $83 issue price), locking in a $1.76 trillion (£1.34 trillion) market valuation after touching $111.53 intraday.
+- Major Big Tech AI spenders slid alongside the debut: Alphabet dropped 2.9%, Amazon lost almost 3.9%, and the Nasdaq Composite closed down nearly 2.3%.
+- Analysts drew contrasts with SpaceX's earlier-2026 Nasdaq debut, which rose ~10% on day one to $2.2 trillion before trading below its offer price within a month.
+- A bipartisan U.S. congressional group launched the House AI Safety and Innovation Caucus on debut day, even as President Donald Trump reiterated opposition to "any form of robust regulation" at APEC.
+
+**Full Article Content:**
+Source: BBC News post-close market reporting published November 19, 2026 at 23:33 UTC.
+
+Market strategists watching the five-year-old Claude developer's transition onto public screens pointed to immediate valuation uncertainty rather than clean sector euphoria. "Initial exuberance," as Quilter Cheviot technology research head Ben Barringer framed the opening spike toward $2 trillion, cooled before the bell as institutional desks rotated out of legacy megacaps that poured over $1 trillion combined into AI infrastructure during the past year.
+
+Saxo UK investor strategist Neil Wilson underscored the analytical challenge of pricing a standalone loss-making foundation-model company: "There's no obvious peer to compare it to. We'll have a stab at it. I don't think anyone really knows." University of Salford economist Richard Whittle offered a historical reminder on speculative cycles: "Bubbles don't burst on the day of the largest deal. They burst later, if the positive future becomes suspect."
+
+Policy tensions shadowed the listing in Washington and abroad. While President Donald Trump told audiences at the APEC summit in China regarding "any form of robust regulation" that "we won't allow that to happen, frankly," bipartisan lawmakers formed the House AI Safety and Innovation Caucus on Thursday ahead of Democrats expanding congressional influence in 2027. Anthropic president Daniela Amodei emphasized the company "had an AI safety team before we launched our first product" and maintained that "AI carries real risks."
+
+Multi-week trading volume, final greenshoe exercise totals from the 30-day underwriter option, and whether ANT avoids SpaceX's one-month post-listing drawdown remain open questions as public coverage initiates.
+
+**Primary Sources & Citations:**
+- [Anthropic becomes one of world](https://www.bbc.co.uk/news/articles/c3x29ggenz12o) (BBC News)
+
+---
+
+### UK Scrambles to Isolate Tens of Thousands of Fridges Ahead of Feared Cyberattack Wave
+- Canonical URL: https://nextvector.rhasan.online/article/uk-secures-tens-of-thousands-fridges-rdm-controller-flaw
+- Published: 2026-11-20 | Category: TECHNOLOGY | Signal Rating: 94/100
+- Executive Summary: Grocers and cold-storage operators unplugged thousands of Resource Data Management (RDM) controllers after ethical hackers uncovered weak credentials mirroring prior European hacks.
+
+**What Happened?**
+UK government agencies and retailers secretly disconnected thousands of internet-exposed Resource Data Management (RDM) controllers governing tens of thousands of commercial fridges and freezers after Omega Systems and Pen Test Partners flagged weak password flaws.
+
+**Why It Matters:**
+Three earlier 2026 cyberattack waves crippled cooling at US military bases, hundreds of French stores, and Belgian/Luxembourg supermarkets, turning internet-facing HVAC and cold-chain hardware into high-stakes food security targets.
+
+**What Could Happen Next:**
+Cold-storage sites, grocers, petrol stations, and hospitality chains are applying RDM's initial firmware patches while manual temperature monitoring replaces direct internet telemetry on isolated units.
+
+**Key Takeaways:**
+- Security researchers at Omega Systems (also referred to as Omega Solutions) discovered the RDM flaw in late October, which Pen Test Partners verified ahead of secret NCSC, Defra, and FSA industry calls.
+- Each RDM controller oversees dozens of commercial fridges and freezers; one large UK supermarket chain unplugged hundreds of controllers daily over a week to protect millions of pounds of warehouse food.
+- Previous 2026 waves struck US military bases (August), Danfoss systems across hundreds of French food sites on October 11–12 (blamed by France on Iran), and supermarkets across seven European countries plus French blood banks on November 1–2.
+- RDM CEO Ged Evans argued the test required hardware dismantling, though Pen Test Partners noted identical units sell cheaply on eBay; RDM rolled out initial patches and reported no signs of active compromise.
+
+**Full Article Content:**
+Source: BBC World Service cyber reporting by Joe Tidy published November 20, 2026 at 00:02 UTC.
+
+Operational urgency stemmed from how tightly industrial temperature telemetry concentrates physical risk. "It did feel like a race against time as we were expecting another wave of these fridge hacks to come," one large UK supermarket chain employee told the BBC, adding that compromised warehouse controllers threatened "millions of pounds worth of food that could have been spoiled."
+
+Ken Munro of Pen Test Partners explained that RDM's widely deployed controllers shared weak-password characteristics resembling Danfoss devices targeted during autumn disruptions across France, Belgium, and Luxembourg. "There is so much extra attention on these ubiquitous bits of kit now that it was likely a matter of days until criminals or nation state hackers figured it out," Munro warned.
+
+Affected operators across supermarkets, warehouses, convenience stores, restaurants, hotels, sports arenas, cold storage hubs, and food processors either revoked external network routes remotely or pulled Ethernet cables entirely while staff logged cabinet temperatures manually. RDM CEO Ged Evans pushed back against calling the finding trivial, stating the assessment "included dismantling our hardware" in a lab, while confirming his company had "acted at pace" to ship first patches.
+
+Full technical exploit mechanics, exact CVE identifiers if assigned, and the precise total count of disconnected UK RDM endpoints were kept confidential by operators and regulators to prevent copycat attacks.
+
+**Primary Sources & Citations:**
+- [Tens of thousands of UK fridges secured from hackers in secret nationwide operation](https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o) (BBC News)
+
+---
+
+### OpenAI Details Codex 'Performance Factory' Running 17 Daily Automated Root-Cause Probes
+- Canonical URL: https://nextvector.rhasan.online/article/openai-codex-performance-factory-automated-debugging
+- Published: 2026-11-20 | Category: AI | Signal Rating: 93/100
+- Executive Summary: Over three months, OpenAI's autonomous regression loop tracked >1,700 investigations with 70% graded diagnosis accuracy alongside native OS Codex sandboxing across macOS, Linux, and MXC.
+
+**What Happened?**
+On November 18–19, 2026, OpenAI detailed both its internal Codex-powered Performance Factory automating production ChatGPT debugging (1,700+ investigations in >3 months) and the cross-OS host sandboxing architecture used by Codex CLI.
+
+**Why It Matters:**
+Replacing brittle alert triage and heavy VM containers with state-machine Codex workflows and OS-native sandboxes demonstrates how autonomous coding agents operate safely inside live developer machines and telemetry pipelines.
+
+**What Could Happen Next:**
+OpenAI aims to pair synthetic performance tests with automated low-risk fix shipping without human intervention while extending sandbox policy guardrails against indirect vectors like Git-ignored editor plugins.
+
+**Key Takeaways:**
+- Performance Factory averaged 17 automated investigations daily (>1,700 tracked and >600 root-caused in just over three months), with manual audit of 100 root-cause reports grading 70% accurate.
+- Four core components—a `config.toml` + Markdown state-machine task service, dispatch loop, scoped cloud Codex runner, and CI/PR/deploy event subscriptions—coordinate >30 CPU/memory profilers.
+- A second Codex session runs adversarial counter-checks against proposed diagnoses and fixes, while a daily self-repair agent scans failed tool runs to fix broken profilers or missing permissions.
+- Codex avoids Docker/VMs via `sandbox-exec` (macOS), `bubblewrap` + `seccomp-bpf` (Linux), Microsoft eXecution Container (`MXC`, Windows), and `codex-network-proxy` deferring DNS until domain approval.
+
+**Full Article Content:**
+Source: OpenAI Engineering publications 'How OpenAI's Performance Factory keeps ChatGPT fast' (November 19, 2026) and 'Inside the Codex sandbox' (November 18, 2026).
+
+Engineers Okay Zed and Cyrus Forbes traced how the Performance Factory grew out of >30 fragmented profiling and trace tools through six workflow stages. When an alert fires, the `perf-forensics` skill inspects baselines prior to the threshold, isolates whether identical request cohorts slowed or slow traffic mix shifted, and correlates deployments or feature flags—passing state outside any single model context window before opening a PR complete with flame graphs.
+
+To keep quality honest, OpenAI backtests past production incidents from original raw telemetry with saved memories and prior writeups stripped out, grading timing, affected slices, and causal evidence ranking separately. Thirty percent of audited diagnoses still fell short of establishing full causality, keeping human review in the deployment loop for now alongside newer release-comparison and `service rightsizing` autoscaling skills.
+
+In its companion architecture post, Michael Bolin explained why Codex CLI runs directly inside host toolchains rather than Docker—essential for macOS iOS simulators and local SDKs—via `spawn_command_under_sandbox(...)`. The default `:workspace` policy permits workspace writes while locking `.agents`, `.aws`, `.codex`, and `.git` read-only and cutting network access; on Windows, migrating to Microsoft's MXC SDK eliminated elevated admin setup and leftover firewall state.
+
+Even with `seccomp-bpf` blocking raw sockets and `codex-network-proxy` stopping DNS tunneling before domain approval, OpenAI acknowledged residual host risks: an agent could alter Git-ignored packages like `node_modules/prettier` that an IDE later executes unsandboxed. Neither article disclosed compute cost per investigation, aggregate ChatGPT p99 latency savings, or upstream benchmark timings.
+
+**Primary Sources & Citations:**
+- [How OpenAI’s Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/) (OpenAI Engineering)
+- [Inside the Codex sandbox](https://openai.com/index/inside-the-codex-sandbox/) (OpenAI Engineering)
+
+---
+
+### OpenSSL Discloses Critical CVSS 9.8 Buffer Overflow in EVP_EncodeBlock() Under CVE-2026-121481
+- Canonical URL: https://nextvector.rhasan.online/article/openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow
+- Published: 2026-11-20 | Category: TECHNOLOGY | Signal Rating: 93/100
+- Executive Summary: OpenSSL 4.0.x and 4.1.0 face CWE-122 heap corruption when near-INT_MAX inputs overflow encoded size arithmetic, with public fix PR #33652 pending merge.
+
+**What Happened?**
+OpenSSL published CVE-2026-121481 (updated November 20, 2026; CVSS 3.1 9.8 Critical per CISA ADP), disclosing a CWE-122 heap-based buffer overflow in `EVP_EncodeBlock()` affecting OpenSSL 4.0.0–4.0.3 and 4.1.0.
+
+**Why It Matters:**
+CISA's ADP evaluation marks the flaw network-exploitable without authentication or user interaction (`Automatable: yes`, `Technical Impact: total`), while fix Pull Request #33652 remains unmerged on GitHub.
+
+**What Could Happen Next:**
+OpenSSL committers must review PR #33652 and issue patched releases (4.0.4 and 4.1.1) along with a formal Security Response Team advisory for downstream Linux and appliance maintainers.
+
+**Key Takeaways:**
+- Calling `EVP_EncodeBlock()` with input sizes close to `INT_MAX` overflows encoded-output length math and writes past caller-supplied output buffers.
+- Affects OpenSSL versions `4.0.0` (`< 4.0.4`) and `4.1.0` (`< 4.1.1`); scored `9.8 CRITICAL` (`AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H`) by CISA ADP with SSVC `Exploitation: none`.
+- Public fix PR #33652 (requested publicly by OpenSSL SRT) returns `-1` for `NULL` buffers, negative lengths, or `int`-overflowing sizes—matching wolfSSL—plus fixes `base64encode()` in `http_client.c`.
+- Contributor `nmouha` demonstrated CLI triggering via oversized `-proxy_pass` passed through `env:VAR` to `openssl s_client` with `GOST`.
+
+**Full Article Content:**
+Source: the official CVE Program / OpenSSL CNA record for CVE-2026-121481 (published November 18, 2026; updated November 20, 2026 at 04:27 UTC) and OpenSSL Pull Request #33652 on GitHub.
+
+The integer arithmetic defect mirrors the classic `CVE-2021-23840` pattern referenced by PR author `nmouha`: because Base64 encoding expands every three input bytes into four output bytes, large lengths approaching `INT_MAX` wrap before allocation or bounds checks catch them. Beyond `EVP_EncodeBlock()`, PR #33652 adds `NULL` and negative-length guards to `EVP_DecodeBlock()`, clamps `http_client.c`'s `base64encode()` (which previously checked only `len > INT_MAX`), updates `EVP_EncodeInit.pod`, and adds regression coverage in `test/base64_dec_avx2_test.c`.
+
+On the command line, the submitter confirmed oversized proxy passwords supplied via an environment variable (`env:VAR`) to `openssl s_client -proxy_pass` reach the overflow path out of the box when using `GOST`. While CISA's Vulnrichment container assigned the maximum `9.8` network vector rating and `Automatable: yes`, CISA simultaneously confirmed `Exploitation: none` observed in the wild as of November 19.
+
+Crucially, as of November 20, 2026, OpenSSL PR #33652 remains in `Open` status (`approval: review pending`), no formal OpenSSL SRT security advisory text has been posted past November 17 on `openssl-library.org`, and target release dates for OpenSSL `4.0.4` and `4.1.1` have not yet been published.
+
+**Primary Sources & Citations:**
+- [CVE-2026-121481 Official CVE Record](https://cveawg.mitre.org/api/cve/CVE-2026-121481) (MITRE / OpenSSL CNA)
+- [[NSF] [CVE-2026-121481] Buffer overflow in EVP_EncodeBlock() (#33652)](https://github.com/openssl/openssl/pull/33652) (GitHub (openssl/openssl))
+
+---
+
+### PostgreSQL 19 Ships Non-Blocking REPACK (CONCURRENTLY), Plan Advice, and Standby Consistency
+- Canonical URL: https://nextvector.rhasan.online/article/postgresql-19-released-repack-concurrently-plan-advice
+- Published: 2026-11-20 | Category: TECHNOLOGY | Signal Rating: 91/100
+- Executive Summary: Major release cuts bulk insert times nearly in half on foreign-key checks, stabilizes query plans with pg_plan_advice, and removes server-restart friction for logical replication.
+
+**What Happened?**
+On November 19, 2026, the PostgreSQL Global Development Group released PostgreSQL 19, introducing online `REPACK (CONCURRENTLY)` bloat compaction, `pg_plan_advice`, `WAIT FOR LSN` standby reads, and zero-restart logical replication setup.
+
+**Why It Matters:**
+DBAs gain lock-free table compaction without `VACUUM FULL` downtime, deterministic query-plan pinning without touching application SQL, and nearly 2x faster foreign-key bulk inserts out of the box.
+
+**What Could Happen Next:**
+Cloud-managed providers and distro maintainers roll out PostgreSQL 19 images while teams evaluate `WAIT FOR LSN`, migrate off deprecated MD5 auth, and verify workloads with JIT now off by default.
+
+**Key Takeaways:**
+- `REPACK` replaces legacy `VACUUM FULL` and `CLUSTER` workflows, with `REPACK (CONCURRENTLY)` compacting bloat and reordering rows without blocking reads or writes.
+- New `pg_plan_advice` and `pg_stash_advice` extensions let operators pin query planner choices per query ID; planner upgrades also add anti-join `NOT IN` rewrites and eager pre-join aggregation.
+- `WAIT FOR LSN` unlocks read-your-writes standby routing, creating a first logical slot auto-elevates `effective_wal_level` without restarts, and `INSERT ... ON CONFLICT DO SELECT` eliminates get-or-create round trips.
+- Server-side TLS SNI (`pg_hosts.conf`), default `lz4` TOAST compression (when built with LZ4), adaptive async I/O workers (`io_min_workers`/`io_max_workers`), and disabled-by-default JIT ship alongside MD5 warnings and RADIUS removal.
+
+**Full Article Content:**
+Source: the PostgreSQL Global Development Group's official PostgreSQL 19 release announcement (November 19, 2026).
+
+Core team member Jonathan Katz framed the release around operating massive production clusters without maintenance outages. High-churn workloads benefit across multiple subsystems simultaneously: foreign-key check optimizations nearly doubled bulk insert speed in PostgreSQL's testing, autovacuum gains parallel index vacuuming (`autovacuum_max_parallel_workers`) and priority scoring views (`pg_stat_autovacuum_scores`), and ordinary table scans now opportunistically mark all-visible pages during execution.
+
+Replication and observability also receive deep architectural refinements. Publishers gain `CREATE PUBLICATION ... FOR ALL SEQUENCES` and `EXCEPT` exclusions, foreign servers via `postgres_fdw` can supply subscription credentials via `SERVER` or remote table stats via `import_stats`, and `retain_dead_tuples` surfaces update-delete conflicts in `pg_stat_subscription_stats`. Administrators gain `pg_stat_lock`, `pg_stat_recovery`, async I/O reporting in `EXPLAIN ANALYZE (IO)`, and full-page image WAL telemetry.
+
+Developer ergonomics round out the changelog—including JSON array export in `COPY`, `IGNORE NULLS` on window functions (`lead`, `lag`, `first_value`, `last_value`, `nth_value`), string methods in SQL/JSON paths, and ranged `random()` timestamps. Notably, operators upgrading existing clusters should audit legacy `md5` logins (now warned ahead of future removal in favor of SCRAM), dropped RADIUS auth support, and workloads relying on JIT compilation, which PostgreSQL 19 turns off by default due to unreliable planner cost estimates.
+
+**Primary Sources & Citations:**
+- [PostgreSQL 19 Released!](https://www.postgresql.org/about/news/postgresql-19-released-3449/) (PostgreSQL Global Development Group)
+
+---
+
+### Physicists Transmit Binary Data Through a Brick Wall Using Only Gravity in Science Advances
+- Canonical URL: https://nextvector.rhasan.online/article/unblockable-gravity-communication-brick-wall-science-advances
+- Published: 2026-11-20 | Category: SCIENCE | Signal Rating: 91/100
+- Executive Summary: University of Queensland researchers encode bits by moving a 1,800 kg elevator counterweight ~0.7 m from a gravimeter across a 0.27 m brick wall at 1 bit per minute.
+
+**What Happened?**
+In a paper published in Science Advances on November 20, 2026, University of Queensland physicists demonstrated unblockable wireless communication through a 0.27-meter brick wall by moving an elevator counterweight to modulate gravity at an off-the-shelf gravimeter.
+
+**Why It Matters:**
+Unlike electromagnetic waves stopped by Faraday cages, conductive rock, or seawater, purely positive mass cannot be shielded against—offering a physical channel proof-of-concept for extreme or RF-denied environments.
+
+**What Could Happen Next:**
+With field strength falling off as r^-3 and speeds bound by mass motion, future advances hinge on superconducting or cold-atom gravimeters rather than replacing conventional radio networks.
+
+**Key Takeaways:**
+- Transferred binary data at 1 bit min^-1 across ≈0.7 meters (through a 0.27 m brick wall) using a 1,800 kg counterweight moving 5.41 meters vertically and a loaned Geoscience Australia spring gravimeter.
+- Raw per-measurement bit error rate measured ≈0.01 before dropping to ≈10^-9 after signal averaging, matching fiber-optic error floors.
+- Channel capacity for the elevator link calculates to ≈2.4 bit min^-1, potentially rising to ≈15 bit min^-1 with a 5-second elevator transition and Scintrex CG-6 meter.
+- Authors show moving a 75,000 kg tank-equivalent mass paired with a 0.01 nm s^-2 superconducting detector could extend effective range ~700x from 0.7 m up to ~500 m.
+
+**Full Article Content:**
+Source: the November 20, 2026 Science Advances publication metadata (DOI: 10.1126/sciadv.aee0802) and the authors' open-access manuscript by Andrew J. Groszek, Charles W. Woffinden, Michael D. Harvey, Andrew G. White, and Matthew J. Davis (University of Queensland / ARC EQUS).
+
+Because moving electric charges generate propagating ~r^-1 waves while displacing strictly positive mass modulates a quasi-static Newtonian dipole field, gravitational communication avoids Faraday shielding entirely—but decays much faster at ~r^-3. In their lab-building demonstration, the team subtracted Earth-tide drift and quartic sensor trends while verifying magnetic fields at the detector remained negligible.
+
+The researchers also mapped fundamental hardware bottlenecks: a 40-second low-pass filter inside the loaned spring meter and slow mechanical lift motion strictly cap achievable bandwidth, contrasting sharply with electromagnetic uplinks like Voyager 1's ≈960 bit min^-1 link across ~10^13 meters.
+
+By keeping detectors purely mechanical or optical without electronics, the team notes gravity signaling could become radiation-hardened for nuclear bunkers or sealed metallic compartments where no photons or acoustic waves escape. Large-scale outdoor deployment, continuous multi-user multiplexing, and field tests using cold-atom interferometers remain theoretical projections rather than built prototypes.
+
+**Primary Sources & Citations:**
+- [Unblockable communication with gravity](https://doi.org/10.1126/sciadv.aee0802) (Science Advances)
+- [Unblockable Communication With Gravity (Open-Access Manuscript)](https://arxiv.org/abs/2511.16710v1) (arXiv (University of Queensland))
+
+---
+
+### Apple Releases Depth Pro 2 Open Weights for 53-FPS Native-Resolution Metric Video Depth
+- Canonical URL: https://nextvector.rhasan.online/article/apple-depth-pro-2-open-weights-video-metric-depth
+- Published: 2026-11-20 | Category: RESEARCH | Signal Rating: 90/100
+- Executive Summary: Four new models (24M to 872M parameters) and a 118-FPS focal estimator beat single-frame and video baselines without trading boundary sharpness for temporal stability.
+
+**What Happened?**
+On November 19, 2026, Apple researchers published Depth Pro 2 (arXiv:2611.26603) alongside inference code and checkpoints from 24M (`S`) to 872M (`H+`) parameters plus a 23.5M focal-length estimator.
+
+**Why It Matters:**
+Prior monocular depth pipelines forced a split between crisp single-frame edges that flicker across frames and blurry low-res video models; Depth Pro 2 hits #1 average rank across video and image metric depth suites simultaneously.
+
+**What Could Happen Next:**
+Developers can run local CUDA, Apple Silicon MPS, or CPU inference via `ml-depth-pro-2`, while commercial integrators await any future licensing shift beyond Apple's non-commercial research license.
+
+**Key Takeaways:**
+- Releases four checkpoints—S (24M / 97 MB), B (97M / 386 MB), L (334M / 1.3 GB), and H+ (872M / 3.5 GB)—alongside a 23.5M (94 MB) field-of-view estimator running at 118 fps at 1080p on Nvidia B200.
+- In one-frame-at-a-time streaming on B200 at 1080p, Depth Pro 2-S hits 53 fps (above standard 30 fps video) while flagship H+ runs at 8 fps.
+- Trained jointly on 1-to-32-frame image, video, and multi-view clips at native input resolution, achieving 1.0 (GT intrinsics) / 1.2 (predicted) average rank on video Table 3 vs 3.0 for UniDepthV2-L.
+- Ranked #1 average across single-image metric accuracy in Table 2 (2.4 GT / 2.7 predicted vs 3.6 / 3.1 for UniK3D-L), hitting 98.2 on KITTI GT and 97.8 on ETH3D.
+
+**Full Article Content:**
+Source: Apple's technical report arXiv:2611.26603v1 by Peiyun Hu, Marko Mihajlovic, Lyndon Duong, Lahav Lipson, Wei Dong, Amael Delaunoy, Stephan R. Richter, and Vladlen Koltun (submitted November 19, 2026 at 18:55 UTC), GitHub repo `apple-aiml-research/ml-depth-pro-2`, and Hugging Face model card.
+
+Evaluating baselines such as `InfiniDepth` and `pi^3` across high-resolution Sintel and Spring sequences revealed two opposite failure modes: single-image networks preserved fur and hair boundaries while drifting frame-to-frame in depth, whereas temporal-attention and video-diffusion pipelines downsampled resolution and smeared fine edges.
+
+Depth Pro 2 bridges the gap by normalizing predicted inverse depth by pixel focal length (`focallength_px / (width * depth)`), enabling metric scale recovery from a lightweight streaming FOV network when EXIF intrinsics are absent. Export options target visual effects and 3D pipelines directly via raw 16-bit inverse depth PNGs and `.npz` meter arrays.
+
+Strict caveats accompany the release: weights carry the `apple-amlr` license limited strictly to non-commercial scientific and academic research, the public GitHub repository excludes training and evaluation scripts, and Apple notes that smaller variants predict finite multi-kilometer values for sky pixels rather than infinite depth.
+
+**Primary Sources & Citations:**
+- [Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth](https://arxiv.org/abs/2611.26603v1) (arXiv (Apple))
+- [apple-aiml-research/ml-depth-pro-2](https://github.com/apple-aiml-research/ml-depth-pro-2) (GitHub)
+
+---
+
+### European Commission Completes Nine-Month Matrix Rollout to Over 40,000 Staff Laptops
+- Canonical URL: https://nextvector.rhasan.online/article/european-commission-matrix-element-rollout-40000-staff
+- Published: 2026-11-20 | Category: TECHNOLOGY | Signal Rating: 89/100
+- Executive Summary: Hosted on sovereign cloud providers with EU Login SSO and Element Server Suite Pro, the deployment bypassed live presence bottlenecks while deferring external federation governance.
+
+**What Happened?**
+In a Matrix Conference 2026 presentation published November 19, 2026, European Commission officials detailed rolling out self-operated Element Server Suite Pro (Matrix) messaging to >40,000 staff laptops between July and September 2026.
+
+**Why It Matters:**
+Transitioning from a December 2025 proof of concept to >40,000 active Commission seats demonstrates how large public institutions can pair EU Login SSO and sovereign cloud tenders with open protocols to curb vendor lock-in.
+
+**What Could Happen Next:**
+The Commission is evaluating mobile MDM deployment, a lightweight status replacement for disabled live presence, and cross-institution federation rules with other EU bodies and member states.
+
+**Key Takeaways:**
+- Moved from summer 2025 evaluation and a December 2025 proof of concept to wave-based deployment across all staff laptops between July and September 2026, serving >40,000 users.
+- Built on Element Server Suite Pro (ESS Pro) hosted with sovereign cloud tender winners and wired into EU Login SSO rather than Commission-owned buildings or full Microsoft Teams replacement.
+- Multi-homeserver Synapse deployment hit four real-world friction points: cross-server user search fixes, self-signup user visibility lag, disabled live online/away presence under load, and autoscaling for wave spikes.
+- Federation outside the Commission underwent non-production conference demos but remains paused pending inter-agency governance, security, and privacy rules.
+
+**Full Article Content:**
+Source: Element's official conference recap featuring European Commission managers Diana Gheorghe and Alexandru Vignide (published November 19, 2026 at 07:55 UTC).
+
+Gheorghe, who leads Digital Workplace Communication and Collaboration Services, defined the Commission's sovereignty blueprint across five criteria: business continuity, vendor diversity, data control, platform ownership, and procurement leverage—the power to renegotiate or walk away from a supplier. Element was scoped as a controlled secure-messaging layer complementing, rather than replacing, Microsoft Teams.
+
+Running multiple Synapse homeservers across 40,000 seats exposed engineering bottlenecks pilots rarely catch. Vignide noted that user-led provisioning meant colleagues were unsearchable until signing in, wave rollouts forced automated infrastructure scaling, and real-time presence tracking imposed unsustainable load until switched off in favor of a forthcoming status replacement.
+
+Full EU-institution and member-state federation remains unresolved at the policy layer—as Gheorghe noted, teams tested technical feasibility first so governance rules reflect reality rather than impossible specs. Contract cost figures, sovereign cloud vendor names, and exact mobile deployment dates were not disclosed.
+
+**Primary Sources & Citations:**
+- [How the European Commission rolled out Matrix to more than 40,000 staff](https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/) (Element)
+
+---
+
+### Google DeepMind UK Staff Apply for Statutory Union Recognition Over Military and Surveillance AI
+- Canonical URL: https://nextvector.rhasan.online/article/google-deepmind-uk-staff-cac-statutory-union-recognition
+- Published: 2026-11-20 | Category: AI | Signal Rating: 88/100
+- Executive Summary: UTAW and Unite petition Britain's Central Arbitration Committee after July ACAS conciliation stalled, demanding enforceable AI red lines and a right to abstain.
+
+**What Happened?**
+UK full-time employees at Google DeepMind (GDM UK) launched a public statutory recognition campaign (`gdmunion.co.uk`) on November 19, 2026 with UTAW (CWU) and Unite through Britain's Central Arbitration Committee (CAC).
+
+**Why It Matters:**
+Escalating beyond failed voluntary talks and July 2026 ACAS conciliation, workers at Google's flagship AI research lab are testing UK statutory labor law to seek collective oversight on defense contracts and deployment red lines.
+
+**What Could Happen Next:**
+The CAC must verify bargaining-unit scope and confirm at least 10% union membership inside GDM's product area before scheduling a postal ballot requiring a simple majority of votes cast.
+
+**Key Takeaways:**
+- Organizers cite Google's February 2025 removal of its 2018 AI weapons/surveillance ban and May 2026 'any lawful use' Pentagon contract as primary catalysts for organizing.
+- Workers requested voluntary recognition on May 4, 2026—the same period Google declined and offered ACAS talks starting July 1—before escalating to a statutory CAC application after no agreement was reached.
+- Union demands cover three pillars: enforceable human-rights/weapons red lines with independent audits, public reporting on defense/intelligence contracts and right to abstain without retaliation, and climate/fossil-fuel limits.
+- Google leadership maintains collective bargaining covers only statutory pay, hours, and holidays, whereas unions aim to negotiate broader ethics clauses into a formal recognition agreement.
+
+**Full Article Content:**
+Source: the official UTAW at DeepMind campaign portal (`gdmunion.co.uk`, surfaced publicly November 19, 2026).
+
+Organized by full-time UK employees affiliated with the United Tech & Allied Workers branch of the CWU alongside Unite, the drive frames worker representation as a counterweight to concentrated private compute ownership and delayed regulation. Organizers also pointed to Alphabet's 2026 Environmental Report acknowledging AI buildouts are accelerating faster than electrical grid decarbonization.
+
+Before advancing to a postal vote—which carries no minimum turnout requirement once a majority backs recognition—Britain's Central Arbitration Committee must validate the proposed bargaining unit within Google DeepMind's product area and verify that union density clears the 10% statutory threshold. Under UK GDPR, member rolls remain confidential from management during recruitment.
+
+Google has not issued a public response on the CAC filing portal itself, the exact membership count inside GDM UK and total bargaining-unit headcount remain confidential pending CAC review, and extending bargaining scope beyond statutory pay, hours, and holidays relies on winning voluntary add-on terms post-ballot.
+
+**Primary Sources & Citations:**
+- [DeepMind Employees Are Unionising (UTAW at DeepMind)](https://www.gdmunion.co.uk) (UTAW / Unite)
+
+---
+
 ### Anthropic Prices Record $81.3B Nasdaq IPO Ahead of ANT Trading Debut at ~$1.5T Valuation
 - Canonical URL: https://nextvector.rhasan.online/article/anthropic-prices-record-81b-nasdaq-ipo-ant
 - Published: 2026-11-19 | Category: AI | Signal Rating: 97/100

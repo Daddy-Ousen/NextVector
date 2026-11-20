@@ -1169,53 +1169,53 @@ export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
 export const MOCK_TIMELINE = MOCK_TIMELINE_EVENTS;
 
 export const MOCK_DAILY_BRIEFING = {
-  date: "Thursday, November 19, 2026",
-  summary: "Anthropic priced a record $81.3 billion Nasdaq IPO at roughly a $1.5 trillion valuation as Google DeepMind debuted $3/M Gemini 4 Neon (#1 AA Coding Agent Index) and OpenAI shipped GPT-6.2 Astra and Sol alongside 14% AMD GPU chip design gains. Meanwhile, Nvidia posted $115.8 billion in Q3 revenue with a Hugging Face acquisition agreement, Veria Labs disclosed the unauthenticated Ruby2ßhell RCE flaw affecting Rails, GitLab, and GHES, and Microsoft unveiled seven MAI models plus Maia 200 silicon.",
+  date: "Friday, November 20, 2026",
+  summary: "Anthropic surged to a $1.76 trillion valuation on its first day of Nasdaq trading even as Big Tech AI spenders slid, while UK grocers and regulators secretly disconnected thousands of RDM fridge controllers ahead of a feared cyberattack wave. Meanwhile, OpenAI opened up its Codex Performance Factory debugging 17 production regressions a day, OpenSSL flagged a CVSS 9.8 buffer overflow (`CVE-2026-121481`), and PostgreSQL 19 shipped online `REPACK` compaction.",
   items: [
     {
       id: 'brief-1',
-      headline: "Anthropic Prices Record $81.3B Nasdaq IPO at ~$1.5T Valuation",
+      headline: "Anthropic Reaches $1.76T in Nasdaq Trading Debut While Big Tech Drops",
       category: "ai" as const,
       urgency: "Critical Signal" as const,
-      summary: "Anthropic priced 980M Class A shares at $83.00 ahead of Thursday's ANT debut on Nasdaq, surpassing SpaceX's $75B listing. Filings show $33B nine-month revenue against $104B net losses.",
-      whyItMatters: "Establishes the first standalone publicly traded frontier AI lab in the U.S.",
-      articleSlug: "anthropic-prices-record-81b-nasdaq-ipo-ant"
+      summary: "Shares climbed from $83 to $111.53 before closing Thursday at $97.17 (+~17%), even as Alphabet dropped 2.9%, Amazon fell nearly 3.9%, and the Nasdaq Composite shed nearly 2.3%.",
+      whyItMatters: "Tests public-market appetite for pure-play AI equity against $1T+ annual hyperscaler capital outlays.",
+      articleSlug: "anthropic-debuts-nasdaq-ant-1-76-trillion-valuation"
     },
     {
       id: 'brief-2',
-      headline: "DeepMind's Gemini 4 Neon Leads AA Coding Agent Index at $3/M Input",
-      category: "ai" as const,
-      urgency: "High Impact" as const,
-      summary: "Gemini 4 Neon scores 61.4 on the AA Intelligence Index (#3 overall) and 58.6 on AA Coding (#1) while cutting per-task cost 32% below Carbon. Cyber variants hit 90.5% on SEC-bench Pro.",
-      whyItMatters: "Compresses frontier coding and defensive cyber cost without sacrificing tool-use discipline.",
-      articleSlug: "google-deepmind-gemini-4-neon-coding-agent-release"
+      headline: "UK Retailers Isolate Tens of Thousands of Fridges From Internet After RDM Flaw",
+      category: "technology" as const,
+      urgency: "Critical Signal" as const,
+      summary: "NCSC, Defra, and UK grocers quietly unplugged thousands of RDM controllers after weak-password findings mirrored recent cooling attacks across France, Belgium, and Luxembourg.",
+      whyItMatters: "Shows widespread exposed cold-chain telemetry becoming a live national food-security threat.",
+      articleSlug: "uk-secures-tens-of-thousands-fridges-rdm-controller-flaw"
     },
     {
       id: 'brief-3',
-      headline: "OpenAI Ships GPT-6.2 Astra & Sol Alongside 14% AMD GPU PPA Gains",
+      headline: "OpenAI Reveals Codex Performance Factory & Native OS Sandboxing Architecture",
       category: "ai" as const,
       urgency: "High Impact" as const,
-      summary: "GPT-6.2 Astra ($8/$40) and Sol ($2/$10) bring 1.05M windows and discounted 2h/8h background tiers as OpenAI details silicon-proven Jalapeno savings, AMD GPU gains, and GPT-Synopsys.",
-      whyItMatters: "Demonstrates automated RTL reasoning delivering commercial chip design uplifts in production.",
-      articleSlug: "openai-gpt-6-2-astra-sol-chip-design-amd"
+      summary: "OpenAI's autonomous telemetry pipeline handled >1,700 investigations over three months at 70% graded diagnosis accuracy alongside macOS Seatbelt, Linux bubblewrap/seccomp, and Windows MXC sandboxes.",
+      whyItMatters: "Demonstrates structured state-machine workflows and host-native containment scaling live coding agents.",
+      articleSlug: "openai-codex-performance-factory-automated-debugging"
     },
     {
       id: 'brief-4',
-      headline: "Nvidia Posts $115.8B Q3 Revenue and Agrees to Acquire Hugging Face",
+      headline: "OpenSSL Logs CVSS 9.8 Heap Overflow in EVP_EncodeBlock() (CVE-2026-121481)",
       category: "technology" as const,
-      urgency: "High Impact" as const,
-      summary: "Data Center sales hit $107.6B (+110% YoY) as Vera Rubin NVL72 ramps across Google Cloud, Azure, OCI, and CoreWeave, paired with an agreement to acquire Hugging Face.",
-      whyItMatters: "Pairs Nvidia's dominant AI factory hardware stack directly with the open-weight model hub.",
-      articleSlug: "nvidia-q3-fy27-115b-revenue-hugging-face-acquisition"
+      urgency: "Critical Signal" as const,
+      summary: "Affecting OpenSSL 4.0.0–4.0.3 and 4.1.0, oversized inputs near INT_MAX overflow output-size math; CISA rates the bug network-exploitable (9.8) while fix PR #33652 awaits review.",
+      whyItMatters: "Core cryptographic encoding libraries on OpenSSL 4.x face high-severity heap corruption before patch releases.",
+      articleSlug: "openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow"
     },
     {
       id: 'brief-5',
-      headline: "Ruby2ßhell RCE Flaw Hits Default Rails, GitLab 19.6, and GHES 3.22.5",
+      headline: "PostgreSQL 19 Launches Online REPACK, Plan Advice, and Standby Consistency",
       category: "technology" as const,
-      urgency: "Critical Signal" as const,
-      summary: "A 1-byte heap overflow in Ruby single-byte encoding upcasing allows unauthenticated RCE on Rails and Sinatra apps. Patched in Ruby 3.3.14, 3.4.13, and 4.0.10 before PoC release in one week.",
-      whyItMatters: "Exposes major self-hosted code platforms over the network with no credentials needed.",
-      articleSlug: "ruby2shell-ghsa-34m4-m9fh-gqp5-rails-gitlab-rce"
+      urgency: "High Impact" as const,
+      summary: "Introduces non-blocking REPACK (CONCURRENTLY), pg_plan_advice query stabilization, WAIT FOR LSN standby reads, ~2x faster FK bulk inserts, and zero-restart logical replication.",
+      whyItMatters: "Removes major operational downtime and query-regression pain points on high-write Postgres clusters.",
+      articleSlug: "postgresql-19-released-repack-concurrently-plan-advice"
     }
   ]
 };
@@ -1223,32 +1223,32 @@ export const MOCK_DAILY_BRIEFING = {
 export const MOCK_LIVE_SIGNALS: LiveSignalItem[] = [
   {
     id: 'sig-1',
-    tag: "Anthropic IPO",
-    text: "Anthropic prices 980M shares at $83 ($81.3B raise) ahead of ANT Nasdaq debut at ~$1.5T.",
-    articleSlug: "anthropic-prices-record-81b-nasdaq-ipo-ant"
+    tag: "Anthropic ANT",
+    text: "Anthropic closes day-one Nasdaq debut at $97.17 ($1.76T valuation) as Alphabet/Amazon slip.",
+    articleSlug: "anthropic-debuts-nasdaq-ant-1-76-trillion-valuation"
   },
   {
     id: 'sig-2',
-    tag: "Gemini 4 Neon",
-    text: "DeepMind's $3/M Gemini 4 Neon ranks #3 AA Intelligence (61.4) and #1 Coding Agent (58.6).",
-    articleSlug: "google-deepmind-gemini-4-neon-coding-agent-release"
+    tag: "UK Fridge Op",
+    text: "UK isolates tens of thousands of commercial fridges over RDM controller flaw after EU attacks.",
+    articleSlug: "uk-secures-tens-of-thousands-fridges-rdm-controller-flaw"
   },
   {
     id: 'sig-3',
-    tag: "GPT-6.2 & Silicon",
-    text: "OpenAI ships GPT-6.2 Astra/Sol and reports up to 14% AMD GPU PPA gains plus GPT-Synopsys.",
-    articleSlug: "openai-gpt-6-2-astra-sol-chip-design-amd"
+    tag: "Codex Factory",
+    text: "OpenAI Codex Performance Factory runs 17 daily probes (>1,700 total) at 70% graded accuracy.",
+    articleSlug: "openai-codex-performance-factory-automated-debugging"
   },
   {
     id: 'sig-4',
-    tag: "Nvidia & HF",
-    text: "Nvidia posts $115.8B Q3 revenue (+103% YoY), ships Vera Rubin, and buys Hugging Face.",
-    articleSlug: "nvidia-q3-fy27-115b-revenue-hugging-face-acquisition"
+    tag: "OpenSSL 9.8",
+    text: "Critical CVSS 9.8 heap overflow CVE-2026-121481 hits OpenSSL 4.0.x and 4.1.0 before fix.",
+    articleSlug: "openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow"
   },
   {
     id: 'sig-5',
-    tag: "Ruby2ßhell RCE",
-    text: "Unauthenticated 1-byte Ruby heap overflow exposes Rails, GitLab 19.6.0, and GHES 3.22.5.",
-    articleSlug: "ruby2shell-ghsa-34m4-m9fh-gqp5-rails-gitlab-rce"
+    tag: "PostgreSQL 19",
+    text: "PostgreSQL 19 ships lock-free REPACK (CONCURRENTLY), pg_plan_advice, and WAIT FOR LSN.",
+    articleSlug: "postgresql-19-released-repack-concurrently-plan-advice"
   }
 ];

@@ -5,13 +5,94 @@
     <link>https://nextvector.rhasan.online</link>
     <description>Real-time AI news, sourced model benchmarks and prices, arena.ai rankings, model showdowns, and high-signal research.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 19 Nov 2026 15:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 07:15:00 +0000</lastBuildDate>
     <atom:link href="https://nextvector.rhasan.online/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://nextvector.rhasan.online/brand/nextvector-logo.jpg</url>
       <title>NextVector</title>
       <link>https://nextvector.rhasan.online</link>
     </image>
+    <item>
+      <title>Anthropic Hits $1.76 Trillion Valuation in First-Day Nasdaq Trading Debut as Tech Indexes Slide</title>
+      <link>https://nextvector.rhasan.online/article/anthropic-debuts-nasdaq-ant-1-76-trillion-valuation</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-debuts-nasdaq-ant-1-76-trillion-valuation</guid>
+      <description>Shares spiked from $83 to $111.53 before closing at $97.17 (~17% day-one gain) while Alphabet fell 2.9% and Amazon dropped nearly 3.9%.</description>
+      <category>AI</category>
+      <pubDate>Fri, 20 Nov 2026 07:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>UK Scrambles to Isolate Tens of Thousands of Fridges Ahead of Feared Cyberattack Wave</title>
+      <link>https://nextvector.rhasan.online/article/uk-secures-tens-of-thousands-fridges-rdm-controller-flaw</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/uk-secures-tens-of-thousands-fridges-rdm-controller-flaw</guid>
+      <description>Grocers and cold-storage operators unplugged thousands of Resource Data Management (RDM) controllers after ethical hackers uncovered weak credentials mirroring prior European hacks.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Fri, 20 Nov 2026 07:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>OpenAI Details Codex &#x27;Performance Factory&#x27; Running 17 Daily Automated Root-Cause Probes</title>
+      <link>https://nextvector.rhasan.online/article/openai-codex-performance-factory-automated-debugging</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-codex-performance-factory-automated-debugging</guid>
+      <description>Over three months, OpenAI&#x27;s autonomous regression loop tracked &gt;1,700 investigations with 70% graded diagnosis accuracy alongside native OS Codex sandboxing across macOS, Linux, and MXC.</description>
+      <category>AI</category>
+      <pubDate>Fri, 20 Nov 2026 06:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>OpenSSL Discloses Critical CVSS 9.8 Buffer Overflow in EVP_EncodeBlock() Under CVE-2026-121481</title>
+      <link>https://nextvector.rhasan.online/article/openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow</guid>
+      <description>OpenSSL 4.0.x and 4.1.0 face CWE-122 heap corruption when near-INT_MAX inputs overflow encoded size arithmetic, with public fix PR #33652 pending merge.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Fri, 20 Nov 2026 06:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>PostgreSQL 19 Ships Non-Blocking REPACK (CONCURRENTLY), Plan Advice, and Standby Consistency</title>
+      <link>https://nextvector.rhasan.online/article/postgresql-19-released-repack-concurrently-plan-advice</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/postgresql-19-released-repack-concurrently-plan-advice</guid>
+      <description>Major release cuts bulk insert times nearly in half on foreign-key checks, stabilizes query plans with pg_plan_advice, and removes server-restart friction for logical replication.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Fri, 20 Nov 2026 06:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Physicists Transmit Binary Data Through a Brick Wall Using Only Gravity in Science Advances</title>
+      <link>https://nextvector.rhasan.online/article/unblockable-gravity-communication-brick-wall-science-advances</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/unblockable-gravity-communication-brick-wall-science-advances</guid>
+      <description>University of Queensland researchers encode bits by moving a 1,800 kg elevator counterweight ~0.7 m from a gravimeter across a 0.27 m brick wall at 1 bit per minute.</description>
+      <category>SCIENCE</category>
+      <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Apple Releases Depth Pro 2 Open Weights for 53-FPS Native-Resolution Metric Video Depth</title>
+      <link>https://nextvector.rhasan.online/article/apple-depth-pro-2-open-weights-video-metric-depth</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/apple-depth-pro-2-open-weights-video-metric-depth</guid>
+      <description>Four new models (24M to 872M parameters) and a 118-FPS focal estimator beat single-frame and video baselines without trading boundary sharpness for temporal stability.</description>
+      <category>RESEARCH</category>
+      <pubDate>Fri, 20 Nov 2026 05:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>European Commission Completes Nine-Month Matrix Rollout to Over 40,000 Staff Laptops</title>
+      <link>https://nextvector.rhasan.online/article/european-commission-matrix-element-rollout-40000-staff</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/european-commission-matrix-element-rollout-40000-staff</guid>
+      <description>Hosted on sovereign cloud providers with EU Login SSO and Element Server Suite Pro, the deployment bypassed live presence bottlenecks while deferring external federation governance.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Fri, 20 Nov 2026 05:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Google DeepMind UK Staff Apply for Statutory Union Recognition Over Military and Surveillance AI</title>
+      <link>https://nextvector.rhasan.online/article/google-deepmind-uk-staff-cac-statutory-union-recognition</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-deepmind-uk-staff-cac-statutory-union-recognition</guid>
+      <description>UTAW and Unite petition Britain&#x27;s Central Arbitration Committee after July ACAS conciliation stalled, demanding enforceable AI red lines and a right to abstain.</description>
+      <category>AI</category>
+      <pubDate>Fri, 20 Nov 2026 05:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
     <item>
       <title>Anthropic Prices Record $81.3B Nasdaq IPO Ahead of ANT Trading Debut at ~$1.5T Valuation</title>
       <link>https://nextvector.rhasan.online/article/anthropic-prices-record-81b-nasdaq-ipo-ant</link>
@@ -469,87 +550,6 @@
       <description>The upgraded models formalize Fermat&#x27;s Last Theorem in 30 hours, deliver 30% faster generation, and score 65 on Artificial Analysis.</description>
       <category>AI</category>
       <pubDate>Mon, 09 Nov 2026 23:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>OpenStick: Running Debian and Self-Hosted Homelab Services on a $10 USB Stick</title>
-      <link>https://nextvector.rhasan.online/article/openstick-10-dollar-linux-usb-stick-homelab</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openstick-10-dollar-linux-usb-stick-homelab</guid>
-      <description>A hardware hacker turns a four-core ARM 4G modem stick into a silent, containerized home server drawing minimal wattage.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Mon, 09 Nov 2026 01:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Llama-Modchip Enables 284B DeepSeek Execution on 64GB RAM Without GPUs</title>
-      <link>https://nextvector.rhasan.online/article/llama-modchip-runs-284b-deepseek-64gb-ram-without-gpu</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/llama-modchip-runs-284b-deepseek-64gb-ram-without-gpu</guid>
-      <description>A CPU-first runtime merges multi-column SIMD tiling and non-temporal caching to unlock 44 tok/s prompt prefill in system memory.</description>
-      <category>AI</category>
-      <pubDate>Mon, 09 Nov 2026 01:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Raph Levien Introduces JIT Bitmap Text Rendering for Microcontrollers on RP2350</title>
-      <link>https://nextvector.rhasan.online/article/raph-levien-jit-bitmap-text-rendering-microcontrollers-rp2350</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/raph-levien-jit-bitmap-text-rendering-microcontrollers-rp2350</guid>
-      <description>Linebender project lead develops runtime assembly generation to render proportional kerning directly on scanline video budgets.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Mon, 09 Nov 2026 01:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Outlook.com Quietly Rejects Inbound Email from Domains Lacking DMARC Records</title>
-      <link>https://nextvector.rhasan.online/article/outlook-quietly-rejects-email-domains-lacking-dmarc-records</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/outlook-quietly-rejects-email-domains-lacking-dmarc-records</guid>
-      <description>Microsoft starts bouncing consumer mailbox deliveries from low-volume senders with 550 5.7.1 errors without formal notice.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Mon, 09 Nov 2026 00:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>John Langford Discloses Shuttering of Microsoft Research AI Frontiers Group</title>
-      <link>https://nextvector.rhasan.online/article/john-langford-discloses-shuttering-microsoft-research-ai-frontiers-group</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/john-langford-discloses-shuttering-microsoft-research-ai-frontiers-group</guid>
-      <description>The research veteran resigns as Microsoft folds the AutoGen team into Microsoft AI under an aggressive scaling mandate.</description>
-      <category>AI</category>
-      <pubDate>Mon, 09 Nov 2026 00:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Goldman Sachs Restricts Claude Code and GitHub to Core Engineers</title>
-      <link>https://nextvector.rhasan.online/article/goldman-sachs-restricts-claude-code-github-bankers-traders</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/goldman-sachs-restricts-claude-code-github-bankers-traders</guid>
-      <description>The Wall Street bank reins in non-technical vibe coding across trading desks and investment banking amid risk reviews.</description>
-      <category>AI</category>
-      <pubDate>Mon, 09 Nov 2026 00:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Anthropic Formulates Agent Memory Architecture: Sleep-Time Dreaming Consolidates Autonomous Context</title>
-      <link>https://nextvector.rhasan.online/article/anthropic-formulates-agent-memory-architecture-sleep-time-dreaming-context</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-formulates-agent-memory-architecture-sleep-time-dreaming-context</guid>
-      <description>Drawing from hippocampal replay, Anthropic details how offline compute distills multi-session agent execution logs into compact procedural rules and persistent memory notes.</description>
-      <category>AI</category>
-      <pubDate>Sun, 08 Nov 2026 05:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>PWN.AI Demonstrates Full Root Guest-to-Host VM Escape on AWS Firecracker MicroVMs</title>
-      <link>https://nextvector.rhasan.online/article/firecracker-microvm-guest-to-host-root-escape-pwnescape-kvm</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/firecracker-microvm-guest-to-host-root-escape-pwnescape-kvm</guid>
-      <description>Security researchers overwrite saved KVM register frames to hijack host threads and execute arbitrary root code without crashing running cloud guest containers.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Sun, 08 Nov 2026 04:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Mitchell Hashimoto Releases Libghostty 1.0 Delivering Stable C ABI for Terminal Emulation</title>
-      <link>https://nextvector.rhasan.online/article/mitchell-hashimoto-releases-libghostty-1-0-stable-c-abi-terminal-emulation</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/mitchell-hashimoto-releases-libghostty-1-0-stable-c-abi-terminal-emulation</guid>
-      <description>Extracted directly from Ghostty&#x27;s Zig core, the standalone C library now powers JetBrains IDE terminals for 12.5 million users and Neovim scrollback reflow.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Sun, 08 Nov 2026 04:30:00 +0000</pubDate>
       <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
     </item>
   </channel>

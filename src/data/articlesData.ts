@@ -22687,6 +22687,452 @@ export const ALL_ARTICLES: Article[] = [
     ],
     isHero: false,
     isFeatured: false
+  },
+  {
+    id: "art-417",
+    slug: "anthropic-debuts-nasdaq-ant-1-76-trillion-valuation",
+    title: "Anthropic Hits $1.76 Trillion Valuation in First-Day Nasdaq Trading Debut as Tech Indexes Slide",
+    subtitle: "Shares spiked from $83 to $111.53 before closing at $97.17 (~17% day-one gain) while Alphabet fell 2.9% and Amazon dropped nearly 3.9%.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 94,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-11-20T07:15:00Z",
+    readTimeMinutes: 5,
+    coverImage: "/images/articles/art-417-anthropic-debuts-nasdaq-ant-1-76-trillion-valua.jpg",
+    coverImageAlt: "Lower Manhattan Financial District skyline across New York Harbor as Anthropic completes its Nasdaq public debut.",
+    tags: ["Anthropic", "Nasdaq", "IPO Trading", "AI Valuation", "Daniela Amodei", "House AI Caucus"],
+    threeQuestions: {
+      whatHappened: "Anthropic shares began public Nasdaq trading on November 19, 2026, surging from their $83 IPO price to $111.53 (nearly $2 trillion implied value) before settling at a $97.17 close and $1.76 trillion (£1.34 trillion) valuation.",
+      whyItMatters: "Strong day-one demand (+17%) contrasted sharply with declines across major hyperscalers (Alphabet -2.9%, Amazon -3.9%, Nasdaq Composite -2.3%) as investors weighed $1 trillion+ annual AI capital outlays.",
+      whatsNext: "Public shareholders now test whether Anthropic sustains its $1.76 trillion multiple amid growing regulatory friction ahead of 2027 U.S. congressional shifts and comparisons with SpaceX's post-IPO pullback."
+    },
+    keyTakeaways: [
+      "Closed Thursday's maiden session at $97.17 per share (roughly +17% over $83 issue price), locking in a $1.76 trillion (£1.34 trillion) market valuation after touching $111.53 intraday.",
+      "Major Big Tech AI spenders slid alongside the debut: Alphabet dropped 2.9%, Amazon lost almost 3.9%, and the Nasdaq Composite closed down nearly 2.3%.",
+      "Analysts drew contrasts with SpaceX's earlier-2026 Nasdaq debut, which rose ~10% on day one to $2.2 trillion before trading below its offer price within a month.",
+      "A bipartisan U.S. congressional group launched the House AI Safety and Innovation Caucus on debut day, even as President Donald Trump reiterated opposition to \"any form of robust regulation\" at APEC."
+    ],
+    content: [
+      "Source: BBC News post-close market reporting published November 19, 2026 at 23:33 UTC.",
+      "Market strategists watching the five-year-old Claude developer's transition onto public screens pointed to immediate valuation uncertainty rather than clean sector euphoria. \"Initial exuberance,\" as Quilter Cheviot technology research head Ben Barringer framed the opening spike toward $2 trillion, cooled before the bell as institutional desks rotated out of legacy megacaps that poured over $1 trillion combined into AI infrastructure during the past year.",
+      "Saxo UK investor strategist Neil Wilson underscored the analytical challenge of pricing a standalone loss-making foundation-model company: \"There's no obvious peer to compare it to. We'll have a stab at it. I don't think anyone really knows.\" University of Salford economist Richard Whittle offered a historical reminder on speculative cycles: \"Bubbles don't burst on the day of the largest deal. They burst later, if the positive future becomes suspect.\"",
+      "Policy tensions shadowed the listing in Washington and abroad. While President Donald Trump told audiences at the APEC summit in China regarding \"any form of robust regulation\" that \"we won't allow that to happen, frankly,\" bipartisan lawmakers formed the House AI Safety and Innovation Caucus on Thursday ahead of Democrats expanding congressional influence in 2027. Anthropic president Daniela Amodei emphasized the company \"had an AI safety team before we launched our first product\" and maintained that \"AI carries real risks.\"",
+      "Multi-week trading volume, final greenshoe exercise totals from the 30-day underwriter option, and whether ANT avoids SpaceX's one-month post-listing drawdown remain open questions as public coverage initiates."
+    ],
+    technicalSpecs: {
+      "IPO Issue -> Intraday Peak": "$83.00 -> $111.53 (~$2T peak value)",
+      "Day-1 Close & Gain": "$97.17 (+~17%)",
+      "Closing Market Valuation": "$1.76 trillion (£1.34 trillion)",
+      "Peer Index Moves (Nov 19)": "Nasdaq Composite ~-2.3%; Alphabet -2.9%; Amazon ~-3.9%"
+    },
+    citations: [
+      {
+        title: "Anthropic becomes one of world's most valuable public companies in stock market debut",
+        url: "https://www.bbc.co.uk/news/articles/c3x29ggenz12o",
+        source: "BBC News"
+      }
+    ],
+    isHero: true,
+    isFeatured: true
+  },
+  {
+    id: "art-418",
+    slug: "uk-secures-tens-of-thousands-fridges-rdm-controller-flaw",
+    title: "UK Scrambles to Isolate Tens of Thousands of Fridges Ahead of Feared Cyberattack Wave",
+    subtitle: "Grocers and cold-storage operators unplugged thousands of Resource Data Management (RDM) controllers after ethical hackers uncovered weak credentials mirroring prior European hacks.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 94,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-11-20T07:00:00Z",
+    readTimeMinutes: 5,
+    coverImage: "/images/articles/art-418-uk-secures-tens-of-thousands-fridges-rdm-controll.jpg",
+    coverImageAlt: "Rows of commercial supermarket refrigerated display cases representing cold-chain equipment secured in the UK RDM operation.",
+    tags: ["Industrial Cybersecurity", "OT Security", "NCSC", "Cold Chain", "RDM", "Food Infrastructure"],
+    threeQuestions: {
+      whatHappened: "UK government agencies and retailers secretly disconnected thousands of internet-exposed Resource Data Management (RDM) controllers governing tens of thousands of commercial fridges and freezers after Omega Systems and Pen Test Partners flagged weak password flaws.",
+      whyItMatters: "Three earlier 2026 cyberattack waves crippled cooling at US military bases, hundreds of French stores, and Belgian/Luxembourg supermarkets, turning internet-facing HVAC and cold-chain hardware into high-stakes food security targets.",
+      whatsNext: "Cold-storage sites, grocers, petrol stations, and hospitality chains are applying RDM's initial firmware patches while manual temperature monitoring replaces direct internet telemetry on isolated units."
+    },
+    keyTakeaways: [
+      "Security researchers at Omega Systems (also referred to as Omega Solutions) discovered the RDM flaw in late October, which Pen Test Partners verified ahead of secret NCSC, Defra, and FSA industry calls.",
+      "Each RDM controller oversees dozens of commercial fridges and freezers; one large UK supermarket chain unplugged hundreds of controllers daily over a week to protect millions of pounds of warehouse food.",
+      "Previous 2026 waves struck US military bases (August), Danfoss systems across hundreds of French food sites on October 11–12 (blamed by France on Iran), and supermarkets across seven European countries plus French blood banks on November 1–2.",
+      "RDM CEO Ged Evans argued the test required hardware dismantling, though Pen Test Partners noted identical units sell cheaply on eBay; RDM rolled out initial patches and reported no signs of active compromise."
+    ],
+    content: [
+      "Source: BBC World Service cyber reporting by Joe Tidy published November 20, 2026 at 00:02 UTC.",
+      "Operational urgency stemmed from how tightly industrial temperature telemetry concentrates physical risk. \"It did feel like a race against time as we were expecting another wave of these fridge hacks to come,\" one large UK supermarket chain employee told the BBC, adding that compromised warehouse controllers threatened \"millions of pounds worth of food that could have been spoiled.\"",
+      "Ken Munro of Pen Test Partners explained that RDM's widely deployed controllers shared weak-password characteristics resembling Danfoss devices targeted during autumn disruptions across France, Belgium, and Luxembourg. \"There is so much extra attention on these ubiquitous bits of kit now that it was likely a matter of days until criminals or nation state hackers figured it out,\" Munro warned.",
+      "Affected operators across supermarkets, warehouses, convenience stores, restaurants, hotels, sports arenas, cold storage hubs, and food processors either revoked external network routes remotely or pulled Ethernet cables entirely while staff logged cabinet temperatures manually. RDM CEO Ged Evans pushed back against calling the finding trivial, stating the assessment \"included dismantling our hardware\" in a lab, while confirming his company had \"acted at pace\" to ship first patches.",
+      "Full technical exploit mechanics, exact CVE identifiers if assigned, and the precise total count of disconnected UK RDM endpoints were kept confidential by operators and regulators to prevent copycat attacks."
+    ],
+    technicalSpecs: {
+      "Affected Hardware": "Resource Data Management (RDM) refrigeration controllers",
+      "Scale Isolated": "Thousands of controllers managing tens of thousands of fridges/freezers",
+      "Coordinating UK Bodies": "NCSC, Defra, Food Standards Agency (FSA)",
+      "Prior 2026 Incidents": "Aug (US bases), Oct 11–12 (France), Nov 1–2 (7 EU nations + blood banks)"
+    },
+    citations: [
+      {
+        title: "Tens of thousands of UK fridges secured from hackers in secret nationwide operation",
+        url: "https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o",
+        source: "BBC News"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-419",
+    slug: "openai-codex-performance-factory-automated-debugging",
+    title: "OpenAI Details Codex 'Performance Factory' Running 17 Daily Automated Root-Cause Probes",
+    subtitle: "Over three months, OpenAI's autonomous regression loop tracked >1,700 investigations with 70% graded diagnosis accuracy alongside native OS Codex sandboxing across macOS, Linux, and MXC.",
+    category: "ai",
+    articleType: "deep-dive",
+    signalRating: 93,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-11-20T06:45:00Z",
+    readTimeMinutes: 6,
+    coverImage: "/images/articles/art-419-openai-codex-performance-factory-automated-debugg.jpg",
+    coverImageAlt: "Multi-blade server chassis hardware representing cloud infrastructure running OpenAI's automated Codex Performance Factory.",
+    tags: ["OpenAI", "Codex", "Performance Engineering", "Sandboxing", "Linux seccomp", "Windows MXC"],
+    threeQuestions: {
+      whatHappened: "On November 18–19, 2026, OpenAI detailed both its internal Codex-powered Performance Factory automating production ChatGPT debugging (1,700+ investigations in >3 months) and the cross-OS host sandboxing architecture used by Codex CLI.",
+      whyItMatters: "Replacing brittle alert triage and heavy VM containers with state-machine Codex workflows and OS-native sandboxes demonstrates how autonomous coding agents operate safely inside live developer machines and telemetry pipelines.",
+      whatsNext: "OpenAI aims to pair synthetic performance tests with automated low-risk fix shipping without human intervention while extending sandbox policy guardrails against indirect vectors like Git-ignored editor plugins."
+    },
+    keyTakeaways: [
+      "Performance Factory averaged 17 automated investigations daily (>1,700 tracked and >600 root-caused in just over three months), with manual audit of 100 root-cause reports grading 70% accurate.",
+      "Four core components—a `config.toml` + Markdown state-machine task service, dispatch loop, scoped cloud Codex runner, and CI/PR/deploy event subscriptions—coordinate >30 CPU/memory profilers.",
+      "A second Codex session runs adversarial counter-checks against proposed diagnoses and fixes, while a daily self-repair agent scans failed tool runs to fix broken profilers or missing permissions.",
+      "Codex avoids Docker/VMs via `sandbox-exec` (macOS), `bubblewrap` + `seccomp-bpf` (Linux), Microsoft eXecution Container (`MXC`, Windows), and `codex-network-proxy` deferring DNS until domain approval."
+    ],
+    content: [
+      "Source: OpenAI Engineering publications 'How OpenAI's Performance Factory keeps ChatGPT fast' (November 19, 2026) and 'Inside the Codex sandbox' (November 18, 2026).",
+      "Engineers Okay Zed and Cyrus Forbes traced how the Performance Factory grew out of >30 fragmented profiling and trace tools through six workflow stages. When an alert fires, the `perf-forensics` skill inspects baselines prior to the threshold, isolates whether identical request cohorts slowed or slow traffic mix shifted, and correlates deployments or feature flags—passing state outside any single model context window before opening a PR complete with flame graphs.",
+      "To keep quality honest, OpenAI backtests past production incidents from original raw telemetry with saved memories and prior writeups stripped out, grading timing, affected slices, and causal evidence ranking separately. Thirty percent of audited diagnoses still fell short of establishing full causality, keeping human review in the deployment loop for now alongside newer release-comparison and `service rightsizing` autoscaling skills.",
+      "In its companion architecture post, Michael Bolin explained why Codex CLI runs directly inside host toolchains rather than Docker—essential for macOS iOS simulators and local SDKs—via `spawn_command_under_sandbox(...)`. The default `:workspace` policy permits workspace writes while locking `.agents`, `.aws`, `.codex`, and `.git` read-only and cutting network access; on Windows, migrating to Microsoft's MXC SDK eliminated elevated admin setup and leftover firewall state.",
+      "Even with `seccomp-bpf` blocking raw sockets and `codex-network-proxy` stopping DNS tunneling before domain approval, OpenAI acknowledged residual host risks: an agent could alter Git-ignored packages like `node_modules/prettier` that an IDE later executes unsandboxed. Neither article disclosed compute cost per investigation, aggregate ChatGPT p99 latency savings, or upstream benchmark timings."
+    ],
+    technicalSpecs: {
+      "Regression Throughput": "17 investigations/day (>1,700 total; >600 root-caused in >3 months)",
+      "Human Audit Accuracy": "70% accurate across 100 sampled root-cause reports (30% imperfect)",
+      "OS Sandbox Backends": "macOS Seatbelt SBPL; Linux bubblewrap + seccomp-bpf; Windows MXC",
+      "Network Egress Guard": "codex-network-proxy (HTTP/SOCKS5) deferring DNS until domain approval"
+    },
+    citations: [
+      {
+        title: "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        url: "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+        source: "OpenAI Engineering"
+      },
+      {
+        title: "Inside the Codex sandbox",
+        url: "https://openai.com/index/inside-the-codex-sandbox/",
+        source: "OpenAI Engineering"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-420",
+    slug: "openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow",
+    title: "OpenSSL Discloses Critical CVSS 9.8 Buffer Overflow in EVP_EncodeBlock() Under CVE-2026-121481",
+    subtitle: "OpenSSL 4.0.x and 4.1.0 face CWE-122 heap corruption when near-INT_MAX inputs overflow encoded size arithmetic, with public fix PR #33652 pending merge.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 93,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-11-20T06:30:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-420-openssl-cve-2026-121481-cvss-9-8-evp-encodeblock.jpg",
+    coverImageAlt: "Close-up of enterprise network switch rack representing TLS and cryptographic software stacks impacted by OpenSSL CVE-2026-121481.",
+    tags: ["OpenSSL", "CVE-2026-121481", "Buffer Overflow", "CVSS 9.8", "CISA", "Cryptography"],
+    threeQuestions: {
+      whatHappened: "OpenSSL published CVE-2026-121481 (updated November 20, 2026; CVSS 3.1 9.8 Critical per CISA ADP), disclosing a CWE-122 heap-based buffer overflow in `EVP_EncodeBlock()` affecting OpenSSL 4.0.0–4.0.3 and 4.1.0.",
+      whyItMatters: "CISA's ADP evaluation marks the flaw network-exploitable without authentication or user interaction (`Automatable: yes`, `Technical Impact: total`), while fix Pull Request #33652 remains unmerged on GitHub.",
+      whatsNext: "OpenSSL committers must review PR #33652 and issue patched releases (4.0.4 and 4.1.1) along with a formal Security Response Team advisory for downstream Linux and appliance maintainers."
+    },
+    keyTakeaways: [
+      "Calling `EVP_EncodeBlock()` with input sizes close to `INT_MAX` overflows encoded-output length math and writes past caller-supplied output buffers.",
+      "Affects OpenSSL versions `4.0.0` (`< 4.0.4`) and `4.1.0` (`< 4.1.1`); scored `9.8 CRITICAL` (`AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H`) by CISA ADP with SSVC `Exploitation: none`.",
+      "Public fix PR #33652 (requested publicly by OpenSSL SRT) returns `-1` for `NULL` buffers, negative lengths, or `int`-overflowing sizes—matching wolfSSL—plus fixes `base64encode()` in `http_client.c`.",
+      "Contributor `nmouha` demonstrated CLI triggering via oversized `-proxy_pass` passed through `env:VAR` to `openssl s_client` with `GOST`."
+    ],
+    content: [
+      "Source: the official CVE Program / OpenSSL CNA record for CVE-2026-121481 (published November 18, 2026; updated November 20, 2026 at 04:27 UTC) and OpenSSL Pull Request #33652 on GitHub.",
+      "The integer arithmetic defect mirrors the classic `CVE-2021-23840` pattern referenced by PR author `nmouha`: because Base64 encoding expands every three input bytes into four output bytes, large lengths approaching `INT_MAX` wrap before allocation or bounds checks catch them. Beyond `EVP_EncodeBlock()`, PR #33652 adds `NULL` and negative-length guards to `EVP_DecodeBlock()`, clamps `http_client.c`'s `base64encode()` (which previously checked only `len > INT_MAX`), updates `EVP_EncodeInit.pod`, and adds regression coverage in `test/base64_dec_avx2_test.c`.",
+      "On the command line, the submitter confirmed oversized proxy passwords supplied via an environment variable (`env:VAR`) to `openssl s_client -proxy_pass` reach the overflow path out of the box when using `GOST`. While CISA's Vulnrichment container assigned the maximum `9.8` network vector rating and `Automatable: yes`, CISA simultaneously confirmed `Exploitation: none` observed in the wild as of November 19.",
+      "Crucially, as of November 20, 2026, OpenSSL PR #33652 remains in `Open` status (`approval: review pending`), no formal OpenSSL SRT security advisory text has been posted past November 17 on `openssl-library.org`, and target release dates for OpenSSL `4.0.4` and `4.1.1` have not yet been published."
+    ],
+    technicalSpecs: {
+      "CVE & Weakness": "CVE-2026-121481 (CWE-122 Heap-based Buffer Overflow)",
+      "CVSS 3.1 Score": "9.8 CRITICAL (AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H)",
+      "Affected Versions": "OpenSSL 4.0.0 (< 4.0.4) and 4.1.0 (< 4.1.1)",
+      "Pending Fix": "openssl/openssl PR #33652 (returns -1 on overflow / invalid args)"
+    },
+    citations: [
+      {
+        title: "CVE-2026-121481 Official CVE Record",
+        url: "https://cveawg.mitre.org/api/cve/CVE-2026-121481",
+        source: "MITRE / OpenSSL CNA"
+      },
+      {
+        title: "[NSF] [CVE-2026-121481] Buffer overflow in EVP_EncodeBlock() (#33652)",
+        url: "https://github.com/openssl/openssl/pull/33652",
+        source: "GitHub (openssl/openssl)"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-421",
+    slug: "postgresql-19-released-repack-concurrently-plan-advice",
+    title: "PostgreSQL 19 Ships Non-Blocking REPACK (CONCURRENTLY), Plan Advice, and Standby Consistency",
+    subtitle: "Major release cuts bulk insert times nearly in half on foreign-key checks, stabilizes query plans with pg_plan_advice, and removes server-restart friction for logical replication.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 91,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-11-20T06:15:00Z",
+    readTimeMinutes: 5,
+    coverImage: "/images/articles/art-421-postgresql-19-released-repack-concurrently-plan.jpg",
+    coverImageAlt: "High-density data center server cabinets symbolizing enterprise database infrastructure upgrading to PostgreSQL 19.",
+    tags: ["PostgreSQL 19", "Databases", "Open Source", "SQL", "Logical Replication", "Query Planner"],
+    threeQuestions: {
+      whatHappened: "On November 19, 2026, the PostgreSQL Global Development Group released PostgreSQL 19, introducing online `REPACK (CONCURRENTLY)` bloat compaction, `pg_plan_advice`, `WAIT FOR LSN` standby reads, and zero-restart logical replication setup.",
+      whyItMatters: "DBAs gain lock-free table compaction without `VACUUM FULL` downtime, deterministic query-plan pinning without touching application SQL, and nearly 2x faster foreign-key bulk inserts out of the box.",
+      whatsNext: "Cloud-managed providers and distro maintainers roll out PostgreSQL 19 images while teams evaluate `WAIT FOR LSN`, migrate off deprecated MD5 auth, and verify workloads with JIT now off by default."
+    },
+    keyTakeaways: [
+      "`REPACK` replaces legacy `VACUUM FULL` and `CLUSTER` workflows, with `REPACK (CONCURRENTLY)` compacting bloat and reordering rows without blocking reads or writes.",
+      "New `pg_plan_advice` and `pg_stash_advice` extensions let operators pin query planner choices per query ID; planner upgrades also add anti-join `NOT IN` rewrites and eager pre-join aggregation.",
+      "`WAIT FOR LSN` unlocks read-your-writes standby routing, creating a first logical slot auto-elevates `effective_wal_level` without restarts, and `INSERT ... ON CONFLICT DO SELECT` eliminates get-or-create round trips.",
+      "Server-side TLS SNI (`pg_hosts.conf`), default `lz4` TOAST compression (when built with LZ4), adaptive async I/O workers (`io_min_workers`/`io_max_workers`), and disabled-by-default JIT ship alongside MD5 warnings and RADIUS removal."
+    ],
+    content: [
+      "Source: the PostgreSQL Global Development Group's official PostgreSQL 19 release announcement (November 19, 2026).",
+      "Core team member Jonathan Katz framed the release around operating massive production clusters without maintenance outages. High-churn workloads benefit across multiple subsystems simultaneously: foreign-key check optimizations nearly doubled bulk insert speed in PostgreSQL's testing, autovacuum gains parallel index vacuuming (`autovacuum_max_parallel_workers`) and priority scoring views (`pg_stat_autovacuum_scores`), and ordinary table scans now opportunistically mark all-visible pages during execution.",
+      "Replication and observability also receive deep architectural refinements. Publishers gain `CREATE PUBLICATION ... FOR ALL SEQUENCES` and `EXCEPT` exclusions, foreign servers via `postgres_fdw` can supply subscription credentials via `SERVER` or remote table stats via `import_stats`, and `retain_dead_tuples` surfaces update-delete conflicts in `pg_stat_subscription_stats`. Administrators gain `pg_stat_lock`, `pg_stat_recovery`, async I/O reporting in `EXPLAIN ANALYZE (IO)`, and full-page image WAL telemetry.",
+      "Developer ergonomics round out the changelog—including JSON array export in `COPY`, `IGNORE NULLS` on window functions (`lead`, `lag`, `first_value`, `last_value`, `nth_value`), string methods in SQL/JSON paths, and ranged `random()` timestamps. Notably, operators upgrading existing clusters should audit legacy `md5` logins (now warned ahead of future removal in favor of SCRAM), dropped RADIUS auth support, and workloads relying on JIT compilation, which PostgreSQL 19 turns off by default due to unreliable planner cost estimates."
+    ],
+    technicalSpecs: {
+      "Online Maintenance": "REPACK / REPACK (CONCURRENTLY); parallel autovacuum indexes",
+      "Query & Schema Features": "pg_plan_advice + pg_stash_advice; INSERT ... ON CONFLICT DO SELECT",
+      "Replication & Standby": "WAIT FOR LSN read-your-writes; auto-enabled effective_wal_level",
+      "Defaults & Security Changes": "JIT off by default; lz4 default TOAST; TLS SNI (pg_hosts.conf); RADIUS removed"
+    },
+    citations: [
+      {
+        title: "PostgreSQL 19 Released!",
+        url: "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
+        source: "PostgreSQL Global Development Group"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-422",
+    slug: "unblockable-gravity-communication-brick-wall-science-advances",
+    title: "Physicists Transmit Binary Data Through a Brick Wall Using Only Gravity in Science Advances",
+    subtitle: "University of Queensland researchers encode bits by moving a 1,800 kg elevator counterweight ~0.7 m from a gravimeter across a 0.27 m brick wall at 1 bit per minute.",
+    category: "science",
+    articleType: "discovery",
+    signalRating: 91,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-11-20T06:00:00Z",
+    readTimeMinutes: 5,
+    coverImage: "/images/articles/art-422-unblockable-gravity-communication-brick-wall-sci.jpg",
+    coverImageAlt: "Vertical elevator counterweight sliding inside its steel shaft, the mass-modulation transmitter used in University of Queensland gravity communication.",
+    tags: ["Physics", "Science Advances", "Gravity Communication", "University of Queensland", "Gravimetry", "Wireless Communications"],
+    threeQuestions: {
+      whatHappened: "In a paper published in Science Advances on November 20, 2026, University of Queensland physicists demonstrated unblockable wireless communication through a 0.27-meter brick wall by moving an elevator counterweight to modulate gravity at an off-the-shelf gravimeter.",
+      whyItMatters: "Unlike electromagnetic waves stopped by Faraday cages, conductive rock, or seawater, purely positive mass cannot be shielded against—offering a physical channel proof-of-concept for extreme or RF-denied environments.",
+      whatsNext: "With field strength falling off as r^-3 and speeds bound by mass motion, future advances hinge on superconducting or cold-atom gravimeters rather than replacing conventional radio networks."
+    },
+    keyTakeaways: [
+      "Transferred binary data at 1 bit min^-1 across ≈0.7 meters (through a 0.27 m brick wall) using a 1,800 kg counterweight moving 5.41 meters vertically and a loaned Geoscience Australia spring gravimeter.",
+      "Raw per-measurement bit error rate measured ≈0.01 before dropping to ≈10^-9 after signal averaging, matching fiber-optic error floors.",
+      "Channel capacity for the elevator link calculates to ≈2.4 bit min^-1, potentially rising to ≈15 bit min^-1 with a 5-second elevator transition and Scintrex CG-6 meter.",
+      "Authors show moving a 75,000 kg tank-equivalent mass paired with a 0.01 nm s^-2 superconducting detector could extend effective range ~700x from 0.7 m up to ~500 m."
+    ],
+    content: [
+      "Source: the November 20, 2026 Science Advances publication metadata (DOI: 10.1126/sciadv.aee0802) and the authors' open-access manuscript by Andrew J. Groszek, Charles W. Woffinden, Michael D. Harvey, Andrew G. White, and Matthew J. Davis (University of Queensland / ARC EQUS).",
+      "Because moving electric charges generate propagating ~r^-1 waves while displacing strictly positive mass modulates a quasi-static Newtonian dipole field, gravitational communication avoids Faraday shielding entirely—but decays much faster at ~r^-3. In their lab-building demonstration, the team subtracted Earth-tide drift and quartic sensor trends while verifying magnetic fields at the detector remained negligible.",
+      "The researchers also mapped fundamental hardware bottlenecks: a 40-second low-pass filter inside the loaned spring meter and slow mechanical lift motion strictly cap achievable bandwidth, contrasting sharply with electromagnetic uplinks like Voyager 1's ≈960 bit min^-1 link across ~10^13 meters.",
+      "By keeping detectors purely mechanical or optical without electronics, the team notes gravity signaling could become radiation-hardened for nuclear bunkers or sealed metallic compartments where no photons or acoustic waves escape. Large-scale outdoor deployment, continuous multi-user multiplexing, and field tests using cold-atom interferometers remain theoretical projections rather than built prototypes."
+    ],
+    technicalSpecs: {
+      "Journal & DOI": "Science Advances (Nov 20, 2026) / doi:10.1126/sciadv.aee0802",
+      "Transmitter Hardware": "1,800 kg counterweight (1.47 m × 0.82 m × 0.205 m), 5.41 m travel",
+      "Barrier & Separation": "0.27 m brick wall; ≈0.7 m total distance (≈1.7 m lower-SNR limit)",
+      "Achieved Rate & BER": "1 bit/min (2.4 bit/min capacity); ≈0.01 raw BER / ≈10^-9 averaged"
+    },
+    citations: [
+      {
+        title: "Unblockable communication with gravity",
+        url: "https://doi.org/10.1126/sciadv.aee0802",
+        source: "Science Advances"
+      },
+      {
+        title: "Unblockable Communication With Gravity (Open-Access Manuscript)",
+        url: "https://arxiv.org/abs/2511.16710v1",
+        source: "arXiv (University of Queensland)"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-423",
+    slug: "apple-depth-pro-2-open-weights-video-metric-depth",
+    title: "Apple Releases Depth Pro 2 Open Weights for 53-FPS Native-Resolution Metric Video Depth",
+    subtitle: "Four new models (24M to 872M parameters) and a 118-FPS focal estimator beat single-frame and video baselines without trading boundary sharpness for temporal stability.",
+    category: "research",
+    articleType: "model-report",
+    signalRating: 90,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-11-20T05:45:00Z",
+    readTimeMinutes: 5,
+    coverImage: "/images/articles/art-423-apple-depth-pro-2-open-weights-video-metric-dept.jpg",
+    coverImageAlt: "Cinema camera lens assembly representing full-resolution metric monocular video depth estimation in Apple Depth Pro 2.",
+    tags: ["Apple ML", "Depth Pro 2", "Computer Vision", "Metric Depth", "Open Weights", "arXiv"],
+    threeQuestions: {
+      whatHappened: "On November 19, 2026, Apple researchers published Depth Pro 2 (arXiv:2611.26603) alongside inference code and checkpoints from 24M (`S`) to 872M (`H+`) parameters plus a 23.5M focal-length estimator.",
+      whyItMatters: "Prior monocular depth pipelines forced a split between crisp single-frame edges that flicker across frames and blurry low-res video models; Depth Pro 2 hits #1 average rank across video and image metric depth suites simultaneously.",
+      whatsNext: "Developers can run local CUDA, Apple Silicon MPS, or CPU inference via `ml-depth-pro-2`, while commercial integrators await any future licensing shift beyond Apple's non-commercial research license."
+    },
+    keyTakeaways: [
+      "Releases four checkpoints—S (24M / 97 MB), B (97M / 386 MB), L (334M / 1.3 GB), and H+ (872M / 3.5 GB)—alongside a 23.5M (94 MB) field-of-view estimator running at 118 fps at 1080p on Nvidia B200.",
+      "In one-frame-at-a-time streaming on B200 at 1080p, Depth Pro 2-S hits 53 fps (above standard 30 fps video) while flagship H+ runs at 8 fps.",
+      "Trained jointly on 1-to-32-frame image, video, and multi-view clips at native input resolution, achieving 1.0 (GT intrinsics) / 1.2 (predicted) average rank on video Table 3 vs 3.0 for UniDepthV2-L.",
+      "Ranked #1 average across single-image metric accuracy in Table 2 (2.4 GT / 2.7 predicted vs 3.6 / 3.1 for UniK3D-L), hitting 98.2 on KITTI GT and 97.8 on ETH3D."
+    ],
+    content: [
+      "Source: Apple's technical report arXiv:2611.26603v1 by Peiyun Hu, Marko Mihajlovic, Lyndon Duong, Lahav Lipson, Wei Dong, Amael Delaunoy, Stephan R. Richter, and Vladlen Koltun (submitted November 19, 2026 at 18:55 UTC), GitHub repo `apple-aiml-research/ml-depth-pro-2`, and Hugging Face model card.",
+      "Evaluating baselines such as `InfiniDepth` and `pi^3` across high-resolution Sintel and Spring sequences revealed two opposite failure modes: single-image networks preserved fur and hair boundaries while drifting frame-to-frame in depth, whereas temporal-attention and video-diffusion pipelines downsampled resolution and smeared fine edges.",
+      "Depth Pro 2 bridges the gap by normalizing predicted inverse depth by pixel focal length (`focallength_px / (width * depth)`), enabling metric scale recovery from a lightweight streaming FOV network when EXIF intrinsics are absent. Export options target visual effects and 3D pipelines directly via raw 16-bit inverse depth PNGs and `.npz` meter arrays.",
+      "Strict caveats accompany the release: weights carry the `apple-amlr` license limited strictly to non-commercial scientific and academic research, the public GitHub repository excludes training and evaluation scripts, and Apple notes that smaller variants predict finite multi-kilometer values for sky pixels rather than infinite depth."
+    ],
+    technicalSpecs: {
+      "Released Variants": "Depth Pro 2 S (24M), B (97M), L (334M), H+ (872M) + 23.5M FOV",
+      "Streaming Speed (B200 1080p)": "S: 53 fps; H+: 8 fps; FOV estimator: 118 fps",
+      "Video Metric Rank (Table 3)": "1.0 (GT intrinsics) / 1.2 (predicted); KITTI 98.1, DyDToF 94.8 pred",
+      "License & Code Scope": "Apple AMLR non-commercial research; inference only (no training code)"
+    },
+    citations: [
+      {
+        title: "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+        url: "https://arxiv.org/abs/2611.26603v1",
+        source: "arXiv (Apple)"
+      },
+      {
+        title: "apple-aiml-research/ml-depth-pro-2",
+        url: "https://github.com/apple-aiml-research/ml-depth-pro-2",
+        source: "GitHub"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-424",
+    slug: "european-commission-matrix-element-rollout-40000-staff",
+    title: "European Commission Completes Nine-Month Matrix Rollout to Over 40,000 Staff Laptops",
+    subtitle: "Hosted on sovereign cloud providers with EU Login SSO and Element Server Suite Pro, the deployment bypassed live presence bottlenecks while deferring external federation governance.",
+    category: "technology",
+    articleType: "industry-watch",
+    signalRating: 89,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-11-20T05:30:00Z",
+    readTimeMinutes: 5,
+    coverImage: "/images/articles/art-424-european-commission-matrix-element-rollout-40000.jpg",
+    coverImageAlt: "Berlaymont headquarters building of the European Commission in Brussels where more than 40,000 staff run self-controlled Matrix communications.",
+    tags: ["European Commission", "Matrix Protocol", "Element", "Digital Sovereignty", "Open Source", "EU Tech"],
+    threeQuestions: {
+      whatHappened: "In a Matrix Conference 2026 presentation published November 19, 2026, European Commission officials detailed rolling out self-operated Element Server Suite Pro (Matrix) messaging to >40,000 staff laptops between July and September 2026.",
+      whyItMatters: "Transitioning from a December 2025 proof of concept to >40,000 active Commission seats demonstrates how large public institutions can pair EU Login SSO and sovereign cloud tenders with open protocols to curb vendor lock-in.",
+      whatsNext: "The Commission is evaluating mobile MDM deployment, a lightweight status replacement for disabled live presence, and cross-institution federation rules with other EU bodies and member states."
+    },
+    keyTakeaways: [
+      "Moved from summer 2025 evaluation and a December 2025 proof of concept to wave-based deployment across all staff laptops between July and September 2026, serving >40,000 users.",
+      "Built on Element Server Suite Pro (ESS Pro) hosted with sovereign cloud tender winners and wired into EU Login SSO rather than Commission-owned buildings or full Microsoft Teams replacement.",
+      "Multi-homeserver Synapse deployment hit four real-world friction points: cross-server user search fixes, self-signup user visibility lag, disabled live online/away presence under load, and autoscaling for wave spikes.",
+      "Federation outside the Commission underwent non-production conference demos but remains paused pending inter-agency governance, security, and privacy rules."
+    ],
+    content: [
+      "Source: Element's official conference recap featuring European Commission managers Diana Gheorghe and Alexandru Vignide (published November 19, 2026 at 07:55 UTC).",
+      "Gheorghe, who leads Digital Workplace Communication and Collaboration Services, defined the Commission's sovereignty blueprint across five criteria: business continuity, vendor diversity, data control, platform ownership, and procurement leverage—the power to renegotiate or walk away from a supplier. Element was scoped as a controlled secure-messaging layer complementing, rather than replacing, Microsoft Teams.",
+      "Running multiple Synapse homeservers across 40,000 seats exposed engineering bottlenecks pilots rarely catch. Vignide noted that user-led provisioning meant colleagues were unsearchable until signing in, wave rollouts forced automated infrastructure scaling, and real-time presence tracking imposed unsustainable load until switched off in favor of a forthcoming status replacement.",
+      "Full EU-institution and member-state federation remains unresolved at the policy layer—as Gheorghe noted, teams tested technical feasibility first so governance rules reflect reality rather than impossible specs. Contract cost figures, sovereign cloud vendor names, and exact mobile deployment dates were not disclosed."
+    ],
+    technicalSpecs: {
+      "Deployment Scale": ">40,000 Commission users (laptop rollout completed Sept 2026)",
+      "Software & Identity": "Element Server Suite Pro (Synapse homeservers) + EU Login SSO",
+      "Timeline": "PoC Dec 2025 -> Prod June 2026 -> Full wave rollout Sept 2026",
+      "Open Roadmap Items": "Mobile rollout via MDM; user status feature; external federation"
+    },
+    citations: [
+      {
+        title: "How the European Commission rolled out Matrix to more than 40,000 staff",
+        url: "https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/",
+        source: "Element"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-425",
+    slug: "google-deepmind-uk-staff-cac-statutory-union-recognition",
+    title: "Google DeepMind UK Staff Apply for Statutory Union Recognition Over Military and Surveillance AI",
+    subtitle: "UTAW and Unite petition Britain's Central Arbitration Committee after July ACAS conciliation stalled, demanding enforceable AI red lines and a right to abstain.",
+    category: "ai",
+    articleType: "industry-watch",
+    signalRating: 88,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-11-20T05:15:00Z",
+    readTimeMinutes: 5,
+    coverImage: "/images/articles/art-425-google-deepmind-uk-staff-cac-statutory-union-rec.jpg",
+    coverImageAlt: "Google UK office building at 6 Pancras Square in King's Cross, London, home to Google DeepMind operations.",
+    tags: ["Google DeepMind", "AI Ethics", "Labor Union", "UTAW", "Central Arbitration Committee", "Military AI"],
+    threeQuestions: {
+      whatHappened: "UK full-time employees at Google DeepMind (GDM UK) launched a public statutory recognition campaign (`gdmunion.co.uk`) on November 19, 2026 with UTAW (CWU) and Unite through Britain's Central Arbitration Committee (CAC).",
+      whyItMatters: "Escalating beyond failed voluntary talks and July 2026 ACAS conciliation, workers at Google's flagship AI research lab are testing UK statutory labor law to seek collective oversight on defense contracts and deployment red lines.",
+      whatsNext: "The CAC must verify bargaining-unit scope and confirm at least 10% union membership inside GDM's product area before scheduling a postal ballot requiring a simple majority of votes cast."
+    },
+    keyTakeaways: [
+      "Organizers cite Google's February 2025 removal of its 2018 AI weapons/surveillance ban and May 2026 'any lawful use' Pentagon contract as primary catalysts for organizing.",
+      "Workers requested voluntary recognition on May 4, 2026—the same period Google declined and offered ACAS talks starting July 1—before escalating to a statutory CAC application after no agreement was reached.",
+      "Union demands cover three pillars: enforceable human-rights/weapons red lines with independent audits, public reporting on defense/intelligence contracts and right to abstain without retaliation, and climate/fossil-fuel limits.",
+      "Google leadership maintains collective bargaining covers only statutory pay, hours, and holidays, whereas unions aim to negotiate broader ethics clauses into a formal recognition agreement."
+    ],
+    content: [
+      "Source: the official UTAW at DeepMind campaign portal (`gdmunion.co.uk`, surfaced publicly November 19, 2026).",
+      "Organized by full-time UK employees affiliated with the United Tech & Allied Workers branch of the CWU alongside Unite, the drive frames worker representation as a counterweight to concentrated private compute ownership and delayed regulation. Organizers also pointed to Alphabet's 2026 Environmental Report acknowledging AI buildouts are accelerating faster than electrical grid decarbonization.",
+      "Before advancing to a postal vote—which carries no minimum turnout requirement once a majority backs recognition—Britain's Central Arbitration Committee must validate the proposed bargaining unit within Google DeepMind's product area and verify that union density clears the 10% statutory threshold. Under UK GDPR, member rolls remain confidential from management during recruitment.",
+      "Google has not issued a public response on the CAC filing portal itself, the exact membership count inside GDM UK and total bargaining-unit headcount remain confidential pending CAC review, and extending bargaining scope beyond statutory pay, hours, and holidays relies on winning voluntary add-on terms post-ballot."
+    ],
+    technicalSpecs: {
+      "Unions & Affiliation": "UTAW (CWU) & Unite at Google DeepMind UK (GDM PA)",
+      "Legal Body & Threshold": "UK Central Arbitration Committee (CAC); >=10% bargaining-unit density",
+      "Key Milestones": "May 4, 2026 voluntary ask -> Jul 1 ACAS -> Nov 2026 CAC filing",
+      "Core Demands": "Audit-backed human-rights/weapons red lines; defense reporting; right to abstain"
+    },
+    citations: [
+      {
+        title: "DeepMind Employees Are Unionising (UTAW at DeepMind)",
+        url: "https://www.gdmunion.co.uk",
+        source: "UTAW / Unite"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
   }
 
 ];

@@ -1,3 +1,43 @@
+# Handoff — 2026-12-16 (Daily Intelligence Pipeline Run: art-426 to art-434)
+
+## Latest: Daily Pipeline Built & Verified (8/8 Gates Passed), 9 Articles, 2 Timeline Events & `model-deepseek-v4-1-flash-1214` Added (151 Models, All Snapshots Synced to 2026-12-16) — Push Blocked on Local GitHub Auth (403)
+**By:** Antigravity · **Date:** Wednesday, December 16, 2026 (00:10 UTC)  
+**Repo:** `d:\AntigravityProjects\News` (Branch: `main`, Content Commit: `90a0851`, **UNPUSHED** — `git push origin main` returned `403` denied to `ThriveITSolutions`; `gh auth status` confirms `Daddy-Ousen` is logged into keyring and only needs `gh auth switch --user Daddy-Ousen`)  
+**Catalog State:** 434 articles (`art-1` to `art-434`), 151 curated models (`model-deepseek-v4-1-flash-1214` added, `model-hy4-preview` aliased to `model-hy4`; 47 AA-indexed, 116 Arena-ranked, 33 Vercel redirects), 6 leaderboards, 92 timeline events (+2), Daily Briefing & Live Signals synced to `Wednesday, December 16, 2026`.
+
+### What Was Done
+1. **Live Intelligence Harvest & Lab Newsroom Audit:** Ran `npm run harvest` (`pipeline_runs/harvest-2026-12-15.json`: HN 60, BBC 10, arXiv 30, OpenRouter 9 untracked, HF 3) and audited official newsrooms (`anthropic.com/news`, `blog.google/technology/ai/rss/`, `deepmind.google/blog/rss.xml`, `mistral.ai/news`, `nvidianews.nvidia.com/releases.xml`, plus `openai.com/news/` and `x.ai/news` -> `spacexsi.com/news` via browser subagent).
+2. **Primary-Source Extraction & Self-Audit (No Facts From Memory):** Opened and read primary pages directly (`math.mit.edu/~drew/alpoge-anon-claude/index.html`, `github.com/openai/math` PR #9 + 45-page `Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf` + `lean/docs/385.md` + `OAI/NumberTheory/Beal/Main.lean` + `verification/README.md`, `huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md` + `api-docs.deepseek.com/updates` + OpenRouter API, `cloudflare.com/press/.../cloudflare-announces-86-billion-agreement-with-leading-ai-company/`, `anthropic.com/institute/scaling-agents`, `deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/`, `openai.com/index/dynamic-weird-machine-programming/` & `bbc.com/news/articles/cmd61d5d6dvxo` via browser subagent, `arxiv.org/html/2612.22914v1`). Self-audit caught and stripped two unsourced qualifiers (`Levent` before `Alpöge` in `art-426`, `Huawei` before `Ascend 950DT` in `art-428` and briefing) before final build and commit.
+3. **Model Watch (`model-deepseek-v4-1-flash-1214` added; all snapshots synced to `2026-12-16`):**
+   - Added `model-deepseek-v4-1-flash-1214` (`DeepSeek-V4.1-Flash-1214`, `or`: `deepseek/deepseek-v4.1-flash-1214`, `aa`: `["deepseek-v4-1-flash"]`, `released`: `2026-12-14`, AA Intelligence Index `41`, 1M context, `$0.15/$0.60/$0.003` off-peak).
+   - Remapped `model-deepseek-v4-1-flash-1017` (`aa` added; AA score `32`) and `model-deepseek-v4-1-flash` (`deepseek-v4-1-flash-0910`) to match AA's December slug reassignment.
+   - Cleaned 8 delisted OpenRouter slugs (`model-o3`, `model-gemini-2-5-pro`, `model-kimi-k2-thinking`, `model-qwen3-235b-a22b-thinking-2507`, `model-mimo-v2-5-pro`, `model-mimo-v2-5`, `model-hy3`, `model-step-5-preview`) and aliased `model-hy4-preview` onto `model-hy4` (33 redirects).
+   - Audited remaining 72h listings: `qwen/qwen3.8-flash-next` (Dec 15 OpenRouter listing of Alibaba's Aug 24, 2026 open-weight release; kept in `dropped_ids`), `juice/juice-1` (MagicPath UI page generator, not a general-purpose LLM), `gemini-decision-2` (covered via dedicated model report, non-generative classifier API).
+   - Fixed a rank-collision bug in `scripts/fetch_model_sources.py`'s LMSYS Hugging Face fallback (re-sorting merged Arena rows by descending `rating` with dense monotonic ranks `1..414`), refreshed `openrouter.json` (`472`), `artificial_analysis.json` (`284` tracked / `801` full), `arena_text.json` (`414`), `osworld_verified.json` (`144`), and `swebench_verified.json` (`180`) cleanly. Preserved `google_pricing.json` after live scrape returned 0 rows.
+4. **Nine New Articles (`art-426`..`art-434`) + 2 Timeline Events + Briefing + Ticker:**
+   - `art-426` *(Hero, Featured, research/breaking, 96, Timeline `time-2026-12-15-mit-alpoge-claude-lean`)* — `MIT Mathematician Verifies All 41 Alpöge–Anonymous–Claude Lean Proofs Across 14.58M Lines` (`mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs`)
+   - `art-427` *(Featured, research/discovery, 95, Timeline `time-2026-12-15-openai-beal-conjecture`)* — `OpenAI Publishes Manuscript and Lean Proof of Beal's Conjecture Inside 752-Paper Math Catalog` (`openai-beals-conjecture-preprint-lean-formalization`)
+   - `art-428` *(Featured, ai/model-report, 93, `relatedModelId: "model-deepseek-v4-1-flash-1214"`)* — `DeepSeek Ships MIT-Licensed V4.1-Flash-1214 Jointly Trained on NVIDIA and Ascend 950DT GPUs` (`deepseek-v4-1-flash-1214-open-weights-nvidia-ascend-950dt`)
+   - `art-429` *(technology/breaking, 92)* — `Cloudflare Signs Seven-Year, $8.6+ Billion CPU Compute Agreement With Leading U.S. AI Company` (`cloudflare-8-6-billion-cpu-compute-agreement-ai-company`)
+   - `art-430` *(ai/deep-dive, 92)* — `Anthropic Reports 43,000 Concurrent Internal Agents Driving 99.3% of Company Channel Messages` (`anthropic-scaling-agents-43000-concurrent-internal-agents`)
+   - `art-431` *(ai/model-report, 91)* — `Google DeepMind Launches Gemini Decision 2 With 120–170ms Latency and 79 AA Decision Index Score` (`google-deepmind-gemini-decision-2-frontier-decision-model`)
+   - `art-432` *(technology/deep-dive, 91)* — `OpenAI Demonstrates Runtime Exploit Synthesis Against NGINX CVE-2026-123007 With GPT-6 Cyber` (`openai-gpt-6-cyber-dynamic-weird-machine-nginx-cve-2026-123007`)
+   - `art-433` *(technology/breaking, 89)* — `European Union Approves Tesla Assisted Driving Bloc-Wide Amid ETSC Safety Warnings` (`eu-approves-tesla-assisted-driving-bloc-wide-etsc-warnings`)
+   - `art-434` *(science/discovery, 89)* — `Automated Experiment Design Discovers Squeezed-Light Quantum Telescope Reaching 72.1% Phase Efficiency` (`automated-discovery-squeezed-light-quantum-telescope-interferometry`)
+5. **Stories Audited & Dropped:**
+   - *France Ministry of Finance / Direction générale du Trésor breach* (`presse.economie.gouv.fr`): official communiqué dated December 11–12, 2026 — outside the strict 48-hour window.
+   - *iOS `hotd0g` sandbox escape* (`github.com/lostfnm/hotd0g`): GitHub repository `created_at` and initial commit dated `2026-12-11` (likely made public Dec 15, but commit timestamp outside 48h); deprioritized behind OpenAI's Dec 15 NGINX `CVE-2026-123007` dynamic exploit research.
+   - *OpenAI Meet Skydive (Dec 14)*, *Anthropic Russia deceptive recruitment disruption (`GTG-23003`, Dec 15)*, *Google DeepMind Lyria 4 (Dec 15)*, *comma.ai OpenPilot 1.0 (Dec 15)*, and *Proton VPN LaLiga court appeal (Dec 15)*: all primary-read and verified in-window, held in reserve to keep the daily edition focused and outlet-balanced at 9 articles.
+6. **Checks Passed:** `python scripts/add_articles.py pipeline_runs/2026-12-16.json --check` & write -> `npm run images` -> `npm run build` (`614` static HTML files, `sitemap.xml` `612` URLs, `rss.xml` `60` items) -> `npm run verify` (`ALL 8 RELEASE GATES PASSED`, `0` age warnings) -> `npm run lint` (`0` errors, 112 pre-existing warnings).
+
+### Open Items & Gotchas
+- **GitHub Push Auth (403):** Local `main` is now 6 commits ahead of `origin/main` (3 from Nov 20 + 3 from Dec 16) because `gh` active account is `ThriveITSolutions`. Owner can push immediately via:
+  `gh auth switch --user Daddy-Ousen; git push origin main`
+- **Model Registry Backfill Candidates (Dec 2–11 gap between runs):** `openai/gpt-6.3-astra` (Dec 11), `qwen/qwen4-35b-a3b` (Dec 4), `minimax/minimax-m4` (Dec 3), and `z-ai/glm-5.4` (Dec 2) all exist on OpenRouter and Artificial Analysis now (`artificial_analysis_full.json`) and can be backfilled into `curated_models.json` in a dedicated registry maintenance pass.
+- **`google_pricing.json` scraper:** `python scripts/fetch_model_sources.py google_pricing` returned 0 rows (likely Gemini API pricing page HTML layout change); previous snapshot was preserved via `git checkout`.
+
+---
+
 # Handoff — 2026-11-20 (Daily Intelligence Pipeline Run: art-417 to art-425)
 
 ## Latest: Daily Pipeline Built & Verified (8/8 Gates Passed), 9 Articles & `model-hy4` Added (151 Models) — Push Blocked on Local GitHub Auth (403)

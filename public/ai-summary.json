@@ -35,7 +35,7 @@
     "contact": "https://nextvector.rhasan.online/contact"
   },
   "modelPicks": {
-    "dataAsOf": "2026-11-12",
+    "dataAsOf": "2026-12-16",
     "method": "Each pick applies a stated rule to public data (arena.ai text leaderboard, Artificial Analysis indexes, OSWorld-Verified, SWE-bench Verified, list prices). NextVector does not run these tests.",
     "credit": "Artificial Analysis index data: https://artificialanalysis.ai",
     "picks": [
@@ -44,8 +44,8 @@
         "rule": "Highest arena.ai text score among generally released models we track.",
         "model": "Gemini 4 Argon",
         "developer": "Google DeepMind",
-        "metric": "Arena 1530 (±5, #1)",
-        "listPrice": "$2.00 / $10.00 per 1M tokens",
+        "metric": "Arena 1528 (±5, #1)",
+        "listPrice": "$4.00 / $20.00 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-gemini-4-argon"
       },
       {
@@ -53,25 +53,25 @@
         "rule": "Highest Arena score with a blended list price under $1 per 1M tokens (3 input : 1 output).",
         "model": "MiMo-V2.6-Pro",
         "developer": "Xiaomi AI",
-        "metric": "Arena 1492 at $0.54 blended",
+        "metric": "Arena 1493 at $0.54 blended",
         "listPrice": "$0.435 / $0.87 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-mimo-v2-6-pro"
       },
       {
         "category": "Best Arena score under $0.20 blended",
         "rule": "Highest Arena score with a blended list price under $0.20 per 1M tokens.",
-        "model": "GLM-5.3-Flash",
-        "developer": "Zhipu AI",
-        "metric": "Arena 1471 at $0.05 blended",
-        "listPrice": "$0.040 / $0.078 per 1M tokens",
-        "url": "https://nextvector.rhasan.online/models/model-glm-5-3-flash"
+        "model": "DeepSeek-V4.1-Flash",
+        "developer": "DeepSeek",
+        "metric": "Arena 1475 at $0.16 blended",
+        "listPrice": "$0.05 / $0.48 per 1M tokens",
+        "url": "https://nextvector.rhasan.online/models/model-deepseek-v4-1-flash"
       },
       {
         "category": "Best open-weights model",
         "rule": "Highest Arena score among models with downloadable weights.",
         "model": "MiMo-V2.6-Pro",
         "developer": "Xiaomi AI",
-        "metric": "Arena 1492 · MIT",
+        "metric": "Arena 1493 · MIT",
         "listPrice": "$0.435 / $0.87 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-mimo-v2-6-pro"
       },
@@ -98,7 +98,7 @@
         "rule": "Highest Artificial Analysis Intelligence Index among generally released models we track (best setting per model).",
         "model": "GPT-6.2 Astra",
         "developer": "OpenAI",
-        "metric": "AA Intelligence Index 62.1",
+        "metric": "AA Intelligence Index 62",
         "listPrice": "$8.00 / $40.00 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-gpt-6-2-astra"
       },

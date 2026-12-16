@@ -101,6 +101,9 @@ def fetch_arena() -> None:
                     if hf["votes"]:
                         r["votes"] = hf["votes"]
             rows = list(rows_by_display.values())
+            rows.sort(key=lambda r: (-float(r.get("rating") or 0), r.get("modelDisplayName") or ""))
+            for idx, r in enumerate(rows, 1):
+                r["rank"] = idx
         except Exception as e2:
             sys.exit(f"Arena fetch failed via both direct scrape ({e}) and Hugging Face fallback ({e2})")
     if len(rows) < 100:

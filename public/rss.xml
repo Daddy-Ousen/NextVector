@@ -5,13 +5,94 @@
     <link>https://nextvector.rhasan.online</link>
     <description>Real-time AI news, sourced model benchmarks and prices, arena.ai rankings, model showdowns, and high-signal research.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 20 Nov 2026 07:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:02:00 +0000</lastBuildDate>
     <atom:link href="https://nextvector.rhasan.online/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://nextvector.rhasan.online/brand/nextvector-logo.jpg</url>
       <title>NextVector</title>
       <link>https://nextvector.rhasan.online</link>
     </image>
+    <item>
+      <title>MIT Mathematician Verifies All 41 Alpöge–Anonymous–Claude Lean Proofs Across 14.58M Lines</title>
+      <link>https://nextvector.rhasan.online/article/mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs</guid>
+      <description>Andrew Sutherland confirms Lean&#x27;s kernel accepts all 41 published statements—including ERH, abc, and Vojta&#x27;s Conjecture—using only standard axioms across 100,327 modules.</description>
+      <category>RESEARCH</category>
+      <pubDate>Wed, 16 Dec 2026 00:02:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>OpenAI Publishes Manuscript and Lean Proof of Beal&#x27;s Conjecture Inside 752-Paper Math Catalog</title>
+      <link>https://nextvector.rhasan.online/article/openai-beals-conjecture-preprint-lean-formalization</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-beals-conjecture-preprint-lean-formalization</guid>
+      <description>Merged December 15, the 45-page preprint and Lean formalization prove x^i + y^j = z^k shares a common prime factor and yield a new proof of Fermat&#x27;s Last Theorem.</description>
+      <category>RESEARCH</category>
+      <pubDate>Tue, 15 Dec 2026 23:47:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>DeepSeek Ships MIT-Licensed V4.1-Flash-1214 Jointly Trained on NVIDIA and Ascend 950DT GPUs</title>
+      <link>https://nextvector.rhasan.online/article/deepseek-v4-1-flash-1214-open-weights-nvidia-ascend-950dt</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/deepseek-v4-1-flash-1214-open-weights-nvidia-ascend-950dt</guid>
+      <description>The December 14 open-weight upgrade adds parallel tool calling, jumps 21.9 points on Terminal-Bench 4.1, and reaches 83.3 on OSWorld V2.1 at $0.15/$0.60 pricing.</description>
+      <category>AI</category>
+      <pubDate>Tue, 15 Dec 2026 23:32:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Cloudflare Signs Seven-Year, $8.6+ Billion CPU Compute Agreement With Leading U.S. AI Company</title>
+      <link>https://nextvector.rhasan.online/article/cloudflare-8-6-billion-cpu-compute-agreement-ai-company</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/cloudflare-8-6-billion-cpu-compute-agreement-ai-company</guid>
+      <description>The deal pairs $7.9B in dedicated CPU infrastructure with over $750M in cloud services as Cloudflare projects AI agents will outnumber humans online 1,000 to 1.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Tue, 15 Dec 2026 23:17:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Anthropic Reports 43,000 Concurrent Internal Agents Driving 99.3% of Company Channel Messages</title>
+      <link>https://nextvector.rhasan.online/article/anthropic-scaling-agents-43000-concurrent-internal-agents</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-scaling-agents-43000-concurrent-internal-agents</guid>
+      <description>Anthropic Institute telemetry shows agents outnumbering its 5,300 staff 8-to-1, accelerating model capability gains 2.2x above trend while introducing new oversight bottlenecks.</description>
+      <category>AI</category>
+      <pubDate>Tue, 15 Dec 2026 23:02:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Google DeepMind Launches Gemini Decision 2 With 120–170ms Latency and 79 AA Decision Index Score</title>
+      <link>https://nextvector.rhasan.online/article/google-deepmind-gemini-decision-2-frontier-decision-model</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-deepmind-gemini-decision-2-frontier-decision-model</guid>
+      <description>Up 13 points over Gemini Decision 1 at an unchanged $0.10 per 1M input tokens and $0 output fees, the multimodal classifier has surpassed 30 billion API decisions.</description>
+      <category>AI</category>
+      <pubDate>Tue, 15 Dec 2026 22:47:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>OpenAI Demonstrates Runtime Exploit Synthesis Against NGINX CVE-2026-123007 With GPT-6 Cyber</title>
+      <link>https://nextvector.rhasan.online/article/openai-gpt-6-cyber-dynamic-weird-machine-nginx-cve-2026-123007</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-gpt-6-cyber-dynamic-weird-machine-nginx-cve-2026-123007</guid>
+      <description>Operating live inside the exploit loop on a loaded Rocky Linux server, GPT-6 Cyber achieved RCE in every trial where a static exploit consistently failed.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Tue, 15 Dec 2026 22:32:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>European Union Approves Tesla Assisted Driving Bloc-Wide Amid ETSC Safety Warnings</title>
+      <link>https://nextvector.rhasan.online/article/eu-approves-tesla-assisted-driving-bloc-wide-etsc-warnings</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/eu-approves-tesla-assisted-driving-bloc-wide-etsc-warnings</guid>
+      <description>EU member states vote to expand Tesla&#x27;s hands-off supervised driving software beyond 12 countries after technical changes satisfied France, drawing criticism over Belgian test findings.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Tue, 15 Dec 2026 22:17:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Automated Experiment Design Discovers Squeezed-Light Quantum Telescope Reaching 72.1% Phase Efficiency</title>
+      <link>https://nextvector.rhasan.online/article/automated-discovery-squeezed-light-quantum-telescope-interferometry</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/automated-discovery-squeezed-light-quantum-telescope-interferometry</guid>
+      <description>Researchers at Feyer and the University of Tübingen surpass the 50% passive-measurement ceiling in shared-photon stellar interferometry without adding distributed entanglement.</description>
+      <category>SCIENCE</category>
+      <pubDate>Tue, 15 Dec 2026 22:02:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
     <item>
       <title>Anthropic Hits $1.76 Trillion Valuation in First-Day Nasdaq Trading Debut as Tech Indexes Slide</title>
       <link>https://nextvector.rhasan.online/article/anthropic-debuts-nasdaq-ant-1-76-trillion-valuation</link>
@@ -469,87 +550,6 @@
       <description>Inference vendor breach impacts under 1% of workspaces as contractual zero data retention guarantees fail.</description>
       <category>TECHNOLOGY</category>
       <pubDate>Wed, 11 Nov 2026 03:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Synaptics Patent Threats Halt Developer&#x27;s Clean-Room Rust DisplayLink Linux Driver</title>
-      <link>https://nextvector.rhasan.online/article/synaptics-patent-claims-halt-clean-room-rust-displaylink-driver-vino</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/synaptics-patent-claims-halt-clean-room-rust-displaylink-driver-vino</guid>
-      <description>Legal cease-and-desist citing 125 patents forces developer to withdraw functional open-source USB dock code.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Wed, 11 Nov 2026 03:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Australia Considers Criminal Penalties for Rogue AI Following Health Portal Breach</title>
-      <link>https://nextvector.rhasan.online/article/australia-proposes-criminal-penalties-for-rogue-ai-following-medicare-breach</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/australia-proposes-criminal-penalties-for-rogue-ai-following-medicare-breach</guid>
-      <description>Prime Minister Albanese unveils 18 review recommendations including a standalone failure-to-prevent offence.</description>
-      <category>AI</category>
-      <pubDate>Wed, 11 Nov 2026 02:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Val Town Announces Orderly Shutdown After Four Years of Serverless Social Coding</title>
-      <link>https://nextvector.rhasan.online/article/val-town-announces-orderly-shutdown-serverless-social-scripting-platform</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/val-town-announces-orderly-shutdown-serverless-social-scripting-platform</guid>
-      <description>Founder Steve Krouse cites inability to compete against hyperscale clouds; code open-sourcing set for February.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Wed, 11 Nov 2026 02:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Payments Canada Launches Real-Time Rail: 24/7 National Settlement Infrastructure</title>
-      <link>https://nextvector.rhasan.online/article/payments-canada-launches-real-time-rail-247-settlement-infrastructure</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/payments-canada-launches-real-time-rail-247-settlement-infrastructure</guid>
-      <description>The new national payment system brings instant clearing and settlement across participating financial institutions.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Tue, 10 Nov 2026 00:20:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Data Receipts Audit Exposes 4.5x Price Spread Across Identical H100 Cloud Rentals</title>
-      <link>https://nextvector.rhasan.online/article/data-receipts-audit-exposes-4-5x-price-spread-h100-gpu-rentals</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/data-receipts-audit-exposes-4-5x-price-spread-h100-gpu-rentals</guid>
-      <description>Hourly rates for single H100 SXM 80GB accelerators range from $2.69 on neoclouds to $12.29 on hyperscalers.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Tue, 10 Nov 2026 00:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Meta FAIR Open-Sources e-means: 10x Faster k-means Algorithm in Faiss</title>
-      <link>https://nextvector.rhasan.online/article/meta-fair-open-sources-e-means-10x-faster-k-means-faiss</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/meta-fair-open-sources-e-means-10x-faster-k-means-faiss</guid>
-      <description>A modernized replacement for Lloyd&#x27;s algorithm converges in an order of magnitude fewer epochs with lower reconstruction loss.</description>
-      <category>RESEARCH</category>
-      <pubDate>Tue, 10 Nov 2026 00:10:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Assetnote Researchers Chain Telematics API and Identity Flaws to Unlock Vehicles</title>
-      <link>https://nextvector.rhasan.online/article/assetnote-security-researchers-chain-telematics-api-universal-car-unlock</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/assetnote-security-researchers-chain-telematics-api-universal-car-unlock</guid>
-      <description>Security researchers bypass WAF rules and MFA using leaked admin keys and path traversal to remotely hijack connected cars.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Tue, 10 Nov 2026 00:05:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Meta AI Releases Muse Ember: 1.05M-Context Efficient Reasoning Model for Agents</title>
-      <link>https://nextvector.rhasan.online/article/meta-releases-muse-ember-small-efficient-reasoning-model-agents</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/meta-releases-muse-ember-small-efficient-reasoning-model-agents</guid>
-      <description>The compact model targets repetitive inner-loop agent tasks, matching Claude Haiku 5.5 scores at a third of the inference cost.</description>
-      <category>AI</category>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Anthropic Unveils Claude Fable 5.2 and Mythos 5.2 for Frontier Scientific Reasoning</title>
-      <link>https://nextvector.rhasan.online/article/anthropic-unveils-claude-fable-5-2-and-mythos-5-2-frontier-reasoning</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-unveils-claude-fable-5-2-and-mythos-5-2-frontier-reasoning</guid>
-      <description>The upgraded models formalize Fermat&#x27;s Last Theorem in 30 hours, deliver 30% faster generation, and score 65 on Artificial Analysis.</description>
-      <category>AI</category>
-      <pubDate>Mon, 09 Nov 2026 23:45:00 +0000</pubDate>
       <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
     </item>
   </channel>

@@ -175,6 +175,28 @@ export const MOCK_RESEARCH_PAPERS: ResearchPaper[] = [
 
 export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
   {
+    id: 'time-2026-12-15-mit-alpoge-claude-lean',
+    year: 2026,
+    month: 'Dec 15',
+    title: 'MIT Mathematician Verifies All 41 Alpöge–Anonymous–Claude Lean Proofs Across 14.58M Lines',
+    category: 'Fundamental Science',
+    summary: 'MIT mathematician Andrew Sutherland completes independent sandboxed Lean kernel verification of 15 projects (100,327 modules, 14,577,554 lines) proving all 41 published statements—including ExtendedRiemannHypothesis, abc, and VojtaConjecture—using only standard axioms.',
+    impactScore: 96,
+    keyShift: 'Marks the largest machine-checked mathematical proof corpus verified from an AI-assisted submission, shifting peer review toward auditing whether formal Lean statements encode classical open conjectures.',
+    articleSlug: 'mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs'
+  },
+  {
+    id: 'time-2026-12-15-openai-beal-conjecture',
+    year: 2026,
+    month: 'Dec 15',
+    title: 'OpenAI Releases 45-Page Manuscript and Lean Proof of Beal’s Conjecture',
+    category: 'Fundamental Science',
+    summary: 'OpenAI merges a December 14 preprint and Lean formalization (OAI.NumberTheory.Beal.conjecture) claiming a proof of Beal’s Conjecture, Fermat’s Last Theorem, Nagell–Ljunggren, and the rational signed Catalan equation inside its 752-manuscript math catalog.',
+    impactScore: 95,
+    keyShift: 'Demonstrates an unreleased frontier reasoning model generating explicit spectral height bounds and formal Lean theorems targeting decades-old unsolved Diophantine problems.',
+    articleSlug: 'openai-beals-conjecture-preprint-lean-formalization'
+  },
+  {
     id: 'time-2026-11-19-anthropic-ipo',
     year: 2026,
     month: 'Nov 19',
@@ -1169,53 +1191,53 @@ export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
 export const MOCK_TIMELINE = MOCK_TIMELINE_EVENTS;
 
 export const MOCK_DAILY_BRIEFING = {
-  date: "Friday, November 20, 2026",
-  summary: "Anthropic surged to a $1.76 trillion valuation on its first day of Nasdaq trading even as Big Tech AI spenders slid, while UK grocers and regulators secretly disconnected thousands of RDM fridge controllers ahead of a feared cyberattack wave. Meanwhile, OpenAI opened up its Codex Performance Factory debugging 17 production regressions a day, OpenSSL flagged a CVSS 9.8 buffer overflow (`CVE-2026-121481`), and PostgreSQL 19 shipped online `REPACK` compaction.",
+  date: "Wednesday, December 16, 2026",
+  summary: "Machine-checked AI mathematics hit an inflection point as MIT's Andrew Sutherland verified 41 of 41 Alpöge–Anonymous–Claude Lean proofs across 14.58 million lines while OpenAI released a Lean-formalized proof of Beal's Conjecture. In parallel, DeepSeek shipped MIT-licensed V4.1-Flash-1214 trained jointly on NVIDIA and Ascend 950DT GPUs, Cloudflare signed an $8.6+ billion CPU compute contract for agent scale, and Anthropic reported 43,000 concurrent internal agents driving 99.3% of company channel messages.",
   items: [
     {
       id: 'brief-1',
-      headline: "Anthropic Reaches $1.76T in Nasdaq Trading Debut While Big Tech Drops",
-      category: "ai" as const,
+      headline: "MIT Mathematician Verifies All 41 Alpöge–Anonymous–Claude Lean Proofs Across 14.58M Lines",
+      category: "research" as const,
       urgency: "Critical Signal" as const,
-      summary: "Shares climbed from $83 to $111.53 before closing Thursday at $97.17 (+~17%), even as Alphabet dropped 2.9%, Amazon fell nearly 3.9%, and the Nasdaq Composite shed nearly 2.3%.",
-      whyItMatters: "Tests public-market appetite for pure-play AI equity against $1T+ annual hyperscaler capital outlays.",
-      articleSlug: "anthropic-debuts-nasdaq-ant-1-76-trillion-valuation"
+      summary: "Andrew Sutherland confirmed Lean's kernel accepts all 41 published statements—including ERH, abc, and Vojta's Conjecture—across 15 projects and 100,327 modules using only standard axioms. Human mathematicians must still verify whether the formal definitions match the intended classical conjectures.",
+      whyItMatters: "Establishes the largest machine-checked mathematical verification milestone for an AI-assisted submission while spotlighting statement-alignment auditing as the new bottleneck.",
+      articleSlug: "mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs"
     },
     {
       id: 'brief-2',
-      headline: "UK Retailers Isolate Tens of Thousands of Fridges From Internet After RDM Flaw",
-      category: "technology" as const,
+      headline: "OpenAI Publishes Manuscript and Lean Proof of Beal's Conjecture Inside 752-Paper Catalog",
+      category: "research" as const,
       urgency: "Critical Signal" as const,
-      summary: "NCSC, Defra, and UK grocers quietly unplugged thousands of RDM controllers after weak-password findings mirrored recent cooling attacks across France, Belgium, and Luxembourg.",
-      whyItMatters: "Shows widespread exposed cold-chain telemetry becoming a live national food-security threat.",
-      articleSlug: "uk-secures-tens-of-thousands-fridges-rdm-controller-flaw"
+      summary: "OpenAI merged a 45-page preprint and Lean formalization claiming a proof of Beal's Conjecture, deriving Fermat's Last Theorem and solving the Nagell–Ljunggren and rational signed Catalan equations. Its broader catalog now spans 752 manuscripts across 380 families generated by an unreleased internal model.",
+      whyItMatters: "Demonstrates frontier models producing explicit spectral height bounds and formal Lean proofs on decades-old open number theory problems.",
+      articleSlug: "openai-beals-conjecture-preprint-lean-formalization"
     },
     {
       id: 'brief-3',
-      headline: "OpenAI Reveals Codex Performance Factory & Native OS Sandboxing Architecture",
+      headline: "DeepSeek Ships MIT-Licensed V4.1-Flash-1214 Trained on NVIDIA and Ascend 950DT GPUs",
       category: "ai" as const,
       urgency: "High Impact" as const,
-      summary: "OpenAI's autonomous telemetry pipeline handled >1,700 investigations over three months at 70% graded diagnosis accuracy alongside macOS Seatbelt, Linux bubblewrap/seccomp, and Windows MXC sandboxes.",
-      whyItMatters: "Demonstrates structured state-machine workflows and host-native containment scaling live coding agents.",
-      articleSlug: "openai-codex-performance-factory-automated-debugging"
+      summary: "DeepSeek upgraded its 1M-context $0.15/$0.60 model with parallel tool calling, lifting Terminal-Bench 4.1 from 39.2 to 61.1 and OSWorld V2.1 offline to 83.3. The release also confirms heterogeneous training across NVIDIA and Ascend 950DT accelerators.",
+      whyItMatters: "Proves cross-vendor GPU training at frontier open-weight agentic scale while cutting wall-clock latency without raising API token costs.",
+      articleSlug: "deepseek-v4-1-flash-1214-open-weights-nvidia-ascend-950dt"
     },
     {
       id: 'brief-4',
-      headline: "OpenSSL Logs CVSS 9.8 Heap Overflow in EVP_EncodeBlock() (CVE-2026-121481)",
+      headline: "Cloudflare Signs Seven-Year, $8.6+ Billion CPU Compute Deal With Leading U.S. AI Company",
       category: "technology" as const,
-      urgency: "Critical Signal" as const,
-      summary: "Affecting OpenSSL 4.0.0–4.0.3 and 4.1.0, oversized inputs near INT_MAX overflow output-size math; CISA rates the bug network-exploitable (9.8) while fix PR #33652 awaits review.",
-      whyItMatters: "Core cryptographic encoding libraries on OpenSSL 4.x face high-severity heap corruption before patch releases.",
-      articleSlug: "openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow"
+      urgency: "High Impact" as const,
+      summary: "Cloudflare locked in $7.9 billion in CPU compute infrastructure and over $750 million in cloud services, committing ~$2.3 billion in CapEx to reach full capacity by year-end FY27. The company projects AI agents will outnumber human users online 1,000 to 1 within five years.",
+      whyItMatters: "Signals that hyperscale AI infrastructure spending is expanding aggressively from GPU clusters into global general-purpose CPU fleets for agent execution.",
+      articleSlug: "cloudflare-8-6-billion-cpu-compute-agreement-ai-company"
     },
     {
       id: 'brief-5',
-      headline: "PostgreSQL 19 Launches Online REPACK, Plan Advice, and Standby Consistency",
-      category: "technology" as const,
-      urgency: "High Impact" as const,
-      summary: "Introduces non-blocking REPACK (CONCURRENTLY), pg_plan_advice query stabilization, WAIT FOR LSN standby reads, ~2x faster FK bulk inserts, and zero-restart logical replication.",
-      whyItMatters: "Removes major operational downtime and query-regression pain points on high-write Postgres clusters.",
-      articleSlug: "postgresql-19-released-repack-concurrently-plan-advice"
+      headline: "Anthropic Reports 43,000 Concurrent Internal Agents Driving 99.3% of Company Messages",
+      category: "ai" as const,
+      urgency: "Notable Shift" as const,
+      summary: "Anthropic Institute telemetry shows concurrent internal agents outnumbering its 5,300 staff 8-to-1, coinciding with a 2.2x faster capability trend on AECI and 195x higher monthly agent work volume since March. Peer verification already absorbs one-third of all agent output tokens.",
+      whyItMatters: "Offers the clearest empirical blueprint—and cautionary failure modes—of software and research organizations operated by massive multi-agent fleets.",
+      articleSlug: "anthropic-scaling-agents-43000-concurrent-internal-agents"
     }
   ]
 };
@@ -1223,32 +1245,32 @@ export const MOCK_DAILY_BRIEFING = {
 export const MOCK_LIVE_SIGNALS: LiveSignalItem[] = [
   {
     id: 'sig-1',
-    tag: "Anthropic ANT",
-    text: "Anthropic closes day-one Nasdaq debut at $97.17 ($1.76T valuation) as Alphabet/Amazon slip.",
-    articleSlug: "anthropic-debuts-nasdaq-ant-1-76-trillion-valuation"
+    tag: "MIT Lean Audit",
+    text: "MIT's Sutherland verifies 41/41 Alpöge-Claude Lean proofs across 14.58M lines.",
+    articleSlug: "mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs"
   },
   {
     id: 'sig-2',
-    tag: "UK Fridge Op",
-    text: "UK isolates tens of thousands of commercial fridges over RDM controller flaw after EU attacks.",
-    articleSlug: "uk-secures-tens-of-thousands-fridges-rdm-controller-flaw"
+    tag: "OpenAI Math",
+    text: "OpenAI merges 45-page Beal's Conjecture proof and Lean formalization in 752-paper repo.",
+    articleSlug: "openai-beals-conjecture-preprint-lean-formalization"
   },
   {
     id: 'sig-3',
-    tag: "Codex Factory",
-    text: "OpenAI Codex Performance Factory runs 17 daily probes (>1,700 total) at 70% graded accuracy.",
-    articleSlug: "openai-codex-performance-factory-automated-debugging"
+    tag: "DeepSeek V4.1",
+    text: "MIT-licensed DeepSeek-V4.1-Flash-1214 hits 83.3 OSWorld V2.1 on NVIDIA + Ascend 950DT.",
+    articleSlug: "deepseek-v4-1-flash-1214-open-weights-nvidia-ascend-950dt"
   },
   {
     id: 'sig-4',
-    tag: "OpenSSL 9.8",
-    text: "Critical CVSS 9.8 heap overflow CVE-2026-121481 hits OpenSSL 4.0.x and 4.1.0 before fix.",
-    articleSlug: "openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow"
+    tag: "Cloudflare $8.6B",
+    text: "Cloudflare inks 7-year $8.6B+ CPU compute and cloud deal with unnamed U.S. AI lab.",
+    articleSlug: "cloudflare-8-6-billion-cpu-compute-agreement-ai-company"
   },
   {
     id: 'sig-5',
-    tag: "PostgreSQL 19",
-    text: "PostgreSQL 19 ships lock-free REPACK (CONCURRENTLY), pg_plan_advice, and WAIT FOR LSN.",
-    articleSlug: "postgresql-19-released-repack-concurrently-plan-advice"
+    tag: "OpenAI Security",
+    text: "GPT-6 Cyber synthesizes live NGINX CVE-2026-123007 RCE in every loaded-server trial.",
+    articleSlug: "openai-gpt-6-cyber-dynamic-weird-machine-nginx-cve-2026-123007"
   }
 ];

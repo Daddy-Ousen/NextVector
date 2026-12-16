@@ -1,9 +1,9 @@
 {
  "source": "https://artificialanalysis.ai/api/v2/language/models/free",
- "fetchedAt": "2026-11-20T07:17:34Z",
+ "fetchedAt": "2026-12-15T23:59:37Z",
  "indexVersion": 5,
  "note": "Only rows used by curated_models.json. Data: Artificial Analysis, https://artificialanalysis.ai",
- "count": 280,
+ "count": 284,
  "data": [
   {
    "id": "0097ebf5-124f-42f6-9463-33b00e711f03",
@@ -78,7 +78,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-28",
-   "intelligence": 30.8,
+   "intelligence": 31,
    "coding": null,
    "agentic": null
   },
@@ -122,7 +122,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-01",
-   "intelligence": 38.7,
+   "intelligence": 39,
    "coding": null,
    "agentic": null
   },
@@ -155,7 +155,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-29",
-   "intelligence": 52.5,
+   "intelligence": 52,
    "coding": null,
    "agentic": null
   },
@@ -166,18 +166,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-07-21",
-   "intelligence": 11.7,
-   "coding": null,
-   "agentic": null
-  },
-  {
-   "id": "094ea3e3-ce41-419e-8bd1-723389663158",
-   "slug": "step-5",
-   "name": "Step 5 Preview",
-   "creator": "StepFun",
-   "creatorSlug": null,
-   "releaseDate": "2026-09-18",
-   "intelligence": 28.5,
+   "intelligence": 12,
    "coding": null,
    "agentic": null
   },
@@ -188,7 +177,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-11-18",
-   "intelligence": 44.1,
+   "intelligence": 44,
    "coding": null,
    "agentic": null
   },
@@ -199,7 +188,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-10-28",
-   "intelligence": 58.3,
+   "intelligence": 58,
    "coding": null,
    "agentic": null
   },
@@ -210,7 +199,7 @@
    "creator": "Thinking Machines",
    "creatorSlug": null,
    "releaseDate": "2026-07-15",
-   "intelligence": 12.5,
+   "intelligence": 13,
    "coding": null,
    "agentic": null
   },
@@ -287,7 +276,7 @@
    "creator": "Upstage",
    "creatorSlug": null,
    "releaseDate": "2026-08-06",
-   "intelligence": 14.2,
+   "intelligence": 14,
    "coding": null,
    "agentic": null
   },
@@ -325,13 +314,24 @@
    "agentic": null
   },
   {
+   "id": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+   "slug": "step-5",
+   "name": "Step 5",
+   "creator": "StepFun",
+   "creatorSlug": null,
+   "releaseDate": "2026-11-30",
+   "intelligence": 40,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "19496b81-9f41-4214-a77a-1df803b3c5ae",
    "slug": "glm-5-3-flash",
-   "name": "GLM-5.3-Flash",
+   "name": "GLM-5.3-Flash (Max)",
    "creator": "Z AI",
    "creatorSlug": null,
    "releaseDate": "2026-08-26",
-   "intelligence": 27.8,
+   "intelligence": 28,
    "coding": null,
    "agentic": null
   },
@@ -342,7 +342,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 23.5,
+   "intelligence": 23,
    "coding": null,
    "agentic": null
   },
@@ -386,7 +386,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-03",
-   "intelligence": 55.3,
+   "intelligence": 55,
    "coding": null,
    "agentic": null
   },
@@ -397,7 +397,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-10-07",
-   "intelligence": 29.9,
+   "intelligence": 30,
    "coding": null,
    "agentic": null
   },
@@ -408,7 +408,7 @@
    "creator": "SpaceXAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-21",
-   "intelligence": 31.1,
+   "intelligence": 31,
    "coding": null,
    "agentic": null
   },
@@ -485,7 +485,7 @@
    "creator": "Xiaomi",
    "creatorSlug": null,
    "releaseDate": "2026-09-21",
-   "intelligence": 29.9,
+   "intelligence": 30,
    "coding": null,
    "agentic": null
   },
@@ -518,7 +518,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-28",
-   "intelligence": 41.5,
+   "intelligence": 41,
    "coding": null,
    "agentic": null
   },
@@ -551,7 +551,7 @@
    "creator": "SpaceXAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-21",
-   "intelligence": 35.2,
+   "intelligence": 35,
    "coding": null,
    "agentic": null
   },
@@ -573,7 +573,7 @@
    "creator": "MiniMax",
    "creatorSlug": null,
    "releaseDate": "2026-06-01",
-   "intelligence": 18.9,
+   "intelligence": 19,
    "coding": null,
    "agentic": null
   },
@@ -584,7 +584,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-11-17",
-   "intelligence": 55.7,
+   "intelligence": 56,
    "coding": null,
    "agentic": null
   },
@@ -606,7 +606,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-11-18",
-   "intelligence": 54.9,
+   "intelligence": 55,
    "coding": null,
    "agentic": null
   },
@@ -639,7 +639,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-03",
-   "intelligence": 56.9,
+   "intelligence": 57,
    "coding": null,
    "agentic": null
   },
@@ -650,7 +650,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 59.1,
+   "intelligence": 59,
    "coding": null,
    "agentic": null
   },
@@ -694,7 +694,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 18.5,
+   "intelligence": 18,
    "coding": null,
    "agentic": null
   },
@@ -738,7 +738,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-01",
-   "intelligence": 43.2,
+   "intelligence": 43,
    "coding": null,
    "agentic": null
   },
@@ -749,7 +749,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-29",
-   "intelligence": 50.3,
+   "intelligence": 50,
    "coding": null,
    "agentic": null
   },
@@ -760,7 +760,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-01",
-   "intelligence": 49.2,
+   "intelligence": 49,
    "coding": null,
    "agentic": null
   },
@@ -793,7 +793,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-10-07",
-   "intelligence": 34.6,
+   "intelligence": 35,
    "coding": null,
    "agentic": null
   },
@@ -804,7 +804,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-07-09",
-   "intelligence": 23.8,
+   "intelligence": 24,
    "coding": null,
    "agentic": null
   },
@@ -815,7 +815,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-10-07",
-   "intelligence": 18.6,
+   "intelligence": 19,
    "coding": null,
    "agentic": null
   },
@@ -837,7 +837,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 34.8,
+   "intelligence": 35,
    "coding": null,
    "agentic": null
   },
@@ -969,7 +969,7 @@
    "creator": "Kimi",
    "creatorSlug": null,
    "releaseDate": "2026-07-16",
-   "intelligence": 17.4,
+   "intelligence": 17,
    "coding": null,
    "agentic": null
   },
@@ -1007,6 +1007,17 @@
    "agentic": null
   },
   {
+   "id": "5720fd2f-873a-4765-8640-a153b38bd64d",
+   "slug": "deepseek-v4-1-flash-1017-non-reasoning",
+   "name": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
+   "creator": "DeepSeek",
+   "creatorSlug": null,
+   "releaseDate": "2026-10-17",
+   "intelligence": 19,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "573bbd93-114c-4b71-9ede-a73a7d4bdf84",
    "slug": "grok-4-fast-reasoning",
    "name": "Grok 4 Fast (Reasoning)",
@@ -1024,7 +1035,7 @@
    "creator": "Meta",
    "creatorSlug": null,
    "releaseDate": "2026-08-10",
-   "intelligence": 6.3,
+   "intelligence": 6,
    "coding": null,
    "agentic": null
   },
@@ -1046,7 +1057,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-11-17",
-   "intelligence": 61.6,
+   "intelligence": 62,
    "coding": null,
    "agentic": null
   },
@@ -1057,7 +1068,7 @@
    "creator": "SpaceXAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-21",
-   "intelligence": 35.5,
+   "intelligence": 35,
    "coding": null,
    "agentic": null
   },
@@ -1068,7 +1079,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-03-03",
-   "intelligence": 6.2,
+   "intelligence": 6,
    "coding": null,
    "agentic": null
   },
@@ -1101,7 +1112,7 @@
    "creator": "NVIDIA",
    "creatorSlug": null,
    "releaseDate": "2026-06-04",
-   "intelligence": 11.8,
+   "intelligence": 12,
    "coding": null,
    "agentic": null
   },
@@ -1167,7 +1178,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 9.4,
+   "intelligence": 9,
    "coding": null,
    "agentic": null
   },
@@ -1189,7 +1200,7 @@
    "creator": "Alibaba",
    "creatorSlug": null,
    "releaseDate": "2026-08-14",
-   "intelligence": 17.5,
+   "intelligence": 18,
    "coding": null,
    "agentic": null
   },
@@ -1200,7 +1211,7 @@
    "creator": "Kimi",
    "creatorSlug": null,
    "releaseDate": "2026-10-23",
-   "intelligence": 46.5,
+   "intelligence": 47,
    "coding": null,
    "agentic": null
   },
@@ -1277,7 +1288,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-04-02",
-   "intelligence": null,
+   "intelligence": 4,
    "coding": null,
    "agentic": null
   },
@@ -1321,7 +1332,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 27.9,
+   "intelligence": 28,
    "coding": null,
    "agentic": null
   },
@@ -1365,7 +1376,7 @@
    "creator": "Thinking Machines",
    "creatorSlug": null,
    "releaseDate": "2026-07-30",
-   "intelligence": 12.9,
+   "intelligence": 13,
    "coding": null,
    "agentic": null
   },
@@ -1387,7 +1398,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-09-02",
-   "intelligence": 30.1,
+   "intelligence": 30,
    "coding": null,
    "agentic": null
   },
@@ -1398,7 +1409,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-11-17",
-   "intelligence": 62.1,
+   "intelligence": 62,
    "coding": null,
    "agentic": null
   },
@@ -1475,7 +1486,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-11-18",
-   "intelligence": 61.4,
+   "intelligence": 62,
    "coding": null,
    "agentic": null
   },
@@ -1497,7 +1508,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-10-07",
-   "intelligence": 36.5,
+   "intelligence": 37,
    "coding": null,
    "agentic": null
   },
@@ -1508,7 +1519,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 21.4,
+   "intelligence": 21,
    "coding": null,
    "agentic": null
   },
@@ -1519,7 +1530,7 @@
    "creator": "Alibaba",
    "creatorSlug": null,
    "releaseDate": "2026-08-14",
-   "intelligence": 15.7,
+   "intelligence": 16,
    "coding": null,
    "agentic": null
   },
@@ -1531,6 +1542,17 @@
    "creatorSlug": null,
    "releaseDate": "2025-08-07",
    "intelligence": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+   "slug": "deepseek-v4-1-flash",
+   "name": "DeepSeek V4.1 Flash 1214 (Max)",
+   "creator": "DeepSeek",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-14",
+   "intelligence": 41,
    "coding": null,
    "agentic": null
   },
@@ -1574,7 +1596,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-11-17",
-   "intelligence": 52.7,
+   "intelligence": 52,
    "coding": null,
    "agentic": null
   },
@@ -1585,7 +1607,7 @@
    "creator": "DeepSeek",
    "creatorSlug": null,
    "releaseDate": "2026-08-13",
-   "intelligence": 23.1,
+   "intelligence": 23,
    "coding": null,
    "agentic": null
   },
@@ -1640,7 +1662,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-11-12",
-   "intelligence": 26.9,
+   "intelligence": 27,
    "coding": null,
    "agentic": null
   },
@@ -1673,7 +1695,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-09-02",
-   "intelligence": 30.8,
+   "intelligence": 31,
    "coding": null,
    "agentic": null
   },
@@ -1816,7 +1838,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-28",
-   "intelligence": 49.9,
+   "intelligence": 50,
    "coding": null,
    "agentic": null
   },
@@ -1838,7 +1860,7 @@
    "creator": "Meta",
    "creatorSlug": null,
    "releaseDate": "2026-09-02",
-   "intelligence": 36.6,
+   "intelligence": 37,
    "coding": null,
    "agentic": null
   },
@@ -1871,7 +1893,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-11-18",
-   "intelligence": 59.6,
+   "intelligence": 60,
    "coding": null,
    "agentic": null
   },
@@ -1893,7 +1915,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-01",
-   "intelligence": 47.2,
+   "intelligence": 47,
    "coding": null,
    "agentic": null
   },
@@ -1915,7 +1937,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-11-17",
-   "intelligence": 57.3,
+   "intelligence": 57,
    "coding": null,
    "agentic": null
   },
@@ -1926,7 +1948,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-29",
-   "intelligence": 46.3,
+   "intelligence": 46,
    "coding": null,
    "agentic": null
   },
@@ -1937,7 +1959,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-03",
-   "intelligence": 43.3,
+   "intelligence": 43,
    "coding": null,
    "agentic": null
   },
@@ -1970,7 +1992,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2025-10-15",
-   "intelligence": 7.4,
+   "intelligence": 7,
    "coding": null,
    "agentic": null
   },
@@ -1981,7 +2003,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-11-17",
-   "intelligence": 40.6,
+   "intelligence": 41,
    "coding": null,
    "agentic": null
   },
@@ -2058,7 +2080,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-10-07",
-   "intelligence": 24.6,
+   "intelligence": 25,
    "coding": null,
    "agentic": null
   },
@@ -2069,7 +2091,7 @@
    "creator": "Alibaba",
    "creatorSlug": null,
    "releaseDate": "2026-08-14",
-   "intelligence": 20.1,
+   "intelligence": 20,
    "coding": null,
    "agentic": null
   },
@@ -2080,7 +2102,7 @@
    "creator": "Alibaba",
    "creatorSlug": null,
    "releaseDate": "2026-09-02",
-   "intelligence": 33.7,
+   "intelligence": 34,
    "coding": null,
    "agentic": null
   },
@@ -2102,7 +2124,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-28",
-   "intelligence": 54.5,
+   "intelligence": 55,
    "coding": null,
    "agentic": null
   },
@@ -2135,7 +2157,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-29",
-   "intelligence": 54.6,
+   "intelligence": 55,
    "coding": null,
    "agentic": null
   },
@@ -2157,7 +2179,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-10-28",
-   "intelligence": 54.2,
+   "intelligence": 54,
    "coding": null,
    "agentic": null
   },
@@ -2179,7 +2201,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-07-24",
-   "intelligence": 44.2,
+   "intelligence": 44,
    "coding": null,
    "agentic": null
   },
@@ -2223,7 +2245,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-28",
-   "intelligence": 25.6,
+   "intelligence": 26,
    "coding": null,
    "agentic": null
   },
@@ -2256,7 +2278,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-07-09",
-   "intelligence": 32.3,
+   "intelligence": 32,
    "coding": null,
    "agentic": null
   },
@@ -2300,7 +2322,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 9.7,
+   "intelligence": 10,
    "coding": null,
    "agentic": null
   },
@@ -2349,6 +2371,17 @@
    "agentic": null
   },
   {
+   "id": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
+   "slug": "deepseek-v4-1-flash-1017-high",
+   "name": "DeepSeek V4.1 Flash 1017 (High)",
+   "creator": "DeepSeek",
+   "creatorSlug": null,
+   "releaseDate": "2026-10-17",
+   "intelligence": 29,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "c4169d75-9d24-4794-a9c3-69e1fe364de5",
    "slug": "gpt-5-5-instant-06-26",
    "name": "GPT-5.5 Instant (June 2026)",
@@ -2366,7 +2399,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 44.2,
+   "intelligence": 44,
    "coding": null,
    "agentic": null
   },
@@ -2421,7 +2454,7 @@
    "creator": "Z AI",
    "creatorSlug": null,
    "releaseDate": "2026-08-18",
-   "intelligence": 23.1,
+   "intelligence": 23,
    "coding": null,
    "agentic": null
   },
@@ -2443,7 +2476,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-11-17",
-   "intelligence": 45.7,
+   "intelligence": 46,
    "coding": null,
    "agentic": null
   },
@@ -2465,7 +2498,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-04-02",
-   "intelligence": 4.4,
+   "intelligence": 4,
    "coding": null,
    "agentic": null
   },
@@ -2487,7 +2520,7 @@
    "creator": "Z AI",
    "creatorSlug": null,
    "releaseDate": "2026-08-18",
-   "intelligence": 31.7,
+   "intelligence": 32,
    "coding": null,
    "agentic": null
   },
@@ -2498,7 +2531,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-11-17",
-   "intelligence": 54.9,
+   "intelligence": 55,
    "coding": null,
    "agentic": null
   },
@@ -2542,7 +2575,7 @@
    "creator": "Tencent",
    "creatorSlug": null,
    "releaseDate": "2026-11-03",
-   "intelligence": 34.6,
+   "intelligence": 35,
    "coding": null,
    "agentic": null
   },
@@ -2553,7 +2586,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-09-30",
-   "intelligence": 50.4,
+   "intelligence": 51,
    "coding": null,
    "agentic": null
   },
@@ -2575,7 +2608,7 @@
    "creator": "DeepSeek",
    "creatorSlug": null,
    "releaseDate": "2026-08-13",
-   "intelligence": 12.6,
+   "intelligence": 13,
    "coding": null,
    "agentic": null
   },
@@ -2685,7 +2718,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-11-12",
-   "intelligence": 53.9,
+   "intelligence": 54,
    "coding": null,
    "agentic": null
   },
@@ -2696,13 +2729,13 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-11-12",
-   "intelligence": 50.8,
+   "intelligence": 51,
    "coding": null,
    "agentic": null
   },
   {
    "id": "dbe7c625-3100-4463-b479-a228c41f75dd",
-   "slug": "deepseek-v4-1-flash",
+   "slug": "deepseek-v4-1-flash-0910",
    "name": "DeepSeek V4.1 Flash (Max)",
    "creator": "DeepSeek",
    "creatorSlug": null,
@@ -2740,7 +2773,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 57.4,
+   "intelligence": 58,
    "coding": null,
    "agentic": null
   },
@@ -2762,7 +2795,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-03",
-   "intelligence": 54.8,
+   "intelligence": 55,
    "coding": null,
    "agentic": null
   },
@@ -2784,7 +2817,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-29",
-   "intelligence": 34.8,
+   "intelligence": 35,
    "coding": null,
    "agentic": null
   },
@@ -2806,7 +2839,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-03",
-   "intelligence": 51.6,
+   "intelligence": 52,
    "coding": null,
    "agentic": null
   },
@@ -2828,7 +2861,7 @@
    "creator": "Mistral",
    "creatorSlug": null,
    "releaseDate": "2026-10-29",
-   "intelligence": 26.1,
+   "intelligence": 26,
    "coding": null,
    "agentic": null
   },
@@ -2839,7 +2872,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 48.2,
+   "intelligence": 48,
    "coding": null,
    "agentic": null
   },
@@ -2905,7 +2938,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2025-08-05",
-   "intelligence": 3.8,
+   "intelligence": 4,
    "coding": null,
    "agentic": null
   },
@@ -2916,7 +2949,18 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-11-12",
-   "intelligence": 41.2,
+   "intelligence": 41,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
+   "slug": "deepseek-v4-1-flash-1017",
+   "name": "DeepSeek V4.1 Flash 1017 (Max)",
+   "creator": "DeepSeek",
+   "creatorSlug": null,
+   "releaseDate": "2026-10-17",
+   "intelligence": 32,
    "coding": null,
    "agentic": null
   },
@@ -2949,7 +2993,7 @@
    "creator": "Anthropic",
    "creatorSlug": null,
    "releaseDate": "2026-09-22",
-   "intelligence": 51.8,
+   "intelligence": 52,
    "coding": null,
    "agentic": null
   },
@@ -2982,7 +3026,7 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-09-02",
-   "intelligence": 22.5,
+   "intelligence": 22,
    "coding": null,
    "agentic": null
   },
@@ -3048,7 +3092,7 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-11-17",
-   "intelligence": 60.1,
+   "intelligence": 60,
    "coding": null,
    "agentic": null
   },
@@ -3059,7 +3103,7 @@
    "creator": "Alibaba",
    "creatorSlug": null,
    "releaseDate": "2026-11-16",
-   "intelligence": 42.9,
+   "intelligence": 43,
    "coding": null,
    "agentic": null
   },

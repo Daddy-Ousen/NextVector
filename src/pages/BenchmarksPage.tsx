@@ -17,7 +17,7 @@ export const BenchmarksPage: React.FC<BenchmarksPageProps> = ({ benchmarks, onSe
     '@type': 'Dataset',
     name: `NextVector AI Model Leaderboards (${MODEL_COUNT} Models Tracked)`,
     description: `Public leaderboard results for ${MODEL_COUNT} AI models, compiled from arena.ai (text), Artificial Analysis, OSWorld-Verified and SWE-bench Verified, plus a price vs Arena score frontier calculated from list prices.`,
-    isBasedOn: ['https://arena.ai/leaderboard/text', 'https://os-world.github.io/', 'https://www.swebench.com/'],
+    isBasedOn: ['https://arena.ai/leaderboard/text', 'https://artificialanalysis.ai/', 'https://os-world.github.io/', 'https://www.swebench.com/'],
     creator: {
       '@type': 'Person',
       name: 'Robiul Hasan',

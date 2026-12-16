@@ -20,6 +20,8 @@ import {
 } from 'lucide-react';
 import { NextVectorLogo } from '../common/NextVectorLogo';
 import { MODEL_COUNT } from '../../data/modelCount';
+import { PRESET_SHOWDOWNS } from '../../data/showdownsData';
+import { MOCK_BENCHMARKS } from '../../data/mockData';
 
 interface NavbarProps {
   currentPath: string;
@@ -82,16 +84,16 @@ const MODELS_DROPDOWN_ITEMS: DropdownItem[] = [
   },
   {
     label: 'Head-to-Head Compare',
-    sublabel: '10 in-depth architectural model showdowns',
+    sublabel: `${PRESET_SHOWDOWNS.length} in-depth architectural model showdowns`,
     path: '/compare',
-    badge: '10 Showdowns',
+    badge: `${PRESET_SHOWDOWNS.length} Showdowns`,
     icon: Scale,
   },
   {
     label: 'Benchmark Radar Hub',
-    sublabel: '6 empirical leaderboards (Arena Elo, SWE-bench)',
+    sublabel: `${MOCK_BENCHMARKS.length} empirical leaderboards (Arena Elo, SWE-bench)`,
     path: '/benchmarks',
-    badge: '6 Boards',
+    badge: `${MOCK_BENCHMARKS.length} Boards`,
     icon: BarChart3,
   },
   {

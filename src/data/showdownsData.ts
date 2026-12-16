@@ -5,209 +5,235 @@ import { PresetShowdown, GuidePick } from '../types';
 export const PRESET_SHOWDOWNS: PresetShowdown[] = [
   {
     "slug": "claude-vs-chatgpt",
-    "name": "Claude vs ChatGPT (Opus 5.5 vs GPT-6 Astra)",
+    "name": "Claude vs ChatGPT (Fable 5.2 vs GPT-6.3 Astra)",
     "shortTitle": "Claude vs ChatGPT",
     "category": "Frontier Flagships",
-    "modelIdA": "model-claude-opus-5-5",
-    "modelIdB": "model-gpt-6-astra",
-    "seoTitle": "Claude Opus 5.5 vs GPT-6 Astra: Arena Score, Price & Context | NextVector",
-    "seoDescription": "Claude Opus 5.5 vs GPT-6 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and GPT-6 Astra scores 1441 (±5, #77). Claude Opus 5.5 leads by 73 points, outside the margin of error. Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. GPT-6 Astra: $10.00 / $50.00. Blended at 3 input : 1 output, Claude Opus 5.5 costs 60% less ($8.00 vs $20.00 per 1M tokens). Context windows are about the same: Claude Opus 5.5 1M tokens, GPT-6 Astra 1.05M tokens. Both are proprietary and available only as hosted APIs.",
+    "modelIdA": "model-claude-fable-5-2",
+    "modelIdB": "model-gpt-6-3-astra",
+    "seoTitle": "Claude Fable 5.2 vs GPT-6.3 Astra: Arena Score, Price & Context | NextVector",
+    "seoDescription": "Claude Fable 5.2 vs GPT-6.3 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "On the arena.ai text leaderboard, Claude Fable 5.2 scores 1481 (±7, #23) and GPT-6.3 Astra scores 1546 (±15, #1). GPT-6.3 Astra leads by 65 points, outside the margin of error. Claude Fable 5.2: $8.00 input / $40.00 output per 1M tokens. GPT-6.3 Astra: $8.00 / $40.00. Blended at 3 input : 1 output, they cost the same. Context windows are about the same: Claude Fable 5.2 1M tokens, GPT-6.3 Astra 1.05M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Fable 5.2 scores 65 vs 64. On AA Engineering Index, Claude Fable 5.2 scores 73 vs 68.",
     "verdictA": {
-      "title": "Where Claude Opus 5.5 leads (by the data):",
+      "title": "Where Claude Fable 5.2 leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1514 vs 1441).",
-        "60% lower blended list price ($8.00 vs $20.00 per 1M tokens)."
+        "Higher AA Intelligence Index result (65 vs 64).",
+        "Higher AA Engineering Index result (73 vs 68)."
       ]
     },
     "verdictB": {
-      "title": "Where GPT-6 Astra leads (by the data):",
+      "title": "Where GPT-6.3 Astra leads (by the data):",
       "points": [
-        "No measured advantage in our sources."
+        "Higher arena.ai text score (1546 vs 1481)."
       ]
     },
     "faqs": [
       {
-        "question": "Which ranks higher on Arena: Claude Opus 5.5 or GPT-6 Astra?",
-        "answer": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and GPT-6 Astra scores 1441 (±5, #77). Claude Opus 5.5 leads by 73 points, outside the margin of error."
+        "question": "Which ranks higher on Arena: Claude Fable 5.2 or GPT-6.3 Astra?",
+        "answer": "On the arena.ai text leaderboard, Claude Fable 5.2 scores 1481 (±7, #23) and GPT-6.3 Astra scores 1546 (±15, #1). GPT-6.3 Astra leads by 65 points, outside the margin of error."
       },
       {
-        "question": "Which is cheaper: Claude Opus 5.5 or GPT-6 Astra?",
-        "answer": "Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. GPT-6 Astra: $10.00 / $50.00. Blended at 3 input : 1 output, Claude Opus 5.5 costs 60% less ($8.00 vs $20.00 per 1M tokens)."
+        "question": "Which is cheaper: Claude Fable 5.2 or GPT-6.3 Astra?",
+        "answer": "Claude Fable 5.2: $8.00 input / $40.00 output per 1M tokens. GPT-6.3 Astra: $8.00 / $40.00. Blended at 3 input : 1 output, they cost the same."
       },
       {
         "question": "Which has the larger context window?",
-        "answer": "Context windows are about the same: Claude Opus 5.5 1M tokens, GPT-6 Astra 1.05M tokens."
+        "answer": "Context windows are about the same: Claude Fable 5.2 1M tokens, GPT-6.3 Astra 1.05M tokens."
       },
       {
-        "question": "Can I download Claude Opus 5.5 or GPT-6 Astra?",
+        "question": "Can I download Claude Fable 5.2 or GPT-6.3 Astra?",
         "answer": "Both are proprietary and available only as hosted APIs."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: Claude Fable 5.2 or GPT-6.3 Astra?",
+        "answer": "Claude Fable 5.2 scores 65 and GPT-6.3 Astra scores 64 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, Claude Fable 5.2 scores 73 vs GPT-6.3 Astra 68."
       }
     ]
   },
   {
     "slug": "opus-vs-gpt-6",
-    "name": "Claude Opus 5.5 vs GPT-6.1 Sol",
+    "name": "Claude Opus 5.5 vs GPT-6.2 Sol",
     "shortTitle": "Opus vs GPT-6",
     "category": "Frontier Flagships",
     "modelIdA": "model-claude-opus-5-5",
-    "modelIdB": "model-gpt-6-1-sol",
-    "seoTitle": "Claude Opus 5.5 vs GPT-6.1 Sol: Arena Score, Price & Context | NextVector",
-    "seoDescription": "Claude Opus 5.5 vs GPT-6.1 Sol side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and GPT-6.1 Sol scores 1446 (±6, #65). Claude Opus 5.5 leads by 68 points, outside the margin of error. Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. GPT-6.1 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, GPT-6.1 Sol costs 50% less ($4.00 vs $8.00 per 1M tokens). Context windows are about the same: Claude Opus 5.5 1M tokens, GPT-6.1 Sol 1.05M tokens. Both are proprietary and available only as hosted APIs.",
+    "modelIdB": "model-gpt-6-2-sol",
+    "seoTitle": "Claude Opus 5.5 vs GPT-6.2 Sol: Arena Score, Price & Context | NextVector",
+    "seoDescription": "Claude Opus 5.5 vs GPT-6.2 Sol side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1511 (±5, #5) and GPT-6.2 Sol scores 1415 (±5, #149). Claude Opus 5.5 leads by 96 points, outside the margin of error. Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. GPT-6.2 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, GPT-6.2 Sol costs 50% less ($4.00 vs $8.00 per 1M tokens). Context windows are about the same: Claude Opus 5.5 1M tokens, GPT-6.2 Sol 1.05M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Opus 5.5 scores 59 vs 57. On AA Engineering Index, Claude Opus 5.5 scores 65 vs 61.",
     "verdictA": {
       "title": "Where Claude Opus 5.5 leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1514 vs 1446)."
+        "Higher arena.ai text score (1511 vs 1415).",
+        "Higher AA Intelligence Index result (59 vs 57).",
+        "Higher AA Engineering Index result (65 vs 61)."
       ]
     },
     "verdictB": {
-      "title": "Where GPT-6.1 Sol leads (by the data):",
+      "title": "Where GPT-6.2 Sol leads (by the data):",
       "points": [
         "50% lower blended list price ($4.00 vs $8.00 per 1M tokens)."
       ]
     },
     "faqs": [
       {
-        "question": "Which ranks higher on Arena: Claude Opus 5.5 or GPT-6.1 Sol?",
-        "answer": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and GPT-6.1 Sol scores 1446 (±6, #65). Claude Opus 5.5 leads by 68 points, outside the margin of error."
+        "question": "Which ranks higher on Arena: Claude Opus 5.5 or GPT-6.2 Sol?",
+        "answer": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1511 (±5, #5) and GPT-6.2 Sol scores 1415 (±5, #149). Claude Opus 5.5 leads by 96 points, outside the margin of error."
       },
       {
-        "question": "Which is cheaper: Claude Opus 5.5 or GPT-6.1 Sol?",
-        "answer": "Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. GPT-6.1 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, GPT-6.1 Sol costs 50% less ($4.00 vs $8.00 per 1M tokens)."
+        "question": "Which is cheaper: Claude Opus 5.5 or GPT-6.2 Sol?",
+        "answer": "Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. GPT-6.2 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, GPT-6.2 Sol costs 50% less ($4.00 vs $8.00 per 1M tokens)."
       },
       {
         "question": "Which has the larger context window?",
-        "answer": "Context windows are about the same: Claude Opus 5.5 1M tokens, GPT-6.1 Sol 1.05M tokens."
+        "answer": "Context windows are about the same: Claude Opus 5.5 1M tokens, GPT-6.2 Sol 1.05M tokens."
       },
       {
-        "question": "Can I download Claude Opus 5.5 or GPT-6.1 Sol?",
+        "question": "Can I download Claude Opus 5.5 or GPT-6.2 Sol?",
         "answer": "Both are proprietary and available only as hosted APIs."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: Claude Opus 5.5 or GPT-6.2 Sol?",
+        "answer": "Claude Opus 5.5 scores 59 and GPT-6.2 Sol scores 57 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, Claude Opus 5.5 scores 65 vs GPT-6.2 Sol 61."
       }
     ]
   },
   {
     "slug": "gemini-vs-chatgpt",
-    "name": "Gemini 3.1 Pro vs GPT-6 Astra",
+    "name": "Gemini vs ChatGPT (Gemini 4 Carbon vs GPT-6.3 Astra)",
     "shortTitle": "Gemini vs ChatGPT",
-    "category": "Cost & Pareto",
-    "modelIdA": "model-gemini-3-1-pro",
-    "modelIdB": "model-gpt-6-astra",
-    "seoTitle": "Gemini 3.1 Pro vs GPT-6 Astra: Arena Score, Price & Context | NextVector",
-    "seoDescription": "Gemini 3.1 Pro vs GPT-6 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, Gemini 3.1 Pro scores 1480 (±3, #18) and GPT-6 Astra scores 1441 (±5, #77). Gemini 3.1 Pro leads by 39 points, outside the margin of error. Gemini 3.1 Pro: $2.00 input / $12.00 output per 1M tokens. GPT-6 Astra: $10.00 / $50.00. Blended at 3 input : 1 output, Gemini 3.1 Pro costs 78% less ($4.50 vs $20.00 per 1M tokens). Context windows are about the same: Gemini 3.1 Pro 1M tokens, GPT-6 Astra 1.05M tokens. Both are proprietary and available only as hosted APIs.",
+    "category": "Frontier Flagships",
+    "modelIdA": "model-gemini-4-carbon",
+    "modelIdB": "model-gpt-6-3-astra",
+    "seoTitle": "Gemini 4 Carbon vs GPT-6.3 Astra: Arena Score, Price & Context | NextVector",
+    "seoDescription": "Gemini 4 Carbon vs GPT-6.3 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "On the arena.ai text leaderboard, Gemini 4 Carbon scores 1538 (±7, #2) and GPT-6.3 Astra scores 1546 (±15, #1). The 8-point gap is inside the margin of error, so treat them as tied on this board. Gemini 4 Carbon: $4.00 input / $20.00 output per 1M tokens. GPT-6.3 Astra: $8.00 / $40.00. Blended at 3 input : 1 output, Gemini 4 Carbon costs 50% less ($8.00 vs $16.00 per 1M tokens). Context windows are about the same: Gemini 4 Carbon 1M tokens, GPT-6.3 Astra 1.05M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, GPT-6.3 Astra scores 64 vs 60. On AA Engineering Index, GPT-6.3 Astra scores 68 vs 65.",
     "verdictA": {
-      "title": "Where Gemini 3.1 Pro leads (by the data):",
+      "title": "Where Gemini 4 Carbon leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1480 vs 1441).",
-        "78% lower blended list price ($4.50 vs $20.00 per 1M tokens)."
+        "50% lower blended list price ($8.00 vs $16.00 per 1M tokens)."
       ]
     },
     "verdictB": {
-      "title": "Where GPT-6 Astra leads (by the data):",
+      "title": "Where GPT-6.3 Astra leads (by the data):",
       "points": [
-        "No measured advantage in our sources."
+        "Higher AA Intelligence Index result (64 vs 60).",
+        "Higher AA Engineering Index result (68 vs 65)."
       ]
     },
     "faqs": [
       {
-        "question": "Which ranks higher on Arena: Gemini 3.1 Pro or GPT-6 Astra?",
-        "answer": "On the arena.ai text leaderboard, Gemini 3.1 Pro scores 1480 (±3, #18) and GPT-6 Astra scores 1441 (±5, #77). Gemini 3.1 Pro leads by 39 points, outside the margin of error."
+        "question": "Which ranks higher on Arena: Gemini 4 Carbon or GPT-6.3 Astra?",
+        "answer": "On the arena.ai text leaderboard, Gemini 4 Carbon scores 1538 (±7, #2) and GPT-6.3 Astra scores 1546 (±15, #1). The 8-point gap is inside the margin of error, so treat them as tied on this board."
       },
       {
-        "question": "Which is cheaper: Gemini 3.1 Pro or GPT-6 Astra?",
-        "answer": "Gemini 3.1 Pro: $2.00 input / $12.00 output per 1M tokens. GPT-6 Astra: $10.00 / $50.00. Blended at 3 input : 1 output, Gemini 3.1 Pro costs 78% less ($4.50 vs $20.00 per 1M tokens)."
+        "question": "Which is cheaper: Gemini 4 Carbon or GPT-6.3 Astra?",
+        "answer": "Gemini 4 Carbon: $4.00 input / $20.00 output per 1M tokens. GPT-6.3 Astra: $8.00 / $40.00. Blended at 3 input : 1 output, Gemini 4 Carbon costs 50% less ($8.00 vs $16.00 per 1M tokens)."
       },
       {
         "question": "Which has the larger context window?",
-        "answer": "Context windows are about the same: Gemini 3.1 Pro 1M tokens, GPT-6 Astra 1.05M tokens."
+        "answer": "Context windows are about the same: Gemini 4 Carbon 1M tokens, GPT-6.3 Astra 1.05M tokens."
       },
       {
-        "question": "Can I download Gemini 3.1 Pro or GPT-6 Astra?",
+        "question": "Can I download Gemini 4 Carbon or GPT-6.3 Astra?",
         "answer": "Both are proprietary and available only as hosted APIs."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: Gemini 4 Carbon or GPT-6.3 Astra?",
+        "answer": "Gemini 4 Carbon scores 60 and GPT-6.3 Astra scores 64 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, Gemini 4 Carbon scores 65 vs GPT-6.3 Astra 68."
       }
     ]
   },
   {
     "slug": "claude-vs-gemini",
-    "name": "Claude Opus 5.5 vs Gemini 3.1 Pro",
+    "name": "Claude vs Gemini (Fable 5.2 vs Gemini 4 Neon)",
     "shortTitle": "Claude vs Gemini",
     "category": "Frontier Flagships",
-    "modelIdA": "model-claude-opus-5-5",
-    "modelIdB": "model-gemini-3-1-pro",
-    "seoTitle": "Claude Opus 5.5 vs Gemini 3.1 Pro: Arena Score, Price & Context | NextVector",
-    "seoDescription": "Claude Opus 5.5 vs Gemini 3.1 Pro side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and Gemini 3.1 Pro scores 1480 (±3, #18). Claude Opus 5.5 leads by 34 points, outside the margin of error. Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. Gemini 3.1 Pro: $2.00 / $12.00. Blended at 3 input : 1 output, Gemini 3.1 Pro costs 44% less ($4.50 vs $8.00 per 1M tokens). Context windows are about the same: Claude Opus 5.5 1M tokens, Gemini 3.1 Pro 1M tokens. Both are proprietary and available only as hosted APIs.",
+    "modelIdA": "model-claude-fable-5-2",
+    "modelIdB": "model-gemini-4-neon",
+    "seoTitle": "Claude Fable 5.2 vs Gemini 4 Neon: Arena Score, Price & Context | NextVector",
+    "seoDescription": "Claude Fable 5.2 vs Gemini 4 Neon side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "On the arena.ai text leaderboard, Claude Fable 5.2 scores 1481 (±7, #23) and Gemini 4 Neon scores 1521 (±6, #4). Gemini 4 Neon leads by 40 points, outside the margin of error. Claude Fable 5.2: $8.00 input / $40.00 output per 1M tokens. Gemini 4 Neon: $3.00 / $15.00. Blended at 3 input : 1 output, Gemini 4 Neon costs 62% less ($6.00 vs $16.00 per 1M tokens). Context windows are about the same: Claude Fable 5.2 1M tokens, Gemini 4 Neon 1M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Fable 5.2 scores 65 vs 62. On AA Engineering Index, Claude Fable 5.2 scores 73 vs 67.",
     "verdictA": {
-      "title": "Where Claude Opus 5.5 leads (by the data):",
+      "title": "Where Claude Fable 5.2 leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1514 vs 1480)."
+        "Higher AA Intelligence Index result (65 vs 62).",
+        "Higher AA Engineering Index result (73 vs 67)."
       ]
     },
     "verdictB": {
-      "title": "Where Gemini 3.1 Pro leads (by the data):",
+      "title": "Where Gemini 4 Neon leads (by the data):",
       "points": [
-        "44% lower blended list price ($4.50 vs $8.00 per 1M tokens)."
+        "Higher arena.ai text score (1521 vs 1481).",
+        "62% lower blended list price ($6.00 vs $16.00 per 1M tokens)."
       ]
     },
     "faqs": [
       {
-        "question": "Which ranks higher on Arena: Claude Opus 5.5 or Gemini 3.1 Pro?",
-        "answer": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and Gemini 3.1 Pro scores 1480 (±3, #18). Claude Opus 5.5 leads by 34 points, outside the margin of error."
+        "question": "Which ranks higher on Arena: Claude Fable 5.2 or Gemini 4 Neon?",
+        "answer": "On the arena.ai text leaderboard, Claude Fable 5.2 scores 1481 (±7, #23) and Gemini 4 Neon scores 1521 (±6, #4). Gemini 4 Neon leads by 40 points, outside the margin of error."
       },
       {
-        "question": "Which is cheaper: Claude Opus 5.5 or Gemini 3.1 Pro?",
-        "answer": "Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. Gemini 3.1 Pro: $2.00 / $12.00. Blended at 3 input : 1 output, Gemini 3.1 Pro costs 44% less ($4.50 vs $8.00 per 1M tokens)."
+        "question": "Which is cheaper: Claude Fable 5.2 or Gemini 4 Neon?",
+        "answer": "Claude Fable 5.2: $8.00 input / $40.00 output per 1M tokens. Gemini 4 Neon: $3.00 / $15.00. Blended at 3 input : 1 output, Gemini 4 Neon costs 62% less ($6.00 vs $16.00 per 1M tokens)."
       },
       {
         "question": "Which has the larger context window?",
-        "answer": "Context windows are about the same: Claude Opus 5.5 1M tokens, Gemini 3.1 Pro 1M tokens."
+        "answer": "Context windows are about the same: Claude Fable 5.2 1M tokens, Gemini 4 Neon 1M tokens."
       },
       {
-        "question": "Can I download Claude Opus 5.5 or Gemini 3.1 Pro?",
+        "question": "Can I download Claude Fable 5.2 or Gemini 4 Neon?",
         "answer": "Both are proprietary and available only as hosted APIs."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: Claude Fable 5.2 or Gemini 4 Neon?",
+        "answer": "Claude Fable 5.2 scores 65 and Gemini 4 Neon scores 62 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, Claude Fable 5.2 scores 73 vs Gemini 4 Neon 67."
       }
     ]
   },
   {
     "slug": "grok-vs-chatgpt",
-    "name": "Grok 4.7 vs GPT-6 Astra",
+    "name": "Grok 4.7 vs GPT-6.3 Astra",
     "shortTitle": "Grok vs ChatGPT",
     "category": "Cost & Pareto",
     "modelIdA": "model-grok-4-7",
-    "modelIdB": "model-gpt-6-astra",
-    "seoTitle": "Grok 4.7 vs GPT-6 Astra: Arena Score, Price & Context | NextVector",
-    "seoDescription": "Grok 4.7 vs GPT-6 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, Grok 4.7 scores 1401 (±5, #158) and GPT-6 Astra scores 1441 (±5, #77). GPT-6 Astra leads by 40 points, outside the margin of error. Grok 4.7: $2.00 input / $6.00 output per 1M tokens. GPT-6 Astra: $10.00 / $50.00. Blended at 3 input : 1 output, Grok 4.7 costs 85% less ($3.00 vs $20.00 per 1M tokens). GPT-6 Astra accepts 1.05M tokens; Grok 4.7 accepts 500K tokens. Both are proprietary and available only as hosted APIs.",
+    "modelIdB": "model-gpt-6-3-astra",
+    "seoTitle": "Grok 4.7 vs GPT-6.3 Astra: Arena Score, Price & Context | NextVector",
+    "seoDescription": "Grok 4.7 vs GPT-6.3 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "On the arena.ai text leaderboard, Grok 4.7 scores 1399 (±5, #174) and GPT-6.3 Astra scores 1546 (±15, #1). GPT-6.3 Astra leads by 147 points, outside the margin of error. Grok 4.7: $2.00 input / $6.00 output per 1M tokens. GPT-6.3 Astra: $8.00 / $40.00. Blended at 3 input : 1 output, Grok 4.7 costs 81% less ($3.00 vs $16.00 per 1M tokens). GPT-6.3 Astra accepts 1.05M tokens; Grok 4.7 accepts 500K tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, GPT-6.3 Astra scores 64 vs 35. On AA Engineering Index, GPT-6.3 Astra scores 68 vs 42.",
     "verdictA": {
       "title": "Where Grok 4.7 leads (by the data):",
       "points": [
-        "85% lower blended list price ($3.00 vs $20.00 per 1M tokens)."
+        "81% lower blended list price ($3.00 vs $16.00 per 1M tokens)."
       ]
     },
     "verdictB": {
-      "title": "Where GPT-6 Astra leads (by the data):",
+      "title": "Where GPT-6.3 Astra leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1441 vs 1401).",
-        "Larger context window (1.05M tokens vs 500K tokens)."
+        "Higher arena.ai text score (1546 vs 1399).",
+        "Larger context window (1.05M tokens vs 500K tokens).",
+        "Higher AA Intelligence Index result (64 vs 35).",
+        "Higher AA Engineering Index result (68 vs 42)."
       ]
     },
     "faqs": [
       {
-        "question": "Which ranks higher on Arena: Grok 4.7 or GPT-6 Astra?",
-        "answer": "On the arena.ai text leaderboard, Grok 4.7 scores 1401 (±5, #158) and GPT-6 Astra scores 1441 (±5, #77). GPT-6 Astra leads by 40 points, outside the margin of error."
+        "question": "Which ranks higher on Arena: Grok 4.7 or GPT-6.3 Astra?",
+        "answer": "On the arena.ai text leaderboard, Grok 4.7 scores 1399 (±5, #174) and GPT-6.3 Astra scores 1546 (±15, #1). GPT-6.3 Astra leads by 147 points, outside the margin of error."
       },
       {
-        "question": "Which is cheaper: Grok 4.7 or GPT-6 Astra?",
-        "answer": "Grok 4.7: $2.00 input / $6.00 output per 1M tokens. GPT-6 Astra: $10.00 / $50.00. Blended at 3 input : 1 output, Grok 4.7 costs 85% less ($3.00 vs $20.00 per 1M tokens)."
+        "question": "Which is cheaper: Grok 4.7 or GPT-6.3 Astra?",
+        "answer": "Grok 4.7: $2.00 input / $6.00 output per 1M tokens. GPT-6.3 Astra: $8.00 / $40.00. Blended at 3 input : 1 output, Grok 4.7 costs 81% less ($3.00 vs $16.00 per 1M tokens)."
       },
       {
         "question": "Which has the larger context window?",
-        "answer": "GPT-6 Astra accepts 1.05M tokens; Grok 4.7 accepts 500K tokens."
+        "answer": "GPT-6.3 Astra accepts 1.05M tokens; Grok 4.7 accepts 500K tokens."
       },
       {
-        "question": "Can I download Grok 4.7 or GPT-6 Astra?",
+        "question": "Can I download Grok 4.7 or GPT-6.3 Astra?",
         "answer": "Both are proprietary and available only as hosted APIs."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: Grok 4.7 or GPT-6.3 Astra?",
+        "answer": "Grok 4.7 scores 35 and GPT-6.3 Astra scores 64 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, Grok 4.7 scores 42 vs GPT-6.3 Astra 68."
       }
     ]
   },
@@ -220,7 +246,7 @@ export const PRESET_SHOWDOWNS: PresetShowdown[] = [
     "modelIdB": "model-claude-opus-5-5",
     "seoTitle": "Grok 4.7 vs Claude Opus 5.5: Arena Score, Price & Context | NextVector",
     "seoDescription": "Grok 4.7 vs Claude Opus 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, Grok 4.7 scores 1401 (±5, #158) and Claude Opus 5.5 scores 1514 (±6, #2). Claude Opus 5.5 leads by 113 points, outside the margin of error. Grok 4.7: $2.00 input / $6.00 output per 1M tokens. Claude Opus 5.5: $4.00 / $20.00. Blended at 3 input : 1 output, Grok 4.7 costs 62% less ($3.00 vs $8.00 per 1M tokens). Claude Opus 5.5 accepts 1M tokens; Grok 4.7 accepts 500K tokens. Both are proprietary and available only as hosted APIs.",
+    "executiveVerdict": "On the arena.ai text leaderboard, Grok 4.7 scores 1399 (±5, #174) and Claude Opus 5.5 scores 1511 (±5, #5). Claude Opus 5.5 leads by 112 points, outside the margin of error. Grok 4.7: $2.00 input / $6.00 output per 1M tokens. Claude Opus 5.5: $4.00 / $20.00. Blended at 3 input : 1 output, Grok 4.7 costs 62% less ($3.00 vs $8.00 per 1M tokens). Claude Opus 5.5 accepts 1M tokens; Grok 4.7 accepts 500K tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Opus 5.5 scores 59 vs 35. On AA Engineering Index, Claude Opus 5.5 scores 65 vs 42.",
     "verdictA": {
       "title": "Where Grok 4.7 leads (by the data):",
       "points": [
@@ -230,14 +256,16 @@ export const PRESET_SHOWDOWNS: PresetShowdown[] = [
     "verdictB": {
       "title": "Where Claude Opus 5.5 leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1514 vs 1401).",
-        "Larger context window (1M tokens vs 500K tokens)."
+        "Higher arena.ai text score (1511 vs 1399).",
+        "Larger context window (1M tokens vs 500K tokens).",
+        "Higher AA Intelligence Index result (59 vs 35).",
+        "Higher AA Engineering Index result (65 vs 42)."
       ]
     },
     "faqs": [
       {
         "question": "Which ranks higher on Arena: Grok 4.7 or Claude Opus 5.5?",
-        "answer": "On the arena.ai text leaderboard, Grok 4.7 scores 1401 (±5, #158) and Claude Opus 5.5 scores 1514 (±6, #2). Claude Opus 5.5 leads by 113 points, outside the margin of error."
+        "answer": "On the arena.ai text leaderboard, Grok 4.7 scores 1399 (±5, #174) and Claude Opus 5.5 scores 1511 (±5, #5). Claude Opus 5.5 leads by 112 points, outside the margin of error."
       },
       {
         "question": "Which is cheaper: Grok 4.7 or Claude Opus 5.5?",
@@ -250,91 +278,104 @@ export const PRESET_SHOWDOWNS: PresetShowdown[] = [
       {
         "question": "Can I download Grok 4.7 or Claude Opus 5.5?",
         "answer": "Both are proprietary and available only as hosted APIs."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: Grok 4.7 or Claude Opus 5.5?",
+        "answer": "Grok 4.7 scores 35 and Claude Opus 5.5 scores 59 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, Grok 4.7 scores 42 vs Claude Opus 5.5 65."
       }
     ]
   },
   {
     "slug": "deepseek-vs-openai",
-    "name": "DeepSeek-V4.1-Flash vs GPT-6 Sol",
+    "name": "DeepSeek-V4.1-Flash-1214 vs GPT-6.2 Sol",
     "shortTitle": "DeepSeek vs OpenAI",
     "category": "Cost & Pareto",
-    "modelIdA": "model-deepseek-v4-1-flash",
-    "modelIdB": "model-gpt-6-sol",
-    "seoTitle": "DeepSeek-V4.1-Flash vs GPT-6 Sol: Arena Score, Price & Context | NextVector",
-    "seoDescription": "DeepSeek-V4.1-Flash vs GPT-6 Sol side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, DeepSeek-V4.1-Flash scores 1475 (±7, #27) and GPT-6 Sol scores 1398 (±5, #160). DeepSeek-V4.1-Flash leads by 77 points, outside the margin of error. DeepSeek-V4.1-Flash: $0.05 input / $0.48 output per 1M tokens. GPT-6 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash costs 96% less ($0.16 vs $4.00 per 1M tokens). Context windows are about the same: DeepSeek-V4.1-Flash 1M tokens, GPT-6 Sol 1.05M tokens. DeepSeek-V4.1-Flash has open weights (MIT) and can be self-hosted; GPT-6 Sol is available only as a hosted API.",
+    "modelIdA": "model-deepseek-v4-1-flash-1214",
+    "modelIdB": "model-gpt-6-2-sol",
+    "seoTitle": "DeepSeek-V4.1-Flash-1214 vs GPT-6.2 Sol: Arena Score, Price & Context | NextVector",
+    "seoDescription": "DeepSeek-V4.1-Flash-1214 vs GPT-6.2 Sol side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena. DeepSeek-V4.1-Flash-1214: $0.15 input / $0.60 output per 1M tokens. GPT-6.2 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 93% less ($0.26 vs $4.00 per 1M tokens). Context windows are about the same: DeepSeek-V4.1-Flash-1214 1M tokens, GPT-6.2 Sol 1.05M tokens. DeepSeek-V4.1-Flash-1214 has open weights (Open weights (see Hugging Face)) and can be self-hosted; GPT-6.2 Sol is available only as a hosted API. On AA Intelligence Index, GPT-6.2 Sol scores 57 vs 41. On AA Engineering Index, GPT-6.2 Sol scores 61 vs 45.",
     "verdictA": {
-      "title": "Where DeepSeek-V4.1-Flash leads (by the data):",
+      "title": "Where DeepSeek-V4.1-Flash-1214 leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1475 vs 1398).",
-        "96% lower blended list price ($0.16 vs $4.00 per 1M tokens).",
-        "Open weights (MIT): can be self-hosted."
+        "93% lower blended list price ($0.26 vs $4.00 per 1M tokens).",
+        "Open weights (Open weights (see Hugging Face)): can be self-hosted."
       ]
     },
     "verdictB": {
-      "title": "Where GPT-6 Sol leads (by the data):",
+      "title": "Where GPT-6.2 Sol leads (by the data):",
       "points": [
-        "No measured advantage in our sources."
+        "Higher AA Intelligence Index result (57 vs 41).",
+        "Higher AA Engineering Index result (61 vs 45)."
       ]
     },
     "faqs": [
       {
-        "question": "Which ranks higher on Arena: DeepSeek-V4.1-Flash or GPT-6 Sol?",
-        "answer": "On the arena.ai text leaderboard, DeepSeek-V4.1-Flash scores 1475 (±7, #27) and GPT-6 Sol scores 1398 (±5, #160). DeepSeek-V4.1-Flash leads by 77 points, outside the margin of error."
+        "question": "Which ranks higher on Arena: DeepSeek-V4.1-Flash-1214 or GPT-6.2 Sol?",
+        "answer": "DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena."
       },
       {
-        "question": "Which is cheaper: DeepSeek-V4.1-Flash or GPT-6 Sol?",
-        "answer": "DeepSeek-V4.1-Flash: $0.05 input / $0.48 output per 1M tokens. GPT-6 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash costs 96% less ($0.16 vs $4.00 per 1M tokens)."
+        "question": "Which is cheaper: DeepSeek-V4.1-Flash-1214 or GPT-6.2 Sol?",
+        "answer": "DeepSeek-V4.1-Flash-1214: $0.15 input / $0.60 output per 1M tokens. GPT-6.2 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 93% less ($0.26 vs $4.00 per 1M tokens)."
       },
       {
         "question": "Which has the larger context window?",
-        "answer": "Context windows are about the same: DeepSeek-V4.1-Flash 1M tokens, GPT-6 Sol 1.05M tokens."
+        "answer": "Context windows are about the same: DeepSeek-V4.1-Flash-1214 1M tokens, GPT-6.2 Sol 1.05M tokens."
       },
       {
-        "question": "Can I download DeepSeek-V4.1-Flash or GPT-6 Sol?",
-        "answer": "DeepSeek-V4.1-Flash has open weights (MIT) and can be self-hosted; GPT-6 Sol is available only as a hosted API."
+        "question": "Can I download DeepSeek-V4.1-Flash-1214 or GPT-6.2 Sol?",
+        "answer": "DeepSeek-V4.1-Flash-1214 has open weights (Open weights (see Hugging Face)) and can be self-hosted; GPT-6.2 Sol is available only as a hosted API."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: DeepSeek-V4.1-Flash-1214 or GPT-6.2 Sol?",
+        "answer": "DeepSeek-V4.1-Flash-1214 scores 41 and GPT-6.2 Sol scores 57 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, DeepSeek-V4.1-Flash-1214 scores 45 vs GPT-6.2 Sol 61."
       }
     ]
   },
   {
     "slug": "deepseek-vs-claude",
-    "name": "DeepSeek-V4-Pro-0813 vs Claude Opus 5.5",
+    "name": "DeepSeek-V4.1-Flash-1214 vs Claude Sonnet 5.5",
     "shortTitle": "DeepSeek vs Claude",
     "category": "Cost & Pareto",
-    "modelIdA": "model-deepseek-v4-pro-0813",
-    "modelIdB": "model-claude-opus-5-5",
-    "seoTitle": "DeepSeek-V4-Pro-0813 vs Claude Opus 5.5: Arena Score, Price & Context | NextVector",
-    "seoDescription": "DeepSeek-V4-Pro-0813 vs Claude Opus 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, DeepSeek-V4-Pro-0813 scores 1445 (±7, #69) and Claude Opus 5.5 scores 1514 (±6, #2). Claude Opus 5.5 leads by 69 points, outside the margin of error. DeepSeek-V4-Pro-0813: $0.55 input / $2.00 output per 1M tokens. Claude Opus 5.5: $4.00 / $20.00. Blended at 3 input : 1 output, DeepSeek-V4-Pro-0813 costs 89% less ($0.91 vs $8.00 per 1M tokens). Context windows are about the same: DeepSeek-V4-Pro-0813 1M tokens, Claude Opus 5.5 1M tokens. DeepSeek-V4-Pro-0813 has open weights (MIT) and can be self-hosted; Claude Opus 5.5 is available only as a hosted API.",
+    "modelIdA": "model-deepseek-v4-1-flash-1214",
+    "modelIdB": "model-claude-sonnet-5-5",
+    "seoTitle": "DeepSeek-V4.1-Flash-1214 vs Claude Sonnet 5.5: Arena Score, Price & Context | NextVector",
+    "seoDescription": "DeepSeek-V4.1-Flash-1214 vs Claude Sonnet 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena. DeepSeek-V4.1-Flash-1214: $0.15 input / $0.60 output per 1M tokens. Claude Sonnet 5.5: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 93% less ($0.26 vs $4.00 per 1M tokens). Context windows are about the same: DeepSeek-V4.1-Flash-1214 1M tokens, Claude Sonnet 5.5 1M tokens. DeepSeek-V4.1-Flash-1214 has open weights (Open weights (see Hugging Face)) and can be self-hosted; Claude Sonnet 5.5 is available only as a hosted API. On AA Intelligence Index, Claude Sonnet 5.5 scores 55 vs 41. On AA Engineering Index, Claude Sonnet 5.5 scores 59 vs 45.",
     "verdictA": {
-      "title": "Where DeepSeek-V4-Pro-0813 leads (by the data):",
+      "title": "Where DeepSeek-V4.1-Flash-1214 leads (by the data):",
       "points": [
-        "89% lower blended list price ($0.91 vs $8.00 per 1M tokens).",
-        "Open weights (MIT): can be self-hosted."
+        "93% lower blended list price ($0.26 vs $4.00 per 1M tokens).",
+        "Open weights (Open weights (see Hugging Face)): can be self-hosted."
       ]
     },
     "verdictB": {
-      "title": "Where Claude Opus 5.5 leads (by the data):",
+      "title": "Where Claude Sonnet 5.5 leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1514 vs 1445)."
+        "Higher AA Intelligence Index result (55 vs 41).",
+        "Higher AA Engineering Index result (59 vs 45)."
       ]
     },
     "faqs": [
       {
-        "question": "Which ranks higher on Arena: DeepSeek-V4-Pro-0813 or Claude Opus 5.5?",
-        "answer": "On the arena.ai text leaderboard, DeepSeek-V4-Pro-0813 scores 1445 (±7, #69) and Claude Opus 5.5 scores 1514 (±6, #2). Claude Opus 5.5 leads by 69 points, outside the margin of error."
+        "question": "Which ranks higher on Arena: DeepSeek-V4.1-Flash-1214 or Claude Sonnet 5.5?",
+        "answer": "DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena."
       },
       {
-        "question": "Which is cheaper: DeepSeek-V4-Pro-0813 or Claude Opus 5.5?",
-        "answer": "DeepSeek-V4-Pro-0813: $0.55 input / $2.00 output per 1M tokens. Claude Opus 5.5: $4.00 / $20.00. Blended at 3 input : 1 output, DeepSeek-V4-Pro-0813 costs 89% less ($0.91 vs $8.00 per 1M tokens)."
+        "question": "Which is cheaper: DeepSeek-V4.1-Flash-1214 or Claude Sonnet 5.5?",
+        "answer": "DeepSeek-V4.1-Flash-1214: $0.15 input / $0.60 output per 1M tokens. Claude Sonnet 5.5: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 93% less ($0.26 vs $4.00 per 1M tokens)."
       },
       {
         "question": "Which has the larger context window?",
-        "answer": "Context windows are about the same: DeepSeek-V4-Pro-0813 1M tokens, Claude Opus 5.5 1M tokens."
+        "answer": "Context windows are about the same: DeepSeek-V4.1-Flash-1214 1M tokens, Claude Sonnet 5.5 1M tokens."
       },
       {
-        "question": "Can I download DeepSeek-V4-Pro-0813 or Claude Opus 5.5?",
-        "answer": "DeepSeek-V4-Pro-0813 has open weights (MIT) and can be self-hosted; Claude Opus 5.5 is available only as a hosted API."
+        "question": "Can I download DeepSeek-V4.1-Flash-1214 or Claude Sonnet 5.5?",
+        "answer": "DeepSeek-V4.1-Flash-1214 has open weights (Open weights (see Hugging Face)) and can be self-hosted; Claude Sonnet 5.5 is available only as a hosted API."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: DeepSeek-V4.1-Flash-1214 or Claude Sonnet 5.5?",
+        "answer": "DeepSeek-V4.1-Flash-1214 scores 41 and Claude Sonnet 5.5 scores 55 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, DeepSeek-V4.1-Flash-1214 scores 45 vs Claude Sonnet 5.5 59."
       }
     ]
   },
@@ -347,11 +388,13 @@ export const PRESET_SHOWDOWNS: PresetShowdown[] = [
     "modelIdB": "model-claude-sonnet-5-5",
     "seoTitle": "Claude Opus 5.5 vs Claude Sonnet 5.5: Arena Score, Price & Context | NextVector",
     "seoDescription": "Claude Opus 5.5 vs Claude Sonnet 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and Claude Sonnet 5.5 scores 1469 (±6, #35). Claude Opus 5.5 leads by 45 points, outside the margin of error. Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. Claude Sonnet 5.5: $2.00 / $10.00. Blended at 3 input : 1 output, Claude Sonnet 5.5 costs 50% less ($4.00 vs $8.00 per 1M tokens). Both accept 1M tokens. Both are proprietary and available only as hosted APIs.",
+    "executiveVerdict": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1511 (±5, #5) and Claude Sonnet 5.5 scores 1469 (±5, #40). Claude Opus 5.5 leads by 42 points, outside the margin of error. Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. Claude Sonnet 5.5: $2.00 / $10.00. Blended at 3 input : 1 output, Claude Sonnet 5.5 costs 50% less ($4.00 vs $8.00 per 1M tokens). Both accept 1M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Opus 5.5 scores 59 vs 55. On AA Engineering Index, Claude Opus 5.5 scores 65 vs 59.",
     "verdictA": {
       "title": "Where Claude Opus 5.5 leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1514 vs 1469)."
+        "Higher arena.ai text score (1511 vs 1469).",
+        "Higher AA Intelligence Index result (59 vs 55).",
+        "Higher AA Engineering Index result (65 vs 59)."
       ]
     },
     "verdictB": {
@@ -363,7 +406,7 @@ export const PRESET_SHOWDOWNS: PresetShowdown[] = [
     "faqs": [
       {
         "question": "Which ranks higher on Arena: Claude Opus 5.5 or Claude Sonnet 5.5?",
-        "answer": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and Claude Sonnet 5.5 scores 1469 (±6, #35). Claude Opus 5.5 leads by 45 points, outside the margin of error."
+        "answer": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1511 (±5, #5) and Claude Sonnet 5.5 scores 1469 (±5, #40). Claude Opus 5.5 leads by 42 points, outside the margin of error."
       },
       {
         "question": "Which is cheaper: Claude Opus 5.5 or Claude Sonnet 5.5?",
@@ -376,47 +419,151 @@ export const PRESET_SHOWDOWNS: PresetShowdown[] = [
       {
         "question": "Can I download Claude Opus 5.5 or Claude Sonnet 5.5?",
         "answer": "Both are proprietary and available only as hosted APIs."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: Claude Opus 5.5 or Claude Sonnet 5.5?",
+        "answer": "Claude Opus 5.5 scores 59 and Claude Sonnet 5.5 scores 55 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, Claude Opus 5.5 scores 65 vs Claude Sonnet 5.5 59."
       }
     ]
   },
   {
     "slug": "mistral-vs-qwen",
-    "name": "Mistral Large 3 vs Qwen3.5-397B-A17B",
+    "name": "Mistral Large 4 vs Qwen4 Max",
     "shortTitle": "Mistral vs Qwen",
-    "category": "Open Weights",
-    "modelIdA": "model-mistral-large-3",
-    "modelIdB": "model-qwen3-5-397b-a17b",
-    "seoTitle": "Mistral Large 3 vs Qwen3.5-397B-A17B: Arena Score, Price & Context | NextVector",
-    "seoDescription": "Mistral Large 3 vs Qwen3.5-397B-A17B side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
-    "executiveVerdict": "On the arena.ai text leaderboard, Mistral Large 3 scores 1429 (±3, #99) and Qwen3.5-397B-A17B scores 1438 (±3, #85). Qwen3.5-397B-A17B leads by 9 points, outside the margin of error. Mistral Large 3: $0.50 input / $1.50 output per 1M tokens. Qwen3.5-397B-A17B: $0.60 / $3.60. Blended at 3 input : 1 output, Mistral Large 3 costs 44% less ($0.75 vs $1.35 per 1M tokens). Both accept 256K tokens. Both publish open weights (Apache 2.0; Apache 2.0), so both can be self-hosted.",
+    "category": "Frontier Flagships",
+    "modelIdA": "model-mistral-large-4",
+    "modelIdB": "model-qwen4-max",
+    "seoTitle": "Mistral Large 4 vs Qwen4 Max: Arena Score, Price & Context | NextVector",
+    "seoDescription": "Mistral Large 4 vs Qwen4 Max side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "Qwen4 Max has no arena.ai text score yet, so we cannot compare them on Arena. Mistral Large 4: $0.70 input / $2.10 output per 1M tokens. Qwen4 Max: $1.425 / $4.275. Blended at 3 input : 1 output, Mistral Large 4 costs 51% less ($1.05 vs $2.14 per 1M tokens). Context windows are about the same: Mistral Large 4 1M tokens, Qwen4 Max 1M tokens. Mistral Large 4 has open weights (Modified MIT) and can be self-hosted; Qwen4 Max is available only as a hosted API. On AA Intelligence Index, Qwen4 Max scores 43 vs 26. On AA Engineering Index, Qwen4 Max scores 50 vs 33.",
     "verdictA": {
-      "title": "Where Mistral Large 3 leads (by the data):",
+      "title": "Where Mistral Large 4 leads (by the data):",
       "points": [
-        "44% lower blended list price ($0.75 vs $1.35 per 1M tokens)."
+        "51% lower blended list price ($1.05 vs $2.14 per 1M tokens).",
+        "Open weights (Modified MIT): can be self-hosted."
       ]
     },
     "verdictB": {
-      "title": "Where Qwen3.5-397B-A17B leads (by the data):",
+      "title": "Where Qwen4 Max leads (by the data):",
       "points": [
-        "Higher arena.ai text score (1438 vs 1429)."
+        "Higher AA Intelligence Index result (43 vs 26).",
+        "Higher AA Engineering Index result (50 vs 33)."
       ]
     },
     "faqs": [
       {
-        "question": "Which ranks higher on Arena: Mistral Large 3 or Qwen3.5-397B-A17B?",
-        "answer": "On the arena.ai text leaderboard, Mistral Large 3 scores 1429 (±3, #99) and Qwen3.5-397B-A17B scores 1438 (±3, #85). Qwen3.5-397B-A17B leads by 9 points, outside the margin of error."
+        "question": "Which ranks higher on Arena: Mistral Large 4 or Qwen4 Max?",
+        "answer": "Qwen4 Max has no arena.ai text score yet, so we cannot compare them on Arena."
       },
       {
-        "question": "Which is cheaper: Mistral Large 3 or Qwen3.5-397B-A17B?",
-        "answer": "Mistral Large 3: $0.50 input / $1.50 output per 1M tokens. Qwen3.5-397B-A17B: $0.60 / $3.60. Blended at 3 input : 1 output, Mistral Large 3 costs 44% less ($0.75 vs $1.35 per 1M tokens)."
+        "question": "Which is cheaper: Mistral Large 4 or Qwen4 Max?",
+        "answer": "Mistral Large 4: $0.70 input / $2.10 output per 1M tokens. Qwen4 Max: $1.425 / $4.275. Blended at 3 input : 1 output, Mistral Large 4 costs 51% less ($1.05 vs $2.14 per 1M tokens)."
       },
       {
         "question": "Which has the larger context window?",
-        "answer": "Both accept 256K tokens."
+        "answer": "Context windows are about the same: Mistral Large 4 1M tokens, Qwen4 Max 1M tokens."
       },
       {
-        "question": "Can I download Mistral Large 3 or Qwen3.5-397B-A17B?",
-        "answer": "Both publish open weights (Apache 2.0; Apache 2.0), so both can be self-hosted."
+        "question": "Can I download Mistral Large 4 or Qwen4 Max?",
+        "answer": "Mistral Large 4 has open weights (Modified MIT) and can be self-hosted; Qwen4 Max is available only as a hosted API."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: Mistral Large 4 or Qwen4 Max?",
+        "answer": "Mistral Large 4 scores 26 and Qwen4 Max scores 43 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, Mistral Large 4 scores 33 vs Qwen4 Max 50."
+      }
+    ]
+  },
+  {
+    "slug": "gemini-neon-vs-carbon",
+    "name": "Gemini 4 Neon vs Gemini 4 Carbon",
+    "shortTitle": "Neon vs Carbon",
+    "category": "Frontier Flagships",
+    "modelIdA": "model-gemini-4-neon",
+    "modelIdB": "model-gemini-4-carbon",
+    "seoTitle": "Gemini 4 Neon vs Gemini 4 Carbon: Arena Score, Price & Context | NextVector",
+    "seoDescription": "Gemini 4 Neon vs Gemini 4 Carbon side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "On the arena.ai text leaderboard, Gemini 4 Neon scores 1521 (±6, #4) and Gemini 4 Carbon scores 1538 (±7, #2). Gemini 4 Carbon leads by 17 points, outside the margin of error. Gemini 4 Neon: $3.00 input / $15.00 output per 1M tokens. Gemini 4 Carbon: $4.00 / $20.00. Blended at 3 input : 1 output, Gemini 4 Neon costs 25% less ($6.00 vs $8.00 per 1M tokens). Both accept 1M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Gemini 4 Neon scores 62 vs 60. On AA Engineering Index, Gemini 4 Neon scores 67 vs 65.",
+    "verdictA": {
+      "title": "Where Gemini 4 Neon leads (by the data):",
+      "points": [
+        "25% lower blended list price ($6.00 vs $8.00 per 1M tokens).",
+        "Higher AA Intelligence Index result (62 vs 60).",
+        "Higher AA Engineering Index result (67 vs 65)."
+      ]
+    },
+    "verdictB": {
+      "title": "Where Gemini 4 Carbon leads (by the data):",
+      "points": [
+        "Higher arena.ai text score (1538 vs 1521)."
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Which ranks higher on Arena: Gemini 4 Neon or Gemini 4 Carbon?",
+        "answer": "On the arena.ai text leaderboard, Gemini 4 Neon scores 1521 (±6, #4) and Gemini 4 Carbon scores 1538 (±7, #2). Gemini 4 Carbon leads by 17 points, outside the margin of error."
+      },
+      {
+        "question": "Which is cheaper: Gemini 4 Neon or Gemini 4 Carbon?",
+        "answer": "Gemini 4 Neon: $3.00 input / $15.00 output per 1M tokens. Gemini 4 Carbon: $4.00 / $20.00. Blended at 3 input : 1 output, Gemini 4 Neon costs 25% less ($6.00 vs $8.00 per 1M tokens)."
+      },
+      {
+        "question": "Which has the larger context window?",
+        "answer": "Both accept 1M tokens."
+      },
+      {
+        "question": "Can I download Gemini 4 Neon or Gemini 4 Carbon?",
+        "answer": "Both are proprietary and available only as hosted APIs."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: Gemini 4 Neon or Gemini 4 Carbon?",
+        "answer": "Gemini 4 Neon scores 62 and Gemini 4 Carbon scores 60 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, Gemini 4 Neon scores 67 vs Gemini 4 Carbon 65."
+      }
+    ]
+  },
+  {
+    "slug": "minimax-vs-glm",
+    "name": "MiniMax M4 vs GLM-5.4",
+    "shortTitle": "MiniMax vs GLM",
+    "category": "Frontier Flagships",
+    "modelIdA": "model-minimax-m4",
+    "modelIdB": "model-glm-5-4",
+    "seoTitle": "MiniMax M4 vs GLM-5.4: Arena Score, Price & Context | NextVector",
+    "seoDescription": "MiniMax M4 vs GLM-5.4 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-16.",
+    "executiveVerdict": "GLM-5.4 has no arena.ai text score yet, so we cannot compare them on Arena. MiniMax M4: $0.80 input / $3.10 output per 1M tokens. GLM-5.4: $1.40 / $4.40. Blended at 3 input : 1 output, MiniMax M4 costs 36% less ($1.38 vs $2.15 per 1M tokens). Context windows are about the same: MiniMax M4 1M tokens, GLM-5.4 1M tokens. GLM-5.4 has open weights (Open weights (see Hugging Face)) and can be self-hosted; MiniMax M4 is available only as a hosted API. On AA Intelligence Index, MiniMax M4 scores 47 vs 42. On AA Engineering Index, MiniMax M4 scores 51 vs 48.",
+    "verdictA": {
+      "title": "Where MiniMax M4 leads (by the data):",
+      "points": [
+        "36% lower blended list price ($1.38 vs $2.15 per 1M tokens).",
+        "Higher AA Intelligence Index result (47 vs 42).",
+        "Higher AA Engineering Index result (51 vs 48)."
+      ]
+    },
+    "verdictB": {
+      "title": "Where GLM-5.4 leads (by the data):",
+      "points": [
+        "Open weights (Open weights (see Hugging Face)): can be self-hosted."
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Which ranks higher on Arena: MiniMax M4 or GLM-5.4?",
+        "answer": "GLM-5.4 has no arena.ai text score yet, so we cannot compare them on Arena."
+      },
+      {
+        "question": "Which is cheaper: MiniMax M4 or GLM-5.4?",
+        "answer": "MiniMax M4: $0.80 input / $3.10 output per 1M tokens. GLM-5.4: $1.40 / $4.40. Blended at 3 input : 1 output, MiniMax M4 costs 36% less ($1.38 vs $2.15 per 1M tokens)."
+      },
+      {
+        "question": "Which has the larger context window?",
+        "answer": "Context windows are about the same: MiniMax M4 1M tokens, GLM-5.4 1M tokens."
+      },
+      {
+        "question": "Can I download MiniMax M4 or GLM-5.4?",
+        "answer": "GLM-5.4 has open weights (Open weights (see Hugging Face)) and can be self-hosted; MiniMax M4 is available only as a hosted API."
+      },
+      {
+        "question": "Which scores higher on Artificial Analysis: MiniMax M4 or GLM-5.4?",
+        "answer": "MiniMax M4 scores 47 and GLM-5.4 scores 42 on the Artificial Analysis Intelligence Index. On the AA Engineering Index, MiniMax M4 scores 51 vs GLM-5.4 48."
       }
     ]
   }
@@ -427,11 +574,11 @@ export const GUIDE_PICKS: GuidePick[] = [
     "id": "top-arena",
     "title": "Highest Arena score (released models)",
     "rule": "Highest arena.ai text score among generally released models we track.",
-    "modelId": "model-gemini-4-argon",
-    "modelName": "Gemini 4 Argon",
-    "developer": "Google DeepMind",
-    "metric": "Arena 1528 (±5, #1)",
-    "price": "$4.00 / $20.00 per 1M tokens"
+    "modelId": "model-gpt-6-3-astra",
+    "modelName": "GPT-6.3 Astra",
+    "developer": "OpenAI",
+    "metric": "Arena 1546 (±15, #1)",
+    "price": "$8.00 / $40.00 per 1M tokens"
   },
   {
     "id": "value",
@@ -440,7 +587,7 @@ export const GUIDE_PICKS: GuidePick[] = [
     "modelId": "model-mimo-v2-6-pro",
     "modelName": "MiMo-V2.6-Pro",
     "developer": "Xiaomi AI",
-    "metric": "Arena 1493 at $0.54 blended",
+    "metric": "Arena 1492 at $0.54 blended",
     "price": "$0.435 / $0.87 per 1M tokens"
   },
   {
@@ -460,7 +607,7 @@ export const GUIDE_PICKS: GuidePick[] = [
     "modelId": "model-mimo-v2-6-pro",
     "modelName": "MiMo-V2.6-Pro",
     "developer": "Xiaomi AI",
-    "metric": "Arena 1493 · MIT",
+    "metric": "Arena 1492 · MIT",
     "price": "$0.435 / $0.87 per 1M tokens"
   },
   {
@@ -487,10 +634,20 @@ export const GUIDE_PICKS: GuidePick[] = [
     "id": "aa-intelligence",
     "title": "Highest Artificial Analysis Intelligence Index",
     "rule": "Highest Artificial Analysis Intelligence Index among generally released models we track (best setting per model).",
-    "modelId": "model-gpt-6-2-astra",
-    "modelName": "GPT-6.2 Astra",
-    "developer": "OpenAI",
-    "metric": "AA Intelligence Index 62",
+    "modelId": "model-claude-fable-5-2",
+    "modelName": "Claude Fable 5.2",
+    "developer": "Anthropic",
+    "metric": "AA Intelligence Index 65",
+    "price": "$8.00 / $40.00 per 1M tokens"
+  },
+  {
+    "id": "aa-engineering",
+    "title": "Engineering & coding (AA Engineering Index)",
+    "rule": "Highest AA Engineering Index among generally released models we track (best setting per model).",
+    "modelId": "model-claude-fable-5-2",
+    "modelName": "Claude Fable 5.2",
+    "developer": "Anthropic",
+    "metric": "AA Engineering Index 73",
     "price": "$8.00 / $40.00 per 1M tokens"
   },
   {

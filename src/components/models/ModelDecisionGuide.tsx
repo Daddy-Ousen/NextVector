@@ -1,7 +1,7 @@
 import React from 'react';
 import { Compass, ArrowRight, ExternalLink, Info } from 'lucide-react';
 import { GUIDE_PICKS } from '../../data/showdownsData';
-import { PRICE_PERFORMANCE_LEADERBOARD_ENTRIES } from '../../data/benchmarksData';
+import { PRICE_PERFORMANCE_LEADERBOARD_ENTRIES, SWE_BENCH_LATEST_RUN } from '../../data/benchmarksData';
 import { MODEL_DATA_AS_OF } from '../../data/modelsData';
 
 interface ModelDecisionGuideProps {
@@ -29,8 +29,9 @@ export const ModelDecisionGuide: React.FC<ModelDecisionGuideProps> = ({ onSelect
         </div>
         <h2 className="heading-section">Which model fits the job?</h2>
         <p className="text-sm text-zinc-300 max-w-3xl leading-relaxed">
-          Each pick below comes from a fixed rule over public data: the arena.ai text leaderboard, OSWorld-Verified,
-          SWE-bench Verified and list prices. The rule is shown under each pick. Data checked {MODEL_DATA_AS_OF}.
+          Each pick below comes from a fixed rule over public data: the arena.ai text leaderboard, Artificial Analysis
+          Intelligence &amp; Engineering Indexes, OSWorld-Verified, SWE-bench Verified and list prices. The rule is
+          shown under each pick. Data checked {MODEL_DATA_AS_OF}.
         </p>
       </section>
 
@@ -107,7 +108,7 @@ export const ModelDecisionGuide: React.FC<ModelDecisionGuideProps> = ({ onSelect
         </div>
         <ul className="text-sm text-zinc-300 space-y-2 list-disc list-inside leading-relaxed">
           <li>Arena measures which answers people prefer in chat. It is not a coding or agent test.</li>
-          <li>The shared-harness SWE-bench runs end in early 2026, so the newest models have no result there yet.</li>
+          <li>The shared-harness SWE-bench runs stop at {SWE_BENCH_LATEST_RUN}, so newer models have no result there yet.</li>
           <li>List prices leave out caching, batch discounts and long-prompt surcharges. Check the price notes on each model page.</li>
           <li>Consumer plans (monthly subscriptions) change often and are not in our data. Check the vendor pages:</li>
         </ul>

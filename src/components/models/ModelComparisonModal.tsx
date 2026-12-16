@@ -22,7 +22,7 @@ export const ModelComparisonModal: React.FC<ModelComparisonModalProps> = ({
   if (!isOpen) return null;
 
   // Exact names from the generated registry; each links to one public leaderboard
-  const benchmarkKeys = ['OSWorld-Verified', 'SWE-bench Verified'];
+  const benchmarkKeys = ['AA Intelligence Index', 'AA Engineering Index', 'OSWorld-Verified', 'SWE-bench Verified'];
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md animate-in fade-in duration-200">
@@ -244,7 +244,7 @@ export const ModelComparisonModal: React.FC<ModelComparisonModalProps> = ({
 
         {/* Footer */}
         <div className="px-6 py-3 border-t border-zinc-800 bg-zinc-950 flex items-center justify-between text-xs text-zinc-400">
-          <span>Sources: arena.ai, OSWorld-Verified, swebench.com, lab price pages. Checked {MODEL_DATA_AS_OF}.</span>
+          <span>Sources: arena.ai, Artificial Analysis, OSWorld-Verified, swebench.com, lab price pages. Checked {MODEL_DATA_AS_OF}.</span>
           <button
             onClick={onClose}
             className="px-4 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition-colors font-medium"

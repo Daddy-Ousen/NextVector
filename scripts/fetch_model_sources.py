@@ -76,34 +76,49 @@ def fetch_arena() -> None:
             hf_by_norm = {}
             for i in overall_indices:
                 name = d['model_name'][i]
-                hf_by_norm[norm(name)] = {
+                cand = {
                     "rank": int(d['rank'][i]), "rankUpper": int(d['rank'][i]), "rankLower": int(d['rank'][i]),
                     "modelDisplayName": name, "rating": float(d['rating'][i]),
                     "ratingUpper": float(d['rating_upper'][i]), "ratingLower": float(d['rating_lower'][i]),
                     "votes": int(d['vote_count'][i] or 0), "modelOrganization": d['organization'][i], "license": d['license'][i]
                 }
-            # Merge with existing snapshot baseline so curated historical variant keys are preserved
+                nd = norm(name)
+                prev = hf_by_norm.get(nd)
+                if not prev or (cand["votes"], cand["rating"]) > (prev["votes"], prev["rating"]):
+                    hf_by_norm[nd] = cand
             snap_file = SNAP / "arena_text.json"
-            rows_by_display = {}
+            old_by_display = {}
             if snap_file.exists():
                 old_snap = json.loads(snap_file.read_text(encoding="utf-8"))
-                rows_by_display = {r["modelDisplayName"]: r for r in old_snap.get("data", [])}
-            for display_name, r in rows_by_display.items():
-                nd = norm(display_name)
+                old_by_display = {r["modelDisplayName"]: r for r in old_snap.get("data", [])}
+            cur_file = ROOT / "model_sources" / "curated_models.json"
+            curated_arena = set()
+            if cur_file.exists():
+                curated_arena = {m["arena"] for m in json.loads(cur_file.read_text(encoding="utf-8")).get("models", []) if m.get("arena")}
+            rows_by_display = {}
+            for ck in curated_arena:
+                nd = norm(ck)
                 if nd in hf_by_norm:
-                    hf = hf_by_norm[nd]
-                    r["rank"] = hf["rank"]
-                    r["rankUpper"] = hf["rankUpper"]
-                    r["rankLower"] = hf["rankLower"]
-                    r["rating"] = hf["rating"]
-                    r["ratingUpper"] = hf["ratingUpper"]
-                    r["ratingLower"] = hf["ratingLower"]
-                    if hf["votes"]:
-                        r["votes"] = hf["votes"]
+                    r = dict(hf_by_norm[nd])
+                    r["modelDisplayName"] = ck
+                    old_r = old_by_display.get(ck)
+                    if old_r:
+                        for extra_k in ("modelUrl", "inputPricePerMillion", "outputPricePerMillion", "contextLength", "releaseType"):
+                            if old_r.get(extra_k) is not None:
+                                r[extra_k] = old_r[extra_k]
+                    rows_by_display[ck] = r
+                elif ck in old_by_display:
+                    rows_by_display[ck] = dict(old_by_display[ck])
+            # Also include non-curated HF entries so arena_total reflects the full live board
+            for nd, hf in hf_by_norm.items():
+                if not any(norm(k) == nd for k in rows_by_display):
+                    rows_by_display[hf["modelDisplayName"]] = dict(hf)
             rows = list(rows_by_display.values())
             rows.sort(key=lambda r: (-float(r.get("rating") or 0), r.get("modelDisplayName") or ""))
             for idx, r in enumerate(rows, 1):
                 r["rank"] = idx
+                r["rankUpper"] = idx
+                r["rankLower"] = idx
         except Exception as e2:
             sys.exit(f"Arena fetch failed via both direct scrape ({e}) and Hugging Face fallback ({e2})")
     if len(rows) < 100:
@@ -190,20 +205,44 @@ def fetch_swebench() -> None:
 
 
 def fetch_google_pricing() -> None:
-    url = "https://ai.google.dev/gemini-api/docs/pricing"
-    t = get(url).decode("utf-8")
-    t = re.sub(r"<script.*?</script>|<style.*?</style>", "", t, flags=re.S)
-    t = htmllib.unescape(re.sub(r"<[^>]+>", " ", t))
-    t = re.sub(r"[ \t\r\f\v]+", " ", t)
-    lines = [l.strip() for l in re.sub(r"\n\s*\n+", "\n", t).split("\n")]
+    url = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+    text = get(url).decode("utf-8")
     rows = []
-    for i, l in enumerate(lines):
-        if l.startswith("Try it"):
-            chunk = "\n".join(lines[i:i + 40])
-            grab = lambda label: (re.search(label + r"[^\n]*\n(?:Free of charge|Not available)\n(.*)", chunk) or [None, None])[1]
-            rows.append({"title": lines[i - 2], "ids": lines[i - 1], "input": grab("Input price"),
-                         "output": grab("Output price"), "cache": grab("Context caching price")})
-    save("google_pricing.json", url, rows)
+    clean_cell = lambda s: re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+    for sec in re.split(r"\n(?=## )", text):
+        hdr_m = re.match(r"##\s+(.+)", sec)
+        if not hdr_m or "<table>" not in sec:
+            continue
+        title = re.sub(r"\s*\{#[^}]+\}\s*$", "", hdr_m.group(1)).strip()
+        ids = re.findall(r"`([a-z0-9][a-z0-9.\-]+)`", sec[:600])
+        if not ids:
+            continue
+        tbl_m = re.search(r"<table>.*?</table>", sec, re.S)
+        if not tbl_m:
+            continue
+        found = {}
+        for tr in re.findall(r"<tr>(.*?)</tr>", tbl_m.group(0), re.S):
+            cells = [clean_cell(c) for c in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", tr, re.S)]
+            if len(cells) >= 2:
+                label = cells[0].lower()
+                val = cells[2] if len(cells) >= 3 else cells[1]
+                if label.startswith("input price") and "input" not in found:
+                    found["input"] = val
+                elif label.startswith("output price") and "output" not in found:
+                    found["output"] = val
+                elif label.startswith("context caching price") and "cache" not in found:
+                    found["cache"] = val
+        if found:
+            rows.append({
+                "title": title,
+                "ids": ", ".join(dict.fromkeys(ids)),
+                "input": found.get("input"),
+                "output": found.get("output"),
+                "cache": found.get("cache"),
+            })
+    if len(rows) < 10:
+        sys.exit(f"Google pricing parse failed: only {len(rows)} rows (page layout changed?)")
+    save("google_pricing.json", "https://ai.google.dev/gemini-api/docs/pricing", rows)
 
 
 def aa_api_key():
@@ -244,6 +283,7 @@ def fetch_artificial_analysis() -> None:
             "creator": creator.get("name"), "creatorSlug": creator.get("slug"),
             "releaseDate": m.get("release_date"),
             "intelligence": ev.get("artificial_analysis_intelligence_index"),
+            "engineering": ev.get("artificial_analysis_engineering_index"),
             "coding": ev.get("artificial_analysis_coding_index"),
             "agentic": ev.get("artificial_analysis_agentic_index"),
         })

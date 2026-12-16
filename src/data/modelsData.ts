@@ -3,9 +3,135 @@
 import { AIModel } from '../types';
 
 export const MODEL_DATA_AS_OF = '2026-12-16';
-export const ARENA_TOTAL_ENTRIES = 414;
+export const ARENA_TOTAL_ENTRIES = 435;
 
 export const ALL_MODELS: AIModel[] = [
+  {
+    "id": "model-claude-fable-5-2",
+    "name": "Claude Fable 5.2",
+    "developer": "Anthropic",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Multimodal Foundation",
+    "modalities": [
+      "Text",
+      "Files",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1000000,
+    "parameters": "Not disclosed",
+    "pricing": {
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 0.2,
+      "source": "Anthropic API pricing"
+    },
+    "openSourceStatus": "Proprietary API",
+    "license": "Proprietary",
+    "hardwareRequirements": "Hosted API",
+    "arenaRank": 23,
+    "arenaElo": 1481,
+    "arenaVotes": 10105,
+    "arenaCI": 7,
+    "arenaVariant": "Claude Fable 5.2 (Max)",
+    "aaIntelligence": 65,
+    "aaVariant": "Claude Fable 5.2 (Max, Default Fallback)",
+    "aaEngineering": 73,
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1481,
+        "vsPreviousGen": "#23 of 435 on arena.ai · ±7 · 10,105 votes · variant: Claude Fable 5.2 (Max)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 65,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Fable 5.2 (Max, Default Fallback) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 73,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Fable 5.2 (Max, Default Fallback) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/anthropic/claude-fable-5.2",
+    "summary": "Proprietary model from Anthropic, listed November 2026. Arena text score 1481 (#23 of 435 entries). $8.00 input / $40.00 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "Anthropic API pricing",
+        "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+      },
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/anthropic/claude-fable-5.2"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/claude-fable-5-2"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-claude-mythos-5-2",
+    "name": "Claude Mythos 5.2",
+    "developer": "Anthropic",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Multimodal Foundation",
+    "modalities": [
+      "Text",
+      "Files",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1000000,
+    "parameters": "Not disclosed",
+    "pricing": {
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 0.2,
+      "source": "Anthropic API pricing"
+    },
+    "openSourceStatus": "Proprietary API",
+    "license": "Proprietary",
+    "hardwareRequirements": "Project Glasswing / restricted access",
+    "benchmarks": [],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://www.anthropic.com/glasswing",
+    "access": "Project Glasswing / restricted access",
+    "summary": "Proprietary model from Anthropic, listed November 2026. $8.00 input / $40.00 output per 1M tokens. 1M tokens context. Project Glasswing / restricted access.",
+    "sources": [
+      {
+        "label": "Official page",
+        "url": "https://www.anthropic.com/glasswing"
+      },
+      {
+        "label": "Anthropic API pricing",
+        "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+      },
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/anthropic/claude-mythos-5.2"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
   {
     "id": "model-claude-fable-5-1",
     "name": "Claude Fable 5.1",
@@ -30,25 +156,32 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 3,
-    "arenaElo": 1512,
-    "arenaVotes": 22920,
+    "arenaRank": 6,
+    "arenaElo": 1510,
+    "arenaVotes": 26964,
     "arenaCI": 5,
     "arenaVariant": "claude-fable-5.1-max",
     "aaIntelligence": 50,
     "aaVariant": "Claude Fable 5.1 (Xhigh, Default Fallback)",
+    "aaEngineering": 57,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1512,
-        "vsPreviousGen": "#3 of 414 on arena.ai · ±5 · 22,920 votes · variant: claude-fable-5.1-max",
+        "score": 1510,
+        "vsPreviousGen": "#6 of 435 on arena.ai · ±5 · 26,964 votes · variant: claude-fable-5.1-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 50,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Fable 5.1 (Xhigh, Default Fallback) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Fable 5.1 (Xhigh, Default Fallback) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-1-xhigh"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 57,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Fable 5.1 (Max, Default Fallback) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-1"
       }
     ],
     "keyImprovements": [],
@@ -56,7 +189,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
-    "summary": "Proprietary model from Anthropic, listed September 2026. Arena text score 1512 (#3 of 414 entries). $10.00 input / $50.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed September 2026. Arena text score 1510 (#6 of 435 entries). $10.00 input / $50.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -105,16 +238,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 11,
+    "arenaRank": 16,
     "arenaElo": 1492,
-    "arenaVotes": 45277,
+    "arenaVotes": 45034,
     "arenaCI": 4,
     "arenaVariant": "claude-fable-5-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1492,
-        "vsPreviousGen": "#11 of 414 on arena.ai · ±4 · 45,277 votes · variant: claude-fable-5-high",
+        "vsPreviousGen": "#16 of 435 on arena.ai · ±4 · 45,034 votes · variant: claude-fable-5-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -129,7 +262,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
-    "summary": "Proprietary model from Anthropic, listed June 2026. Arena text score 1492 (#11 of 414 entries). $10.00 input / $50.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed June 2026. Arena text score 1492 (#16 of 435 entries). $10.00 input / $50.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -158,11 +291,13 @@ export const ALL_MODELS: AIModel[] = [
     "id": "model-claude-mythos-5-1",
     "name": "Claude Mythos 5.1",
     "developer": "Anthropic",
-    "releaseDate": "Not listed",
-    "releaseDateSource": null,
+    "releaseDate": "October 2026",
+    "releaseDateSource": "OpenRouter listing date",
     "modelType": "Multimodal Foundation",
     "modalities": [
-      "Text"
+      "Text",
+      "Files",
+      "Vision"
     ],
     "contextWindow": "1M tokens",
     "contextTokens": 1000000,
@@ -183,7 +318,7 @@ export const ALL_MODELS: AIModel[] = [
     "architectureNotes": "",
     "link": "https://www.anthropic.com/glasswing",
     "access": "Project Glasswing only (restricted access)",
-    "summary": "Proprietary model from Anthropic. $10.00 input / $50.00 output per 1M tokens. 1M tokens context. Project Glasswing only (restricted access).",
+    "summary": "Proprietary model from Anthropic, listed October 2026. $10.00 input / $50.00 output per 1M tokens. 1M tokens context. Project Glasswing only (restricted access).",
     "sources": [
       {
         "label": "Official page",
@@ -192,6 +327,10 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "Anthropic API pricing",
         "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+      },
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/anthropic/claude-mythos-5.1"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -220,24 +359,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 2,
-    "arenaElo": 1514,
-    "arenaVotes": 18959,
-    "arenaCI": 6,
+    "arenaRank": 5,
+    "arenaElo": 1511,
+    "arenaVotes": 24035,
+    "arenaCI": 5,
     "arenaVariant": "claude-opus-5.5-high",
     "aaIntelligence": 59,
     "aaVariant": "Claude Opus 5.5 (Max, Default Fallback)",
+    "aaEngineering": 65,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1514,
-        "vsPreviousGen": "#2 of 414 on arena.ai · ±6 · 18,959 votes · variant: claude-opus-5.5-high",
+        "score": 1511,
+        "vsPreviousGen": "#5 of 435 on arena.ai · ±5 · 24,035 votes · variant: claude-opus-5.5-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 59,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 65,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5"
       }
     ],
@@ -246,7 +392,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/claude-opus-5-5",
-    "summary": "Proprietary model from Anthropic, listed September 2026. Arena text score 1514 (#2 of 414 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed September 2026. Arena text score 1511 (#5 of 435 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -295,18 +441,19 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 5,
-    "arenaElo": 1502,
-    "arenaVotes": 73350,
-    "arenaCI": 4,
-    "arenaVariant": "claude-opus-5-high",
+    "arenaRank": 8,
+    "arenaElo": 1506,
+    "arenaVotes": 35336,
+    "arenaCI": 5,
+    "arenaVariant": "Claude Opus 5 (Max)",
     "aaIntelligence": 44,
     "aaVariant": "Claude Opus 5 (Max)",
+    "aaEngineering": 51,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1502,
-        "vsPreviousGen": "#5 of 414 on arena.ai · ±4 · 73,350 votes · variant: claude-opus-5-high",
+        "score": 1506,
+        "vsPreviousGen": "#8 of 435 on arena.ai · ±5 · 35,336 votes · variant: Claude Opus 5 (Max)",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -318,7 +465,13 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 44,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Opus 5 (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Opus 5 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 51,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Opus 5 (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5"
       }
     ],
@@ -326,13 +479,9 @@ export const ALL_MODELS: AIModel[] = [
     "knownLimitations": [],
     "realWorldApplications": [],
     "architectureNotes": "",
-    "link": "https://www.anthropic.com/news/claude-opus-5",
-    "summary": "Proprietary model from Anthropic, listed July 2026. Arena text score 1502 (#5 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.",
+    "link": "https://openrouter.ai/anthropic/claude-opus-5",
+    "summary": "Proprietary model from Anthropic, listed July 2026. Arena text score 1506 (#8 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.",
     "sources": [
-      {
-        "label": "Official page",
-        "url": "https://www.anthropic.com/news/claude-opus-5"
-      },
       {
         "label": "Anthropic API pricing",
         "url": "https://platform.claude.com/docs/en/about-claude/pricing"
@@ -380,16 +529,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 42,
+    "arenaRank": 48,
     "arenaElo": 1462,
-    "arenaVotes": 62886,
+    "arenaVotes": 62667,
     "arenaCI": 4,
     "arenaVariant": "claude-opus-4-8-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1462,
-        "vsPreviousGen": "#42 of 414 on arena.ai · ±4 · 62,886 votes · variant: claude-opus-4-8-high",
+        "vsPreviousGen": "#48 of 435 on arena.ai · ±4 · 62,667 votes · variant: claude-opus-4-8-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -398,7 +547,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-opus-4-8",
-    "summary": "Proprietary model from Anthropic, listed May 2026. Arena text score 1462 (#42 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed May 2026. Arena text score 1462 (#48 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -443,16 +592,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 12,
+    "arenaRank": 17,
     "arenaElo": 1490,
-    "arenaVotes": 64030,
+    "arenaVotes": 63776,
     "arenaCI": 4,
     "arenaVariant": "claude-opus-4-7-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1490,
-        "vsPreviousGen": "#12 of 414 on arena.ai · ±4 · 64,030 votes · variant: claude-opus-4-7-high",
+        "vsPreviousGen": "#17 of 435 on arena.ai · ±4 · 63,776 votes · variant: claude-opus-4-7-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -461,7 +610,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-opus-4-7",
-    "summary": "Proprietary model from Anthropic, listed April 2026. Arena text score 1490 (#12 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed April 2026. Arena text score 1490 (#17 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -506,16 +655,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 6,
+    "arenaRank": 11,
     "arenaElo": 1502,
-    "arenaVotes": 84109,
+    "arenaVotes": 83797,
     "arenaCI": 3,
     "arenaVariant": "claude-opus-4-6-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1502,
-        "vsPreviousGen": "#6 of 414 on arena.ai · ±3 · 84,109 votes · variant: claude-opus-4-6-high",
+        "vsPreviousGen": "#11 of 435 on arena.ai · ±3 · 83,797 votes · variant: claude-opus-4-6-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -530,7 +679,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-opus-4-6",
-    "summary": "Proprietary model from Anthropic, listed February 2026. Arena text score 1502 (#6 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed February 2026. Arena text score 1502 (#11 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -579,7 +728,7 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 29,
+    "arenaRank": 35,
     "arenaElo": 1474,
     "arenaVotes": 37527,
     "arenaCI": 4,
@@ -588,7 +737,7 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1474,
-        "vsPreviousGen": "#29 of 414 on arena.ai · ±4 · 37,527 votes · variant: claude-opus-4-5-20251101-high-32k",
+        "vsPreviousGen": "#35 of 435 on arena.ai · ±4 · 37,527 votes · variant: claude-opus-4-5-20251101-high-32k",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -603,7 +752,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-opus-4-5",
-    "summary": "Proprietary model from Anthropic, listed November 2025. Arena text score 1474 (#29 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 200K tokens context.",
+    "summary": "Proprietary model from Anthropic, listed November 2025. Arena text score 1474 (#35 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 200K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -648,7 +797,7 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 58,
+    "arenaRank": 64,
     "arenaElo": 1450,
     "arenaVotes": 49555,
     "arenaCI": 3,
@@ -657,7 +806,7 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1450,
-        "vsPreviousGen": "#58 of 414 on arena.ai · ±3 · 49,555 votes · variant: claude-opus-4-1-20250805-thinking-16k",
+        "vsPreviousGen": "#64 of 435 on arena.ai · ±3 · 49,555 votes · variant: claude-opus-4-1-20250805-thinking-16k",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -666,7 +815,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-opus-4-1",
-    "summary": "Proprietary model from Anthropic, listed August 2025. Arena text score 1450 (#58 of 414 entries). $15.00 input / $75.00 output per 1M tokens. 200K tokens context.",
+    "summary": "Proprietary model from Anthropic, listed August 2025. Arena text score 1450 (#64 of 435 entries). $15.00 input / $75.00 output per 1M tokens. 200K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -705,7 +854,7 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 103,
+    "arenaRank": 114,
     "arenaElo": 1426,
     "arenaVotes": 35913,
     "arenaCI": 4,
@@ -714,7 +863,7 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1426,
-        "vsPreviousGen": "#103 of 414 on arena.ai · ±4 · 35,913 votes · variant: claude-opus-4-20250514-thinking-16k",
+        "vsPreviousGen": "#114 of 435 on arena.ai · ±4 · 35,913 votes · variant: claude-opus-4-20250514-thinking-16k",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -729,7 +878,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-4",
-    "summary": "Proprietary model from Anthropic, listed May 2025. Arena text score 1426 (#103 of 414 entries). $15.00 input / $75.00 output per 1M tokens. 200K tokens context.",
+    "summary": "Proprietary model from Anthropic, listed May 2025. Arena text score 1426 (#114 of 435 entries). $15.00 input / $75.00 output per 1M tokens. 200K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -768,30 +917,37 @@ export const ALL_MODELS: AIModel[] = [
     "pricing": {
       "inputPer1M": 2,
       "outputPer1M": 10,
-      "cachedInputPer1M": 0.2,
+      "cachedInputPer1M": 0.1,
       "source": "Anthropic API pricing"
     },
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 35,
+    "arenaRank": 40,
     "arenaElo": 1469,
-    "arenaVotes": 17616,
-    "arenaCI": 6,
+    "arenaVotes": 22643,
+    "arenaCI": 5,
     "arenaVariant": "claude-sonnet-5.5-xhigh",
     "aaIntelligence": 55,
     "aaVariant": "Claude Sonnet 5.5 (Max, Default Fallback)",
+    "aaEngineering": 59,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1469,
-        "vsPreviousGen": "#35 of 414 on arena.ai · ±6 · 17,616 votes · variant: claude-sonnet-5.5-xhigh",
+        "vsPreviousGen": "#40 of 435 on arena.ai · ±5 · 22,643 votes · variant: claude-sonnet-5.5-xhigh",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 55,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 59,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
       }
     ],
@@ -800,7 +956,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/claude-sonnet-5-5",
-    "summary": "Proprietary model from Anthropic, listed September 2026. Arena text score 1469 (#35 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed September 2026. Arena text score 1469 (#40 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -849,16 +1005,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 76,
+    "arenaRank": 87,
     "arenaElo": 1442,
-    "arenaVotes": 52744,
+    "arenaVotes": 52416,
     "arenaCI": 4,
     "arenaVariant": "claude-sonnet-5-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1442,
-        "vsPreviousGen": "#76 of 414 on arena.ai · ±4 · 52,744 votes · variant: claude-sonnet-5-high",
+        "vsPreviousGen": "#87 of 435 on arena.ai · ±4 · 52,416 votes · variant: claude-sonnet-5-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -867,7 +1023,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-sonnet-5",
-    "summary": "Proprietary model from Anthropic, listed June 2026. Arena text score 1442 (#76 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed June 2026. Arena text score 1442 (#87 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -912,16 +1068,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 45,
+    "arenaRank": 50,
     "arenaElo": 1458,
-    "arenaVotes": 69770,
+    "arenaVotes": 69563,
     "arenaCI": 4,
     "arenaVariant": "claude-sonnet-4-6",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1458,
-        "vsPreviousGen": "#45 of 414 on arena.ai · ±4 · 69,770 votes · variant: claude-sonnet-4-6",
+        "vsPreviousGen": "#50 of 435 on arena.ai · ±4 · 69,563 votes · variant: claude-sonnet-4-6",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -936,7 +1092,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-sonnet-4-6",
-    "summary": "Proprietary model from Anthropic, listed February 2026. Arena text score 1458 (#45 of 414 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed February 2026. Arena text score 1458 (#50 of 435 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -985,7 +1141,7 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 47,
+    "arenaRank": 53,
     "arenaElo": 1456,
     "arenaVotes": 83973,
     "arenaCI": 3,
@@ -994,7 +1150,7 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1456,
-        "vsPreviousGen": "#47 of 414 on arena.ai · ±3 · 83,973 votes · variant: claude-sonnet-4-5-20250929-high-32k",
+        "vsPreviousGen": "#53 of 435 on arena.ai · ±3 · 83,973 votes · variant: claude-sonnet-4-5-20250929-high-32k",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -1015,7 +1171,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-sonnet-4-5",
-    "summary": "Proprietary model from Anthropic, listed September 2025. Arena text score 1456 (#47 of 414 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed September 2025. Arena text score 1456 (#53 of 435 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1065,13 +1221,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
+    "arenaRank": 176,
+    "arenaElo": 1399,
+    "arenaVotes": 25908,
+    "arenaCI": 5,
+    "arenaVariant": "Claude Haiku 5.5 (High)",
     "aaIntelligence": 37,
     "aaVariant": "Claude Haiku 5.5 (Max)",
+    "aaEngineering": 43,
     "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1399,
+        "vsPreviousGen": "#176 of 435 on arena.ai · ±5 · 25,908 votes · variant: Claude Haiku 5.5 (High)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 37,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 43,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5"
       }
     ],
@@ -1080,7 +1254,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openrouter.ai/anthropic/claude-haiku-5.5",
-    "summary": "Proprietary model from Anthropic, listed October 2026. $0.10 input / $0.50 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Anthropic, listed October 2026. Arena text score 1399 (#176 of 435 entries). $0.10 input / $0.50 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Anthropic API pricing",
@@ -1089,6 +1263,10 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "OpenRouter listing",
         "url": "https://openrouter.ai/anthropic/claude-haiku-5.5"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
       },
       {
         "label": "Artificial Analysis",
@@ -1121,18 +1299,19 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 163,
-    "arenaElo": 1397,
-    "arenaVotes": 153535,
+    "arenaRank": 179,
+    "arenaElo": 1396,
+    "arenaVotes": 153053,
     "arenaCI": 2,
     "arenaVariant": "claude-haiku-4-5-20251001",
     "aaIntelligence": 7,
     "aaVariant": "Claude 4.5 Haiku (Reasoning)",
+    "aaEngineering": 17,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1397,
-        "vsPreviousGen": "#163 of 414 on arena.ai · ±2 · 153,535 votes · variant: claude-haiku-4-5-20251001",
+        "score": 1396,
+        "vsPreviousGen": "#179 of 435 on arena.ai · ±2 · 153,053 votes · variant: claude-haiku-4-5-20251001",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -1144,7 +1323,13 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 7,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude 4.5 Haiku (Reasoning) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude 4.5 Haiku (Reasoning) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-4-5-haiku-reasoning"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 17,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Claude 4.5 Haiku (Reasoning) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/claude-4-5-haiku-reasoning"
       }
     ],
@@ -1153,7 +1338,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.anthropic.com/news/claude-haiku-4-5",
-    "summary": "Proprietary model from Anthropic, listed October 2025. Arena text score 1397 (#163 of 414 entries). $1.00 input / $5.00 output per 1M tokens. 200K tokens context.",
+    "summary": "Proprietary model from Anthropic, listed October 2025. Arena text score 1396 (#179 of 435 entries). $1.00 input / $5.00 output per 1M tokens. 200K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1183,6 +1368,90 @@ export const ALL_MODELS: AIModel[] = [
     "dataAsOf": "2026-12-16"
   },
   {
+    "id": "model-gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "developer": "OpenAI",
+    "releaseDate": "December 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Multimodal Foundation",
+    "modalities": [
+      "Text",
+      "Audio",
+      "Files",
+      "Vision"
+    ],
+    "contextWindow": "1.05M tokens",
+    "contextTokens": 1050000,
+    "parameters": "Not disclosed",
+    "pricing": {
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 0.4,
+      "source": "OpenAI API pricing",
+      "note": "Prompts over 272K tokens: $16 / $60"
+    },
+    "openSourceStatus": "Proprietary API",
+    "license": "Proprietary",
+    "hardwareRequirements": "Hosted API",
+    "arenaRank": 1,
+    "arenaElo": 1546,
+    "arenaVotes": 2096,
+    "arenaCI": 15,
+    "arenaVariant": "GPT-6.3 Astra (Max)",
+    "aaIntelligence": 64,
+    "aaVariant": "GPT-6.3 Astra (Max)",
+    "aaEngineering": 68,
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1546,
+        "vsPreviousGen": "#1 of 435 on arena.ai · ±15 · 2,096 votes · variant: GPT-6.3 Astra (Max)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 64,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.3 Astra (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 68,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.3 Astra (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "summary": "Proprietary model from OpenAI, listed December 2026. Arena text score 1546 (#1 of 435 entries). $8.00 input / $40.00 output per 1M tokens. 1.05M tokens context.",
+    "sources": [
+      {
+        "label": "Official page",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+      },
+      {
+        "label": "OpenAI API pricing",
+        "url": "https://developers.openai.com/api/docs/pricing"
+      },
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/openai/gpt-6.3-astra"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
     "id": "model-gpt-6-2-astra",
     "name": "GPT-6.2 Astra",
     "developer": "OpenAI",
@@ -1206,13 +1475,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
+    "arenaRank": 165,
+    "arenaElo": 1406,
+    "arenaVotes": 20722,
+    "arenaCI": 6,
+    "arenaVariant": "GPT-6.2 Astra (Max)",
     "aaIntelligence": 62,
     "aaVariant": "GPT-6.2 Astra (Max)",
+    "aaEngineering": 67,
     "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1406,
+        "vsPreviousGen": "#165 of 435 on arena.ai · ±6 · 20,722 votes · variant: GPT-6.2 Astra (Max)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 62,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.2 Astra (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.2 Astra (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 67,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.2 Astra (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra"
       }
     ],
@@ -1221,7 +1508,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
-    "summary": "Proprietary model from OpenAI, listed November 2026. $8.00 input / $40.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed November 2026. Arena text score 1406 (#165 of 435 entries). $8.00 input / $40.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1230,6 +1517,10 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "OpenRouter listing",
         "url": "https://openrouter.ai/openai/gpt-6.2-astra"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
       },
       {
         "label": "Artificial Analysis",
@@ -1262,13 +1553,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
+    "arenaRank": 149,
+    "arenaElo": 1415,
+    "arenaVotes": 22658,
+    "arenaCI": 5,
+    "arenaVariant": "GPT-6.2 Sol (Max)",
     "aaIntelligence": 57,
     "aaVariant": "GPT-6.2 Sol (Max)",
+    "aaEngineering": 61,
     "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1415,
+        "vsPreviousGen": "#149 of 435 on arena.ai · ±5 · 22,658 votes · variant: GPT-6.2 Sol (Max)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 57,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 61,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol"
       }
     ],
@@ -1277,7 +1586,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
-    "summary": "Proprietary model from OpenAI, listed November 2026. $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed November 2026. Arena text score 1415 (#149 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1286,6 +1595,10 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "OpenRouter listing",
         "url": "https://openrouter.ai/openai/gpt-6.2-sol"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
       },
       {
         "label": "Artificial Analysis",
@@ -1318,24 +1631,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 65,
+    "arenaRank": 72,
     "arenaElo": 1446,
-    "arenaVotes": 16525,
-    "arenaCI": 6,
+    "arenaVotes": 21174,
+    "arenaCI": 5,
     "arenaVariant": "gpt-6.1-sol-max",
     "aaIntelligence": 55,
     "aaVariant": "GPT-6.1 Sol (Max)",
+    "aaEngineering": 59,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1446,
-        "vsPreviousGen": "#65 of 414 on arena.ai · ±6 · 16,525 votes · variant: gpt-6.1-sol-max",
+        "vsPreviousGen": "#72 of 435 on arena.ai · ±5 · 21,174 votes · variant: gpt-6.1-sol-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 55,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.1 Sol (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.1 Sol (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 59,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.1 Sol (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol"
       }
     ],
@@ -1344,7 +1664,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-gpt-6-1-sol/",
-    "summary": "Proprietary model from OpenAI, listed September 2026. Arena text score 1446 (#65 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed September 2026. Arena text score 1446 (#72 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1389,17 +1709,52 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "benchmarks": [],
+    "arenaRank": 121,
+    "arenaElo": 1424,
+    "arenaVotes": 15132,
+    "arenaCI": 7,
+    "arenaVariant": "GPT-6.1 Terra (Max)",
+    "aaIntelligence": 51,
+    "aaVariant": "GPT-6.1 Terra (Max)",
+    "aaEngineering": 55,
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1424,
+        "vsPreviousGen": "#121 of 435 on arena.ai · ±7 · 15,132 votes · variant: GPT-6.1 Terra (Max)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 51,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.1 Terra (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 55,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6.1 Terra (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra"
+      }
+    ],
     "keyImprovements": [],
     "knownLimitations": [],
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openrouter.ai/openai/gpt-6.1-terra",
-    "summary": "Proprietary model from OpenAI, listed October 2026. $1.00 input / $5.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed October 2026. Arena text score 1424 (#121 of 435 entries). $1.00 input / $5.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "OpenRouter listing",
         "url": "https://openrouter.ai/openai/gpt-6.1-terra"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/gpt-6-1-terra"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -1428,24 +1783,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 77,
-    "arenaElo": 1441,
-    "arenaVotes": 21568,
+    "arenaRank": 80,
+    "arenaElo": 1444,
+    "arenaVotes": 26203,
     "arenaCI": 5,
     "arenaVariant": "gpt-6-astra-max",
     "aaIntelligence": 57,
     "aaVariant": "GPT-6 Astra (Max)",
+    "aaEngineering": 62,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1441,
-        "vsPreviousGen": "#77 of 414 on arena.ai · ±5 · 21,568 votes · variant: gpt-6-astra-max",
+        "score": 1444,
+        "vsPreviousGen": "#80 of 435 on arena.ai · ±5 · 26,203 votes · variant: gpt-6-astra-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 57,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6 Astra (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6 Astra (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-astra"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 62,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6 Astra (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-astra"
       }
     ],
@@ -1454,7 +1816,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/gpt-6-astra/",
-    "summary": "Proprietary model from OpenAI, listed September 2026. Arena text score 1441 (#77 of 414 entries). $10.00 input / $50.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed September 2026. Arena text score 1444 (#80 of 435 entries). $10.00 input / $50.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1499,24 +1861,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 160,
-    "arenaElo": 1398,
-    "arenaVotes": 23792,
+    "arenaRank": 175,
+    "arenaElo": 1399,
+    "arenaVotes": 28867,
     "arenaCI": 5,
     "arenaVariant": "gpt-6-sol-max",
     "aaIntelligence": 44,
     "aaVariant": "GPT-6 Sol (Max)",
+    "aaEngineering": 49,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1398,
-        "vsPreviousGen": "#160 of 414 on arena.ai · ±5 · 23,792 votes · variant: gpt-6-sol-max",
+        "score": 1399,
+        "vsPreviousGen": "#175 of 435 on arena.ai · ±5 · 28,867 votes · variant: gpt-6-sol-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 44,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6 Sol (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6 Sol (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-sol"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 49,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6 Sol (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-sol"
       }
     ],
@@ -1525,7 +1894,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
-    "summary": "Proprietary model from OpenAI, listed September 2026. Arena text score 1398 (#160 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed September 2026. Arena text score 1399 (#175 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1570,24 +1939,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 169,
-    "arenaElo": 1391,
-    "arenaVotes": 120692,
+    "arenaRank": 188,
+    "arenaElo": 1389,
+    "arenaVotes": 147521,
     "arenaCI": 4,
     "arenaVariant": "gpt-6-luna-max",
     "aaIntelligence": 28,
     "aaVariant": "GPT-6 Luna (Max)",
+    "aaEngineering": 33,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1391,
-        "vsPreviousGen": "#169 of 414 on arena.ai · ±4 · 120,692 votes · variant: gpt-6-luna-max",
+        "score": 1389,
+        "vsPreviousGen": "#188 of 435 on arena.ai · ±4 · 147,521 votes · variant: gpt-6-luna-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 28,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6 Luna (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6 Luna (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-luna"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 33,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-6 Luna (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-luna"
       }
     ],
@@ -1596,7 +1972,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
-    "summary": "Proprietary model from OpenAI, listed September 2026. Arena text score 1391 (#169 of 414 entries). $0.10 input / $0.50 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed September 2026. Arena text score 1389 (#188 of 435 entries). $0.10 input / $0.50 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1641,16 +2017,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 46,
-    "arenaElo": 1457,
-    "arenaVotes": 43730,
+    "arenaRank": 52,
+    "arenaElo": 1458,
+    "arenaVotes": 43525,
     "arenaCI": 4,
     "arenaVariant": "gpt-5.6-sol-xhigh",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1457,
-        "vsPreviousGen": "#46 of 414 on arena.ai · ±4 · 43,730 votes · variant: gpt-5.6-sol-xhigh",
+        "score": 1458,
+        "vsPreviousGen": "#52 of 435 on arena.ai · ±4 · 43,525 votes · variant: gpt-5.6-sol-xhigh",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -1659,7 +2035,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/gpt-5-6/",
-    "summary": "Proprietary model from OpenAI, listed July 2026. Arena text score 1457 (#46 of 414 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed July 2026. Arena text score 1458 (#52 of 435 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1700,24 +2076,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 59,
+    "arenaRank": 66,
     "arenaElo": 1449,
-    "arenaVotes": 48549,
+    "arenaVotes": 48264,
     "arenaCI": 4,
     "arenaVariant": "gpt-5.6-terra-xhigh",
     "aaIntelligence": 32,
     "aaVariant": "GPT-5.6 Terra (Max)",
+    "aaEngineering": 37,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1449,
-        "vsPreviousGen": "#59 of 414 on arena.ai · ±4 · 48,549 votes · variant: gpt-5.6-terra-xhigh",
+        "vsPreviousGen": "#66 of 435 on arena.ai · ±4 · 48,264 votes · variant: gpt-5.6-terra-xhigh",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 32,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-5.6 Terra (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-5.6 Terra (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-terra"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 37,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-5.6 Terra (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-terra"
       }
     ],
@@ -1726,7 +2109,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/gpt-5-6/",
-    "summary": "Proprietary model from OpenAI, listed July 2026. Arena text score 1449 (#59 of 414 entries). $2.00 input / $12.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed July 2026. Arena text score 1449 (#66 of 435 entries). $2.00 input / $12.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1771,24 +2154,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 95,
+    "arenaRank": 105,
     "arenaElo": 1431,
-    "arenaVotes": 40411,
+    "arenaVotes": 40172,
     "arenaCI": 4,
     "arenaVariant": "gpt-5.6-luna-xhigh",
     "aaIntelligence": 24,
     "aaVariant": "GPT-5.6 Luna (Max)",
+    "aaEngineering": 29,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1431,
-        "vsPreviousGen": "#95 of 414 on arena.ai · ±4 · 40,411 votes · variant: gpt-5.6-luna-xhigh",
+        "vsPreviousGen": "#105 of 435 on arena.ai · ±4 · 40,172 votes · variant: gpt-5.6-luna-xhigh",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 24,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-5.6 Luna (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-5.6 Luna (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-luna"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 29,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GPT-5.6 Luna (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-luna"
       }
     ],
@@ -1797,7 +2187,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/gpt-5-6/",
-    "summary": "Proprietary model from OpenAI, listed July 2026. Arena text score 1431 (#95 of 414 entries). $0.20 input / $1.20 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed July 2026. Arena text score 1431 (#105 of 435 entries). $0.20 input / $1.20 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1842,16 +2232,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 33,
+    "arenaRank": 37,
     "arenaElo": 1471,
-    "arenaVotes": 68052,
+    "arenaVotes": 67758,
     "arenaCI": 4,
     "arenaVariant": "gpt-5.5-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1471,
-        "vsPreviousGen": "#33 of 414 on arena.ai · ±4 · 68,052 votes · variant: gpt-5.5-high",
+        "vsPreviousGen": "#37 of 435 on arena.ai · ±4 · 67,758 votes · variant: gpt-5.5-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -1860,7 +2250,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-gpt-5-5/",
-    "summary": "Proprietary model from OpenAI, listed April 2026. Arena text score 1471 (#33 of 414 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed April 2026. Arena text score 1471 (#37 of 435 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1936,16 +2326,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 119,
+    "arenaRank": 133,
     "arenaElo": 1419,
-    "arenaVotes": 26803,
+    "arenaVotes": 26724,
     "arenaCI": 5,
     "arenaVariant": "gpt-5.5-instant",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1419,
-        "vsPreviousGen": "#119 of 414 on arena.ai · ±5 · 26,803 votes · variant: gpt-5.5-instant",
+        "vsPreviousGen": "#133 of 435 on arena.ai · ±5 · 26,724 votes · variant: gpt-5.5-instant",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -1954,7 +2344,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/gpt-5-5-instant",
-    "summary": "Proprietary model from OpenAI. Arena text score 1419 (#119 of 414 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI. Arena text score 1419 (#133 of 435 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -1991,16 +2381,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 36,
+    "arenaRank": 41,
     "arenaElo": 1469,
-    "arenaVotes": 63892,
+    "arenaVotes": 63694,
     "arenaCI": 4,
     "arenaVariant": "gpt-5.4-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1469,
-        "vsPreviousGen": "#36 of 414 on arena.ai · ±4 · 63,892 votes · variant: gpt-5.4-high",
+        "vsPreviousGen": "#41 of 435 on arena.ai · ±4 · 63,694 votes · variant: gpt-5.4-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -2009,7 +2399,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://platform.openai.com/docs/models/gpt-5.4",
-    "summary": "Proprietary model from OpenAI, listed March 2026. Arena text score 1469 (#36 of 414 entries). $2.50 input / $15.00 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Proprietary model from OpenAI, listed March 2026. Arena text score 1469 (#41 of 435 entries). $2.50 input / $15.00 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2050,16 +2440,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 140,
+    "arenaRank": 154,
     "arenaElo": 1412,
-    "arenaVotes": 62577,
+    "arenaVotes": 62380,
     "arenaCI": 4,
     "arenaVariant": "gpt-5.4-mini-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1412,
-        "vsPreviousGen": "#140 of 414 on arena.ai · ±4 · 62,577 votes · variant: gpt-5.4-mini-high",
+        "vsPreviousGen": "#154 of 435 on arena.ai · ±4 · 62,380 votes · variant: gpt-5.4-mini-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -2068,7 +2458,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
-    "summary": "Proprietary model from OpenAI, listed March 2026. Arena text score 1412 (#140 of 414 entries). $0.75 input / $4.50 output per 1M tokens. 400K tokens context.",
+    "summary": "Proprietary model from OpenAI, listed March 2026. Arena text score 1412 (#154 of 435 entries). $0.75 input / $4.50 output per 1M tokens. 400K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2145,7 +2535,7 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 57,
+    "arenaRank": 63,
     "arenaElo": 1450,
     "arenaVotes": 34367,
     "arenaCI": 4,
@@ -2154,7 +2544,7 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1450,
-        "vsPreviousGen": "#57 of 414 on arena.ai · ±4 · 34,367 votes · variant: gpt-5.3-chat-latest",
+        "vsPreviousGen": "#63 of 435 on arena.ai · ±4 · 34,367 votes · variant: gpt-5.3-chat-latest",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -2163,7 +2553,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/gpt-5-3-instant/",
-    "summary": "Proprietary model from OpenAI. Arena text score 1450 (#57 of 414 entries). $1.75 input / $14.00 output per 1M tokens. 128K tokens context.",
+    "summary": "Proprietary model from OpenAI. Arena text score 1450 (#63 of 435 entries). $1.75 input / $14.00 output per 1M tokens. 128K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2200,7 +2590,7 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 23,
+    "arenaRank": 29,
     "arenaElo": 1476,
     "arenaVotes": 36007,
     "arenaCI": 4,
@@ -2209,7 +2599,7 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1476,
-        "vsPreviousGen": "#23 of 414 on arena.ai · ±4 · 36,007 votes · variant: gpt-5.2-chat-latest-20260210",
+        "vsPreviousGen": "#29 of 435 on arena.ai · ±4 · 36,007 votes · variant: gpt-5.2-chat-latest-20260210",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -2218,7 +2608,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://developers.openai.com/api/docs/models/gpt-5.2-chat-latest",
-    "summary": "Proprietary model from OpenAI, listed December 2025. Arena text score 1476 (#23 of 414 entries). $1.75 input / $14.00 output per 1M tokens. 128K tokens context.",
+    "summary": "Proprietary model from OpenAI, listed December 2025. Arena text score 1476 (#29 of 435 entries). $1.75 input / $14.00 output per 1M tokens. 128K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2259,16 +2649,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 131,
+    "arenaRank": 144,
     "arenaElo": 1416,
-    "arenaVotes": 49175,
+    "arenaVotes": 49117,
     "arenaCI": 4,
     "arenaVariant": "gpt-5.2-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1416,
-        "vsPreviousGen": "#131 of 414 on arena.ai · ±4 · 49,175 votes · variant: gpt-5.2-high",
+        "vsPreviousGen": "#144 of 435 on arena.ai · ±4 · 49,117 votes · variant: gpt-5.2-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -2283,7 +2673,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-gpt-5-2",
-    "summary": "Proprietary model from OpenAI, listed December 2025. Arena text score 1416 (#131 of 414 entries). $1.75 input / $14.00 output per 1M tokens. 400K tokens context.",
+    "summary": "Proprietary model from OpenAI, listed December 2025. Arena text score 1416 (#144 of 435 entries). $1.75 input / $14.00 output per 1M tokens. 400K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2415,16 +2805,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 75,
-    "arenaElo": 1442,
-    "arenaVotes": 41354,
+    "arenaRank": 84,
+    "arenaElo": 1443,
+    "arenaVotes": 41312,
     "arenaCI": 4,
     "arenaVariant": "gpt-5.1-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1442,
-        "vsPreviousGen": "#75 of 414 on arena.ai · ±4 · 41,354 votes · variant: gpt-5.1-high",
+        "score": 1443,
+        "vsPreviousGen": "#84 of 435 on arena.ai · ±4 · 41,312 votes · variant: gpt-5.1-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -2439,7 +2829,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/gpt-5-1/",
-    "summary": "Proprietary model from OpenAI, listed November 2025. Arena text score 1442 (#75 of 414 entries). $1.25 input / $10.00 output per 1M tokens. 400K tokens context.",
+    "summary": "Proprietary model from OpenAI, listed November 2025. Arena text score 1443 (#84 of 435 entries). $1.25 input / $10.00 output per 1M tokens. 400K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2533,16 +2923,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 149,
+    "arenaRank": 163,
     "arenaElo": 1406,
-    "arenaVotes": 31621,
+    "arenaVotes": 31597,
     "arenaCI": 4,
     "arenaVariant": "gpt-5-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1406,
-        "vsPreviousGen": "#149 of 414 on arena.ai · ±4 · 31,621 votes · variant: gpt-5-high",
+        "vsPreviousGen": "#163 of 435 on arena.ai · ±4 · 31,597 votes · variant: gpt-5-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -2557,7 +2947,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://platform.openai.com/docs/models/gpt-5",
-    "summary": "Proprietary model from OpenAI, listed August 2025. Arena text score 1406 (#149 of 414 entries). $1.25 input / $10.00 output per 1M tokens. 400K tokens context.",
+    "summary": "Proprietary model from OpenAI, listed August 2025. Arena text score 1406 (#163 of 435 entries). $1.25 input / $10.00 output per 1M tokens. 400K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2602,16 +2992,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 183,
+    "arenaRank": 200,
     "arenaElo": 1374,
-    "arenaVotes": 26691,
+    "arenaVotes": 26671,
     "arenaCI": 5,
     "arenaVariant": "gpt-5-mini-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1374,
-        "vsPreviousGen": "#183 of 414 on arena.ai · ±5 · 26,691 votes · variant: gpt-5-mini-high",
+        "vsPreviousGen": "#200 of 435 on arena.ai · ±5 · 26,671 votes · variant: gpt-5-mini-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -2626,7 +3016,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://platform.openai.com/docs/models/gpt-5-mini",
-    "summary": "Proprietary model from OpenAI, listed August 2025. Arena text score 1374 (#183 of 414 entries). $0.25 input / $2.00 output per 1M tokens. 400K tokens context.",
+    "summary": "Proprietary model from OpenAI, listed August 2025. Arena text score 1374 (#200 of 435 entries). $0.25 input / $2.00 output per 1M tokens. 400K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2668,16 +3058,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 143,
+    "arenaRank": 157,
     "arenaElo": 1410,
-    "arenaVotes": 58788,
+    "arenaVotes": 58745,
     "arenaCI": 4,
     "arenaVariant": "o3-2025-04-16",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1410,
-        "vsPreviousGen": "#143 of 414 on arena.ai · ±4 · 58,788 votes · variant: o3-2025-04-16",
+        "vsPreviousGen": "#157 of 435 on arena.ai · ±4 · 58,745 votes · variant: o3-2025-04-16",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -2698,7 +3088,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-o3-and-o4-mini/",
-    "summary": "Proprietary model from OpenAI. Arena text score 1410 (#143 of 414 entries). $2.00 input / $8.00 output per 1M tokens. 200K tokens context.",
+    "summary": "Proprietary model from OpenAI. Arena text score 1410 (#157 of 435 entries). $2.00 input / $8.00 output per 1M tokens. 200K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2740,16 +3130,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 204,
+    "arenaRank": 224,
     "arenaElo": 1353,
-    "arenaVotes": 44781,
+    "arenaVotes": 44756,
     "arenaCI": 4,
     "arenaVariant": "o4-mini-2025-04-16",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1353,
-        "vsPreviousGen": "#204 of 414 on arena.ai · ±4 · 44,781 votes · variant: o4-mini-2025-04-16",
+        "vsPreviousGen": "#224 of 435 on arena.ai · ±4 · 44,756 votes · variant: o4-mini-2025-04-16",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -2764,7 +3154,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-o3-and-o4-mini/",
-    "summary": "Proprietary model from OpenAI. Arena text score 1353 (#204 of 414 entries). $1.10 input / $4.40 output per 1M tokens. 200K tokens context.",
+    "summary": "Proprietary model from OpenAI. Arena text score 1353 (#224 of 435 entries). $1.10 input / $4.40 output per 1M tokens. 200K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2802,18 +3192,19 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (openai/gpt-oss-120b)",
-    "arenaRank": 192,
+    "arenaRank": 212,
     "arenaElo": 1365,
-    "arenaVotes": 30104,
+    "arenaVotes": 30074,
     "arenaCI": 4,
     "arenaVariant": "gpt-oss-120b",
     "aaIntelligence": 4,
     "aaVariant": "gpt-oss-120b (High)",
+    "aaEngineering": 11,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1365,
-        "vsPreviousGen": "#192 of 414 on arena.ai · ±4 · 30,104 votes · variant: gpt-oss-120b",
+        "vsPreviousGen": "#212 of 435 on arena.ai · ±4 · 30,074 votes · variant: gpt-oss-120b",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -2825,7 +3216,13 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 4,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: gpt-oss-120b (High) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: gpt-oss-120b (High) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-oss-120b"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 11,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: gpt-oss-120b (High) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gpt-oss-120b"
       }
     ],
@@ -2834,7 +3231,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-gpt-oss/",
-    "summary": "Open Weights model from OpenAI, listed August 2025. Arena text score 1365 (#192 of 414 entries). $0.09 input / $0.36 output per 1M tokens. 128K tokens context.",
+    "summary": "Open Weights model from OpenAI, listed August 2025. Arena text score 1365 (#212 of 435 entries). $0.09 input / $0.36 output per 1M tokens. 128K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2885,16 +3282,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (openai/gpt-oss-20b)",
-    "arenaRank": 261,
+    "arenaRank": 280,
     "arenaElo": 1288,
-    "arenaVotes": 10393,
+    "arenaVotes": 10392,
     "arenaCI": 6,
     "arenaVariant": "gpt-oss-20b",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1288,
-        "vsPreviousGen": "#261 of 414 on arena.ai · ±6 · 10,393 votes · variant: gpt-oss-20b",
+        "vsPreviousGen": "#280 of 435 on arena.ai · ±6 · 10,392 votes · variant: gpt-oss-20b",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -2903,7 +3300,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openai.com/index/introducing-gpt-oss/",
-    "summary": "Open Weights model from OpenAI, listed August 2025. Arena text score 1288 (#261 of 414 entries). $0.03 input / $0.13 output per 1M tokens. 128K tokens context.",
+    "summary": "Open Weights model from OpenAI, listed August 2025. Arena text score 1288 (#280 of 435 entries). $0.03 input / $0.13 output per 1M tokens. 128K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2950,13 +3347,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
+    "arenaRank": 4,
+    "arenaElo": 1521,
+    "arenaVotes": 13288,
+    "arenaCI": 6,
+    "arenaVariant": "Gemini 4 Neon (xHigh)",
     "aaIntelligence": 62,
     "aaVariant": "Gemini 4 Neon (Xhigh)",
+    "aaEngineering": 67,
     "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1521,
+        "vsPreviousGen": "#4 of 435 on arena.ai · ±6 · 13,288 votes · variant: Gemini 4 Neon (xHigh)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 62,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 67,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon"
       }
     ],
@@ -2965,7 +3380,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-    "summary": "Proprietary model from Google DeepMind, listed November 2026. $3.00 input / $15.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed November 2026. Arena text score 1521 (#4 of 435 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -2978,6 +3393,10 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "OpenRouter listing",
         "url": "https://openrouter.ai/google/gemini-4-neon"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
       },
       {
         "label": "Artificial Analysis",
@@ -3004,22 +3423,39 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": 1048576,
     "parameters": "Not disclosed",
     "pricing": {
-      "inputPer1M": 2,
-      "outputPer1M": 10,
-      "cachedInputPer1M": 0.1,
-      "source": "Gemini API pricing",
-      "note": "Introductory price through Nov 30, 2026; $4.00 / $20.00 starting Dec 1, 2026"
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "cachedInputPer1M": 0.2,
+      "source": "Gemini API pricing"
     },
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
+    "arenaRank": 2,
+    "arenaElo": 1538,
+    "arenaVotes": 11605,
+    "arenaCI": 7,
+    "arenaVariant": "Gemini 4 Carbon (High)",
     "aaIntelligence": 60,
     "aaVariant": "Gemini 4 Carbon (High)",
+    "aaEngineering": 65,
     "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1538,
+        "vsPreviousGen": "#2 of 435 on arena.ai · ±7 · 11,605 votes · variant: Gemini 4 Carbon (High)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 60,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Carbon (High) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Carbon (High) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 65,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Carbon (High) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon"
       }
     ],
@@ -3027,11 +3463,20 @@ export const ALL_MODELS: AIModel[] = [
     "knownLimitations": [],
     "realWorldApplications": [],
     "architectureNotes": "",
-    "summary": "Proprietary model from Google DeepMind, listed November 2026. $2.00 input / $10.00 output per 1M tokens. 1M tokens context.",
+    "link": "https://openrouter.ai/google/gemini-4-carbon",
+    "summary": "Proprietary model from Google DeepMind, listed November 2026. Arena text score 1538 (#2 of 435 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Gemini API pricing",
         "url": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/google/gemini-4-carbon"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
       },
       {
         "label": "Artificial Analysis",
@@ -3066,13 +3511,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
+    "arenaRank": 7,
+    "arenaElo": 1507,
+    "arenaVotes": 12415,
+    "arenaCI": 6,
+    "arenaVariant": "Gemini 4 Hydrogen (xHigh)",
     "aaIntelligence": 54,
     "aaVariant": "Gemini 4 Hydrogen (Xhigh)",
+    "aaEngineering": 60,
     "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1507,
+        "vsPreviousGen": "#7 of 435 on arena.ai · ±6 · 12,415 votes · variant: Gemini 4 Hydrogen (xHigh)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 54,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 60,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
       }
     ],
@@ -3081,7 +3544,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-    "summary": "Proprietary model from Google DeepMind, listed November 2026. $1.50 input / $7.50 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed November 2026. Arena text score 1507 (#7 of 435 entries). $1.50 input / $7.50 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3092,8 +3555,56 @@ export const ALL_MODELS: AIModel[] = [
         "url": "https://ai.google.dev/gemini-api/docs/pricing"
       },
       {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/google/gemini-4-hydrogen"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      },
+      {
         "label": "Artificial Analysis",
         "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-gemini-4-live",
+    "name": "Gemini 4 Live",
+    "developer": "Google DeepMind",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Multimodal Foundation",
+    "modalities": [
+      "Text",
+      "Audio",
+      "Image",
+      "Video"
+    ],
+    "contextWindow": "Not listed",
+    "contextTokens": null,
+    "parameters": "Not disclosed",
+    "pricing": {
+      "inputPer1M": 0.75,
+      "outputPer1M": 4.5,
+      "source": "Gemini API pricing",
+      "note": "Text price. Audio: $3.00 in / $12.00 out; Image/Video: $1.00 in per 1M tokens"
+    },
+    "openSourceStatus": "Proprietary API",
+    "license": "Proprietary",
+    "hardwareRequirements": "Hosted API",
+    "benchmarks": [],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://ai.google.dev/gemini-api/docs/pricing",
+    "summary": "Proprietary model from Google DeepMind, listed November 2026. $0.75 input / $4.50 output per 1M tokens.",
+    "sources": [
+      {
+        "label": "Official page",
+        "url": "https://ai.google.dev/gemini-api/docs/pricing"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -3124,24 +3635,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 1,
-    "arenaElo": 1528,
-    "arenaVotes": 28856,
+    "arenaRank": 3,
+    "arenaElo": 1531,
+    "arenaVotes": 44618,
     "arenaCI": 5,
     "arenaVariant": "gemini-4-argon-high",
     "aaIntelligence": 51,
     "aaVariant": "Gemini 4 Argon (High)",
+    "aaEngineering": 57,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1528,
-        "vsPreviousGen": "#1 of 414 on arena.ai · ±5 · 28,856 votes · variant: gemini-4-argon-high",
+        "score": 1531,
+        "vsPreviousGen": "#3 of 435 on arena.ai · ±5 · 44,618 votes · variant: gemini-4-argon-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 51,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Argon (High) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Argon (High) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 57,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 4 Argon (High) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon"
       }
     ],
@@ -3150,7 +3668,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-    "summary": "Proprietary model from Google DeepMind, listed October 2026. Arena text score 1528 (#1 of 414 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed October 2026. Arena text score 1531 (#3 of 435 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3167,6 +3685,48 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "Artificial Analysis",
         "url": "https://artificialanalysis.ai/models/gemini-4-argon"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-gemini-omni-1-2-flash",
+    "name": "Gemini Omni 1.2 Flash",
+    "developer": "Google DeepMind",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Compact / Edge",
+    "modalities": [
+      "Text",
+      "Video",
+      "Vision"
+    ],
+    "contextWindow": "128K tokens",
+    "contextTokens": 131072,
+    "parameters": "Not disclosed",
+    "pricing": {
+      "inputPer1M": 1.5,
+      "outputPer1M": 9,
+      "source": "Gemini API pricing"
+    },
+    "openSourceStatus": "Proprietary API",
+    "license": "Proprietary",
+    "hardwareRequirements": "Hosted API",
+    "benchmarks": [],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/google/gemini-omni-1.2-flash",
+    "summary": "Proprietary model from Google DeepMind, listed November 2026. $1.50 input / $9.00 output per 1M tokens. 128K tokens context.",
+    "sources": [
+      {
+        "label": "Gemini API pricing",
+        "url": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/google/gemini-omni-1.2-flash"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -3198,24 +3758,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 7,
-    "arenaElo": 1501,
-    "arenaVotes": 76031,
+    "arenaRank": 12,
+    "arenaElo": 1499,
+    "arenaVotes": 104374,
     "arenaCI": 4,
     "arenaVariant": "gemini-3.8-flash-high",
     "aaIntelligence": 31,
     "aaVariant": "Gemini 3.8 Flash (High)",
+    "aaEngineering": 39,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1501,
-        "vsPreviousGen": "#7 of 414 on arena.ai · ±4 · 76,031 votes · variant: gemini-3.8-flash-high",
+        "score": 1499,
+        "vsPreviousGen": "#12 of 435 on arena.ai · ±4 · 104,374 votes · variant: gemini-3.8-flash-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 31,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 3.8 Flash (High) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 3.8 Flash (High) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-3-8-flash"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 39,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 3.8 Flash (High) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gemini-3-8-flash"
       }
     ],
@@ -3224,7 +3791,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
-    "summary": "Proprietary model from Google DeepMind, listed September 2026. Arena text score 1501 (#7 of 414 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed September 2026. Arena text score 1499 (#12 of 435 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3353,16 +3920,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 13,
-    "arenaElo": 1489,
-    "arenaVotes": 33059,
+    "arenaRank": 18,
+    "arenaElo": 1490,
+    "arenaVotes": 32832,
     "arenaCI": 5,
     "arenaVariant": "gemini-3.7-flash-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1489,
-        "vsPreviousGen": "#13 of 414 on arena.ai · ±5 · 33,059 votes · variant: gemini-3.7-flash-high",
+        "score": 1490,
+        "vsPreviousGen": "#18 of 435 on arena.ai · ±5 · 32,832 votes · variant: gemini-3.7-flash-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -3371,7 +3938,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
-    "summary": "Proprietary model from Google DeepMind, listed August 2026. Arena text score 1489 (#13 of 414 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed August 2026. Arena text score 1490 (#18 of 435 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3415,16 +3982,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 20,
+    "arenaRank": 27,
     "arenaElo": 1479,
-    "arenaVotes": 35239,
+    "arenaVotes": 35035,
     "arenaCI": 4,
     "arenaVariant": "gemini-3.6-flash-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1479,
-        "vsPreviousGen": "#20 of 414 on arena.ai · ±4 · 35,239 votes · variant: gemini-3.6-flash-high",
+        "vsPreviousGen": "#27 of 435 on arena.ai · ±4 · 35,035 votes · variant: gemini-3.6-flash-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -3433,7 +4000,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
-    "summary": "Proprietary model from Google DeepMind, listed July 2026. Arena text score 1479 (#20 of 414 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed July 2026. Arena text score 1479 (#27 of 435 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3480,16 +4047,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 17,
+    "arenaRank": 22,
     "arenaElo": 1483,
-    "arenaVotes": 47406,
+    "arenaVotes": 47151,
     "arenaCI": 4,
     "arenaVariant": "gemini-3.5-flash-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1483,
-        "vsPreviousGen": "#17 of 414 on arena.ai · ±4 · 47,406 votes · variant: gemini-3.5-flash-high",
+        "vsPreviousGen": "#22 of 435 on arena.ai · ±4 · 47,151 votes · variant: gemini-3.5-flash-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -3498,7 +4065,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
-    "summary": "Proprietary model from Google DeepMind, listed May 2026. Arena text score 1483 (#17 of 414 entries). $1.50 input / $9.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed May 2026. Arena text score 1483 (#22 of 435 entries). $1.50 input / $9.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3541,24 +4108,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 92,
+    "arenaRank": 101,
     "arenaElo": 1435,
-    "arenaVotes": 34934,
-    "arenaCI": 4,
+    "arenaVotes": 34760,
+    "arenaCI": 5,
     "arenaVariant": "gemini-3.5-flash-lite",
     "aaIntelligence": 12,
     "aaVariant": "Gemini 3.5 Flash-Lite",
+    "aaEngineering": 21,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1435,
-        "vsPreviousGen": "#92 of 414 on arena.ai · ±4 · 34,934 votes · variant: gemini-3.5-flash-lite",
+        "vsPreviousGen": "#101 of 435 on arena.ai · ±5 · 34,760 votes · variant: gemini-3.5-flash-lite",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 12,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 3.5 Flash-Lite · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 3.5 Flash-Lite · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-3-5-flash-lite"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 21,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 3.5 Flash-Lite · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gemini-3-5-flash-lite"
       }
     ],
@@ -3567,7 +4141,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
-    "summary": "Proprietary model from Google DeepMind, listed July 2026. Arena text score 1435 (#92 of 414 entries). $0.30 input / $2.50 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed July 2026. Arena text score 1435 (#101 of 435 entries). $0.30 input / $2.50 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3619,16 +4193,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 18,
+    "arenaRank": 24,
     "arenaElo": 1480,
-    "arenaVotes": 131773,
+    "arenaVotes": 131266,
     "arenaCI": 3,
     "arenaVariant": "gemini-3.1-pro-preview",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1480,
-        "vsPreviousGen": "#18 of 414 on arena.ai · ±3 · 131,773 votes · variant: gemini-3.1-pro-preview",
+        "vsPreviousGen": "#24 of 435 on arena.ai · ±3 · 131,266 votes · variant: gemini-3.1-pro-preview",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -3637,7 +4211,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
-    "summary": "Proprietary model from Google DeepMind, listed February 2026. Arena text score 1480 (#18 of 414 entries). $2.00 input / $12.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed February 2026. Arena text score 1480 (#24 of 435 entries). $2.00 input / $12.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3684,24 +4258,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 132,
+    "arenaRank": 145,
     "arenaElo": 1416,
-    "arenaVotes": 63402,
+    "arenaVotes": 63265,
     "arenaCI": 4,
     "arenaVariant": "gemini-3.1-flash-lite-preview",
     "aaIntelligence": 6,
     "aaVariant": "Gemini 3.1 Flash-Lite",
+    "aaEngineering": 15,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1416,
-        "vsPreviousGen": "#132 of 414 on arena.ai · ±4 · 63,402 votes · variant: gemini-3.1-flash-lite-preview",
+        "vsPreviousGen": "#145 of 435 on arena.ai · ±4 · 63,265 votes · variant: gemini-3.1-flash-lite-preview",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 6,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 3.1 Flash-Lite · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 3.1 Flash-Lite · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-3-1-flash-lite-preview"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 15,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemini 3.1 Flash-Lite · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gemini-3-1-flash-lite-preview"
       }
     ],
@@ -3710,7 +4291,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite",
-    "summary": "Proprietary model from Google DeepMind, listed May 2026. Arena text score 1416 (#132 of 414 entries). $0.25 input / $1.50 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed May 2026. Arena text score 1416 (#145 of 435 entries). $0.25 input / $1.50 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3756,16 +4337,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 19,
+    "arenaRank": 25,
     "arenaElo": 1480,
-    "arenaVotes": 41794,
+    "arenaVotes": 41745,
     "arenaCI": 4,
     "arenaVariant": "gemini-3-pro",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1480,
-        "vsPreviousGen": "#19 of 414 on arena.ai · ±4 · 41,794 votes · variant: gemini-3-pro",
+        "vsPreviousGen": "#25 of 435 on arena.ai · ±4 · 41,745 votes · variant: gemini-3-pro",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -3780,7 +4361,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "http://aistudio.google.com/app/prompts/new_chat?model=gemini-3-pro-preview",
-    "summary": "Proprietary model from Google DeepMind, listed November 2025. Arena text score 1480 (#19 of 414 entries). $2.00 input / $12.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed November 2025. Arena text score 1480 (#25 of 435 entries). $2.00 input / $12.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3823,16 +4404,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 39,
+    "arenaRank": 45,
     "arenaElo": 1466,
-    "arenaVotes": 31096,
+    "arenaVotes": 31054,
     "arenaCI": 4,
     "arenaVariant": "gemini-3-flash",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1466,
-        "vsPreviousGen": "#39 of 414 on arena.ai · ±4 · 31,096 votes · variant: gemini-3-flash",
+        "vsPreviousGen": "#45 of 435 on arena.ai · ±4 · 31,054 votes · variant: gemini-3-flash",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -3847,7 +4428,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://blog.google/products/gemini/gemini-3-flash",
-    "summary": "Proprietary model from Google DeepMind, listed December 2025. Arena text score 1466 (#39 of 414 entries). $0.50 input / $3.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind, listed December 2025. Arena text score 1466 (#45 of 435 entries). $0.50 input / $3.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3895,16 +4476,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 44,
+    "arenaRank": 51,
     "arenaElo": 1458,
-    "arenaVotes": 124637,
+    "arenaVotes": 124505,
     "arenaCI": 2,
     "arenaVariant": "gemini-2.5-pro",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1458,
-        "vsPreviousGen": "#44 of 414 on arena.ai · ±2 · 124,637 votes · variant: gemini-2.5-pro",
+        "vsPreviousGen": "#51 of 435 on arena.ai · ±2 · 124,505 votes · variant: gemini-2.5-pro",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -3919,7 +4500,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "http://aistudio.google.com/app/prompts/new_chat?model=gemini-2.5-pro",
-    "summary": "Proprietary model from Google DeepMind. Arena text score 1458 (#44 of 414 entries). $1.25 input / $10.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Google DeepMind. Arena text score 1458 (#51 of 435 entries). $1.25 input / $10.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -3963,24 +4544,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (google/gemma-4-31B-it)",
-    "arenaRank": 73,
+    "arenaRank": 81,
     "arenaElo": 1443,
-    "arenaVotes": 6118,
+    "arenaVotes": 6102,
     "arenaCI": 7,
     "arenaVariant": "gemma-4-31b",
     "aaIntelligence": 4,
     "aaVariant": "Gemma 4 31B (Reasoning)",
+    "aaEngineering": 12,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1443,
-        "vsPreviousGen": "#73 of 414 on arena.ai · ±7 · 6,118 votes · variant: gemma-4-31b",
+        "vsPreviousGen": "#81 of 435 on arena.ai · ±7 · 6,102 votes · variant: gemma-4-31b",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 4,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemma 4 31B (Reasoning) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemma 4 31B (Reasoning) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemma-4-31b"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 12,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemma 4 31B (Reasoning) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gemma-4-31b"
       }
     ],
@@ -3989,7 +4577,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://aistudio.google.com/app/prompts/new_chat?model=gemma-4-31b-it",
-    "summary": "Open Weights model from Google DeepMind, listed April 2026. Arena text score 1443 (#73 of 414 entries). $0.20 input / $0.40 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Google DeepMind, listed April 2026. Arena text score 1443 (#81 of 435 entries). $0.20 input / $0.40 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4030,32 +4618,39 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": 262144,
     "parameters": "26B total, 4B active (MoE)",
     "pricing": {
-      "inputPer1M": 0.0765,
-      "outputPer1M": 0.2295,
-      "cachedInputPer1M": 0.0382,
+      "inputPer1M": 0.09,
+      "outputPer1M": 0.27,
+      "cachedInputPer1M": 0.045,
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (google/gemma-4-26B-A4B-it)",
-    "arenaRank": 93,
-    "arenaElo": 1434,
-    "arenaVotes": 6060,
+    "arenaRank": 102,
+    "arenaElo": 1435,
+    "arenaVotes": 6055,
     "arenaCI": 7,
     "arenaVariant": "gemma-4-26b-a4b",
     "aaIntelligence": 4,
     "aaVariant": "Gemma 4 26B A4B (Reasoning)",
+    "aaEngineering": 11,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1434,
-        "vsPreviousGen": "#93 of 414 on arena.ai · ±7 · 6,060 votes · variant: gemma-4-26b-a4b",
+        "score": 1435,
+        "vsPreviousGen": "#102 of 435 on arena.ai · ±7 · 6,055 votes · variant: gemma-4-26b-a4b",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 4,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemma 4 26B A4B (Reasoning) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemma 4 26B A4B (Reasoning) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemma-4-26b-a4b"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 11,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Gemma 4 26B A4B (Reasoning) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/gemma-4-26b-a4b"
       }
     ],
@@ -4064,7 +4659,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://aistudio.google.com/app/prompts/new_chat?model=gemma-4-26b-a4b-it",
-    "summary": "Open Weights model from Google DeepMind, listed April 2026. Arena text score 1434 (#93 of 414 entries). $0.08 input / $0.23 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Google DeepMind, listed April 2026. Arena text score 1435 (#102 of 435 entries). $0.09 input / $0.27 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4113,24 +4708,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 158,
-    "arenaElo": 1401,
-    "arenaVotes": 26362,
+    "arenaRank": 174,
+    "arenaElo": 1399,
+    "arenaVotes": 33482,
     "arenaCI": 5,
     "arenaVariant": "grok-4.7-xhigh",
     "aaIntelligence": 35,
     "aaVariant": "Grok 4.7 (Xhigh)",
+    "aaEngineering": 42,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1401,
-        "vsPreviousGen": "#158 of 414 on arena.ai · ±5 · 26,362 votes · variant: grok-4.7-xhigh",
+        "score": 1399,
+        "vsPreviousGen": "#174 of 435 on arena.ai · ±5 · 33,482 votes · variant: grok-4.7-xhigh",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 35,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/grok-4-7"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 42,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/grok-4-7"
       }
     ],
@@ -4139,7 +4741,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://docs.x.ai/developers/models/grok-4.7",
-    "summary": "Proprietary model from xAI, listed September 2026. Arena text score 1401 (#158 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.",
+    "summary": "Proprietary model from xAI, listed September 2026. Arena text score 1399 (#174 of 435 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4184,24 +4786,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 97,
+    "arenaRank": 107,
     "arenaElo": 1430,
-    "arenaVotes": 34413,
+    "arenaVotes": 34231,
     "arenaCI": 5,
     "arenaVariant": "grok-4.6-high",
     "aaIntelligence": 31,
     "aaVariant": "Grok 4.6 (Xhigh)",
+    "aaEngineering": 37,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1430,
-        "vsPreviousGen": "#97 of 414 on arena.ai · ±5 · 34,413 votes · variant: grok-4.6-high",
+        "vsPreviousGen": "#107 of 435 on arena.ai · ±5 · 34,231 votes · variant: grok-4.6-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 31,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Grok 4.6 (Xhigh) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Grok 4.6 (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/grok-4-6-xhigh"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 37,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Grok 4.6 (Xhigh) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/grok-4-6-xhigh"
       }
     ],
@@ -4210,7 +4819,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://docs.x.ai/developers/models/grok-4.6",
-    "summary": "Proprietary model from xAI, listed August 2026. Arena text score 1430 (#97 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.",
+    "summary": "Proprietary model from xAI, listed August 2026. Arena text score 1430 (#107 of 435 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4255,16 +4864,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 62,
+    "arenaRank": 69,
     "arenaElo": 1448,
-    "arenaVotes": 38965,
+    "arenaVotes": 38779,
     "arenaCI": 4,
     "arenaVariant": "grok-4.5",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1448,
-        "vsPreviousGen": "#62 of 414 on arena.ai · ±4 · 38,965 votes · variant: grok-4.5",
+        "vsPreviousGen": "#69 of 435 on arena.ai · ±4 · 38,779 votes · variant: grok-4.5",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4273,7 +4882,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://docs.x.ai/developers/models/grok-4.5",
-    "summary": "Proprietary model from xAI, listed July 2026. Arena text score 1448 (#62 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.",
+    "summary": "Proprietary model from xAI, listed July 2026. Arena text score 1448 (#69 of 435 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4314,16 +4923,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 162,
+    "arenaRank": 178,
     "arenaElo": 1397,
-    "arenaVotes": 69922,
+    "arenaVotes": 69687,
     "arenaCI": 4,
     "arenaVariant": "grok-4.3",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1397,
-        "vsPreviousGen": "#162 of 414 on arena.ai · ±4 · 69,922 votes · variant: grok-4.3",
+        "vsPreviousGen": "#178 of 435 on arena.ai · ±4 · 69,687 votes · variant: grok-4.3",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4332,7 +4941,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://docs.x.ai/developers/models/grok-4.3",
-    "summary": "Proprietary model from xAI, listed April 2026. Arena text score 1397 (#162 of 414 entries). $1.25 input / $2.50 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from xAI, listed April 2026. Arena text score 1397 (#178 of 435 entries). $1.25 input / $2.50 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4373,16 +4982,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 68,
+    "arenaRank": 77,
     "arenaElo": 1445,
-    "arenaVotes": 27570,
+    "arenaVotes": 27508,
     "arenaCI": 5,
     "arenaVariant": "grok-4.20-beta1",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1445,
-        "vsPreviousGen": "#68 of 414 on arena.ai · ±5 · 27,570 votes · variant: grok-4.20-beta1",
+        "vsPreviousGen": "#77 of 435 on arena.ai · ±5 · 27,508 votes · variant: grok-4.20-beta1",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4391,7 +5000,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://grok.com/",
-    "summary": "Proprietary model from xAI, listed March 2026. Arena text score 1445 (#68 of 414 entries). $1.25 input / $2.50 output per 1M tokens. 2M tokens context.",
+    "summary": "Proprietary model from xAI, listed March 2026. Arena text score 1445 (#77 of 435 entries). $1.25 input / $2.50 output per 1M tokens. 2M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4429,16 +5038,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 86,
+    "arenaRank": 96,
     "arenaElo": 1437,
-    "arenaVotes": 65914,
+    "arenaVotes": 65804,
     "arenaCI": 3,
     "arenaVariant": "grok-4.1-thinking",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1437,
-        "vsPreviousGen": "#86 of 414 on arena.ai · ±3 · 65,914 votes · variant: grok-4.1-thinking",
+        "vsPreviousGen": "#96 of 435 on arena.ai · ±3 · 65,804 votes · variant: grok-4.1-thinking",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4447,7 +5056,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://x.ai/news/grok-4-1",
-    "summary": "Proprietary model from xAI, listed November 2025. Arena text score 1437 (#86 of 414 entries).",
+    "summary": "Proprietary model from xAI, listed November 2025. Arena text score 1437 (#96 of 435 entries).",
     "sources": [
       {
         "label": "Official page",
@@ -4481,16 +5090,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 141,
+    "arenaRank": 155,
     "arenaElo": 1411,
-    "arenaVotes": 39568,
+    "arenaVotes": 39531,
     "arenaCI": 4,
     "arenaVariant": "grok-4-0709",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1411,
-        "vsPreviousGen": "#141 of 414 on arena.ai · ±4 · 39,568 votes · variant: grok-4-0709",
+        "vsPreviousGen": "#155 of 435 on arena.ai · ±4 · 39,531 votes · variant: grok-4-0709",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4499,7 +5108,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://docs.x.ai/docs/models/grok-4-0709",
-    "summary": "Proprietary model from xAI, listed July 2025. Arena text score 1411 (#141 of 414 entries). $1.25 input / $2.50 output per 1M tokens. 256K tokens context.",
+    "summary": "Proprietary model from xAI, listed July 2025. Arena text score 1411 (#155 of 435 entries). $1.25 input / $2.50 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4526,23 +5135,23 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": null,
     "parameters": "Not disclosed",
     "pricing": {
-      "inputPer1M": 0.2,
-      "outputPer1M": 0.5,
-      "source": "arena.ai model listing"
+      "note": "No public per-token price",
+      "inputPer1M": null,
+      "outputPer1M": null
     },
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 159,
-    "arenaElo": 1400,
-    "arenaVotes": 18174,
-    "arenaCI": 5,
-    "arenaVariant": "grok-4-fast-reasoning",
+    "arenaRank": 161,
+    "arenaElo": 1407,
+    "arenaVotes": 6317,
+    "arenaCI": 8,
+    "arenaVariant": "Grok 4 Fast (Non-Reasoning)",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1400,
-        "vsPreviousGen": "#159 of 414 on arena.ai · ±5 · 18,174 votes · variant: grok-4-fast-reasoning",
+        "score": 1407,
+        "vsPreviousGen": "#161 of 435 on arena.ai · ±8 · 6,317 votes · variant: Grok 4 Fast (Non-Reasoning)",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4550,13 +5159,8 @@ export const ALL_MODELS: AIModel[] = [
     "knownLimitations": [],
     "realWorldApplications": [],
     "architectureNotes": "",
-    "link": "https://x.ai/news/grok-4-fast",
-    "summary": "Proprietary model from xAI, listed September 2025. Arena text score 1400 (#159 of 414 entries). $0.20 input / $0.50 output per 1M tokens.",
+    "summary": "Proprietary model from xAI, listed September 2025. Arena text score 1407 (#161 of 435 entries).",
     "sources": [
-      {
-        "label": "Official page",
-        "url": "https://x.ai/news/grok-4-fast"
-      },
       {
         "label": "arena.ai text leaderboard",
         "url": "https://arena.ai/leaderboard/text"
@@ -4585,16 +5189,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 105,
+    "arenaRank": 115,
     "arenaElo": 1426,
-    "arenaVotes": 32486,
+    "arenaVotes": 32477,
     "arenaCI": 4,
     "arenaVariant": "grok-3-preview-02-24",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1426,
-        "vsPreviousGen": "#105 of 414 on arena.ai · ±4 · 32,486 votes · variant: grok-3-preview-02-24",
+        "vsPreviousGen": "#115 of 435 on arena.ai · ±4 · 32,477 votes · variant: grok-3-preview-02-24",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4603,7 +5207,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://x.ai/blog/grok-3",
-    "summary": "Proprietary model from xAI, listed February 2025. Arena text score 1426 (#105 of 414 entries). $3.00 input / $15.00 output per 1M tokens. 128K tokens context.",
+    "summary": "Proprietary model from xAI, listed February 2025. Arena text score 1426 (#115 of 435 entries). $3.00 input / $15.00 output per 1M tokens. 128K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4637,16 +5241,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 186,
+    "arenaRank": 205,
     "arenaElo": 1370,
-    "arenaVotes": 15568,
+    "arenaVotes": 15566,
     "arenaCI": 5,
     "arenaVariant": "grok-3-mini-high",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1370,
-        "vsPreviousGen": "#186 of 414 on arena.ai · ±5 · 15,568 votes · variant: grok-3-mini-high",
+        "vsPreviousGen": "#205 of 435 on arena.ai · ±5 · 15,566 votes · variant: grok-3-mini-high",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4655,7 +5259,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://docs.x.ai/docs/models",
-    "summary": "Proprietary model from xAI, listed February 2025. Arena text score 1370 (#186 of 414 entries). $0.25 input / $1.27 output per 1M tokens.",
+    "summary": "Proprietary model from xAI, listed February 2025. Arena text score 1370 (#205 of 435 entries). $0.25 input / $1.27 output per 1M tokens.",
     "sources": [
       {
         "label": "Official page",
@@ -4664,6 +5268,143 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "arena.ai text leaderboard",
         "url": "https://arena.ai/leaderboard/text"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-muse-ember-1-1",
+    "name": "Muse Ember 1.1",
+    "developer": "Meta AI",
+    "releaseDate": "December 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Multimodal Foundation",
+    "modalities": [
+      "Text",
+      "Audio",
+      "Files",
+      "Video",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1048576,
+    "parameters": "Not disclosed",
+    "pricing": {
+      "inputPer1M": 0.07,
+      "outputPer1M": 0.35,
+      "cachedInputPer1M": 0.002,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Proprietary API",
+    "license": "Proprietary",
+    "hardwareRequirements": "Hosted API",
+    "aaIntelligence": 41,
+    "aaVariant": "Muse Ember 1.1 (Max)",
+    "aaEngineering": 46,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 41,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Ember 1.1 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 46,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Ember 1.1 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/meta/muse-ember-1.1",
+    "summary": "Proprietary model from Meta AI, listed December 2026. $0.07 input / $0.35 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-muse-ember",
+    "name": "Muse Ember",
+    "developer": "Meta AI",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Multimodal Foundation",
+    "modalities": [
+      "Text",
+      "Audio",
+      "Files",
+      "Video",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1048576,
+    "parameters": "Not disclosed",
+    "pricing": {
+      "inputPer1M": 0.1,
+      "outputPer1M": 0.5,
+      "cachedInputPer1M": 0.004,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Proprietary API",
+    "license": "Proprietary",
+    "hardwareRequirements": "Hosted API",
+    "arenaRank": 43,
+    "arenaElo": 1466,
+    "arenaVotes": 12765,
+    "arenaCI": 7,
+    "arenaVariant": "Muse Ember (Max)",
+    "aaIntelligence": 36,
+    "aaVariant": "Muse Ember (Max)",
+    "aaEngineering": 42,
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1466,
+        "vsPreviousGen": "#43 of 435 on arena.ai · ±7 · 12,765 votes · variant: Muse Ember (Max)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 36,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Ember (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-ember"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 42,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Ember (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-ember"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/meta/muse-ember",
+    "summary": "Proprietary model from Meta AI, listed November 2026. Arena text score 1466 (#43 of 435 entries). $0.10 input / $0.50 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/meta/muse-ember"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/muse-ember"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -4694,7 +5435,23 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Open weights (see Hugging Face)",
     "hardwareRequirements": "Open weights on Hugging Face (meta-models/Muse-Spark-Open-816B-A42B)",
-    "benchmarks": [],
+    "aaIntelligence": 25,
+    "aaVariant": "Muse Spark Open (Xhigh)",
+    "aaEngineering": 35,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 25,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Spark Open (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-spark-open"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 35,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Spark Open (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-spark-open"
+      }
+    ],
     "keyImprovements": [],
     "knownLimitations": [],
     "realWorldApplications": [],
@@ -4709,6 +5466,10 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "Hugging Face weights",
         "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/muse-spark-open"
       },
       {
         "label": "Parameter count",
@@ -4743,17 +5504,52 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "benchmarks": [],
+    "arenaRank": 9,
+    "arenaElo": 1505,
+    "arenaVotes": 24233,
+    "arenaCI": 5,
+    "arenaVariant": "Muse Wonder (Max)",
+    "aaIntelligence": 50,
+    "aaVariant": "Muse Wonder Full (Max)",
+    "aaEngineering": 55,
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1505,
+        "vsPreviousGen": "#9 of 435 on arena.ai · ±5 · 24,233 votes · variant: Muse Wonder (Max)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 50,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Wonder Full (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder-full"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 55,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Wonder Full (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder-full"
+      }
+    ],
     "keyImprovements": [],
     "knownLimitations": [],
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openrouter.ai/meta/muse-wonder",
-    "summary": "Proprietary model from Meta AI, listed October 2026. $4.00 input / $20.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Meta AI, listed October 2026. Arena text score 1505 (#9 of 435 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "OpenRouter listing",
         "url": "https://openrouter.ai/meta/muse-wonder"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/muse-wonder-full"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -4783,24 +5579,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 9,
-    "arenaElo": 1493,
-    "arenaVotes": 31093,
+    "arenaRank": 14,
+    "arenaElo": 1492,
+    "arenaVotes": 38222,
     "arenaCI": 5,
     "arenaVariant": "muse-spark-1.3-max",
     "aaIntelligence": 37,
     "aaVariant": "Muse Spark 1.3 (Max)",
+    "aaEngineering": 44,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1493,
-        "vsPreviousGen": "#9 of 414 on arena.ai · ±5 · 31,093 votes · variant: muse-spark-1.3-max",
+        "score": 1492,
+        "vsPreviousGen": "#14 of 435 on arena.ai · ±5 · 38,222 votes · variant: muse-spark-1.3-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 37,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Spark 1.3 (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Spark 1.3 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 44,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Spark 1.3 (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3"
       }
     ],
@@ -4809,7 +5612,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://developer.meta.com/ai/models/muse-spark/",
-    "summary": "Proprietary model from Meta AI, listed September 2026. Arena text score 1493 (#9 of 414 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Meta AI, listed September 2026. Arena text score 1492 (#14 of 435 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4855,16 +5658,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 15,
-    "arenaElo": 1484,
-    "arenaVotes": 18973,
+    "arenaRank": 20,
+    "arenaElo": 1485,
+    "arenaVotes": 24280,
     "arenaCI": 5,
     "arenaVariant": "muse-spark-1.2 (xHigh)",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1484,
-        "vsPreviousGen": "#15 of 414 on arena.ai · ±5 · 18,973 votes · variant: muse-spark-1.2 (xHigh)",
+        "score": 1485,
+        "vsPreviousGen": "#20 of 435 on arena.ai · ±5 · 24,280 votes · variant: muse-spark-1.2 (xHigh)",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4873,7 +5676,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://developer.meta.com/ai/models/muse-spark/",
-    "summary": "Proprietary model from Meta AI, listed August 2026. Arena text score 1484 (#15 of 414 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Meta AI, listed August 2026. Arena text score 1485 (#20 of 435 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4915,16 +5718,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 21,
+    "arenaRank": 26,
     "arenaElo": 1479,
-    "arenaVotes": 45294,
+    "arenaVotes": 45065,
     "arenaCI": 4,
     "arenaVariant": "muse-spark-1.1",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1479,
-        "vsPreviousGen": "#21 of 414 on arena.ai · ±4 · 45,294 votes · variant: muse-spark-1.1",
+        "vsPreviousGen": "#26 of 435 on arena.ai · ±4 · 45,065 votes · variant: muse-spark-1.1",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -4939,7 +5742,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
-    "summary": "Proprietary model from Meta AI, listed July 2026. Arena text score 1479 (#21 of 414 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Meta AI, listed July 2026. Arena text score 1479 (#26 of 435 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -4981,16 +5784,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 28,
-    "arenaElo": 1474,
-    "arenaVotes": 13959,
+    "arenaRank": 33,
+    "arenaElo": 1475,
+    "arenaVotes": 13918,
     "arenaCI": 6,
     "arenaVariant": "muse-spark",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1474,
-        "vsPreviousGen": "#28 of 414 on arena.ai · ±6 · 13,959 votes · variant: muse-spark",
+        "score": 1475,
+        "vsPreviousGen": "#33 of 435 on arena.ai · ±6 · 13,918 votes · variant: muse-spark",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -4999,7 +5802,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://ai.meta.com/blog/introducing-muse-spark-msl/",
-    "summary": "Proprietary model from Meta AI. Arena text score 1474 (#28 of 414 entries).",
+    "summary": "Proprietary model from Meta AI. Arena text score 1475 (#33 of 435 entries).",
     "sources": [
       {
         "label": "Official page",
@@ -5035,24 +5838,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache-2.0",
     "hardwareRequirements": "Open weights on Hugging Face (meta-models/Muse-Glimmer-30B)",
-    "arenaRank": 170,
-    "arenaElo": 1389,
-    "arenaVotes": 3784,
+    "arenaRank": 186,
+    "arenaElo": 1390,
+    "arenaVotes": 3764,
     "arenaCI": 10,
     "arenaVariant": "muse-glimmer",
     "aaIntelligence": 6,
     "aaVariant": "Muse Glimmer (High)",
+    "aaEngineering": 15,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1389,
-        "vsPreviousGen": "#170 of 414 on arena.ai · ±10 · 3,784 votes · variant: muse-glimmer",
+        "score": 1390,
+        "vsPreviousGen": "#186 of 435 on arena.ai · ±10 · 3,764 votes · variant: muse-glimmer",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 6,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Glimmer (High) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Glimmer (High) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-glimmer"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 15,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Muse Glimmer (High) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/muse-glimmer"
       }
     ],
@@ -5061,7 +5871,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
-    "summary": "Open Weights model from Meta AI, listed August 2026. Arena text score 1389 (#170 of 414 entries). $0.13 input / $0.90 output per 1M tokens. 128K tokens context.",
+    "summary": "Open Weights model from Meta AI, listed August 2026. Arena text score 1390 (#186 of 435 entries). $0.13 input / $0.90 output per 1M tokens. 128K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5108,15 +5918,33 @@ export const ALL_MODELS: AIModel[] = [
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
-    "license": "Open weights (see Hugging Face)",
+    "license": "Kimi K3.1 Pro License",
     "hardwareRequirements": "Open weights on Hugging Face (moonshotai/Kimi-K3.1-Pro)",
+    "arenaRank": 49,
+    "arenaElo": 1460,
+    "arenaVotes": 13393,
+    "arenaCI": 6,
+    "arenaVariant": "Kimi K3.1 Pro (Max)",
     "aaIntelligence": 47,
     "aaVariant": "Kimi K3.1 Pro",
+    "aaEngineering": 51,
     "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1460,
+        "vsPreviousGen": "#49 of 435 on arena.ai · ±6 · 13,393 votes · variant: Kimi K3.1 Pro (Max)",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 47,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Kimi K3.1 Pro · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Kimi K3.1 Pro · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 51,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Kimi K3.1 Pro · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
       }
     ],
@@ -5125,7 +5953,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-    "summary": "Open Weights model from Moonshot AI, listed October 2026. $0.21 input / $8.10 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from Moonshot AI, listed October 2026. Arena text score 1460 (#49 of 435 entries). $0.21 input / $8.10 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "OpenRouter listing",
@@ -5134,6 +5962,10 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "Hugging Face weights",
         "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
       },
       {
         "label": "Artificial Analysis",
@@ -5166,24 +5998,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Kimi K3 license",
     "hardwareRequirements": "Open weights on Hugging Face (moonshotai/Kimi-K3)",
-    "arenaRank": 24,
+    "arenaRank": 31,
     "arenaElo": 1475,
-    "arenaVotes": 45111,
+    "arenaVotes": 51318,
     "arenaCI": 4,
     "arenaVariant": "kimi-k3-max",
     "aaIntelligence": 17,
     "aaVariant": "Kimi K3 (Low)",
+    "aaEngineering": 23,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1475,
-        "vsPreviousGen": "#24 of 414 on arena.ai · ±4 · 45,111 votes · variant: kimi-k3-max",
+        "vsPreviousGen": "#31 of 435 on arena.ai · ±4 · 51,318 votes · variant: kimi-k3-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 17,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Kimi K3 (Low) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Kimi K3 (Low) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3-low"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 23,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Kimi K3 (Low) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3-low"
       }
     ],
@@ -5192,7 +6031,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://platform.kimi.ai/docs/guide/kimi-k3-quickstart",
-    "summary": "Open Weights model from Moonshot AI, listed July 2026. Arena text score 1475 (#24 of 414 entries). $0.19 input / $15.90 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from Moonshot AI, listed July 2026. Arena text score 1475 (#31 of 435 entries). $0.19 input / $15.90 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5282,16 +6121,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Modified MIT",
     "hardwareRequirements": "Open weights on Hugging Face (moonshotai/Kimi-K2.6)",
-    "arenaRank": 48,
+    "arenaRank": 54,
     "arenaElo": 1456,
-    "arenaVotes": 39419,
+    "arenaVotes": 39330,
     "arenaCI": 4,
     "arenaVariant": "kimi-k2.6",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1456,
-        "vsPreviousGen": "#48 of 414 on arena.ai · ±4 · 39,419 votes · variant: kimi-k2.6",
+        "vsPreviousGen": "#54 of 435 on arena.ai · ±4 · 39,330 votes · variant: kimi-k2.6",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -5306,7 +6145,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.kimi.com/blog/kimi-k2-6",
-    "summary": "Open Weights model from Moonshot AI, listed April 2026. Arena text score 1456 (#48 of 414 entries). $0.65 input / $3.41 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Moonshot AI, listed April 2026. Arena text score 1456 (#54 of 435 entries). $0.65 input / $3.41 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5354,16 +6193,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Modified MIT",
     "hardwareRequirements": "Open weights on Hugging Face (moonshotai/Kimi-K2.5)",
-    "arenaRank": 67,
+    "arenaRank": 78,
     "arenaElo": 1445,
-    "arenaVotes": 73597,
+    "arenaVotes": 73474,
     "arenaCI": 3,
     "arenaVariant": "kimi-k2.5-thinking",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1445,
-        "vsPreviousGen": "#67 of 414 on arena.ai · ±3 · 73,597 votes · variant: kimi-k2.5-thinking",
+        "vsPreviousGen": "#78 of 435 on arena.ai · ±3 · 73,474 votes · variant: kimi-k2.5-thinking",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -5384,7 +6223,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.kimi.com/blog/kimi-k2-5.html",
-    "summary": "Open Weights model from Moonshot AI, listed January 2026. Arena text score 1445 (#67 of 414 entries). $0.50 input / $2.50 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Moonshot AI, listed January 2026. Arena text score 1445 (#78 of 435 entries). $0.50 input / $2.50 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5434,16 +6273,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Modified MIT",
     "hardwareRequirements": "Open weights",
-    "arenaRank": 135,
+    "arenaRank": 150,
     "arenaElo": 1414,
-    "arenaVotes": 62847,
+    "arenaVotes": 62713,
     "arenaCI": 3,
     "arenaVariant": "kimi-k2-thinking-turbo",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1414,
-        "vsPreviousGen": "#135 of 414 on arena.ai · ±3 · 62,847 votes · variant: kimi-k2-thinking-turbo",
+        "vsPreviousGen": "#150 of 435 on arena.ai · ±3 · 62,713 votes · variant: kimi-k2-thinking-turbo",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -5458,7 +6297,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
-    "summary": "Open Weights model from Moonshot AI. Arena text score 1414 (#135 of 414 entries). $0.57 input / $2.30 output per 1M tokens. 128K tokens context.",
+    "summary": "Open Weights model from Moonshot AI. Arena text score 1414 (#150 of 435 entries). $0.57 input / $2.30 output per 1M tokens. 128K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5471,6 +6310,69 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "SWE-bench Verified leaderboard",
         "url": "https://www.swebench.com/"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-glm-5-4",
+    "name": "GLM-5.4",
+    "developer": "Zhipu AI",
+    "releaseDate": "December 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text",
+      "Video",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1048576,
+    "parameters": "Not listed in our sources",
+    "pricing": {
+      "inputPer1M": 1.4,
+      "outputPer1M": 4.4,
+      "cachedInputPer1M": 0.26,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Open weights (see Hugging Face)",
+    "hardwareRequirements": "Open weights on Hugging Face (zai-org/GLM-5.4)",
+    "aaIntelligence": 42,
+    "aaVariant": "GLM-5.4 (Max)",
+    "aaEngineering": 48,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 42,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GLM-5.4 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 48,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GLM-5.4 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/z-ai/glm-5.4",
+    "summary": "Open Weights model from Zhipu AI, listed December 2026. $1.40 input / $4.40 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/z-ai/glm-5.4"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/zai-org/GLM-5.4"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/glm-5-4"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -5497,24 +6399,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (zai-org/GLM-5.3)",
-    "arenaRank": 26,
+    "arenaRank": 30,
     "arenaElo": 1475,
-    "arenaVotes": 35486,
-    "arenaCI": 5,
+    "arenaVotes": 42159,
+    "arenaCI": 4,
     "arenaVariant": "glm-5.3-max",
     "aaIntelligence": 32,
     "aaVariant": "GLM-5.3 (Max)",
+    "aaEngineering": 38,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1475,
-        "vsPreviousGen": "#26 of 414 on arena.ai · ±5 · 35,486 votes · variant: glm-5.3-max",
+        "vsPreviousGen": "#30 of 435 on arena.ai · ±4 · 42,159 votes · variant: glm-5.3-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 32,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GLM-5.3 (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GLM-5.3 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 38,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GLM-5.3 (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3"
       }
     ],
@@ -5523,7 +6432,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://z.ai/blog/glm-5.3",
-    "summary": "Open Weights model from Zhipu AI, listed August 2026. Arena text score 1475 (#26 of 414 entries). $0.07 input / $1.40 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from Zhipu AI, listed August 2026. Arena text score 1475 (#30 of 435 entries). $0.07 input / $1.40 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5572,24 +6481,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (zai-org/GLM-5.3-Flash)",
-    "arenaRank": 30,
-    "arenaElo": 1472,
-    "arenaVotes": 57426,
+    "arenaRank": 38,
+    "arenaElo": 1470,
+    "arenaVotes": 70419,
     "arenaCI": 4,
     "arenaVariant": "glm-5.3-flash",
     "aaIntelligence": 28,
     "aaVariant": "GLM-5.3-Flash (Max)",
+    "aaEngineering": 34,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1472,
-        "vsPreviousGen": "#30 of 414 on arena.ai · ±4 · 57,426 votes · variant: glm-5.3-flash",
+        "score": 1470,
+        "vsPreviousGen": "#38 of 435 on arena.ai · ±4 · 70,419 votes · variant: glm-5.3-flash",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 28,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3-flash"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 34,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3-flash"
       }
     ],
@@ -5598,7 +6514,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://z.ai/blog/glm-5.3",
-    "summary": "Open Weights model from Zhipu AI, listed August 2026. Arena text score 1472 (#30 of 414 entries). $0.07 input / $0.24 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from Zhipu AI, listed August 2026. Arena text score 1470 (#38 of 435 entries). $0.07 input / $0.24 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5645,16 +6561,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (zai-org/GLM-5.2)",
-    "arenaRank": 34,
-    "arenaElo": 1470,
-    "arenaVotes": 53923,
+    "arenaRank": 39,
+    "arenaElo": 1469,
+    "arenaVotes": 53623,
     "arenaCI": 4,
     "arenaVariant": "glm-5.2-max",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1470,
-        "vsPreviousGen": "#34 of 414 on arena.ai · ±4 · 53,923 votes · variant: glm-5.2-max",
+        "score": 1469,
+        "vsPreviousGen": "#39 of 435 on arena.ai · ±4 · 53,623 votes · variant: glm-5.2-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -5663,7 +6579,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/zai-org/GLM-5.2",
-    "summary": "Open Weights model from Zhipu AI, listed June 2026. Arena text score 1470 (#34 of 414 entries). $0.62 input / $2.42 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from Zhipu AI, listed June 2026. Arena text score 1469 (#39 of 435 entries). $0.62 input / $2.42 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5702,16 +6618,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (zai-org/GLM-5.1)",
-    "arenaRank": 41,
+    "arenaRank": 47,
     "arenaElo": 1462,
-    "arenaVotes": 66739,
+    "arenaVotes": 66497,
     "arenaCI": 4,
     "arenaVariant": "glm-5.1",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1462,
-        "vsPreviousGen": "#41 of 414 on arena.ai · ±4 · 66,739 votes · variant: glm-5.1",
+        "vsPreviousGen": "#47 of 435 on arena.ai · ±4 · 66,497 votes · variant: glm-5.1",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -5720,7 +6636,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/zai-org/GLM-5.1",
-    "summary": "Open Weights model from Zhipu AI, listed April 2026. Arena text score 1462 (#41 of 414 entries). $0.94 input / $2.95 output per 1M tokens. 205K tokens context.",
+    "summary": "Open Weights model from Zhipu AI, listed April 2026. Arena text score 1462 (#47 of 435 entries). $0.94 input / $2.95 output per 1M tokens. 205K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5759,16 +6675,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (zai-org/GLM-5)",
-    "arenaRank": 64,
+    "arenaRank": 71,
     "arenaElo": 1446,
-    "arenaVotes": 28916,
+    "arenaVotes": 28894,
     "arenaCI": 4,
     "arenaVariant": "glm-5",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1446,
-        "vsPreviousGen": "#64 of 414 on arena.ai · ±4 · 28,916 votes · variant: glm-5",
+        "vsPreviousGen": "#71 of 435 on arena.ai · ±4 · 28,894 votes · variant: glm-5",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -5783,7 +6699,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/zai-org/GLM-5",
-    "summary": "Open Weights model from Zhipu AI, listed February 2026. Arena text score 1446 (#64 of 414 entries). $1.00 input / $3.20 output per 1M tokens. 205K tokens context.",
+    "summary": "Open Weights model from Zhipu AI, listed February 2026. Arena text score 1446 (#71 of 435 entries). $1.00 input / $3.20 output per 1M tokens. 205K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5828,7 +6744,7 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 83,
+    "arenaRank": 93,
     "arenaElo": 1438,
     "arenaVotes": 10291,
     "arenaCI": 6,
@@ -5837,7 +6753,7 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1438,
-        "vsPreviousGen": "#83 of 414 on arena.ai · ±6 · 10,291 votes · variant: glm-5v-turbo",
+        "vsPreviousGen": "#93 of 435 on arena.ai · ±6 · 10,291 votes · variant: glm-5v-turbo",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -5846,7 +6762,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://docs.z.ai/guides/vlm/glm-5v-turbo",
-    "summary": "Proprietary model from Zhipu AI, listed April 2026. Arena text score 1438 (#83 of 414 entries). $1.20 input / $4.00 output per 1M tokens. 203K tokens context.",
+    "summary": "Proprietary model from Zhipu AI, listed April 2026. Arena text score 1438 (#93 of 435 entries). $1.20 input / $4.00 output per 1M tokens. 203K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5877,24 +6793,24 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": 202752,
     "parameters": "Not listed in our sources",
     "pricing": {
-      "inputPer1M": 0.6,
-      "outputPer1M": 2.2,
-      "cachedInputPer1M": 0.11,
+      "inputPer1M": 0.4,
+      "outputPer1M": 1.75,
+      "cachedInputPer1M": 0.08,
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (zai-org/GLM-4.7)",
-    "arenaRank": 91,
-    "arenaElo": 1435,
-    "arenaVotes": 12151,
+    "arenaRank": 100,
+    "arenaElo": 1436,
+    "arenaVotes": 12137,
     "arenaCI": 6,
     "arenaVariant": "glm-4.7",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1435,
-        "vsPreviousGen": "#91 of 414 on arena.ai · ±6 · 12,151 votes · variant: glm-4.7",
+        "score": 1436,
+        "vsPreviousGen": "#100 of 435 on arena.ai · ±6 · 12,137 votes · variant: glm-4.7",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -5903,7 +6819,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/zai-org/GLM-4.7",
-    "summary": "Open Weights model from Zhipu AI, listed December 2025. Arena text score 1435 (#91 of 414 entries). $0.60 input / $2.20 output per 1M tokens. 203K tokens context.",
+    "summary": "Open Weights model from Zhipu AI, listed December 2025. Arena text score 1436 (#100 of 435 entries). $0.40 input / $1.75 output per 1M tokens. 203K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -5942,16 +6858,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (zai-org/GLM-4.6)",
-    "arenaRank": 79,
+    "arenaRank": 89,
     "arenaElo": 1440,
-    "arenaVotes": 35630,
+    "arenaVotes": 35563,
     "arenaCI": 4,
     "arenaVariant": "glm-4.6",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1440,
-        "vsPreviousGen": "#79 of 414 on arena.ai · ±4 · 35,630 votes · variant: glm-4.6",
+        "vsPreviousGen": "#89 of 435 on arena.ai · ±4 · 35,563 votes · variant: glm-4.6",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -5966,7 +6882,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://docs.z.ai/guides/llm/glm-4.6",
-    "summary": "Open Weights model from Zhipu AI, listed September 2025. Arena text score 1440 (#79 of 414 entries). $0.50 input / $2.00 output per 1M tokens. 203K tokens context.",
+    "summary": "Open Weights model from Zhipu AI, listed September 2025. Arena text score 1440 (#89 of 435 entries). $0.50 input / $2.00 output per 1M tokens. 203K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6013,16 +6929,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (zai-org/GLM-4.5)",
-    "arenaRank": 96,
+    "arenaRank": 106,
     "arenaElo": 1430,
-    "arenaVotes": 23738,
+    "arenaVotes": 23735,
     "arenaCI": 5,
     "arenaVariant": "glm-4.5",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1430,
-        "vsPreviousGen": "#96 of 414 on arena.ai · ±5 · 23,738 votes · variant: glm-4.5",
+        "vsPreviousGen": "#106 of 435 on arena.ai · ±5 · 23,735 votes · variant: glm-4.5",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -6037,7 +6953,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://z.ai/blog/glm-4.5",
-    "summary": "Open Weights model from Zhipu AI, listed July 2025. Arena text score 1430 (#96 of 414 entries). $0.60 input / $2.20 output per 1M tokens. 128K tokens context.",
+    "summary": "Open Weights model from Zhipu AI, listed July 2025. Arena text score 1430 (#106 of 435 entries). $0.60 input / $2.20 output per 1M tokens. 128K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6087,11 +7003,18 @@ export const ALL_MODELS: AIModel[] = [
     "hardwareRequirements": "Open weights on Hugging Face (deepseek-ai/DeepSeek-V4.1-Flash-1214)",
     "aaIntelligence": 41,
     "aaVariant": "DeepSeek V4.1 Flash 1214 (Max)",
+    "aaEngineering": 45,
     "benchmarks": [
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 41,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 45,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
       }
     ],
@@ -6132,9 +7055,9 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": 1048576,
     "parameters": "Not listed in our sources",
     "pricing": {
-      "inputPer1M": 0.036,
-      "outputPer1M": 0.5,
-      "cachedInputPer1M": 0.01,
+      "inputPer1M": 0.045,
+      "outputPer1M": 0.25,
+      "cachedInputPer1M": 0.0025,
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
@@ -6142,11 +7065,18 @@ export const ALL_MODELS: AIModel[] = [
     "hardwareRequirements": "Open weights on Hugging Face (deepseek-ai/DeepSeek-V4.1-Flash-1017)",
     "aaIntelligence": 32,
     "aaVariant": "DeepSeek V4.1 Flash 1017 (Max)",
+    "aaEngineering": 37,
     "benchmarks": [
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 32,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 37,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
       }
     ],
@@ -6155,7 +7085,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-    "summary": "Open Weights model from DeepSeek, listed October 2026. $0.04 input / $0.50 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from DeepSeek, listed October 2026. $0.04 input / $0.25 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "OpenRouter listing",
@@ -6195,7 +7125,7 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (deepseek-ai/DeepSeek-V4.1-Flash)",
-    "arenaRank": 27,
+    "arenaRank": 34,
     "arenaElo": 1475,
     "arenaVotes": 10872,
     "arenaCI": 7,
@@ -6204,7 +7134,7 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1475,
-        "vsPreviousGen": "#27 of 414 on arena.ai · ±7 · 10,872 votes · variant: deepseek-v4.1-flash-max",
+        "vsPreviousGen": "#34 of 435 on arena.ai · ±7 · 10,872 votes · variant: deepseek-v4.1-flash-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -6213,7 +7143,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
-    "summary": "Open Weights model from DeepSeek, listed September 2026. Arena text score 1475 (#27 of 414 entries). $0.05 input / $0.48 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from DeepSeek, listed September 2026. Arena text score 1475 (#34 of 435 entries). $0.05 input / $0.48 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6248,32 +7178,39 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": 1048576,
     "parameters": "Not listed in our sources",
     "pricing": {
-      "inputPer1M": 0.55,
-      "outputPer1M": 2.0,
-      "cachedInputPer1M": 0.3,
+      "inputPer1M": 0.66,
+      "outputPer1M": 1.98,
+      "cachedInputPer1M": 0.022,
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (deepseek-ai/DeepSeek-V4-Pro-0813)",
-    "arenaRank": 69,
+    "arenaRank": 76,
     "arenaElo": 1445,
-    "arenaVotes": 9529,
+    "arenaVotes": 9466,
     "arenaCI": 7,
     "arenaVariant": "deepseek-v4-pro-high-20260813",
     "aaIntelligence": 23,
     "aaVariant": "DeepSeek V4 Pro 0813 (Max)",
+    "aaEngineering": 30,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1445,
-        "vsPreviousGen": "#69 of 414 on arena.ai · ±7 · 9,529 votes · variant: deepseek-v4-pro-high-20260813",
+        "vsPreviousGen": "#76 of 435 on arena.ai · ±7 · 9,466 votes · variant: deepseek-v4-pro-high-20260813",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 23,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: DeepSeek V4 Pro 0813 (Max) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: DeepSeek V4 Pro 0813 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-pro"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 30,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: DeepSeek V4 Pro 0813 (Max) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-pro"
       }
     ],
@@ -6282,7 +7219,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://api-docs.deepseek.com/updates/#date-2026-08-13",
-    "summary": "Open Weights model from DeepSeek, listed August 2026. Arena text score 1445 (#69 of 414 entries). $0.55 input / $2.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from DeepSeek, listed August 2026. Arena text score 1445 (#76 of 435 entries). $0.66 input / $1.98 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6321,24 +7258,24 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": 1048576,
     "parameters": "Not listed in our sources",
     "pricing": {
-      "inputPer1M": 0.6322,
-      "outputPer1M": 1.5028,
-      "cachedInputPer1M": 0.22,
+      "inputPer1M": 0.8146,
+      "outputPer1M": 1.5369,
+      "cachedInputPer1M": 0.2,
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (deepseek-ai/DeepSeek-V4-Pro)",
-    "arenaRank": 53,
-    "arenaElo": 1451,
-    "arenaVotes": 56644,
+    "arenaRank": 58,
+    "arenaElo": 1452,
+    "arenaVotes": 56483,
     "arenaCI": 4,
     "arenaVariant": "deepseek-v4-pro",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1451,
-        "vsPreviousGen": "#53 of 414 on arena.ai · ±4 · 56,644 votes · variant: deepseek-v4-pro",
+        "score": 1452,
+        "vsPreviousGen": "#58 of 435 on arena.ai · ±4 · 56,483 votes · variant: deepseek-v4-pro",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -6347,7 +7284,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://api-docs.deepseek.com/news/news260424",
-    "summary": "Open Weights model from DeepSeek, listed April 2026. Arena text score 1451 (#53 of 414 entries). $0.63 input / $1.50 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from DeepSeek, listed April 2026. Arena text score 1452 (#58 of 435 entries). $0.81 input / $1.54 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6473,16 +7410,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (deepseek-ai/DeepSeek-V4-Flash)",
-    "arenaRank": 94,
+    "arenaRank": 104,
     "arenaElo": 1432,
-    "arenaVotes": 51186,
+    "arenaVotes": 51031,
     "arenaCI": 4,
     "arenaVariant": "deepseek-v4-flash",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1432,
-        "vsPreviousGen": "#94 of 414 on arena.ai · ±4 · 51,186 votes · variant: deepseek-v4-flash",
+        "vsPreviousGen": "#104 of 435 on arena.ai · ±4 · 51,031 votes · variant: deepseek-v4-flash",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -6491,7 +7428,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://api-docs.deepseek.com/news/news260424",
-    "summary": "Open Weights model from DeepSeek, listed April 2026. Arena text score 1432 (#94 of 414 entries). $0.09 input / $0.18 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from DeepSeek, listed April 2026. Arena text score 1432 (#104 of 435 entries). $0.09 input / $0.18 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6534,16 +7471,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (deepseek-ai/DeepSeek-V3.2)",
-    "arenaRank": 107,
+    "arenaRank": 118,
     "arenaElo": 1425,
-    "arenaVotes": 47709,
+    "arenaVotes": 47639,
     "arenaCI": 3,
     "arenaVariant": "deepseek-v3.2",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1425,
-        "vsPreviousGen": "#107 of 414 on arena.ai · ±3 · 47,709 votes · variant: deepseek-v3.2",
+        "vsPreviousGen": "#118 of 435 on arena.ai · ±3 · 47,639 votes · variant: deepseek-v3.2",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -6558,7 +7495,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://api-docs.deepseek.com/news/news250929",
-    "summary": "Open Weights model from DeepSeek, listed December 2025. Arena text score 1425 (#107 of 414 entries). $0.28 input / $0.42 output per 1M tokens. 164K tokens context.",
+    "summary": "Open Weights model from DeepSeek, listed December 2025. Arena text score 1425 (#118 of 435 entries). $0.28 input / $0.42 output per 1M tokens. 164K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6604,16 +7541,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (deepseek-ai/DeepSeek-V3.2-Exp)",
-    "arenaRank": 106,
+    "arenaRank": 116,
     "arenaElo": 1425,
-    "arenaVotes": 8962,
+    "arenaVotes": 8949,
     "arenaCI": 7,
     "arenaVariant": "deepseek-v3.2-exp-thinking",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1425,
-        "vsPreviousGen": "#106 of 414 on arena.ai · ±7 · 8,962 votes · variant: deepseek-v3.2-exp-thinking",
+        "vsPreviousGen": "#116 of 435 on arena.ai · ±7 · 8,949 votes · variant: deepseek-v3.2-exp-thinking",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -6622,7 +7559,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://api-docs.deepseek.com/news/news250929",
-    "summary": "Open Weights model from DeepSeek, listed September 2025. Arena text score 1425 (#106 of 414 entries). $0.27 input / $0.41 output per 1M tokens. 164K tokens context.",
+    "summary": "Open Weights model from DeepSeek, listed September 2025. Arena text score 1425 (#116 of 435 entries). $0.27 input / $0.41 output per 1M tokens. 164K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6669,11 +7606,18 @@ export const ALL_MODELS: AIModel[] = [
     "hardwareRequirements": "Hosted API",
     "aaIntelligence": 43,
     "aaVariant": "Qwen4 Max",
+    "aaEngineering": 50,
     "benchmarks": [
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 43,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen4 Max · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen4 Max · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen4-max"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 50,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen4 Max · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/qwen4-max"
       }
     ],
@@ -6695,6 +7639,69 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "Artificial Analysis",
         "url": "https://artificialanalysis.ai/models/qwen4-max"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-qwen4-35b-a3b",
+    "name": "Qwen4-35B-A3B",
+    "developer": "Alibaba Cloud",
+    "releaseDate": "December 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text",
+      "Video",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1048576,
+    "parameters": "35B total, 3B active (MoE)",
+    "pricing": {
+      "inputPer1M": 0.024,
+      "outputPer1M": 0.144,
+      "cachedInputPer1M": 0.0012,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Open weights (see Hugging Face)",
+    "hardwareRequirements": "Open weights on Hugging Face (Qwen/Qwen4-35B-A3B)",
+    "aaIntelligence": 25,
+    "aaVariant": "Qwen4 35B A3B (Xhigh)",
+    "aaEngineering": 32,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 25,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen4 35B A3B (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 32,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen4 35B A3B (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+    "summary": "Open Weights model from Alibaba Cloud, listed December 2026. $0.02 input / $0.14 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -6723,24 +7730,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 14,
-    "arenaElo": 1485,
-    "arenaVotes": 41147,
+    "arenaRank": 19,
+    "arenaElo": 1486,
+    "arenaVotes": 48276,
     "arenaCI": 4,
     "arenaVariant": "qwen3.8-max",
     "aaIntelligence": 34,
     "aaVariant": "Qwen3.8 Max (0902)",
+    "aaEngineering": 39,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1485,
-        "vsPreviousGen": "#14 of 414 on arena.ai · ±4 · 41,147 votes · variant: qwen3.8-max",
+        "score": 1486,
+        "vsPreviousGen": "#19 of 435 on arena.ai · ±4 · 48,276 votes · variant: qwen3.8-max",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 34,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen3.8 Max (0902) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen3.8 Max (0902) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-max"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 39,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen3.8 Max (0902) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-max"
       }
     ],
@@ -6749,7 +7763,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.qwencloud.com/models/qwen3.8-max",
-    "summary": "Proprietary model from Alibaba Cloud, listed September 2026. Arena text score 1485 (#14 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Alibaba Cloud, listed September 2026. Arena text score 1486 (#19 of 435 entries). $2.00 input / $6.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6766,6 +7780,69 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "Artificial Analysis",
         "url": "https://artificialanalysis.ai/models/qwen3-8-max"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-qwen3-8-flash-next",
+    "name": "Qwen3.8-Flash-Next",
+    "developer": "Alibaba Cloud",
+    "releaseDate": "August 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text",
+      "Video",
+      "Vision"
+    ],
+    "contextWindow": "256K tokens",
+    "contextTokens": 262144,
+    "parameters": "Not listed in our sources",
+    "pricing": {
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.5,
+      "cachedInputPer1M": 0.03,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Open weights (see Hugging Face)",
+    "hardwareRequirements": "Open weights on Hugging Face (Qwen/Qwen3.8-Flash-Next)",
+    "aaIntelligence": 28,
+    "aaVariant": "Qwen3.8-Flash-Next",
+    "aaEngineering": 33,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 28,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen3.8-Flash-Next · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-flash-next"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 33,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen3.8-Flash-Next · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-flash-next"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+    "summary": "Open Weights model from Alibaba Cloud, listed August 2026. $0.15 input / $0.50 output per 1M tokens. 256K tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/qwen/qwen3.8-flash-next"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/qwen3-8-flash-next"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -6833,24 +7910,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (Qwen/Qwen3.8-27B)",
-    "arenaRank": 84,
+    "arenaRank": 94,
     "arenaElo": 1438,
-    "arenaVotes": 37444,
+    "arenaVotes": 41107,
     "arenaCI": 4,
     "arenaVariant": "qwen3.8-27b",
     "aaIntelligence": 20,
     "aaVariant": "Qwen3.8 27B (Xhigh)",
+    "aaEngineering": 28,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1438,
-        "vsPreviousGen": "#84 of 414 on arena.ai · ±4 · 37,444 votes · variant: qwen3.8-27b",
+        "vsPreviousGen": "#94 of 435 on arena.ai · ±4 · 41,107 votes · variant: qwen3.8-27b",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 20,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen3.8 27B (Xhigh) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen3.8 27B (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-27b"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 28,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Qwen3.8 27B (Xhigh) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-27b"
       }
     ],
@@ -6859,7 +7943,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/Qwen/Qwen3.8-27B",
-    "summary": "Open Weights model from Alibaba Cloud, listed August 2026. Arena text score 1438 (#84 of 414 entries). $0.04 input / $1.50 output per 1M tokens. 1.02M tokens context.",
+    "summary": "Open Weights model from Alibaba Cloud, listed August 2026. Arena text score 1438 (#94 of 435 entries). $0.04 input / $1.50 output per 1M tokens. 1.02M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6902,16 +7986,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 25,
+    "arenaRank": 32,
     "arenaElo": 1475,
-    "arenaVotes": 3888,
+    "arenaVotes": 3879,
     "arenaCI": 10,
     "arenaVariant": "qwen3.7-max-preview",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1475,
-        "vsPreviousGen": "#25 of 414 on arena.ai · ±10 · 3,888 votes · variant: qwen3.7-max-preview",
+        "vsPreviousGen": "#32 of 435 on arena.ai · ±10 · 3,879 votes · variant: qwen3.7-max-preview",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -6920,7 +8004,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://chat.qwen.ai/?models=Qwen3.7-Max-Preview",
-    "summary": "Proprietary model from Alibaba Cloud, listed May 2026. Arena text score 1475 (#25 of 414 entries). $1.48 input / $4.42 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Alibaba Cloud, listed May 2026. Arena text score 1475 (#32 of 435 entries). $1.48 input / $4.42 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -6960,16 +8044,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 50,
+    "arenaRank": 55,
     "arenaElo": 1454,
-    "arenaVotes": 41156,
+    "arenaVotes": 40967,
     "arenaCI": 4,
     "arenaVariant": "qwen3.7-plus",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1454,
-        "vsPreviousGen": "#50 of 414 on arena.ai · ±4 · 41,156 votes · variant: qwen3.7-plus",
+        "vsPreviousGen": "#55 of 435 on arena.ai · ±4 · 40,967 votes · variant: qwen3.7-plus",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -6984,7 +8068,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://qwen.ai/blog?id=qwen3.7-plus",
-    "summary": "Proprietary model from Alibaba Cloud, listed June 2026. Arena text score 1454 (#50 of 414 entries). $0.32 input / $1.28 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Alibaba Cloud, listed June 2026. Arena text score 1454 (#55 of 435 entries). $0.32 input / $1.28 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7028,16 +8112,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 90,
+    "arenaRank": 98,
     "arenaElo": 1436,
-    "arenaVotes": 47420,
+    "arenaVotes": 47313,
     "arenaCI": 4,
     "arenaVariant": "qwen3.6-plus",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1436,
-        "vsPreviousGen": "#90 of 414 on arena.ai · ±4 · 47,420 votes · variant: qwen3.6-plus",
+        "vsPreviousGen": "#98 of 435 on arena.ai · ±4 · 47,313 votes · variant: qwen3.6-plus",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7046,7 +8130,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://qwen.ai/blog?id=qwen3.6",
-    "summary": "Proprietary model from Alibaba Cloud, listed April 2026. Arena text score 1436 (#90 of 414 entries). $0.33 input / $1.95 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Alibaba Cloud, listed April 2026. Arena text score 1436 (#98 of 435 entries). $0.33 input / $1.95 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7121,9 +8205,9 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": 262144,
     "parameters": "35B total, 3B active (MoE)",
     "pricing": {
-      "inputPer1M": 0.12,
-      "outputPer1M": 0.9,
-      "cachedInputPer1M": 0.108,
+      "inputPer1M": 0.117,
+      "outputPer1M": 0.878,
+      "cachedInputPer1M": 0.105,
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
@@ -7135,7 +8219,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
-    "summary": "Open Weights model from Alibaba Cloud, listed April 2026. $0.12 input / $0.90 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Alibaba Cloud, listed April 2026. $0.12 input / $0.88 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "OpenRouter listing",
@@ -7172,16 +8256,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (Qwen/Qwen3.5-397B-A17B)",
-    "arenaRank": 85,
+    "arenaRank": 95,
     "arenaElo": 1438,
-    "arenaVotes": 97273,
+    "arenaVotes": 96891,
     "arenaCI": 3,
     "arenaVariant": "qwen3.5-397b-a17b",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1438,
-        "vsPreviousGen": "#85 of 414 on arena.ai · ±3 · 97,273 votes · variant: qwen3.5-397b-a17b",
+        "vsPreviousGen": "#95 of 435 on arena.ai · ±3 · 96,891 votes · variant: qwen3.5-397b-a17b",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7190,7 +8274,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
-    "summary": "Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1438 (#85 of 414 entries). $0.60 input / $3.60 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1438 (#95 of 435 entries). $0.60 input / $3.60 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7230,16 +8314,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (Qwen/Qwen3.5-122B-A10B)",
-    "arenaRank": 126,
+    "arenaRank": 138,
     "arenaElo": 1418,
-    "arenaVotes": 29406,
+    "arenaVotes": 29336,
     "arenaCI": 4,
     "arenaVariant": "qwen3.5-122b-a10b",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1418,
-        "vsPreviousGen": "#126 of 414 on arena.ai · ±4 · 29,406 votes · variant: qwen3.5-122b-a10b",
+        "vsPreviousGen": "#138 of 435 on arena.ai · ±4 · 29,336 votes · variant: qwen3.5-122b-a10b",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7248,7 +8332,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B",
-    "summary": "Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1418 (#126 of 414 entries). $0.26 input / $2.08 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1418 (#138 of 435 entries). $0.26 input / $2.08 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7281,24 +8365,24 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": 262144,
     "parameters": "35B total, 3B active (MoE)",
     "pricing": {
-      "inputPer1M": 0.14,
-      "outputPer1M": 1.0,
-      "cachedInputPer1M": 0.05,
+      "inputPer1M": 0.065,
+      "outputPer1M": 0.75,
+      "cachedInputPer1M": 0.0325,
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (Qwen/Qwen3.5-35B-A3B)",
-    "arenaRank": 166,
+    "arenaRank": 180,
     "arenaElo": 1395,
-    "arenaVotes": 30092,
+    "arenaVotes": 30033,
     "arenaCI": 4,
     "arenaVariant": "qwen3.5-35b-a3b",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1395,
-        "vsPreviousGen": "#166 of 414 on arena.ai · ±4 · 30,092 votes · variant: qwen3.5-35b-a3b",
+        "vsPreviousGen": "#180 of 435 on arena.ai · ±4 · 30,033 votes · variant: qwen3.5-35b-a3b",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7307,7 +8391,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
-    "summary": "Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1395 (#166 of 414 entries). $0.14 input / $1.00 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1395 (#180 of 435 entries). $0.07 input / $0.75 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7347,16 +8431,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (Qwen/Qwen3.5-27B)",
-    "arenaRank": 145,
+    "arenaRank": 158,
     "arenaElo": 1409,
-    "arenaVotes": 28351,
+    "arenaVotes": 28319,
     "arenaCI": 4,
     "arenaVariant": "qwen3.5-27b",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1409,
-        "vsPreviousGen": "#145 of 414 on arena.ai · ±4 · 28,351 votes · variant: qwen3.5-27b",
+        "vsPreviousGen": "#158 of 435 on arena.ai · ±4 · 28,319 votes · variant: qwen3.5-27b",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7365,7 +8449,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/Qwen/Qwen3.5-27B",
-    "summary": "Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1409 (#145 of 414 entries). $0.26 input / $2.60 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1409 (#158 of 435 entries). $0.26 input / $2.60 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7403,7 +8487,7 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights",
-    "arenaRank": 133,
+    "arenaRank": 147,
     "arenaElo": 1415,
     "arenaVotes": 8810,
     "arenaCI": 7,
@@ -7412,7 +8496,7 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1415,
-        "vsPreviousGen": "#133 of 414 on arena.ai · ±7 · 8,810 votes · variant: qwen3-235b-a22b-thinking-2507",
+        "vsPreviousGen": "#147 of 435 on arena.ai · ±7 · 8,810 votes · variant: qwen3-235b-a22b-thinking-2507",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7421,7 +8505,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507",
-    "summary": "Open Weights model from Alibaba Cloud. Arena text score 1415 (#133 of 414 entries). $0.45 input / $3.50 output per 1M tokens. 128K tokens context.",
+    "summary": "Open Weights model from Alibaba Cloud. Arena text score 1415 (#147 of 435 entries). $0.45 input / $3.50 output per 1M tokens. 128K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7459,24 +8543,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights on Hugging Face (XiaomiMiMo/MiMo-V2.6-Pro-RL)",
-    "arenaRank": 10,
-    "arenaElo": 1493,
-    "arenaVotes": 4047,
+    "arenaRank": 15,
+    "arenaElo": 1492,
+    "arenaVotes": 4029,
     "arenaCI": 9,
     "arenaVariant": "mimo-v2.6-pro",
     "aaIntelligence": 30,
     "aaVariant": "MiMo-V2.6-Pro",
+    "aaEngineering": 34,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1493,
-        "vsPreviousGen": "#10 of 414 on arena.ai · ±9 · 4,047 votes · variant: mimo-v2.6-pro",
+        "score": 1492,
+        "vsPreviousGen": "#15 of 435 on arena.ai · ±9 · 4,029 votes · variant: mimo-v2.6-pro",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 30,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiMo-V2.6-Pro · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiMo-V2.6-Pro · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-pro"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 34,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiMo-V2.6-Pro · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-pro"
       }
     ],
@@ -7485,7 +8576,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://mimo.xiaomi.com/mimo-v2-6",
-    "summary": "Open Weights model from Xiaomi AI, listed September 2026. Arena text score 1493 (#10 of 414 entries). $0.43 input / $0.87 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from Xiaomi AI, listed September 2026. Arena text score 1492 (#15 of 435 entries). $0.43 input / $0.87 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7511,6 +8602,85 @@ export const ALL_MODELS: AIModel[] = [
     "dataAsOf": "2026-12-16"
   },
   {
+    "id": "model-mimo-v2-6-flash",
+    "name": "MiMo-V2.6-Flash",
+    "developer": "Xiaomi AI",
+    "releaseDate": "September 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text",
+      "Audio",
+      "Video",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1048576,
+    "parameters": "Not listed in our sources",
+    "pricing": {
+      "inputPer1M": 0.5,
+      "outputPer1M": 1.0,
+      "cachedInputPer1M": 0.05,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "MIT",
+    "hardwareRequirements": "Open weights on Hugging Face (XiaomiMiMo/MiMo-V2.6-Flash-MOPD)",
+    "arenaRank": 61,
+    "arenaElo": 1451,
+    "arenaVotes": 44438,
+    "arenaCI": 4,
+    "arenaVariant": "MiMo-V2.6-Flash",
+    "aaIntelligence": 27,
+    "aaVariant": "MiMo-V2.6-Flash",
+    "aaEngineering": 31,
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1451,
+        "vsPreviousGen": "#61 of 435 on arena.ai · ±4 · 44,438 votes · variant: MiMo-V2.6-Flash",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 27,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiMo-V2.6-Flash · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-flash"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 31,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiMo-V2.6-Flash · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-flash"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+    "summary": "Open Weights model from Xiaomi AI, listed September 2026. Arena text score 1451 (#61 of 435 entries). $0.50 input / $1.00 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/mimo-v2-6-flash"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
     "id": "model-mimo-v2-5-pro",
     "name": "MiMo-V2.5-Pro",
     "developer": "Xiaomi AI",
@@ -7531,16 +8701,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights",
-    "arenaRank": 40,
+    "arenaRank": 46,
     "arenaElo": 1464,
-    "arenaVotes": 76445,
+    "arenaVotes": 76128,
     "arenaCI": 4,
     "arenaVariant": "mimo-v2.5-pro",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1464,
-        "vsPreviousGen": "#40 of 414 on arena.ai · ±4 · 76,445 votes · variant: mimo-v2.5-pro",
+        "vsPreviousGen": "#46 of 435 on arena.ai · ±4 · 76,128 votes · variant: mimo-v2.5-pro",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7549,7 +8719,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://mimo.xiaomi.com/mimo-v2-5-pro/",
-    "summary": "Open Weights model from Xiaomi AI. Arena text score 1464 (#40 of 414 entries). $0.43 input / $0.87 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Open Weights model from Xiaomi AI. Arena text score 1464 (#46 of 435 entries). $0.43 input / $0.87 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7583,16 +8753,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights",
-    "arenaRank": 102,
+    "arenaRank": 111,
     "arenaElo": 1428,
-    "arenaVotes": 46654,
+    "arenaVotes": 46477,
     "arenaCI": 4,
     "arenaVariant": "mimo-v2.5",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1428,
-        "vsPreviousGen": "#102 of 414 on arena.ai · ±4 · 46,654 votes · variant: mimo-v2.5",
+        "vsPreviousGen": "#111 of 435 on arena.ai · ±4 · 46,477 votes · variant: mimo-v2.5",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7601,7 +8771,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://mimo.xiaomi.com/mimo-v2-5/",
-    "summary": "Open Weights model from Xiaomi AI. Arena text score 1428 (#102 of 414 entries). $0.14 input / $0.28 output per 1M tokens. 1.05M tokens context.",
+    "summary": "Open Weights model from Xiaomi AI. Arena text score 1428 (#111 of 435 entries). $0.14 input / $0.28 output per 1M tokens. 1.05M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7635,16 +8805,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 88,
+    "arenaRank": 97,
     "arenaElo": 1436,
-    "arenaVotes": 25142,
+    "arenaVotes": 25083,
     "arenaCI": 5,
     "arenaVariant": "mimo-v2-pro",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1436,
-        "vsPreviousGen": "#88 of 414 on arena.ai · ±5 · 25,142 votes · variant: mimo-v2-pro",
+        "vsPreviousGen": "#97 of 435 on arena.ai · ±5 · 25,083 votes · variant: mimo-v2-pro",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7653,7 +8823,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://mimo.xiaomi.com/mimo-v2-pro",
-    "summary": "Proprietary model from Xiaomi AI. Arena text score 1436 (#88 of 414 entries). $1.10 input / $3.30 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from Xiaomi AI. Arena text score 1436 (#97 of 435 entries). $1.10 input / $3.30 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7687,16 +8857,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 108,
+    "arenaRank": 122,
     "arenaElo": 1423,
-    "arenaVotes": 20344,
+    "arenaVotes": 20294,
     "arenaCI": 6,
     "arenaVariant": "mimo-v2-omni",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1423,
-        "vsPreviousGen": "#108 of 414 on arena.ai · ±6 · 20,344 votes · variant: mimo-v2-omni",
+        "vsPreviousGen": "#122 of 435 on arena.ai · ±6 · 20,294 votes · variant: mimo-v2-omni",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7705,7 +8875,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://mimo.xiaomi.com/mimo-v2-omni",
-    "summary": "Proprietary model from Xiaomi AI. Arena text score 1423 (#108 of 414 entries). $0.44 input / $2.20 output per 1M tokens. 256K tokens context.",
+    "summary": "Proprietary model from Xiaomi AI. Arena text score 1423 (#122 of 435 entries). $0.44 input / $2.20 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7728,27 +8898,27 @@ export const ALL_MODELS: AIModel[] = [
     "modalities": [
       "Text"
     ],
-    "contextWindow": "256K tokens",
-    "contextTokens": 262144,
+    "contextWindow": "Not listed",
+    "contextTokens": null,
     "parameters": "Not listed in our sources",
     "pricing": {
-      "inputPer1M": 0.1,
-      "outputPer1M": 0.3,
-      "source": "arena.ai model listing"
+      "note": "No public per-token price",
+      "inputPer1M": null,
+      "outputPer1M": null
     },
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights",
-    "arenaRank": 165,
-    "arenaElo": 1395,
-    "arenaVotes": 11050,
-    "arenaCI": 6,
-    "arenaVariant": "mimo-v2-flash (thinking)",
+    "arenaRank": 156,
+    "arenaElo": 1411,
+    "arenaVotes": 47589,
+    "arenaCI": 3,
+    "arenaVariant": "MiMo-V2-Flash (Non-Thinking)",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1395,
-        "vsPreviousGen": "#165 of 414 on arena.ai · ±6 · 11,050 votes · variant: mimo-v2-flash (thinking)",
+        "score": 1411,
+        "vsPreviousGen": "#156 of 435 on arena.ai · ±3 · 47,589 votes · variant: MiMo-V2-Flash (Non-Thinking)",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7756,16 +8926,85 @@ export const ALL_MODELS: AIModel[] = [
     "knownLimitations": [],
     "realWorldApplications": [],
     "architectureNotes": "",
-    "link": "https://mimo.xiaomi.com/blog/mimo-v2-flash",
-    "summary": "Open Weights model from Xiaomi AI. Arena text score 1395 (#165 of 414 entries). $0.10 input / $0.30 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Xiaomi AI. Arena text score 1411 (#156 of 435 entries).",
     "sources": [
       {
-        "label": "Official page",
-        "url": "https://mimo.xiaomi.com/blog/mimo-v2-flash"
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-minimax-m4",
+    "name": "MiniMax M4",
+    "developer": "MiniMax",
+    "releaseDate": "December 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Multimodal Foundation",
+    "modalities": [
+      "Text",
+      "Video",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1000000,
+    "parameters": "2.74T total, 66B active (MoE)",
+    "pricing": {
+      "inputPer1M": 0.8,
+      "outputPer1M": 3.1,
+      "cachedInputPer1M": 0.05,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Proprietary API",
+    "license": "Proprietary",
+    "hardwareRequirements": "Hosted API",
+    "arenaRank": 73,
+    "arenaElo": 1446,
+    "arenaVotes": 2912,
+    "arenaCI": 12,
+    "arenaVariant": "MiniMax-M4",
+    "aaIntelligence": 47,
+    "aaVariant": "MiniMax-M4 (Max)",
+    "aaEngineering": 51,
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1446,
+        "vsPreviousGen": "#73 of 435 on arena.ai · ±12 · 2,912 votes · variant: MiniMax-M4",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 47,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiniMax-M4 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 51,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiniMax-M4 (Max) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/minimax/minimax-m4",
+    "summary": "Proprietary model from MiniMax, listed December 2026. Arena text score 1446 (#73 of 435 entries). $0.80 input / $3.10 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/minimax/minimax-m4"
       },
       {
         "label": "arena.ai text leaderboard",
         "url": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/minimax-m4"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -7794,18 +9033,19 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MiniMax Community License",
     "hardwareRequirements": "Open weights on Hugging Face (MiniMaxAI/Minimax-M3)",
-    "arenaRank": 104,
-    "arenaElo": 1426,
-    "arenaVotes": 77768,
-    "arenaCI": 4,
+    "arenaRank": 119,
+    "arenaElo": 1425,
+    "arenaVotes": 84684,
+    "arenaCI": 3,
     "arenaVariant": "minimax-m3",
     "aaIntelligence": 19,
     "aaVariant": "MiniMax-M3",
+    "aaEngineering": 26,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1426,
-        "vsPreviousGen": "#104 of 414 on arena.ai · ±4 · 77,768 votes · variant: minimax-m3",
+        "score": 1425,
+        "vsPreviousGen": "#119 of 435 on arena.ai · ±3 · 84,684 votes · variant: minimax-m3",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -7817,7 +9057,13 @@ export const ALL_MODELS: AIModel[] = [
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 19,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiniMax-M3 · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiniMax-M3 · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/minimax-m3"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 26,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: MiniMax-M3 · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/minimax-m3"
       }
     ],
@@ -7826,7 +9072,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.minimax.io/models/text/m3",
-    "summary": "Open Weights model from MiniMax, listed May 2026. Arena text score 1426 (#104 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from MiniMax, listed May 2026. Arena text score 1425 (#119 of 435 entries). $0.30 input / $1.20 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7876,16 +9122,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Modified MIT",
     "hardwareRequirements": "Open weights on Hugging Face (MiniMaxAI/MiniMax-M2.7)",
-    "arenaRank": 151,
+    "arenaRank": 166,
     "arenaElo": 1405,
-    "arenaVotes": 89144,
+    "arenaVotes": 88806,
     "arenaCI": 3,
     "arenaVariant": "minimax-m2.7",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1405,
-        "vsPreviousGen": "#151 of 414 on arena.ai · ±3 · 89,144 votes · variant: minimax-m2.7",
+        "vsPreviousGen": "#166 of 435 on arena.ai · ±3 · 88,806 votes · variant: minimax-m2.7",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -7894,7 +9140,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.minimax.io/news/minimax-m27-en",
-    "summary": "Open Weights model from MiniMax, listed March 2026. Arena text score 1405 (#151 of 414 entries). $0.60 input / $1.80 output per 1M tokens. 197K tokens context.",
+    "summary": "Open Weights model from MiniMax, listed March 2026. Arena text score 1405 (#166 of 435 entries). $0.60 input / $1.80 output per 1M tokens. 197K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -7937,16 +9183,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Modified MIT",
     "hardwareRequirements": "Open weights on Hugging Face (MiniMaxAI/MiniMax-M2.5)",
-    "arenaRank": 197,
+    "arenaRank": 218,
     "arenaElo": 1359,
-    "arenaVotes": 42349,
+    "arenaVotes": 42257,
     "arenaCI": 4,
     "arenaVariant": "minimax-m2.5",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1359,
-        "vsPreviousGen": "#197 of 414 on arena.ai · ±4 · 42,349 votes · variant: minimax-m2.5",
+        "vsPreviousGen": "#218 of 435 on arena.ai · ±4 · 42,257 votes · variant: minimax-m2.5",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -7961,7 +9207,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.minimax.io/news/minimax-m25",
-    "summary": "Open Weights model from MiniMax, listed February 2026. Arena text score 1359 (#197 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 64K tokens context.",
+    "summary": "Open Weights model from MiniMax, listed February 2026. Arena text score 1359 (#218 of 435 entries). $0.30 input / $1.20 output per 1M tokens. 64K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8007,16 +9253,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "MIT",
     "hardwareRequirements": "Open weights",
-    "arenaRank": 168,
+    "arenaRank": 185,
     "arenaElo": 1392,
-    "arenaVotes": 17103,
+    "arenaVotes": 17085,
     "arenaCI": 5,
     "arenaVariant": "minimax-m2.1-preview",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1392,
-        "vsPreviousGen": "#168 of 414 on arena.ai · ±5 · 17,103 votes · variant: minimax-m2.1-preview",
+        "vsPreviousGen": "#185 of 435 on arena.ai · ±5 · 17,085 votes · variant: minimax-m2.1-preview",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -8025,7 +9271,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.minimax.io/news/minimax-m21",
-    "summary": "Open Weights model from MiniMax. Arena text score 1392 (#168 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 205K tokens context.",
+    "summary": "Open Weights model from MiniMax. Arena text score 1392 (#185 of 435 entries). $0.30 input / $1.20 output per 1M tokens. 205K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8059,16 +9305,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights",
-    "arenaRank": 213,
+    "arenaRank": 235,
     "arenaElo": 1340,
-    "arenaVotes": 6826,
+    "arenaVotes": 6815,
     "arenaCI": 8,
     "arenaVariant": "minimax-m2",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1340,
-        "vsPreviousGen": "#213 of 414 on arena.ai · ±8 · 6,826 votes · variant: minimax-m2",
+        "vsPreviousGen": "#235 of 435 on arena.ai · ±8 · 6,815 votes · variant: minimax-m2",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
@@ -8083,7 +9329,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.minimax.io/news/minimax-m2",
-    "summary": "Open Weights model from MiniMax. Arena text score 1340 (#213 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 205K tokens context.",
+    "summary": "Open Weights model from MiniMax. Arena text score 1340 (#235 of 435 entries). $0.30 input / $1.20 output per 1M tokens. 205K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8129,11 +9375,18 @@ export const ALL_MODELS: AIModel[] = [
     "hardwareRequirements": "Open weights on Hugging Face (tencent/Hy4)",
     "aaIntelligence": 35,
     "aaVariant": "Tencent Hy4",
+    "aaEngineering": 41,
     "benchmarks": [
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 35,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Tencent Hy4 · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Tencent Hy4 · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/tencent-hy4"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 41,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Tencent Hy4 · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/tencent-hy4"
       }
     ],
@@ -8234,16 +9487,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights",
-    "arenaRank": 78,
-    "arenaElo": 1440,
-    "arenaVotes": 16292,
+    "arenaRank": 88,
+    "arenaElo": 1442,
+    "arenaVotes": 18142,
     "arenaCI": 5,
     "arenaVariant": "hy3",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1440,
-        "vsPreviousGen": "#78 of 414 on arena.ai · ±5 · 16,292 votes · variant: hy3",
+        "score": 1442,
+        "vsPreviousGen": "#88 of 435 on arena.ai · ±5 · 18,142 votes · variant: hy3",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -8252,7 +9505,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/tencent/Hy3",
-    "summary": "Open Weights model from Tencent Hunyuan. Arena text score 1440 (#78 of 414 entries). $0.13 input / $0.53 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Tencent Hunyuan. Arena text score 1442 (#88 of 435 entries). $0.13 input / $0.53 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8286,16 +9539,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 61,
+    "arenaRank": 67,
     "arenaElo": 1449,
-    "arenaVotes": 77965,
+    "arenaVotes": 77687,
     "arenaCI": 3,
     "arenaVariant": "dola-seed-2.0-pro",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1449,
-        "vsPreviousGen": "#61 of 414 on arena.ai · ±3 · 77,965 votes · variant: dola-seed-2.0-pro",
+        "vsPreviousGen": "#67 of 435 on arena.ai · ±3 · 77,687 votes · variant: dola-seed-2.0-pro",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -8304,7 +9557,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.byteplus.com/en/blog/dola-seed-2-0-pro",
-    "summary": "Proprietary model from ByteDance. Arena text score 1449 (#61 of 414 entries).",
+    "summary": "Proprietary model from ByteDance. Arena text score 1449 (#67 of 435 entries).",
     "sources": [
       {
         "label": "Official page",
@@ -8414,26 +9667,33 @@ export const ALL_MODELS: AIModel[] = [
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
-    "license": "Proprietary",
+    "license": "Modified MIT",
     "hardwareRequirements": "Open weights on Hugging Face (mistralai/Mistral-Large-4-1T-A52B)",
-    "arenaRank": 137,
-    "arenaElo": 1414,
-    "arenaVotes": 10705,
-    "arenaCI": 7,
+    "arenaRank": 146,
+    "arenaElo": 1416,
+    "arenaVotes": 18074,
+    "arenaCI": 6,
     "arenaVariant": "mistral-large-4",
     "aaIntelligence": 26,
     "aaVariant": "Mistral Large 4 (High)",
+    "aaEngineering": 33,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1414,
-        "vsPreviousGen": "#137 of 414 on arena.ai · ±7 · 10,705 votes · variant: mistral-large-4",
+        "score": 1416,
+        "vsPreviousGen": "#146 of 435 on arena.ai · ±6 · 18,074 votes · variant: mistral-large-4",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 26,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Mistral Large 4 (High) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Mistral Large 4 (High) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/mistral-large-4"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 33,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Mistral Large 4 (High) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/mistral-large-4"
       }
     ],
@@ -8442,7 +9702,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://mistral.ai/news/mistral-large-4/",
-    "summary": "Open Weights model from Mistral AI, listed October 2026. Arena text score 1414 (#137 of 414 entries). $0.70 input / $2.10 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from Mistral AI, listed October 2026. Arena text score 1416 (#146 of 435 entries). $0.70 input / $2.10 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8491,16 +9751,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (mistralai/Mistral-Large-3-675B-Instruct-2512)",
-    "arenaRank": 99,
+    "arenaRank": 109,
     "arenaElo": 1429,
-    "arenaVotes": 88330,
+    "arenaVotes": 88003,
     "arenaCI": 3,
     "arenaVariant": "mistral-large-3",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1429,
-        "vsPreviousGen": "#99 of 414 on arena.ai · ±3 · 88,330 votes · variant: mistral-large-3",
+        "vsPreviousGen": "#109 of 435 on arena.ai · ±3 · 88,003 votes · variant: mistral-large-3",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -8509,7 +9769,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://mistral.ai/news/mistral-3",
-    "summary": "Open Weights model from Mistral AI, listed December 2025. Arena text score 1429 (#99 of 414 entries). $0.50 input / $1.50 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from Mistral AI, listed December 2025. Arena text score 1429 (#109 of 435 entries). $0.50 input / $1.50 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8526,6 +9786,67 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "arena.ai text leaderboard",
         "url": "https://arena.ai/leaderboard/text"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-ernie-5-5-flash",
+    "name": "ERNIE 5.5 Flash",
+    "developer": "Baidu",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text"
+    ],
+    "contextWindow": "1.02M tokens",
+    "contextTokens": 1024000,
+    "parameters": "Not listed in our sources",
+    "pricing": {
+      "inputPer1M": 0.28,
+      "outputPer1M": 1.13,
+      "cachedInputPer1M": 0.028,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Open weights (see Hugging Face)",
+    "hardwareRequirements": "Open weights on Hugging Face (baidu/ERNIE-5.5-Flash-Preview)",
+    "aaIntelligence": 31,
+    "aaVariant": "ERNIE 5.5 Flash Preview",
+    "aaEngineering": 36,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 31,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: ERNIE 5.5 Flash Preview · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/ernie-5-5-flash"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 36,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: ERNIE 5.5 Flash Preview · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/ernie-5-5-flash"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
+    "summary": "Open Weights model from Baidu, listed November 2026. $0.28 input / $1.13 output per 1M tokens. 1.02M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/ernie-5-5-flash"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -8551,16 +9872,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 37,
+    "arenaRank": 42,
     "arenaElo": 1468,
-    "arenaVotes": 38911,
+    "arenaVotes": 38803,
     "arenaCI": 5,
     "arenaVariant": "ernie-5.1",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1468,
-        "vsPreviousGen": "#37 of 414 on arena.ai · ±5 · 38,911 votes · variant: ernie-5.1",
+        "vsPreviousGen": "#42 of 435 on arena.ai · ±5 · 38,803 votes · variant: ernie-5.1",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -8569,7 +9890,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/",
-    "summary": "Proprietary model from Baidu. Arena text score 1468 (#37 of 414 entries). $0.56 input / $2.54 output per 1M tokens. 119K tokens context.",
+    "summary": "Proprietary model from Baidu. Arena text score 1468 (#42 of 435 entries). $0.56 input / $2.54 output per 1M tokens. 119K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8603,16 +9924,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 70,
+    "arenaRank": 79,
     "arenaElo": 1444,
-    "arenaVotes": 36106,
+    "arenaVotes": 36050,
     "arenaCI": 4,
     "arenaVariant": "ernie-5.0-0110",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1444,
-        "vsPreviousGen": "#70 of 414 on arena.ai · ±4 · 36,106 votes · variant: ernie-5.0-0110",
+        "vsPreviousGen": "#79 of 435 on arena.ai · ±4 · 36,050 votes · variant: ernie-5.0-0110",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -8621,7 +9942,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://ernie.baidu.com/blog/posts/ernie-5.0-0110-release-on-lmarena/",
-    "summary": "Proprietary model from Baidu. Arena text score 1444 (#70 of 414 entries).",
+    "summary": "Proprietary model from Baidu. Arena text score 1444 (#79 of 435 entries).",
     "sources": [
       {
         "label": "Official page",
@@ -8630,6 +9951,67 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "arena.ai text leaderboard",
         "url": "https://arena.ai/leaderboard/text"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-amazon-ergo",
+    "name": "Amazon Ergo",
+    "developer": "Amazon",
+    "releaseDate": "December 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1048576,
+    "parameters": "Not listed in our sources",
+    "pricing": {
+      "inputPer1M": 1.0,
+      "outputPer1M": 3.0,
+      "cachedInputPer1M": 0.03,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Open weights (see Hugging Face)",
+    "hardwareRequirements": "Open weights on Hugging Face (Amazon-FMR/Ergo)",
+    "aaIntelligence": 38,
+    "aaVariant": "Amazon Ergo",
+    "aaEngineering": 43,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 38,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Amazon Ergo · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/amazon-ergo"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 43,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Amazon Ergo · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/amazon-ergo"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/amazon/ergo-1.0",
+    "summary": "Open Weights model from Amazon, listed December 2026. $1.00 input / $3.00 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/amazon/ergo-1.0"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/amazon-ergo"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -8674,6 +10056,160 @@ export const ALL_MODELS: AIModel[] = [
     "dataAsOf": "2026-12-16"
   },
   {
+    "id": "model-inkling-2-small",
+    "name": "Inkling 2 Small",
+    "developer": "Thinking Machines Lab",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1048576,
+    "parameters": "Not listed in our sources",
+    "pricing": {
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.5,
+      "cachedInputPer1M": 0.03,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Apache 2.0",
+    "hardwareRequirements": "Open weights on Hugging Face (thinkingmachines/Inkling-2-Small)",
+    "arenaRank": 169,
+    "arenaElo": 1402,
+    "arenaVotes": 2651,
+    "arenaCI": 12,
+    "arenaVariant": "Inkling 2 Small",
+    "aaIntelligence": 31,
+    "aaVariant": "Inkling 2 Small",
+    "aaEngineering": 39,
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1402,
+        "vsPreviousGen": "#169 of 435 on arena.ai · ±12 · 2,651 votes · variant: Inkling 2 Small",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 31,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling 2 Small · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/inkling-2-small"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 39,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling 2 Small · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/inkling-2-small"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/thinkingmachines/inkling-2-small",
+    "summary": "Open Weights model from Thinking Machines Lab, listed November 2026. Arena text score 1402 (#169 of 435 entries). $0.15 input / $0.50 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-small"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/inkling-2-small"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-inkling-2-mini",
+    "name": "Inkling 2 Mini",
+    "developer": "Thinking Machines Lab",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1048576,
+    "parameters": "Not listed in our sources",
+    "pricing": {
+      "inputPer1M": 0.075,
+      "outputPer1M": 0.3,
+      "cachedInputPer1M": 0.015,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Apache 2.0",
+    "hardwareRequirements": "Open weights on Hugging Face (thinkingmachines/Inkling-2-Mini)",
+    "arenaRank": 230,
+    "arenaElo": 1344,
+    "arenaVotes": 9526,
+    "arenaCI": 8,
+    "arenaVariant": "Inkling 2 Mini",
+    "aaIntelligence": 20,
+    "aaVariant": "Inkling 2 Mini",
+    "aaEngineering": 28,
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1344,
+        "vsPreviousGen": "#230 of 435 on arena.ai · ±8 · 9,526 votes · variant: Inkling 2 Mini",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 20,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling 2 Mini · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/inkling-2-mini"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 28,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling 2 Mini · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/inkling-2-mini"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+    "summary": "Open Weights model from Thinking Machines Lab, listed November 2026. Arena text score 1344 (#230 of 435 entries). $0.07 input / $0.30 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/inkling-2-mini"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
     "id": "model-inkling",
     "name": "Inkling",
     "developer": "Thinking Machines Lab",
@@ -8697,24 +10233,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (thinkingmachines/Inkling)",
-    "arenaRank": 71,
-    "arenaElo": 1444,
-    "arenaVotes": 55011,
+    "arenaRank": 83,
+    "arenaElo": 1443,
+    "arenaVotes": 62053,
     "arenaCI": 4,
     "arenaVariant": "inkling",
     "aaIntelligence": 13,
     "aaVariant": "Inkling (Xhigh)",
+    "aaEngineering": 22,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1444,
-        "vsPreviousGen": "#71 of 414 on arena.ai · ±4 · 55,011 votes · variant: inkling",
+        "score": 1443,
+        "vsPreviousGen": "#83 of 435 on arena.ai · ±4 · 62,053 votes · variant: inkling",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 13,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling (Xhigh) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling (Xhigh) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/inkling"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 22,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling (Xhigh) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/inkling"
       }
     ],
@@ -8723,7 +10266,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://thinkingmachines.ai/news/introducing-inkling/",
-    "summary": "Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1444 (#71 of 414 entries). $1.20 input / $5.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1443 (#83 of 435 entries). $1.20 input / $5.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8772,24 +10315,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (thinkingmachines/Inkling-Small)",
-    "arenaRank": 136,
+    "arenaRank": 151,
     "arenaElo": 1414,
-    "arenaVotes": 37427,
+    "arenaVotes": 37205,
     "arenaCI": 5,
     "arenaVariant": "Inkling Small",
     "aaIntelligence": 13,
     "aaVariant": "Inkling Small",
+    "aaEngineering": 23,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1414,
-        "vsPreviousGen": "#136 of 414 on arena.ai · ±5 · 37,427 votes · variant: Inkling Small",
+        "vsPreviousGen": "#151 of 435 on arena.ai · ±5 · 37,205 votes · variant: Inkling Small",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 13,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling Small · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling Small · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/inkling-small"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 23,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Inkling Small · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/inkling-small"
       }
     ],
@@ -8798,7 +10348,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://thinkingmachines.ai/news/inkling-small/",
-    "summary": "Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1414 (#136 of 414 entries). $0.45 input / $1.20 output per 1M tokens. 512K tokens context.",
+    "summary": "Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1414 (#151 of 435 entries). $0.45 input / $1.20 output per 1M tokens. 512K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8824,6 +10374,69 @@ export const ALL_MODELS: AIModel[] = [
     "dataAsOf": "2026-12-16"
   },
   {
+    "id": "model-step-5",
+    "name": "Step 5",
+    "developer": "StepFun",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text",
+      "Video",
+      "Vision"
+    ],
+    "contextWindow": "1M tokens",
+    "contextTokens": 1048576,
+    "parameters": "Not listed in our sources",
+    "pricing": {
+      "inputPer1M": 1.0,
+      "outputPer1M": 2.7,
+      "cachedInputPer1M": 0.1,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Open weights (see Hugging Face)",
+    "hardwareRequirements": "Open weights on Hugging Face (stepfun-ai/Step-5)",
+    "aaIntelligence": 40,
+    "aaVariant": "Step 5",
+    "aaEngineering": 48,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 40,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Step 5 · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/step-5"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 48,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Step 5 · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/step-5"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/stepfun/step-5",
+    "summary": "Open Weights model from StepFun, listed November 2026. $1.00 input / $2.70 output per 1M tokens. 1M tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/stepfun/step-5"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/stepfun-ai/Step-5"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/step-5"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
     "id": "model-step-5-preview",
     "name": "Step 5 Preview",
     "developer": "StepFun",
@@ -8844,25 +10457,32 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 72,
-    "arenaElo": 1444,
-    "arenaVotes": 12270,
+    "arenaRank": 82,
+    "arenaElo": 1443,
+    "arenaVotes": 12188,
     "arenaCI": 6,
     "arenaVariant": "Step 5 Preview",
-    "aaIntelligence": 40,
-    "aaVariant": "Step 5",
+    "aaIntelligence": 29,
+    "aaVariant": "Step 5 Preview",
+    "aaEngineering": 37,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
-        "score": 1444,
-        "vsPreviousGen": "#72 of 414 on arena.ai · ±6 · 12,270 votes · variant: Step 5 Preview",
+        "score": 1443,
+        "vsPreviousGen": "#82 of 435 on arena.ai · ±6 · 12,188 votes · variant: Step 5 Preview",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
-        "score": 40,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Step 5 · checked 2026-12-15",
-        "sourceUrl": "https://artificialanalysis.ai/models/step-5"
+        "score": 29,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Step 5 Preview · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/step-5-preview"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 37,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Step 5 Preview · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/step-5-preview"
       }
     ],
     "keyImprovements": [],
@@ -8870,7 +10490,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://stepfun.ai/",
-    "summary": "Proprietary model from StepFun. Arena text score 1444 (#72 of 414 entries). $1.00 input / $2.70 output per 1M tokens. 1M tokens context.",
+    "summary": "Proprietary model from StepFun. Arena text score 1443 (#82 of 435 entries). $1.00 input / $2.70 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8882,7 +10502,7 @@ export const ALL_MODELS: AIModel[] = [
       },
       {
         "label": "Artificial Analysis",
-        "url": "https://artificialanalysis.ai/models/step-5"
+        "url": "https://artificialanalysis.ai/models/step-5-preview"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -8908,16 +10528,16 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Open Weights",
     "license": "Apache 2.0",
     "hardwareRequirements": "Open weights",
-    "arenaRank": 153,
+    "arenaRank": 168,
     "arenaElo": 1403,
-    "arenaVotes": 59599,
+    "arenaVotes": 59425,
     "arenaCI": 4,
     "arenaVariant": "step-3.5-flash",
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1403,
-        "vsPreviousGen": "#153 of 414 on arena.ai · ±4 · 59,599 votes · variant: step-3.5-flash",
+        "vsPreviousGen": "#168 of 435 on arena.ai · ±4 · 59,425 votes · variant: step-3.5-flash",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       }
     ],
@@ -8926,7 +10546,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/stepfun-ai/Step-3.5-Flash",
-    "summary": "Open Weights model from StepFun. Arena text score 1403 (#153 of 414 entries). $0.10 input / $0.30 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from StepFun. Arena text score 1403 (#168 of 435 entries). $0.10 input / $0.30 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -8953,32 +10573,39 @@ export const ALL_MODELS: AIModel[] = [
     "contextTokens": 262144,
     "parameters": "550B total, 55B active (MoE)",
     "pricing": {
-      "inputPer1M": 0.3,
-      "outputPer1M": 1.2,
-      "cachedInputPer1M": 0.06,
+      "inputPer1M": 0.5,
+      "outputPer1M": 2.2,
+      "cachedInputPer1M": 0.1,
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
     "license": "OpenMDW-1.1",
     "hardwareRequirements": "Open weights on Hugging Face (nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16)",
-    "arenaRank": 66,
+    "arenaRank": 74,
     "arenaElo": 1446,
-    "arenaVotes": 11354,
+    "arenaVotes": 11333,
     "arenaCI": 7,
     "arenaVariant": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
     "aaIntelligence": 12,
     "aaVariant": "Nemotron 3 Ultra 550B A55B (Reasoning)",
+    "aaEngineering": 23,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1446,
-        "vsPreviousGen": "#66 of 414 on arena.ai · ±7 · 11,354 votes · variant: nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
+        "vsPreviousGen": "#74 of 435 on arena.ai · ±7 · 11,333 votes · variant: nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 12,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Nemotron 3 Ultra 550B A55B (Reasoning) · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Nemotron 3 Ultra 550B A55B (Reasoning) · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 23,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Nemotron 3 Ultra 550B A55B (Reasoning) · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b"
       }
     ],
@@ -8987,7 +10614,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-    "summary": "Open Weights model from NVIDIA, listed June 2026. Arena text score 1446 (#66 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 256K tokens context.",
+    "summary": "Open Weights model from NVIDIA, listed June 2026. Arena text score 1446 (#74 of 435 entries). $0.50 input / $2.20 output per 1M tokens. 256K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -9030,24 +10657,31 @@ export const ALL_MODELS: AIModel[] = [
     "openSourceStatus": "Proprietary API",
     "license": "Proprietary",
     "hardwareRequirements": "Hosted API",
-    "arenaRank": 171,
+    "arenaRank": 189,
     "arenaElo": 1388,
-    "arenaVotes": 26958,
+    "arenaVotes": 26716,
     "arenaCI": 5,
     "arenaVariant": "solar-pro4",
     "aaIntelligence": 14,
     "aaVariant": "Solar Pro 4",
+    "aaEngineering": 24,
     "benchmarks": [
       {
         "benchmarkName": "Arena Text Elo",
         "score": 1388,
-        "vsPreviousGen": "#171 of 414 on arena.ai · ±5 · 26,958 votes · variant: solar-pro4",
+        "vsPreviousGen": "#189 of 435 on arena.ai · ±5 · 26,716 votes · variant: solar-pro4",
         "sourceUrl": "https://arena.ai/leaderboard/text"
       },
       {
         "benchmarkName": "AA Intelligence Index",
         "score": 14,
-        "vsPreviousGen": "Artificial Analysis v5 · best setting: Solar Pro 4 · checked 2026-12-15",
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Solar Pro 4 · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/solar-pro4"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 24,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Solar Pro 4 · checked 2026-12-16",
         "sourceUrl": "https://artificialanalysis.ai/models/solar-pro4"
       }
     ],
@@ -9056,7 +10690,7 @@ export const ALL_MODELS: AIModel[] = [
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://www.upstage.ai/blog/en/solar-pro-4",
-    "summary": "Proprietary model from Upstage, listed August 2026. Arena text score 1388 (#171 of 414 entries). $0.15 input / $0.60 output per 1M tokens. 512K tokens context.",
+    "summary": "Proprietary model from Upstage, listed August 2026. Arena text score 1388 (#189 of 435 entries). $0.15 input / $0.60 output per 1M tokens. 512K tokens context.",
     "sources": [
       {
         "label": "Official page",
@@ -9073,6 +10707,166 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "Artificial Analysis",
         "url": "https://artificialanalysis.ai/models/solar-pro4"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-solar-mini-4-5",
+    "name": "Solar Mini 4.5",
+    "developer": "Upstage",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Compact / Edge",
+    "modalities": [
+      "Text"
+    ],
+    "contextWindow": "512K tokens",
+    "contextTokens": 524288,
+    "parameters": "Not disclosed",
+    "pricing": {
+      "inputPer1M": 0.03,
+      "outputPer1M": 0.12,
+      "cachedInputPer1M": 0.003,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Proprietary API",
+    "license": "Proprietary",
+    "hardwareRequirements": "Hosted API",
+    "aaIntelligence": 24,
+    "aaVariant": "Solar Mini 4.5",
+    "aaEngineering": 32,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 24,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Solar Mini 4.5 · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/solar-mini-4-5"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 32,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Solar Mini 4.5 · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/solar-mini-4-5"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/upstage/solar-mini-4-5",
+    "summary": "Proprietary model from Upstage, listed November 2026. $0.03 input / $0.12 output per 1M tokens. 512K tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/solar-mini-4-5"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-ling-3-2-flash",
+    "name": "Ling 3.2 Flash",
+    "developer": "InclusionAI",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text",
+      "Vision"
+    ],
+    "contextWindow": "256K tokens",
+    "contextTokens": 262144,
+    "parameters": "Not listed in our sources",
+    "pricing": {
+      "inputPer1M": 0.3,
+      "outputPer1M": 0.9,
+      "cachedInputPer1M": 0.06,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Open weights (see Hugging Face)",
+    "hardwareRequirements": "Open weights on Hugging Face (inclusionAI/Ling-3.2-flash)",
+    "aaIntelligence": 33,
+    "aaVariant": "Ling 3.2 Flash",
+    "aaEngineering": 37,
+    "benchmarks": [
+      {
+        "benchmarkName": "AA Intelligence Index",
+        "score": 33,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Ling 3.2 Flash · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/ling-3-2-flash"
+      },
+      {
+        "benchmarkName": "AA Engineering Index",
+        "score": 37,
+        "vsPreviousGen": "Artificial Analysis v5 · best setting: Ling 3.2 Flash · checked 2026-12-16",
+        "sourceUrl": "https://artificialanalysis.ai/models/ling-3-2-flash"
+      }
+    ],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/inclusionai/ling-3.2-flash",
+    "summary": "Open Weights model from InclusionAI, listed November 2026. $0.30 input / $0.90 output per 1M tokens. 256K tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/inclusionai/ling-3.2-flash"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/ling-3-2-flash"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
+    "id": "model-lfm-3-1-7b",
+    "name": "LFM3-1.7B",
+    "developer": "Liquid AI",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text"
+    ],
+    "contextWindow": "256K tokens",
+    "contextTokens": 262144,
+    "parameters": "1.7B",
+    "pricing": {
+      "inputPer1M": 0.08,
+      "outputPer1M": 0.2,
+      "cachedInputPer1M": 0.02,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Open weights (see Hugging Face)",
+    "hardwareRequirements": "Open weights on Hugging Face (LiquidAI/LFM3-1.7B)",
+    "benchmarks": [],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/liquid/lfm-3-1.7b",
+    "summary": "Open Weights model from Liquid AI, listed November 2026. $0.08 input / $0.20 output per 1M tokens. 256K tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/liquid/lfm-3-1.7b"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -9119,6 +10913,47 @@ export const ALL_MODELS: AIModel[] = [
     "dataAsOf": "2026-12-16"
   },
   {
+    "id": "model-ripple-65b-preview",
+    "name": "Ripple-65B Preview",
+    "developer": "Ricursive Intelligence",
+    "releaseDate": "November 2026",
+    "releaseDateSource": "Lab announcement",
+    "modelType": "Open Weights",
+    "modalities": [
+      "Text"
+    ],
+    "contextWindow": "128K tokens",
+    "contextTokens": 131072,
+    "parameters": "65B",
+    "pricing": {
+      "inputPer1M": 0.2,
+      "outputPer1M": 0.6,
+      "cachedInputPer1M": 0.02,
+      "source": "OpenRouter list price"
+    },
+    "openSourceStatus": "Open Weights",
+    "license": "Open weights (see Hugging Face)",
+    "hardwareRequirements": "Open weights on Hugging Face (ricursiveAI/Ripple-65B-Preview)",
+    "benchmarks": [],
+    "keyImprovements": [],
+    "knownLimitations": [],
+    "realWorldApplications": [],
+    "architectureNotes": "",
+    "link": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
+    "summary": "Open Weights model from Ricursive Intelligence, listed November 2026. $0.20 input / $0.60 output per 1M tokens. 128K tokens context.",
+    "sources": [
+      {
+        "label": "OpenRouter listing",
+        "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview"
+      },
+      {
+        "label": "Hugging Face weights",
+        "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+      }
+    ],
+    "dataAsOf": "2026-12-16"
+  },
+  {
     "id": "model-beam-1-0-501b-a23b",
     "name": "Beam 1.0 (501B A23B)",
     "developer": "Reflection AI",
@@ -9138,15 +10973,27 @@ export const ALL_MODELS: AIModel[] = [
       "source": "OpenRouter list price"
     },
     "openSourceStatus": "Open Weights",
-    "license": "Open weights (see Hugging Face)",
+    "license": "Apache 2.0",
     "hardwareRequirements": "Open weights on Hugging Face (reflection/Beam-1.0-501B-A23B)",
-    "benchmarks": [],
+    "arenaRank": 123,
+    "arenaElo": 1423,
+    "arenaVotes": 3962,
+    "arenaCI": 10,
+    "arenaVariant": "Beam 1.0 501B A23B",
+    "benchmarks": [
+      {
+        "benchmarkName": "Arena Text Elo",
+        "score": 1423,
+        "vsPreviousGen": "#123 of 435 on arena.ai · ±10 · 3,962 votes · variant: Beam 1.0 501B A23B",
+        "sourceUrl": "https://arena.ai/leaderboard/text"
+      }
+    ],
     "keyImprovements": [],
     "knownLimitations": [],
     "realWorldApplications": [],
     "architectureNotes": "",
     "link": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
-    "summary": "Open Weights model from Reflection AI, listed October 2026. $0.30 input / $1.00 output per 1M tokens. 1M tokens context.",
+    "summary": "Open Weights model from Reflection AI, listed October 2026. Arena text score 1423 (#123 of 435 entries). $0.30 input / $1.00 output per 1M tokens. 1M tokens context.",
     "sources": [
       {
         "label": "OpenRouter listing",
@@ -9155,6 +11002,10 @@ export const ALL_MODELS: AIModel[] = [
       {
         "label": "Hugging Face weights",
         "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+      },
+      {
+        "label": "arena.ai text leaderboard",
+        "url": "https://arena.ai/leaderboard/text"
       }
     ],
     "dataAsOf": "2026-12-16"
@@ -9203,168 +11054,222 @@ export const ALL_MODELS: AIModel[] = [
 export const ARENA_LEADERBOARD_ENTRIES = [
   {
     "rank": 1,
-    "modelName": "Gemini 4 Argon",
-    "developer": "Google DeepMind",
-    "score": 1528,
+    "modelName": "GPT-6.3 Astra",
+    "developer": "OpenAI",
+    "score": 1546,
     "date": "Dec 2026",
-    "modelId": "model-gemini-4-argon",
-    "note": "±5 · 28,856 votes"
+    "modelId": "model-gpt-6-3-astra",
+    "note": "±15 · 2,096 votes"
   },
   {
     "rank": 2,
-    "modelName": "Claude Opus 5.5",
-    "developer": "Anthropic",
-    "score": 1514,
+    "modelName": "Gemini 4 Carbon",
+    "developer": "Google DeepMind",
+    "score": 1538,
     "date": "Dec 2026",
-    "modelId": "model-claude-opus-5-5",
-    "note": "±6 · 18,959 votes"
+    "modelId": "model-gemini-4-carbon",
+    "note": "±7 · 11,605 votes"
   },
   {
     "rank": 3,
-    "modelName": "Claude Fable 5.1",
-    "developer": "Anthropic",
-    "score": 1512,
+    "modelName": "Gemini 4 Argon",
+    "developer": "Google DeepMind",
+    "score": 1531,
     "date": "Dec 2026",
-    "modelId": "model-claude-fable-5-1",
-    "note": "±5 · 22,920 votes"
+    "modelId": "model-gemini-4-argon",
+    "note": "±5 · 44,618 votes"
+  },
+  {
+    "rank": 4,
+    "modelName": "Gemini 4 Neon",
+    "developer": "Google DeepMind",
+    "score": 1521,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-neon",
+    "note": "±6 · 13,288 votes"
   },
   {
     "rank": 5,
-    "modelName": "Claude Opus 5",
+    "modelName": "Claude Opus 5.5",
     "developer": "Anthropic",
-    "score": 1502,
+    "score": 1511,
     "date": "Dec 2026",
-    "modelId": "model-claude-opus-5",
-    "note": "±4 · 73,350 votes"
+    "modelId": "model-claude-opus-5-5",
+    "note": "±5 · 24,035 votes"
   },
   {
     "rank": 6,
+    "modelName": "Claude Fable 5.1",
+    "developer": "Anthropic",
+    "score": 1510,
+    "date": "Dec 2026",
+    "modelId": "model-claude-fable-5-1",
+    "note": "±5 · 26,964 votes"
+  },
+  {
+    "rank": 7,
+    "modelName": "Gemini 4 Hydrogen",
+    "developer": "Google DeepMind",
+    "score": 1507,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-hydrogen",
+    "note": "±6 · 12,415 votes"
+  },
+  {
+    "rank": 8,
+    "modelName": "Claude Opus 5",
+    "developer": "Anthropic",
+    "score": 1506,
+    "date": "Dec 2026",
+    "modelId": "model-claude-opus-5",
+    "note": "±5 · 35,336 votes"
+  },
+  {
+    "rank": 9,
+    "modelName": "Muse Wonder",
+    "developer": "Meta AI",
+    "score": 1505,
+    "date": "Dec 2026",
+    "modelId": "model-muse-wonder",
+    "note": "±5 · 24,233 votes"
+  },
+  {
+    "rank": 11,
     "modelName": "Claude Opus 4.6",
     "developer": "Anthropic",
     "score": 1502,
     "date": "Dec 2026",
     "modelId": "model-claude-opus-4-6",
-    "note": "±3 · 84,109 votes"
+    "note": "±3 · 83,797 votes"
   },
   {
-    "rank": 7,
+    "rank": 12,
     "modelName": "Gemini 3.8 Flash",
     "developer": "Google DeepMind",
-    "score": 1501,
+    "score": 1499,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-8-flash",
-    "note": "±4 · 76,031 votes"
+    "note": "±4 · 104,374 votes"
   },
   {
-    "rank": 9,
+    "rank": 14,
     "modelName": "Muse Spark 1.3",
     "developer": "Meta AI",
-    "score": 1493,
+    "score": 1492,
     "date": "Dec 2026",
     "modelId": "model-muse-spark-1-3",
-    "note": "±5 · 31,093 votes"
+    "note": "±5 · 38,222 votes"
   },
   {
-    "rank": 10,
+    "rank": 15,
     "modelName": "MiMo-V2.6-Pro",
     "developer": "Xiaomi AI",
-    "score": 1493,
+    "score": 1492,
     "date": "Dec 2026",
     "modelId": "model-mimo-v2-6-pro",
-    "note": "±9 · 4,047 votes"
+    "note": "±9 · 4,029 votes"
   },
   {
-    "rank": 11,
+    "rank": 16,
     "modelName": "Claude Fable 5",
     "developer": "Anthropic",
     "score": 1492,
     "date": "Dec 2026",
     "modelId": "model-claude-fable-5",
-    "note": "±4 · 45,277 votes"
+    "note": "±4 · 45,034 votes"
   },
   {
-    "rank": 12,
+    "rank": 17,
     "modelName": "Claude Opus 4.7",
     "developer": "Anthropic",
     "score": 1490,
     "date": "Dec 2026",
     "modelId": "model-claude-opus-4-7",
-    "note": "±4 · 64,030 votes"
+    "note": "±4 · 63,776 votes"
   },
   {
-    "rank": 13,
+    "rank": 18,
     "modelName": "Gemini 3.7 Flash",
     "developer": "Google DeepMind",
-    "score": 1489,
+    "score": 1490,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-7-flash",
-    "note": "±5 · 33,059 votes"
+    "note": "±5 · 32,832 votes"
   },
   {
-    "rank": 14,
+    "rank": 19,
     "modelName": "Qwen3.8 Max",
     "developer": "Alibaba Cloud",
-    "score": 1485,
+    "score": 1486,
     "date": "Dec 2026",
     "modelId": "model-qwen3-8-max",
-    "note": "±4 · 41,147 votes"
+    "note": "±4 · 48,276 votes"
   },
   {
-    "rank": 15,
+    "rank": 20,
     "modelName": "Muse Spark 1.2",
     "developer": "Meta AI",
-    "score": 1484,
+    "score": 1485,
     "date": "Dec 2026",
     "modelId": "model-muse-spark-1-2",
-    "note": "±5 · 18,973 votes"
+    "note": "±5 · 24,280 votes"
   },
   {
-    "rank": 17,
+    "rank": 22,
     "modelName": "Gemini 3.5 Flash",
     "developer": "Google DeepMind",
     "score": 1483,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-5-flash",
-    "note": "±4 · 47,406 votes"
+    "note": "±4 · 47,151 votes"
   },
   {
-    "rank": 18,
+    "rank": 23,
+    "modelName": "Claude Fable 5.2",
+    "developer": "Anthropic",
+    "score": 1481,
+    "date": "Dec 2026",
+    "modelId": "model-claude-fable-5-2",
+    "note": "±7 · 10,105 votes"
+  },
+  {
+    "rank": 24,
     "modelName": "Gemini 3.1 Pro",
     "developer": "Google DeepMind",
     "score": 1480,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-1-pro",
-    "note": "±3 · 131,773 votes"
+    "note": "±3 · 131,266 votes"
   },
   {
-    "rank": 19,
+    "rank": 25,
     "modelName": "Gemini 3 Pro",
     "developer": "Google DeepMind",
     "score": 1480,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-pro",
-    "note": "±4 · 41,794 votes"
+    "note": "±4 · 41,745 votes"
   },
   {
-    "rank": 20,
-    "modelName": "Gemini 3.6 Flash",
-    "developer": "Google DeepMind",
-    "score": 1479,
-    "date": "Dec 2026",
-    "modelId": "model-gemini-3-6-flash",
-    "note": "±4 · 35,239 votes"
-  },
-  {
-    "rank": 21,
+    "rank": 26,
     "modelName": "Muse Spark 1.1",
     "developer": "Meta AI",
     "score": 1479,
     "date": "Dec 2026",
     "modelId": "model-muse-spark-1-1",
-    "note": "±4 · 45,294 votes"
+    "note": "±4 · 45,065 votes"
   },
   {
-    "rank": 23,
+    "rank": 27,
+    "modelName": "Gemini 3.6 Flash",
+    "developer": "Google DeepMind",
+    "score": 1479,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-3-6-flash",
+    "note": "±4 · 35,035 votes"
+  },
+  {
+    "rank": 29,
     "modelName": "GPT-5.2 Chat",
     "developer": "OpenAI",
     "score": 1476,
@@ -9373,34 +11278,43 @@ export const ARENA_LEADERBOARD_ENTRIES = [
     "note": "±4 · 36,007 votes"
   },
   {
-    "rank": 24,
-    "modelName": "Kimi K3",
-    "developer": "Moonshot AI",
-    "score": 1475,
-    "date": "Dec 2026",
-    "modelId": "model-kimi-k3",
-    "note": "±4 · 45,111 votes"
-  },
-  {
-    "rank": 25,
-    "modelName": "Qwen3.7 Max",
-    "developer": "Alibaba Cloud",
-    "score": 1475,
-    "date": "Dec 2026",
-    "modelId": "model-qwen3-7-max",
-    "note": "±10 · 3,888 votes"
-  },
-  {
-    "rank": 26,
+    "rank": 30,
     "modelName": "GLM-5.3",
     "developer": "Zhipu AI",
     "score": 1475,
     "date": "Dec 2026",
     "modelId": "model-glm-5-3",
-    "note": "±5 · 35,486 votes"
+    "note": "±4 · 42,159 votes"
   },
   {
-    "rank": 27,
+    "rank": 31,
+    "modelName": "Kimi K3",
+    "developer": "Moonshot AI",
+    "score": 1475,
+    "date": "Dec 2026",
+    "modelId": "model-kimi-k3",
+    "note": "±4 · 51,318 votes"
+  },
+  {
+    "rank": 32,
+    "modelName": "Qwen3.7 Max",
+    "developer": "Alibaba Cloud",
+    "score": 1475,
+    "date": "Dec 2026",
+    "modelId": "model-qwen3-7-max",
+    "note": "±10 · 3,879 votes"
+  },
+  {
+    "rank": 33,
+    "modelName": "Muse Spark",
+    "developer": "Meta AI",
+    "score": 1475,
+    "date": "Dec 2026",
+    "modelId": "model-muse-spark",
+    "note": "±6 · 13,918 votes"
+  },
+  {
+    "rank": 34,
     "modelName": "DeepSeek-V4.1-Flash",
     "developer": "DeepSeek",
     "score": 1475,
@@ -9409,16 +11323,7 @@ export const ARENA_LEADERBOARD_ENTRIES = [
     "note": "±7 · 10,872 votes"
   },
   {
-    "rank": 28,
-    "modelName": "Muse Spark",
-    "developer": "Meta AI",
-    "score": 1474,
-    "date": "Dec 2026",
-    "modelId": "model-muse-spark",
-    "note": "±6 · 13,959 votes"
-  },
-  {
-    "rank": 29,
+    "rank": 35,
     "modelName": "Claude Opus 4.5",
     "developer": "Anthropic",
     "score": 1474,
@@ -9427,124 +11332,142 @@ export const ARENA_LEADERBOARD_ENTRIES = [
     "note": "±4 · 37,527 votes"
   },
   {
-    "rank": 30,
-    "modelName": "GLM-5.3-Flash",
-    "developer": "Zhipu AI",
-    "score": 1472,
-    "date": "Dec 2026",
-    "modelId": "model-glm-5-3-flash",
-    "note": "±4 · 57,426 votes"
-  },
-  {
-    "rank": 33,
+    "rank": 37,
     "modelName": "GPT-5.5",
     "developer": "OpenAI",
     "score": 1471,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-5",
-    "note": "±4 · 68,052 votes"
+    "note": "±4 · 67,758 votes"
   },
   {
-    "rank": 34,
-    "modelName": "GLM-5.2",
+    "rank": 38,
+    "modelName": "GLM-5.3-Flash",
     "developer": "Zhipu AI",
     "score": 1470,
     "date": "Dec 2026",
-    "modelId": "model-glm-5-2",
-    "note": "±4 · 53,923 votes"
+    "modelId": "model-glm-5-3-flash",
+    "note": "±4 · 70,419 votes"
   },
   {
-    "rank": 35,
+    "rank": 39,
+    "modelName": "GLM-5.2",
+    "developer": "Zhipu AI",
+    "score": 1469,
+    "date": "Dec 2026",
+    "modelId": "model-glm-5-2",
+    "note": "±4 · 53,623 votes"
+  },
+  {
+    "rank": 40,
     "modelName": "Claude Sonnet 5.5",
     "developer": "Anthropic",
     "score": 1469,
     "date": "Dec 2026",
     "modelId": "model-claude-sonnet-5-5",
-    "note": "±6 · 17,616 votes"
+    "note": "±5 · 22,643 votes"
   },
   {
-    "rank": 36,
+    "rank": 41,
     "modelName": "GPT-5.4",
     "developer": "OpenAI",
     "score": 1469,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-4",
-    "note": "±4 · 63,892 votes"
+    "note": "±4 · 63,694 votes"
   },
   {
-    "rank": 37,
+    "rank": 42,
     "modelName": "ERNIE 5.1",
     "developer": "Baidu",
     "score": 1468,
     "date": "Dec 2026",
     "modelId": "model-ernie-5-1",
-    "note": "±5 · 38,911 votes"
+    "note": "±5 · 38,803 votes"
   },
   {
-    "rank": 39,
+    "rank": 43,
+    "modelName": "Muse Ember",
+    "developer": "Meta AI",
+    "score": 1466,
+    "date": "Dec 2026",
+    "modelId": "model-muse-ember",
+    "note": "±7 · 12,765 votes"
+  },
+  {
+    "rank": 45,
     "modelName": "Gemini 3 Flash",
     "developer": "Google DeepMind",
     "score": 1466,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-flash",
-    "note": "±4 · 31,096 votes"
+    "note": "±4 · 31,054 votes"
   },
   {
-    "rank": 40,
+    "rank": 46,
     "modelName": "MiMo-V2.5-Pro",
     "developer": "Xiaomi AI",
     "score": 1464,
     "date": "Dec 2026",
     "modelId": "model-mimo-v2-5-pro",
-    "note": "±4 · 76,445 votes"
+    "note": "±4 · 76,128 votes"
   },
   {
-    "rank": 41,
+    "rank": 47,
     "modelName": "GLM-5.1",
     "developer": "Zhipu AI",
     "score": 1462,
     "date": "Dec 2026",
     "modelId": "model-glm-5-1",
-    "note": "±4 · 66,739 votes"
+    "note": "±4 · 66,497 votes"
   },
   {
-    "rank": 42,
+    "rank": 48,
     "modelName": "Claude Opus 4.8",
     "developer": "Anthropic",
     "score": 1462,
     "date": "Dec 2026",
     "modelId": "model-claude-opus-4-8",
-    "note": "±4 · 62,886 votes"
+    "note": "±4 · 62,667 votes"
   },
   {
-    "rank": 44,
-    "modelName": "Gemini 2.5 Pro",
-    "developer": "Google DeepMind",
-    "score": 1458,
+    "rank": 49,
+    "modelName": "Kimi K3.1 Pro",
+    "developer": "Moonshot AI",
+    "score": 1460,
     "date": "Dec 2026",
-    "modelId": "model-gemini-2-5-pro",
-    "note": "±2 · 124,637 votes"
+    "modelId": "model-kimi-k3-1-pro",
+    "note": "±6 · 13,393 votes"
   },
   {
-    "rank": 45,
+    "rank": 50,
     "modelName": "Claude Sonnet 4.6",
     "developer": "Anthropic",
     "score": 1458,
     "date": "Dec 2026",
     "modelId": "model-claude-sonnet-4-6",
-    "note": "±4 · 69,770 votes"
+    "note": "±4 · 69,563 votes"
   },
   {
-    "rank": 46,
+    "rank": 51,
+    "modelName": "Gemini 2.5 Pro",
+    "developer": "Google DeepMind",
+    "score": 1458,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-2-5-pro",
+    "note": "±2 · 124,505 votes"
+  },
+  {
+    "rank": 52,
     "modelName": "GPT-5.6 Sol",
     "developer": "OpenAI",
-    "score": 1457,
+    "score": 1458,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-6-sol",
-    "note": "±4 · 43,730 votes"
+    "note": "±4 · 43,525 votes"
   },
   {
-    "rank": 47,
+    "rank": 53,
     "modelName": "Claude Sonnet 4.5",
     "developer": "Anthropic",
     "score": 1456,
@@ -9553,34 +11476,43 @@ export const ARENA_LEADERBOARD_ENTRIES = [
     "note": "±3 · 83,973 votes"
   },
   {
-    "rank": 48,
+    "rank": 54,
     "modelName": "Kimi K2.6",
     "developer": "Moonshot AI",
     "score": 1456,
     "date": "Dec 2026",
     "modelId": "model-kimi-k2-6",
-    "note": "±4 · 39,419 votes"
+    "note": "±4 · 39,330 votes"
   },
   {
-    "rank": 50,
+    "rank": 55,
     "modelName": "Qwen3.7-Plus",
     "developer": "Alibaba Cloud",
     "score": 1454,
     "date": "Dec 2026",
     "modelId": "model-qwen3-7-plus",
-    "note": "±4 · 41,156 votes"
+    "note": "±4 · 40,967 votes"
   },
   {
-    "rank": 53,
+    "rank": 58,
     "modelName": "DeepSeek-V4-Pro",
     "developer": "DeepSeek",
-    "score": 1451,
+    "score": 1452,
     "date": "Dec 2026",
     "modelId": "model-deepseek-v4-pro",
-    "note": "±4 · 56,644 votes"
+    "note": "±4 · 56,483 votes"
   },
   {
-    "rank": 57,
+    "rank": 61,
+    "modelName": "MiMo-V2.6-Flash",
+    "developer": "Xiaomi AI",
+    "score": 1451,
+    "date": "Dec 2026",
+    "modelId": "model-mimo-v2-6-flash",
+    "note": "±4 · 44,438 votes"
+  },
+  {
+    "rank": 63,
     "modelName": "GPT-5.3 Chat",
     "developer": "OpenAI",
     "score": 1450,
@@ -9589,7 +11521,7 @@ export const ARENA_LEADERBOARD_ENTRIES = [
     "note": "±4 · 34,367 votes"
   },
   {
-    "rank": 58,
+    "rank": 64,
     "modelName": "Claude Opus 4.1",
     "developer": "Anthropic",
     "score": 1450,
@@ -9598,169 +11530,178 @@ export const ARENA_LEADERBOARD_ENTRIES = [
     "note": "±3 · 49,555 votes"
   },
   {
-    "rank": 59,
+    "rank": 66,
     "modelName": "GPT-5.6 Terra",
     "developer": "OpenAI",
     "score": 1449,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-6-terra",
-    "note": "±4 · 48,549 votes"
+    "note": "±4 · 48,264 votes"
   },
   {
-    "rank": 61,
+    "rank": 67,
     "modelName": "Seed 2.0 Pro",
     "developer": "ByteDance",
     "score": 1449,
     "date": "Dec 2026",
     "modelId": "model-seed-2-0-pro",
-    "note": "±3 · 77,965 votes"
+    "note": "±3 · 77,687 votes"
   },
   {
-    "rank": 62,
+    "rank": 69,
     "modelName": "Grok 4.5",
     "developer": "xAI",
     "score": 1448,
     "date": "Dec 2026",
     "modelId": "model-grok-4-5",
-    "note": "±4 · 38,965 votes"
+    "note": "±4 · 38,779 votes"
   },
   {
-    "rank": 64,
+    "rank": 71,
     "modelName": "GLM-5",
     "developer": "Zhipu AI",
     "score": 1446,
     "date": "Dec 2026",
     "modelId": "model-glm-5",
-    "note": "±4 · 28,916 votes"
+    "note": "±4 · 28,894 votes"
   },
   {
-    "rank": 65,
+    "rank": 72,
     "modelName": "GPT-6.1 Sol",
     "developer": "OpenAI",
     "score": 1446,
     "date": "Dec 2026",
     "modelId": "model-gpt-6-1-sol",
-    "note": "±6 · 16,525 votes"
+    "note": "±5 · 21,174 votes"
   },
   {
-    "rank": 66,
+    "rank": 73,
+    "modelName": "MiniMax M4",
+    "developer": "MiniMax",
+    "score": 1446,
+    "date": "Dec 2026",
+    "modelId": "model-minimax-m4",
+    "note": "±12 · 2,912 votes"
+  },
+  {
+    "rank": 74,
     "modelName": "Nemotron 3 Ultra (550B A55B)",
     "developer": "NVIDIA",
     "score": 1446,
     "date": "Dec 2026",
     "modelId": "model-nemotron-3-ultra-550b-a55b",
-    "note": "±7 · 11,354 votes"
+    "note": "±7 · 11,333 votes"
   },
   {
-    "rank": 67,
-    "modelName": "Kimi K2.5",
-    "developer": "Moonshot AI",
-    "score": 1445,
-    "date": "Dec 2026",
-    "modelId": "model-kimi-k2-5",
-    "note": "±3 · 73,597 votes"
-  },
-  {
-    "rank": 68,
-    "modelName": "Grok 4.20",
-    "developer": "xAI",
-    "score": 1445,
-    "date": "Dec 2026",
-    "modelId": "model-grok-4-20",
-    "note": "±5 · 27,570 votes"
-  },
-  {
-    "rank": 69,
+    "rank": 76,
     "modelName": "DeepSeek-V4-Pro-0813",
     "developer": "DeepSeek",
     "score": 1445,
     "date": "Dec 2026",
     "modelId": "model-deepseek-v4-pro-0813",
-    "note": "±7 · 9,529 votes"
+    "note": "±7 · 9,466 votes"
   },
   {
-    "rank": 70,
+    "rank": 77,
+    "modelName": "Grok 4.20",
+    "developer": "xAI",
+    "score": 1445,
+    "date": "Dec 2026",
+    "modelId": "model-grok-4-20",
+    "note": "±5 · 27,508 votes"
+  },
+  {
+    "rank": 78,
+    "modelName": "Kimi K2.5",
+    "developer": "Moonshot AI",
+    "score": 1445,
+    "date": "Dec 2026",
+    "modelId": "model-kimi-k2-5",
+    "note": "±3 · 73,474 votes"
+  },
+  {
+    "rank": 79,
     "modelName": "ERNIE 5.0",
     "developer": "Baidu",
     "score": 1444,
     "date": "Dec 2026",
     "modelId": "model-ernie-5-0",
-    "note": "±4 · 36,106 votes"
+    "note": "±4 · 36,050 votes"
   },
   {
-    "rank": 71,
-    "modelName": "Inkling",
-    "developer": "Thinking Machines Lab",
+    "rank": 80,
+    "modelName": "GPT-6 Astra",
+    "developer": "OpenAI",
     "score": 1444,
     "date": "Dec 2026",
-    "modelId": "model-inkling",
-    "note": "±4 · 55,011 votes"
+    "modelId": "model-gpt-6-astra",
+    "note": "±5 · 26,203 votes"
   },
   {
-    "rank": 72,
-    "modelName": "Step 5 Preview",
-    "developer": "StepFun",
-    "score": 1444,
-    "date": "Dec 2026",
-    "modelId": "model-step-5-preview",
-    "note": "±6 · 12,270 votes"
-  },
-  {
-    "rank": 73,
+    "rank": 81,
     "modelName": "Gemma 4 31B",
     "developer": "Google DeepMind",
     "score": 1443,
     "date": "Dec 2026",
     "modelId": "model-gemma-4-31b",
-    "note": "±7 · 6,118 votes"
+    "note": "±7 · 6,102 votes"
   },
   {
-    "rank": 75,
+    "rank": 82,
+    "modelName": "Step 5 Preview",
+    "developer": "StepFun",
+    "score": 1443,
+    "date": "Dec 2026",
+    "modelId": "model-step-5-preview",
+    "note": "±6 · 12,188 votes"
+  },
+  {
+    "rank": 83,
+    "modelName": "Inkling",
+    "developer": "Thinking Machines Lab",
+    "score": 1443,
+    "date": "Dec 2026",
+    "modelId": "model-inkling",
+    "note": "±4 · 62,053 votes"
+  },
+  {
+    "rank": 84,
     "modelName": "GPT-5.1",
     "developer": "OpenAI",
-    "score": 1442,
+    "score": 1443,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-1",
-    "note": "±4 · 41,354 votes"
+    "note": "±4 · 41,312 votes"
   },
   {
-    "rank": 76,
+    "rank": 87,
     "modelName": "Claude Sonnet 5",
     "developer": "Anthropic",
     "score": 1442,
     "date": "Dec 2026",
     "modelId": "model-claude-sonnet-5",
-    "note": "±4 · 52,744 votes"
+    "note": "±4 · 52,416 votes"
   },
   {
-    "rank": 77,
-    "modelName": "GPT-6 Astra",
-    "developer": "OpenAI",
-    "score": 1441,
-    "date": "Dec 2026",
-    "modelId": "model-gpt-6-astra",
-    "note": "±5 · 21,568 votes"
-  },
-  {
-    "rank": 78,
+    "rank": 88,
     "modelName": "Hy3",
     "developer": "Tencent Hunyuan",
-    "score": 1440,
+    "score": 1442,
     "date": "Dec 2026",
     "modelId": "model-hy3",
-    "note": "±5 · 16,292 votes"
+    "note": "±5 · 18,142 votes"
   },
   {
-    "rank": 79,
+    "rank": 89,
     "modelName": "GLM-4.6",
     "developer": "Zhipu AI",
     "score": 1440,
     "date": "Dec 2026",
     "modelId": "model-glm-4-6",
-    "note": "±4 · 35,630 votes"
+    "note": "±4 · 35,563 votes"
   },
   {
-    "rank": 83,
+    "rank": 93,
     "modelName": "GLM-5V-Turbo",
     "developer": "Zhipu AI",
     "score": 1438,
@@ -9769,133 +11710,133 @@ export const ARENA_LEADERBOARD_ENTRIES = [
     "note": "±6 · 10,291 votes"
   },
   {
-    "rank": 84,
+    "rank": 94,
     "modelName": "Qwen3.8-27B",
     "developer": "Alibaba Cloud",
     "score": 1438,
     "date": "Dec 2026",
     "modelId": "model-qwen3-8-27b",
-    "note": "±4 · 37,444 votes"
+    "note": "±4 · 41,107 votes"
   },
   {
-    "rank": 85,
+    "rank": 95,
     "modelName": "Qwen3.5-397B-A17B",
     "developer": "Alibaba Cloud",
     "score": 1438,
     "date": "Dec 2026",
     "modelId": "model-qwen3-5-397b-a17b",
-    "note": "±3 · 97,273 votes"
+    "note": "±3 · 96,891 votes"
   },
   {
-    "rank": 86,
+    "rank": 96,
     "modelName": "Grok 4.1",
     "developer": "xAI",
     "score": 1437,
     "date": "Dec 2026",
     "modelId": "model-grok-4-1",
-    "note": "±3 · 65,914 votes"
+    "note": "±3 · 65,804 votes"
   },
   {
-    "rank": 88,
+    "rank": 97,
     "modelName": "MiMo-V2-Pro",
     "developer": "Xiaomi AI",
     "score": 1436,
     "date": "Dec 2026",
     "modelId": "model-mimo-v2-pro",
-    "note": "±5 · 25,142 votes"
+    "note": "±5 · 25,083 votes"
   },
   {
-    "rank": 90,
+    "rank": 98,
     "modelName": "Qwen3.6 Plus",
     "developer": "Alibaba Cloud",
     "score": 1436,
     "date": "Dec 2026",
     "modelId": "model-qwen3-6-plus",
-    "note": "±4 · 47,420 votes"
+    "note": "±4 · 47,313 votes"
   },
   {
-    "rank": 91,
+    "rank": 100,
     "modelName": "GLM-4.7",
     "developer": "Zhipu AI",
-    "score": 1435,
+    "score": 1436,
     "date": "Dec 2026",
     "modelId": "model-glm-4-7",
-    "note": "±6 · 12,151 votes"
+    "note": "±6 · 12,137 votes"
   },
   {
-    "rank": 92,
+    "rank": 101,
     "modelName": "Gemini 3.5 Flash-Lite",
     "developer": "Google DeepMind",
     "score": 1435,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-5-flash-lite",
-    "note": "±4 · 34,934 votes"
+    "note": "±5 · 34,760 votes"
   },
   {
-    "rank": 93,
+    "rank": 102,
     "modelName": "Gemma 4 26B-A4B",
     "developer": "Google DeepMind",
-    "score": 1434,
+    "score": 1435,
     "date": "Dec 2026",
     "modelId": "model-gemma-4-26b-a4b",
-    "note": "±7 · 6,060 votes"
+    "note": "±7 · 6,055 votes"
   },
   {
-    "rank": 94,
+    "rank": 104,
     "modelName": "DeepSeek-V4-Flash",
     "developer": "DeepSeek",
     "score": 1432,
     "date": "Dec 2026",
     "modelId": "model-deepseek-v4-flash",
-    "note": "±4 · 51,186 votes"
+    "note": "±4 · 51,031 votes"
   },
   {
-    "rank": 95,
+    "rank": 105,
     "modelName": "GPT-5.6 Luna",
     "developer": "OpenAI",
     "score": 1431,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-6-luna",
-    "note": "±4 · 40,411 votes"
+    "note": "±4 · 40,172 votes"
   },
   {
-    "rank": 96,
+    "rank": 106,
     "modelName": "GLM-4.5",
     "developer": "Zhipu AI",
     "score": 1430,
     "date": "Dec 2026",
     "modelId": "model-glm-4-5",
-    "note": "±5 · 23,738 votes"
+    "note": "±5 · 23,735 votes"
   },
   {
-    "rank": 97,
+    "rank": 107,
     "modelName": "Grok 4.6",
     "developer": "xAI",
     "score": 1430,
     "date": "Dec 2026",
     "modelId": "model-grok-4-6",
-    "note": "±5 · 34,413 votes"
+    "note": "±5 · 34,231 votes"
   },
   {
-    "rank": 99,
+    "rank": 109,
     "modelName": "Mistral Large 3",
     "developer": "Mistral AI",
     "score": 1429,
     "date": "Dec 2026",
     "modelId": "model-mistral-large-3",
-    "note": "±3 · 88,330 votes"
+    "note": "±3 · 88,003 votes"
   },
   {
-    "rank": 102,
+    "rank": 111,
     "modelName": "MiMo-V2.5",
     "developer": "Xiaomi AI",
     "score": 1428,
     "date": "Dec 2026",
     "modelId": "model-mimo-v2-5",
-    "note": "±4 · 46,654 votes"
+    "note": "±4 · 46,477 votes"
   },
   {
-    "rank": 103,
+    "rank": 114,
     "modelName": "Claude Opus 4",
     "developer": "Anthropic",
     "score": 1426,
@@ -9904,88 +11845,115 @@ export const ARENA_LEADERBOARD_ENTRIES = [
     "note": "±4 · 35,913 votes"
   },
   {
-    "rank": 104,
-    "modelName": "MiniMax M3",
-    "developer": "MiniMax",
-    "score": 1426,
-    "date": "Dec 2026",
-    "modelId": "model-minimax-m3",
-    "note": "±4 · 77,768 votes"
-  },
-  {
-    "rank": 105,
+    "rank": 115,
     "modelName": "Grok 3",
     "developer": "xAI",
     "score": 1426,
     "date": "Dec 2026",
     "modelId": "model-grok-3",
-    "note": "±4 · 32,486 votes"
+    "note": "±4 · 32,477 votes"
   },
   {
-    "rank": 106,
+    "rank": 116,
     "modelName": "DeepSeek-V3.2-Exp",
     "developer": "DeepSeek",
     "score": 1425,
     "date": "Dec 2026",
     "modelId": "model-deepseek-v3-2-exp",
-    "note": "±7 · 8,962 votes"
+    "note": "±7 · 8,949 votes"
   },
   {
-    "rank": 107,
+    "rank": 118,
     "modelName": "DeepSeek-V3.2",
     "developer": "DeepSeek",
     "score": 1425,
     "date": "Dec 2026",
     "modelId": "model-deepseek-v3-2",
-    "note": "±3 · 47,709 votes"
+    "note": "±3 · 47,639 votes"
   },
   {
-    "rank": 108,
+    "rank": 119,
+    "modelName": "MiniMax M3",
+    "developer": "MiniMax",
+    "score": 1425,
+    "date": "Dec 2026",
+    "modelId": "model-minimax-m3",
+    "note": "±3 · 84,684 votes"
+  },
+  {
+    "rank": 121,
+    "modelName": "GPT-6.1 Terra",
+    "developer": "OpenAI",
+    "score": 1424,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-1-terra",
+    "note": "±7 · 15,132 votes"
+  },
+  {
+    "rank": 122,
     "modelName": "MiMo-V2-Omni",
     "developer": "Xiaomi AI",
     "score": 1423,
     "date": "Dec 2026",
     "modelId": "model-mimo-v2-omni",
-    "note": "±6 · 20,344 votes"
+    "note": "±6 · 20,294 votes"
   },
   {
-    "rank": 119,
+    "rank": 123,
+    "modelName": "Beam 1.0 (501B A23B)",
+    "developer": "Reflection AI",
+    "score": 1423,
+    "date": "Dec 2026",
+    "modelId": "model-beam-1-0-501b-a23b",
+    "note": "±10 · 3,962 votes"
+  },
+  {
+    "rank": 133,
     "modelName": "GPT-5.5 Instant",
     "developer": "OpenAI",
     "score": 1419,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-5-instant",
-    "note": "±5 · 26,803 votes"
+    "note": "±5 · 26,724 votes"
   },
   {
-    "rank": 126,
+    "rank": 138,
     "modelName": "Qwen3.5-122B-A10B",
     "developer": "Alibaba Cloud",
     "score": 1418,
     "date": "Dec 2026",
     "modelId": "model-qwen3-5-122b-a10b",
-    "note": "±4 · 29,406 votes"
+    "note": "±4 · 29,336 votes"
   },
   {
-    "rank": 131,
+    "rank": 144,
     "modelName": "GPT-5.2",
     "developer": "OpenAI",
     "score": 1416,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-2",
-    "note": "±4 · 49,175 votes"
+    "note": "±4 · 49,117 votes"
   },
   {
-    "rank": 132,
+    "rank": 145,
     "modelName": "Gemini 3.1 Flash-Lite",
     "developer": "Google DeepMind",
     "score": 1416,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-1-flash-lite",
-    "note": "±4 · 63,402 votes"
+    "note": "±4 · 63,265 votes"
   },
   {
-    "rank": 133,
+    "rank": 146,
+    "modelName": "Mistral Large 4",
+    "developer": "Mistral AI",
+    "score": 1416,
+    "date": "Dec 2026",
+    "modelId": "model-mistral-large-4",
+    "note": "±6 · 18,074 votes"
+  },
+  {
+    "rank": 147,
     "modelName": "Qwen3-235B-A22B-Thinking-2507",
     "developer": "Alibaba Cloud",
     "score": 1415,
@@ -9994,255 +11962,291 @@ export const ARENA_LEADERBOARD_ENTRIES = [
     "note": "±7 · 8,810 votes"
   },
   {
-    "rank": 135,
+    "rank": 149,
+    "modelName": "GPT-6.2 Sol",
+    "developer": "OpenAI",
+    "score": 1415,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-2-sol",
+    "note": "±5 · 22,658 votes"
+  },
+  {
+    "rank": 150,
     "modelName": "Kimi K2 Thinking",
     "developer": "Moonshot AI",
     "score": 1414,
     "date": "Dec 2026",
     "modelId": "model-kimi-k2-thinking",
-    "note": "±3 · 62,847 votes"
+    "note": "±3 · 62,713 votes"
   },
   {
-    "rank": 136,
+    "rank": 151,
     "modelName": "Inkling Small",
     "developer": "Thinking Machines Lab",
     "score": 1414,
     "date": "Dec 2026",
     "modelId": "model-inkling-small",
-    "note": "±5 · 37,427 votes"
+    "note": "±5 · 37,205 votes"
   },
   {
-    "rank": 137,
-    "modelName": "Mistral Large 4",
-    "developer": "Mistral AI",
-    "score": 1414,
-    "date": "Dec 2026",
-    "modelId": "model-mistral-large-4",
-    "note": "±7 · 10,705 votes"
-  },
-  {
-    "rank": 140,
+    "rank": 154,
     "modelName": "GPT-5.4 mini",
     "developer": "OpenAI",
     "score": 1412,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-4-mini",
-    "note": "±4 · 62,577 votes"
+    "note": "±4 · 62,380 votes"
   },
   {
-    "rank": 141,
+    "rank": 155,
     "modelName": "Grok 4",
     "developer": "xAI",
     "score": 1411,
     "date": "Dec 2026",
     "modelId": "model-grok-4",
-    "note": "±4 · 39,568 votes"
+    "note": "±4 · 39,531 votes"
   },
   {
-    "rank": 143,
+    "rank": 156,
+    "modelName": "MiMo-V2-Flash",
+    "developer": "Xiaomi AI",
+    "score": 1411,
+    "date": "Dec 2026",
+    "modelId": "model-mimo-v2-flash",
+    "note": "±3 · 47,589 votes"
+  },
+  {
+    "rank": 157,
     "modelName": "o3",
     "developer": "OpenAI",
     "score": 1410,
     "date": "Dec 2026",
     "modelId": "model-o3",
-    "note": "±4 · 58,788 votes"
+    "note": "±4 · 58,745 votes"
   },
   {
-    "rank": 145,
+    "rank": 158,
     "modelName": "Qwen3.5-27B",
     "developer": "Alibaba Cloud",
     "score": 1409,
     "date": "Dec 2026",
     "modelId": "model-qwen3-5-27b",
-    "note": "±4 · 28,351 votes"
+    "note": "±4 · 28,319 votes"
   },
   {
-    "rank": 149,
+    "rank": 161,
+    "modelName": "Grok 4 Fast",
+    "developer": "xAI",
+    "score": 1407,
+    "date": "Dec 2026",
+    "modelId": "model-grok-4-fast",
+    "note": "±8 · 6,317 votes"
+  },
+  {
+    "rank": 163,
     "modelName": "GPT-5",
     "developer": "OpenAI",
     "score": 1406,
     "date": "Dec 2026",
     "modelId": "model-gpt-5",
-    "note": "±4 · 31,621 votes"
+    "note": "±4 · 31,597 votes"
   },
   {
-    "rank": 151,
+    "rank": 165,
+    "modelName": "GPT-6.2 Astra",
+    "developer": "OpenAI",
+    "score": 1406,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-2-astra",
+    "note": "±6 · 20,722 votes"
+  },
+  {
+    "rank": 166,
     "modelName": "MiniMax M2.7",
     "developer": "MiniMax",
     "score": 1405,
     "date": "Dec 2026",
     "modelId": "model-minimax-m2-7",
-    "note": "±3 · 89,144 votes"
+    "note": "±3 · 88,806 votes"
   },
   {
-    "rank": 153,
+    "rank": 168,
     "modelName": "Step-3.5-Flash",
     "developer": "StepFun",
     "score": 1403,
     "date": "Dec 2026",
     "modelId": "model-step-3-5-flash",
-    "note": "±4 · 59,599 votes"
+    "note": "±4 · 59,425 votes"
   },
   {
-    "rank": 158,
+    "rank": 169,
+    "modelName": "Inkling 2 Small",
+    "developer": "Thinking Machines Lab",
+    "score": 1402,
+    "date": "Dec 2026",
+    "modelId": "model-inkling-2-small",
+    "note": "±12 · 2,651 votes"
+  },
+  {
+    "rank": 174,
     "modelName": "Grok 4.7",
     "developer": "xAI",
-    "score": 1401,
+    "score": 1399,
     "date": "Dec 2026",
     "modelId": "model-grok-4-7",
-    "note": "±5 · 26,362 votes"
+    "note": "±5 · 33,482 votes"
   },
   {
-    "rank": 159,
-    "modelName": "Grok 4 Fast",
-    "developer": "xAI",
-    "score": 1400,
-    "date": "Dec 2026",
-    "modelId": "model-grok-4-fast",
-    "note": "±5 · 18,174 votes"
-  },
-  {
-    "rank": 160,
+    "rank": 175,
     "modelName": "GPT-6 Sol",
     "developer": "OpenAI",
-    "score": 1398,
+    "score": 1399,
     "date": "Dec 2026",
     "modelId": "model-gpt-6-sol",
-    "note": "±5 · 23,792 votes"
+    "note": "±5 · 28,867 votes"
   },
   {
-    "rank": 162,
+    "rank": 176,
+    "modelName": "Claude Haiku 5.5",
+    "developer": "Anthropic",
+    "score": 1399,
+    "date": "Dec 2026",
+    "modelId": "model-claude-haiku-5-5",
+    "note": "±5 · 25,908 votes"
+  },
+  {
+    "rank": 178,
     "modelName": "Grok 4.3",
     "developer": "xAI",
     "score": 1397,
     "date": "Dec 2026",
     "modelId": "model-grok-4-3",
-    "note": "±4 · 69,922 votes"
+    "note": "±4 · 69,687 votes"
   },
   {
-    "rank": 163,
+    "rank": 179,
     "modelName": "Claude Haiku 4.5",
     "developer": "Anthropic",
-    "score": 1397,
+    "score": 1396,
     "date": "Dec 2026",
     "modelId": "model-claude-haiku-4-5",
-    "note": "±2 · 153,535 votes"
+    "note": "±2 · 153,053 votes"
   },
   {
-    "rank": 165,
-    "modelName": "MiMo-V2-Flash",
-    "developer": "Xiaomi AI",
-    "score": 1395,
-    "date": "Dec 2026",
-    "modelId": "model-mimo-v2-flash",
-    "note": "±6 · 11,050 votes"
-  },
-  {
-    "rank": 166,
+    "rank": 180,
     "modelName": "Qwen3.5-35B-A3B",
     "developer": "Alibaba Cloud",
     "score": 1395,
     "date": "Dec 2026",
     "modelId": "model-qwen3-5-35b-a3b",
-    "note": "±4 · 30,092 votes"
+    "note": "±4 · 30,033 votes"
   },
   {
-    "rank": 168,
+    "rank": 185,
     "modelName": "MiniMax M2.1",
     "developer": "MiniMax",
     "score": 1392,
     "date": "Dec 2026",
     "modelId": "model-minimax-m2-1",
-    "note": "±5 · 17,103 votes"
+    "note": "±5 · 17,085 votes"
   },
   {
-    "rank": 169,
-    "modelName": "GPT-6 Luna",
-    "developer": "OpenAI",
-    "score": 1391,
-    "date": "Dec 2026",
-    "modelId": "model-gpt-6-luna",
-    "note": "±4 · 120,692 votes"
-  },
-  {
-    "rank": 170,
+    "rank": 186,
     "modelName": "Muse Glimmer 30B",
     "developer": "Meta AI",
-    "score": 1389,
+    "score": 1390,
     "date": "Dec 2026",
     "modelId": "model-muse-glimmer-30b",
-    "note": "±10 · 3,784 votes"
+    "note": "±10 · 3,764 votes"
   },
   {
-    "rank": 171,
+    "rank": 188,
+    "modelName": "GPT-6 Luna",
+    "developer": "OpenAI",
+    "score": 1389,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-luna",
+    "note": "±4 · 147,521 votes"
+  },
+  {
+    "rank": 189,
     "modelName": "Solar Pro 4",
     "developer": "Upstage",
     "score": 1388,
     "date": "Dec 2026",
     "modelId": "model-solar-pro-4",
-    "note": "±5 · 26,958 votes"
+    "note": "±5 · 26,716 votes"
   },
   {
-    "rank": 183,
+    "rank": 200,
     "modelName": "GPT-5 mini",
     "developer": "OpenAI",
     "score": 1374,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-mini",
-    "note": "±5 · 26,691 votes"
+    "note": "±5 · 26,671 votes"
   },
   {
-    "rank": 186,
+    "rank": 205,
     "modelName": "Grok 3 Mini",
     "developer": "xAI",
     "score": 1370,
     "date": "Dec 2026",
     "modelId": "model-grok-3-mini",
-    "note": "±5 · 15,568 votes"
+    "note": "±5 · 15,566 votes"
   },
   {
-    "rank": 192,
+    "rank": 212,
     "modelName": "gpt-oss-120b",
     "developer": "OpenAI",
     "score": 1365,
     "date": "Dec 2026",
     "modelId": "model-gpt-oss-120b",
-    "note": "±4 · 30,104 votes"
+    "note": "±4 · 30,074 votes"
   },
   {
-    "rank": 197,
+    "rank": 218,
     "modelName": "MiniMax M2.5",
     "developer": "MiniMax",
     "score": 1359,
     "date": "Dec 2026",
     "modelId": "model-minimax-m2-5",
-    "note": "±4 · 42,349 votes"
+    "note": "±4 · 42,257 votes"
   },
   {
-    "rank": 204,
+    "rank": 224,
     "modelName": "o4-mini",
     "developer": "OpenAI",
     "score": 1353,
     "date": "Dec 2026",
     "modelId": "model-o4-mini",
-    "note": "±4 · 44,781 votes"
+    "note": "±4 · 44,756 votes"
   },
   {
-    "rank": 213,
+    "rank": 230,
+    "modelName": "Inkling 2 Mini",
+    "developer": "Thinking Machines Lab",
+    "score": 1344,
+    "date": "Dec 2026",
+    "modelId": "model-inkling-2-mini",
+    "note": "±8 · 9,526 votes"
+  },
+  {
+    "rank": 235,
     "modelName": "MiniMax M2",
     "developer": "MiniMax",
     "score": 1340,
     "date": "Dec 2026",
     "modelId": "model-minimax-m2",
-    "note": "±8 · 6,826 votes"
+    "note": "±8 · 6,815 votes"
   },
   {
-    "rank": 261,
+    "rank": 280,
     "modelName": "gpt-oss-20b",
     "developer": "OpenAI",
     "score": 1288,
     "date": "Dec 2026",
     "modelId": "model-gpt-oss-20b",
-    "note": "±6 · 10,393 votes"
+    "note": "±6 · 10,392 votes"
   }
 ];

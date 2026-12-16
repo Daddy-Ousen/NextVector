@@ -181,7 +181,7 @@ export const HomePage: React.FC<HomePageProps> = ({
     <div className="space-y-12 pb-12">
       <SEOHead
         title="NextVector — AI News, Frontier Model Benchmarks & Intelligence"
-        description="Real-time AI news, sourced model benchmarks and prices, arena.ai rankings, model showdowns (Claude vs ChatGPT, Opus vs GPT-6), and high-signal research. Less noise. More signal."
+        description="Real-time AI news, sourced model benchmarks and prices across 6 leaderboards, arena.ai rankings, model showdowns (Claude Fable 5.2 vs GPT-6.3 Astra, Gemini 4 Carbon vs GPT-6.3 Astra), and high-signal research. Less noise. More signal."
         canonicalPath="/"
         schemaData={homeSchema}
         tags={[
@@ -189,8 +189,8 @@ export const HomePage: React.FC<HomePageProps> = ({
           'latest AI info',
           'best models',
           'best AI subscription to get',
-          'claude vs chatgpt',
-          'opus vs gpt 6',
+          'Claude Fable 5.2 vs GPT-6.3 Astra',
+          'Gemini 4 Carbon vs GPT-6.3 Astra',
           'Chatbot Arena leaderboard',
           'frontier AI models',
           'SWE-bench verified',
@@ -354,7 +354,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {[...models].filter((m) => m.arenaRank).sort((a, b) => (a.arenaRank ?? 0) - (b.arenaRank ?? 0)).slice(0, 3).map((model) => (
+          {[...models].filter((m) => m.arenaRank && !m.preRelease).sort((a, b) => (a.arenaRank ?? 0) - (b.arenaRank ?? 0)).slice(0, 3).map((model) => (
             <ModelCard
               key={model.id}
               model={model}

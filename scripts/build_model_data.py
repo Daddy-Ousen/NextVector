@@ -33,10 +33,16 @@ ARENA_URL = "https://arena.ai/leaderboard/text"
 OSWORLD_URL = "https://os-world.github.io/"
 SWE_URL = "https://www.swebench.com/"
 AA_URL = "https://artificialanalysis.ai/"
-AA_INDEXES = (("intelligence", "AA Intelligence Index"), ("coding", "AA Coding Index"), ("agentic", "AA Agentic Index"))
+AA_INDEXES = (
+    ("intelligence", "AA Intelligence Index"),
+    ("engineering", "AA Engineering Index"),
+    ("coding", "AA Coding Index"),
+    ("agentic", "AA Agentic Index"),
+)
 PRICE_SOURCES = {
     "anthropic": ("Anthropic API pricing", "https://platform.claude.com/docs/en/about-claude/pricing"),
     "google": ("Gemini API pricing", "https://ai.google.dev/gemini-api/docs/pricing"),
+    "openai": ("OpenAI API pricing", "https://developers.openai.com/api/docs/pricing"),
 }
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
           "October", "November", "December"]
@@ -195,16 +201,25 @@ def build_showdown(sd, A, B, as_of):
     sentences.append(w_txt)
     faqs.append({"question": f"Can I download {A['name']} or {B['name']}?", "answer": w_txt})
 
-    # Task benchmarks: only compare when both have a result on the same board
-    for bench in ("OSWorld-Verified", "SWE-bench Verified"):
+    # Artificial Analysis & Task benchmarks: only compare when both have a result on the same board
+    for bench in ("AA Intelligence Index", "AA Engineering Index", "OSWorld-Verified", "SWE-bench Verified"):
         sa, sb = task_score(A, bench), task_score(B, bench)
+        is_pct = bench in ("OSWorld-Verified", "SWE-bench Verified")
+        fmt_s = (lambda v: f"{v:.1f}%") if is_pct else (lambda v: f"{v:g}")
         if sa is not None and sb is not None and sa != sb:
             hi, lo, hs, ls = (A, B, sa, sb) if sa > sb else (B, A, sb, sa)
-            sentences.append(f"On {bench}, {hi['name']} scores {hs:.1f}% vs {ls:.1f}%.")
-            (adv_a if hi is A else adv_b).append(f"Higher {bench} result ({hs:.1f}% vs {ls:.1f}%).")
+            sentences.append(f"On {bench}, {hi['name']} scores {fmt_s(hs)} vs {fmt_s(ls)}.")
+            (adv_a if hi is A else adv_b).append(f"Higher {bench} result ({fmt_s(hs)} vs {fmt_s(ls)}).")
+        elif sa is not None and sb is not None:
+            sentences.append(f"Both {A['name']} and {B['name']} score {fmt_s(sa)} on {bench}.")
         elif (sa is None) != (sb is None):
             has = A if sa is not None else B
             sentences.append(f"Only {has['name']} has a {bench} result in our sources, so we do not compare them there.")
+    if A.get("aaIntelligence") is not None and B.get("aaIntelligence") is not None:
+        aa_ans = f"{A['name']} scores {A['aaIntelligence']:g} and {B['name']} scores {B['aaIntelligence']:g} on the Artificial Analysis Intelligence Index."
+        if A.get("aaEngineering") is not None and B.get("aaEngineering") is not None:
+            aa_ans += f" On the AA Engineering Index, {A['name']} scores {A['aaEngineering']:g} vs {B['name']} {B['aaEngineering']:g}."
+        faqs.append({"question": f"Which scores higher on Artificial Analysis: {A['name']} or {B['name']}?", "answer": aa_ans})
 
     if oa and ob:
         category = "Open Weights"
@@ -261,6 +276,7 @@ def build_guide(models, frontier, as_of):
         top(swe, lambda m: task_score(m, "SWE-bench Verified")), lambda m: f"SWE-bench Verified {task_score(m, 'SWE-bench Verified'):.1f}%")
     released = [m for m in models if not m.get("preRelease")]
     for field, pid, title in (("aaIntelligence", "aa-intelligence", "Highest Artificial Analysis Intelligence Index"),
+                              ("aaEngineering", "aa-engineering", "Engineering & coding (AA Engineering Index)"),
                               ("aaCoding", "aa-coding", "Coding (Artificial Analysis Coding Index)"),
                               ("aaAgentic", "aa-agentic", "Agent work (Artificial Analysis Agentic Index)")):
         label = title.split("(")[-1].rstrip(")") if "(" in title else "Artificial Analysis Intelligence Index"
@@ -555,15 +571,24 @@ def main():
             p["preRelease"] = True
         price_points.append(p)
 
-    # 5. Artificial Analysis Intelligence Index: tracked models only, best setting per model
+    # 5. Artificial Analysis Intelligence & Engineering Indexes: tracked models only, best setting per model
     aa_ranked = sorted((m for m in models if m.get("aaIntelligence") is not None), key=lambda m: -m["aaIntelligence"])
     aa_board = []
     for i, m in enumerate(aa_ranked, 1):
-        extra = [f"Coding {m['aaCoding']}" if m.get("aaCoding") is not None else None,
+        extra = [f"Engineering {m['aaEngineering']}" if m.get("aaEngineering") is not None else None,
+                 f"Coding {m['aaCoding']}" if m.get("aaCoding") is not None else None,
                  f"Agentic {m['aaAgentic']}" if m.get("aaAgentic") is not None else None,
                  "pre-release" if m.get("preRelease") else None]
         aa_board.append(entry(i, m["name"], m["developer"], m["aaIntelligence"], short_month(aa_as_of), m["id"],
                               note=" · ".join(x for x in extra if x) or None))
+
+    aa_eng_ranked = sorted((m for m in models if m.get("aaEngineering") is not None), key=lambda m: -m["aaEngineering"])
+    aa_eng_board = []
+    for i, m in enumerate(aa_eng_ranked, 1):
+        extra = [f"Intelligence {m['aaIntelligence']}" if m.get("aaIntelligence") is not None else None,
+                 "pre-release" if m.get("preRelease") else None]
+        aa_eng_board.append(entry(i, m["name"], m["developer"], m["aaEngineering"], short_month(aa_as_of), m["id"],
+                                  note=" · ".join(x for x in extra if x) or None))
 
     header = (f"// GENERATED by scripts/build_model_data.py on {as_of}. Do not edit by hand.\n"
               f"// Edit scripts/model_sources/curated_models.json, refresh snapshots with fetch_model_sources.py, then rebuild.\n")
@@ -587,7 +612,8 @@ def main():
         "export const PRICE_SCORE_POINTS: PriceScorePoint[] = " + json.dumps(price_points, ensure_ascii=False, indent=2) + ";\n\n"
         f"export const AA_DATA_AS_OF = '{aa_as_of}';\n"
         f"export const AA_INDEX_VERSION = '{aa_version}';\n\n"
-        "export const AA_LEADERBOARD_ENTRIES: LeaderboardEntry[] = " + json.dumps(aa_board, ensure_ascii=False, indent=2) + ";\n",
+        "export const AA_LEADERBOARD_ENTRIES: LeaderboardEntry[] = " + json.dumps(aa_board, ensure_ascii=False, indent=2) + ";\n\n"
+        "export const AA_ENGINEERING_LEADERBOARD_ENTRIES: LeaderboardEntry[] = " + json.dumps(aa_eng_board, ensure_ascii=False, indent=2) + ";\n",
         encoding="utf-8")
 
     # Head-to-head showdowns and decision-guide picks, computed from the fields above
@@ -608,7 +634,7 @@ def main():
     SITE_JSON.write_text(json.dumps({
         "asOf": as_of, "arenaTotal": arena_total, "models": models,
         "boards": {"arena": arena_board, "osworld": osw_board, "swebench": swe_board, "pareto": pareto_board, "aa": aa_board,
-                   "osworldAll": osw_all_board, "paretoAll": pareto_all_board},
+                   "aaEngineering": aa_eng_board, "osworldAll": osw_all_board, "paretoAll": pareto_all_board},
         "pricePoints": price_points,
         "aa": {"asOf": aa_as_of, "indexVersion": aa_version, "url": AA_URL},
         "showdowns": showdowns, "guide": guide,
@@ -627,7 +653,7 @@ def main():
     VERCEL.write_text(json.dumps(vc, indent=2) + "\n", encoding="utf-8")
 
     print(f"Built {len(models)} models (data as of {as_of}).")
-    print(f"  Arena board {len(arena_board)} | OSWorld {len(osw_board)} | SWE-bench {len(swe_board)} | Pareto {len(pareto_board)} of {len(pareto_all_board)} priced | AA {len(aa_board)}")
+    print(f"  Arena board {len(arena_board)} | OSWorld {len(osw_board)} | SWE-bench {len(swe_board)} | Pareto {len(pareto_board)} of {len(pareto_all_board)} priced | AA {len(aa_board)} | AA Eng {len(aa_eng_board)}")
     print(f"  OSWorld all runs (toggle): {len(osw_all_board)}")
     print(f"  Redirects: {len(redirects)} | Showdowns: {len(showdowns)} | Guide picks: {len(guide)}")
 

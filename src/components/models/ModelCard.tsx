@@ -119,17 +119,22 @@ export const ModelCard: React.FC<ModelCardProps> = ({
             </div>
             <div className="flex flex-wrap gap-1.5">
               {model.benchmarks
-                // Card stays short: Coding/Agentic indexes are on the model page
-                .filter((b) => !['Arena Text Elo', 'AA Coding Index', 'AA Agentic Index'].includes(b.benchmarkName))
-                .map((b) => (
-                  <div
-                    key={b.benchmarkName}
-                    className="px-2 py-0.5 rounded-lg bg-zinc-800/80 border border-zinc-700/50 text-2xs text-zinc-300"
-                  >
-                    <span className="text-zinc-400">{b.benchmarkName}: </span>
-                    <span className="text-emerald-400 font-bold">{formatBenchmarkScore(b)}</span>
-                  </div>
-                ))}
+                // Card stays short: Arena score is in the top badge
+                .filter((b) => b.benchmarkName !== 'Arena Text Elo')
+                .map((b) => {
+                  const shortLabel = b.benchmarkName
+                    .replace('AA Intelligence Index', 'AA Intelligence')
+                    .replace('AA Engineering Index', 'AA Engineering');
+                  return (
+                    <div
+                      key={b.benchmarkName}
+                      className="px-2 py-0.5 rounded-lg bg-zinc-800/80 border border-zinc-700/50 text-2xs text-zinc-300 font-mono"
+                    >
+                      <span className="text-zinc-400">{shortLabel}: </span>
+                      <span className="text-emerald-400 font-bold">{formatBenchmarkScore(b)}</span>
+                    </div>
+                  );
+                })}
             </div>
           </div>
         )}

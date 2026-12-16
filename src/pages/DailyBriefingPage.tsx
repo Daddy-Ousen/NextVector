@@ -8,6 +8,17 @@ interface DailyBriefingPageProps {
   onSelectArticle: (slug: string) => void;
 }
 
+function toBriefingIsoDate(dateLabel: string): string {
+  const parsed = new Date(dateLabel);
+  if (Number.isNaN(parsed.getTime())) {
+    return '2026-12-16T06:00:00Z';
+  }
+  const year = parsed.getFullYear();
+  const month = String(parsed.getMonth() + 1).padStart(2, '0');
+  const day = String(parsed.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}T06:00:00Z`;
+}
+
 export const DailyBriefingPage: React.FC<DailyBriefingPageProps> = ({ onSelectArticle }) => {
   const briefing = MOCK_DAILY_BRIEFING;
 
@@ -20,7 +31,7 @@ export const DailyBriefingPage: React.FC<DailyBriefingPageProps> = ({ onSelectAr
     '@type': 'NewsArticle',
     headline: `NextVector Daily Intelligence Briefing: ${briefing.date}`,
     description: briefing.summary,
-    datePublished: '2026-09-27T02:00:00Z',
+    datePublished: toBriefingIsoDate(briefing.date),
     publisher: {
       '@type': 'NewsMediaOrganization',
       name: 'NextVector',

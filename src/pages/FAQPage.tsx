@@ -23,6 +23,7 @@ const VALUE = pick('value');
 const OPEN = pick('open');
 const OSW = pick('computer-use');
 const AAI = pick('aa-intelligence');
+const AAE = pick('aa-engineering');
 const CLAUDE_VS_CHATGPT = PRESET_SHOWDOWNS.find((s) => s.slug === 'claude-vs-chatgpt');
 // Arena gap between the best open-weights and the best proprietary released model
 const released = ALL_MODELS.filter((m) => m.arenaElo && !m.preRelease);
@@ -50,6 +51,7 @@ const FAQ_ITEMS: FAQItem[] = [
       OPEN && `Best open-weights model: ${OPEN.modelName} (${OPEN.metric}).`,
       OSW && `Computer use (OSWorld-Verified): ${OSW.modelName} (${OSW.metric}).`,
       AAI && `Highest Artificial Analysis Intelligence Index (data: Artificial Analysis): ${AAI.modelName} (${AAI.metric}).`,
+      AAE && `Engineering & coding (Artificial Analysis Engineering Index): ${AAE.modelName} (${AAE.metric}).`,
       '"Best" depends on the task: Arena measures chat preference, not coding or agent work. Each pick links to its source on our benchmarks page.',
     ].filter(Boolean).join(' '),
   },
@@ -109,7 +111,7 @@ const FAQ_ITEMS: FAQItem[] = [
     category: 'platform',
     question: 'How can AI labs submit model benchmark results to NextVector?',
     shortAnswer: 'Send corrections with a link to the public source to benchmarks@nextvector.rhasan.online.',
-    detailedAnswer: 'We only list results that appear on a public leaderboard (arena.ai, OSWorld-Verified, swebench.com) or prices from an official price page or OpenRouter. If a number on our site is wrong or out of date, send the link and we will update the dated snapshot.',
+    detailedAnswer: 'We only list results that appear on a public leaderboard (arena.ai, artificialanalysis.ai, OSWorld-Verified, swebench.com) or prices from an official price page or OpenRouter. If a number on our site is wrong or out of date, send the link and we will update the dated snapshot.',
   },
 ];
 

@@ -28,14 +28,14 @@ COMPARE_FILE = ROOT_DIR / "src" / "pages" / "ComparePage.tsx"
 BASE_URL = "https://nextvector.rhasan.online"
 
 # /subscriptions plan facts, copied from vendor pricing pages (keep in sync with src/components/models/SubscriptionGuide.tsx)
-PLANS_CHECKED = "October 12, 2026"
+PLANS_CHECKED = "December 16, 2026"
 PLAN_SUMMARIES = [
-    ("Claude Pro — $20/mo", "Opus 5.5, Sonnet 5.5 and Haiku 5.5, plus Claude Code and Projects. Fable 5.1 costs extra usage credits. Best for writing, research and coding."),
-    ("ChatGPT Plus — $20/mo", "GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol and GPT-5.6 Sol, Terra and Luna, plus voice chats, image creation, deep research and Codex. ChatGPT Go costs $8/mo."),
-    ("Google AI Pro — $19.99/mo", "Gemini 3.8 Flash and Gemini 3.1 Pro, about 4x the Free usage, 5 TB of storage, Gemini in Gmail, Docs and Sheets. Best for Google users and families."),
-    ("Cursor Pro — $20/mo", "A coding editor with models from Anthropic, OpenAI and Google (for example Claude Opus 5.5, GPT-5.6 Sol, Gemini 3.8 Flash). Best for software engineers."),
-    ("$100-$200 plans", "ChatGPT Pro ($100, $200 or $500), Claude Max 5x ($100) or 20x ($200), Google AI Ultra ($100 or $200). Worth it only if you hit the $20 limits every day."),
-    ("Pay-per-use API credits", "Developers can put $20-$200 into API credits instead and pay only for what they use. Cheap models such as DeepSeek cost a small fraction of the top models."),
+    ("Claude Pro — $20/mo", "Opus 5.5, Sonnet 5.5, Haiku 5.5, Claude Code, Claude Duet and Claude Science ($17/mo billed yearly). Claude Fable 5.2 uses extra usage credits."),
+    ("ChatGPT Plus — $20/mo", "GPT-6.3 Astra, GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6, GPT-5.6, Dots and expanded Codex. ChatGPT Go costs $8/mo."),
+    ("Google AI Pro — $19.99/mo", "Gemini 4 Neon, Gemini 4 Hydrogen, Google Antigravity higher limits, 5 TB storage and YouTube Premium Lite. Google AI Plus costs $4.99/mo."),
+    ("Grok Premium (Grok Build) — $30/mo", "Includes Grok Chat, Grok Bot, video generation, and Grok Build (formerly Cursor) with cloud agents and code hosting; third-party models billed separately. Plus is $8/mo."),
+    ("$100–$500 power plans", "ChatGPT Pro ($100, $200 or $500/mo with Skydive and up to $500 API credits), Claude Max ($100/mo) & Ultra ($200/mo, 10x Pro), Google AI Ultra ($99.99/$199.99/mo with Gemini 4 Carbon), Grok Super/Ultra ($100/$200)."),
+    ("Pay-per-use API credits", "Often the cheapest route for developers. DeepSeek-V4.1-Flash-1214 lists at $0.15 / $0.60 per 1M off-peak tokens and Qwen4-35B-A3B at $0.024 / $0.144."),
 ]
 DEFAULT_IMAGE = f"{BASE_URL}/brand/nextvector-brand-system.jpg"
 LOGO_URL = f"{BASE_URL}/brand/nextvector-logo.jpg"
@@ -512,7 +512,7 @@ def faq_pairs():
         ("Which AI model scores highest right now?",
          f"Highest arena.ai text score (released models): {guide_line('top-arena')}. Best score under $1 per 1M tokens: {guide_line('value')}. "
          f"Best open weights: {guide_line('open')}. Computer use (OSWorld-Verified): {guide_line('computer-use')}. "
-         f"Highest Artificial Analysis Intelligence Index: {guide_line('aa-intelligence')} (data: Artificial Analysis). Data checked {sd['asOf']}."),
+         f"Highest Artificial Analysis Intelligence Index: {guide_line('aa-intelligence')}; Engineering Index: {guide_line('aa-engineering')} (data: Artificial Analysis). Data checked {sd['asOf']}."),
         ("Claude vs ChatGPT: what does the data say?", f"{cvc} Data checked {sd['asOf']}."),
         ("Where do the model and benchmark numbers come from?",
          "From public sources only: arena.ai (text leaderboard), the Artificial Analysis indexes (artificialanalysis.ai), OSWorld-Verified, swebench.com, OpenRouter's model catalog and the labs' own price pages. "
@@ -570,8 +570,8 @@ def generate_llms_txt(articles, models):
         f"- [NextVector Home]({BASE_URL}/): Latest AI news, newest first, with the lead story on top.",
         f"- [AI Models Directory]({BASE_URL}/models): {len(models)} tracked AI models with sourced list prices, context windows, licences and arena.ai text scores.",
         f"- [Model Showdowns & Comparisons]({BASE_URL}/compare): Head-to-head comparisons built from the same data (arena.ai score, list price, context, licence).",
-        f"- [AI Subscription Buyer's Guide]({BASE_URL}/subscriptions): Plain-English guide to ChatGPT Plus, Claude Pro, Google AI Pro, Cursor Pro and the $100-$200 plans, with budget options. Plan prices checked on vendor pages {PLANS_CHECKED}.",
-        f"- [Benchmark Leaderboards]({BASE_URL}/benchmarks): arena.ai text, the Artificial Analysis Intelligence Index, OSWorld-Verified (computer use), SWE-bench Verified (code, bash-only runs) and a price vs Arena score frontier.",
+        f"- [AI Subscription Buyer's Guide]({BASE_URL}/subscriptions): Plain-English guide to ChatGPT Plus, Claude Pro/Max/Ultra, Google AI Pro/Ultra, Grok Build (formerly Cursor) and the $100–$500 power plans, with budget options. Plan prices checked on vendor pages {PLANS_CHECKED}.",
+        f"- [Benchmark Leaderboards]({BASE_URL}/benchmarks): 6 leaderboards — arena.ai text, Artificial Analysis Intelligence Index & Engineering Index, OSWorld-Verified (computer use), SWE-bench Verified (code, bash-only runs) and a price vs Arena score frontier.",
         f"- [AI Breakthrough Timeline]({BASE_URL}/timeline): Chronological record of major AI and computing milestones.",
         f"- [Daily Intelligence Briefing]({BASE_URL}/briefing): A short scan of the day's main AI stories.",
         f"- [Research Explained]({BASE_URL}/research): Plain-language explanations of research papers.",
@@ -589,6 +589,7 @@ def generate_llms_txt(articles, models):
     boards = [
         ("arena", "arena.ai text leaderboard (tracked models, real arena.ai rank)", ""),
         ("aa", f"Artificial Analysis Intelligence Index v{sd['aa']['indexVersion']} (data: Artificial Analysis, https://artificialanalysis.ai)", ""),
+        ("aaEngineering", "Artificial Analysis Engineering Index (data: Artificial Analysis, https://artificialanalysis.ai)", ""),
         ("osworld", "OSWorld-Verified (computer use, success rate)", "%"),
         ("swebench", "SWE-bench Verified (bash-only runs, % resolved)", "%"),
         ("pareto", "Price vs Arena score frontier (NextVector calculation over list prices)", ""),
@@ -707,7 +708,7 @@ def prerender_all():
           NextVector — AI News, Frontier Model Benchmarks &amp; Intelligence
         </h1>
         <p class="text-sm md:text-base text-zinc-300 max-w-3xl leading-relaxed">
-          NextVector delivers real-time AI news, sourced model data and public leaderboards (arena.ai, OSWorld, SWE-bench), model showdowns (Claude vs ChatGPT, Opus vs GPT-6), and buying guides. Less noise. More signal.
+          NextVector delivers real-time AI news, sourced model data across 6 public leaderboards (arena.ai, Artificial Analysis Intelligence &amp; Engineering, OSWorld, SWE-bench), model showdowns (Claude Fable 5.2 vs GPT-6.3 Astra, Gemini 4 Carbon vs GPT-6.3 Astra), and buying guides. Less noise. More signal.
         </p>
       </header>
 
@@ -794,8 +795,8 @@ def prerender_all():
 
     root_meta = {
         "title": "NextVector — AI News, Frontier Model Benchmarks & Intelligence",
-        "description": "NextVector delivers real-time AI news, sourced model data and public leaderboards, model showdowns (Claude vs ChatGPT, Opus vs GPT-6), and buying guides. Less noise. More signal.",
-        "keywords": "AI news, latest AI info, best models, best AI subscription to get, claude vs chatgpt, opus vs gpt 6, arena leaderboard, frontier AI models, SWE-bench verified, AI decision guide, daily AI briefing",
+        "description": "NextVector delivers real-time AI news, sourced model data across 6 public leaderboards, model showdowns (Claude Fable 5.2 vs GPT-6.3 Astra, Gemini 4 Carbon vs GPT-6.3 Astra), and buying guides. Less noise. More signal.",
+        "keywords": "AI news, latest AI info, best models, best AI subscription to get, GPT-6.3 Astra, Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Neon, DeepSeek-V4.1-Flash-1214, MiniMax M4, GLM-5.4, arena leaderboard, Artificial Analysis Engineering Index, SWE-bench verified, AI decision guide, daily AI briefing",
         "path": "/"
     }
 
@@ -1087,7 +1088,7 @@ def prerender_all():
             "path": "/models",
             "title": f"AI Models Directory ({len(models)} Models): Prices, Context & Arena Scores",
             "description": f"Prices, context windows, licences and arena.ai scores for {len(models)} AI models, each linked to its public source.",
-            "keywords": "AI models directory, foundation models, LLM specs, Claude Opus 5.5, GPT-6 Astra, Grok 4.7, DeepSeek, model pricing",
+            "keywords": "AI models directory, foundation models, LLM specs, GPT-6.3 Astra, Claude Fable 5.2, Gemini 4 Carbon, Gemini 4 Neon, DeepSeek-V4.1-Flash-1214, MiniMax M4, GLM-5.4, model pricing",
             "body": f"""
             <main class="max-w-6xl mx-auto px-4 py-12">
               <h1 class="text-3xl md:text-5xl font-extrabold text-zinc-100 tracking-tight leading-tight mb-4">AI Models Directory ({len(models)} Models)</h1>
@@ -1116,9 +1117,9 @@ def prerender_all():
         },
         {
             "path": "/compare",
-            "title": "Model Showdowns: Claude vs ChatGPT, Opus vs GPT-6 and More",
-            "description": "Head-to-head AI model comparisons built from sourced data: arena.ai text score, list price, context window and licence.",
-            "keywords": "claude vs chatgpt, opus vs gpt 6, ai model comparison, gemini vs claude, deepseek vs openai",
+            "title": "Model Showdowns: Claude Fable 5.2 vs GPT-6.3 Astra, Gemini 4 Carbon and More",
+            "description": "Head-to-head AI model comparisons built from sourced data across 6 leaderboards: arena.ai text score, Artificial Analysis Intelligence & Engineering indexes, list price, context window and licence.",
+            "keywords": "claude vs chatgpt, claude fable 5.2 vs gpt-6.3 astra, gemini 4 carbon vs gpt-6.3 astra, gemini 4 neon, deepseek-v4.1-flash-1214, minimax m4 vs glm-5.4, ai model comparison",
             "body": f"""
             <main class="max-w-5xl mx-auto px-4 py-12 space-y-8">
               <h1 class="text-3xl md:text-5xl font-extrabold text-zinc-100 tracking-tight leading-tight">Model Showdowns &amp; Comparisons</h1>
@@ -1128,28 +1129,29 @@ def prerender_all():
         },
         {
             "path": "/subscriptions",
-            "title": "Best AI Subscriptions to Get (2026 Buyer's Guide) — ChatGPT Plus vs Claude Pro",
-            "description": f"Plain-English 2026 AI subscription buyer's guide. Compare ChatGPT Plus ($20), Claude Pro ($20), Google AI Pro ($19.99), Cursor Pro and the $100-$200 plans. Prices checked on vendor pages {PLANS_CHECKED}.",
-            "keywords": "best ai subscription to get, chatgpt plus vs claude pro, google ai pro, chatgpt pro worth it, claude max, ai buyer guide",
+            "title": "Best AI Subscriptions to Get (Dec 2026 Buyer's Guide) — ChatGPT Plus, Claude Pro & Grok Build",
+            "description": f"Plain-English AI subscription buyer's guide. Compare ChatGPT Plus ($20), Claude Pro/Max/Ultra, Google AI Pro/Ultra ($19.99/$199.99), Grok Build ($30, formerly Cursor) and $100–$500 power plans. Prices checked on vendor pages {PLANS_CHECKED}.",
+            "keywords": "best ai subscription to get, chatgpt plus vs claude pro, claude max, claude ultra, google ai pro, google ai ultra, grok build, cursor, chatgpt pro, gpt-6.3 astra, claude fable 5.2, gemini 4 carbon, ai buyer guide",
             "body": f"""
             <main class="max-w-5xl mx-auto px-4 py-12 space-y-8">
-              <h1 class="text-3xl md:text-5xl font-extrabold text-zinc-100 tracking-tight leading-tight">Best AI Subscriptions to Get in 2026</h1>
-              <p class="text-lg text-zinc-300 leading-relaxed">Plan prices and contents checked on each vendor's pricing page on {PLANS_CHECKED} (US prices). Model ranks from arena.ai, checked {site_data()['asOf']}.</p>
+              <h1 class="text-3xl md:text-5xl font-extrabold text-zinc-100 tracking-tight leading-tight">Best AI Subscriptions to Get (Updated {PLANS_CHECKED})</h1>
+              <p class="text-lg text-zinc-300 leading-relaxed">Plain-English guide comparing ChatGPT Plus, Claude Pro/Max/Ultra, Google AI Pro/Ultra, Grok Build (formerly Cursor) and $100–$500 power plans. Plan prices and contents checked on each vendor's pricing page on {PLANS_CHECKED} (US prices); model ranks from arena.ai and Artificial Analysis, checked {site_data()['asOf']}.</p>
               <ul class="space-y-4">{''.join(f"<li class='p-5 rounded-2xl bg-zinc-950 border border-zinc-800'><h2 class='text-base font-bold text-zinc-100'>{escape(n)}</h2><p class='text-xs text-zinc-400 mt-1'>{escape(t)}</p></li>" for n, t in PLAN_SUMMARIES)}</ul>
             </main>"""
         },
         {
             "path": "/benchmarks",
-            "title": "AI Benchmarks: Arena, Artificial Analysis, OSWorld & SWE-bench Leaderboards",
-            "description": "Arena text scores, the Artificial Analysis Intelligence Index, OSWorld-Verified and SWE-bench Verified results, and a price vs score frontier. Every board links to its public source and date.",
-            "keywords": "ai benchmarks, arena leaderboard, artificial analysis intelligence index, swe-bench verified, osworld verified, price performance ai",
+            "title": "AI Benchmarks: 6 Leaderboards — Arena, Artificial Analysis, OSWorld & SWE-bench",
+            "description": "6 public AI leaderboards: Arena text scores, Artificial Analysis Intelligence Index & Engineering Index, OSWorld-Verified, SWE-bench Verified, and a price vs score frontier. Every board links to its public source and date.",
+            "keywords": "ai benchmarks, arena leaderboard, artificial analysis intelligence index, artificial analysis engineering index, swe-bench verified, osworld verified, price performance ai",
             "body": f"""
             <main class="max-w-5xl mx-auto px-4 py-12 space-y-8">
-              <h1 class="text-3xl md:text-5xl font-extrabold text-zinc-100 tracking-tight leading-tight">AI Benchmark Leaderboards</h1>
+              <h1 class="text-3xl md:text-5xl font-extrabold text-zinc-100 tracking-tight leading-tight">AI Benchmark Leaderboards (6 Boards)</h1>
               <p class="text-lg text-zinc-300 leading-relaxed">Results copied from public leaderboards, with the source and date for each board. NextVector does not run these tests.</p>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs font-mono">
                 <div class="p-6 rounded-2xl bg-zinc-950 border border-zinc-800 space-y-2"><h2 class="text-sm font-bold text-emerald-400 uppercase">Arena text (arena.ai)</h2><p class="text-zinc-300">{board_top('arena')}</p></div>
                 <div class="p-6 rounded-2xl bg-zinc-950 border border-zinc-800 space-y-2"><h2 class="text-sm font-bold text-emerald-400 uppercase">Intelligence Index v{site_data()['aa']['indexVersion']} (data: <a href="https://artificialanalysis.ai/" class="underline">Artificial Analysis</a>)</h2><p class="text-zinc-300">{board_top('aa')}</p></div>
+                <div class="p-6 rounded-2xl bg-zinc-950 border border-zinc-800 space-y-2"><h2 class="text-sm font-bold text-emerald-400 uppercase">Engineering Index (data: <a href="https://artificialanalysis.ai/" class="underline">Artificial Analysis</a>)</h2><p class="text-zinc-300">{board_top('aaEngineering')}</p></div>
                 <div class="p-6 rounded-2xl bg-zinc-950 border border-zinc-800 space-y-2"><h2 class="text-sm font-bold text-emerald-400 uppercase">OSWorld-Verified (os-world.github.io)</h2><p class="text-zinc-300">{board_top('osworld', unit='%')}</p></div>
                 <div class="p-6 rounded-2xl bg-zinc-950 border border-zinc-800 space-y-2"><h2 class="text-sm font-bold text-emerald-400 uppercase">SWE-bench Verified, bash-only (swebench.com)</h2><p class="text-zinc-300">{board_top('swebench', unit='%')}</p></div>
                 <div class="p-6 rounded-2xl bg-zinc-950 border border-zinc-800 space-y-2"><h2 class="text-sm font-bold text-emerald-400 uppercase">Price vs Arena score (NextVector calculation)</h2><p class="text-zinc-300">{board_top('pareto')}</p></div>

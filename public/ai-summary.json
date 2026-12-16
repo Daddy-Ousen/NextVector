@@ -42,18 +42,18 @@
       {
         "category": "Highest Arena score (released models)",
         "rule": "Highest arena.ai text score among generally released models we track.",
-        "model": "Gemini 4 Argon",
-        "developer": "Google DeepMind",
-        "metric": "Arena 1528 (±5, #1)",
-        "listPrice": "$4.00 / $20.00 per 1M tokens",
-        "url": "https://nextvector.rhasan.online/models/model-gemini-4-argon"
+        "model": "GPT-6.3 Astra",
+        "developer": "OpenAI",
+        "metric": "Arena 1546 (±15, #1)",
+        "listPrice": "$8.00 / $40.00 per 1M tokens",
+        "url": "https://nextvector.rhasan.online/models/model-gpt-6-3-astra"
       },
       {
         "category": "Best Arena score under $1 blended",
         "rule": "Highest Arena score with a blended list price under $1 per 1M tokens (3 input : 1 output).",
         "model": "MiMo-V2.6-Pro",
         "developer": "Xiaomi AI",
-        "metric": "Arena 1493 at $0.54 blended",
+        "metric": "Arena 1492 at $0.54 blended",
         "listPrice": "$0.435 / $0.87 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-mimo-v2-6-pro"
       },
@@ -71,7 +71,7 @@
         "rule": "Highest Arena score among models with downloadable weights.",
         "model": "MiMo-V2.6-Pro",
         "developer": "Xiaomi AI",
-        "metric": "Arena 1493 · MIT",
+        "metric": "Arena 1492 · MIT",
         "listPrice": "$0.435 / $0.87 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-mimo-v2-6-pro"
       },
@@ -96,11 +96,20 @@
       {
         "category": "Highest Artificial Analysis Intelligence Index",
         "rule": "Highest Artificial Analysis Intelligence Index among generally released models we track (best setting per model).",
-        "model": "GPT-6.2 Astra",
-        "developer": "OpenAI",
-        "metric": "AA Intelligence Index 62",
+        "model": "Claude Fable 5.2",
+        "developer": "Anthropic",
+        "metric": "AA Intelligence Index 65",
         "listPrice": "$8.00 / $40.00 per 1M tokens",
-        "url": "https://nextvector.rhasan.online/models/model-gpt-6-2-astra"
+        "url": "https://nextvector.rhasan.online/models/model-claude-fable-5-2"
+      },
+      {
+        "category": "Engineering & coding (AA Engineering Index)",
+        "rule": "Highest AA Engineering Index among generally released models we track (best setting per model).",
+        "model": "Claude Fable 5.2",
+        "developer": "Anthropic",
+        "metric": "AA Engineering Index 73",
+        "listPrice": "$8.00 / $40.00 per 1M tokens",
+        "url": "https://nextvector.rhasan.online/models/model-claude-fable-5-2"
       },
       {
         "category": "Largest context window",

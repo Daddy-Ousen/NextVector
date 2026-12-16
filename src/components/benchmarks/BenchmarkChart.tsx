@@ -259,7 +259,7 @@ export const BenchmarkChart: React.FC<BenchmarkChartProps> = ({
 
             {displayedEntries.length === 0 && (
               <div className="p-8 text-center text-xs text-zinc-400 border border-zinc-800/80 rounded-2xl">
-                No models match "{searchQuery}". Try searching by lab (e.g. OpenAI, Anthropic, DeepSeek, Alibaba, Sakana).
+                No models match "{searchQuery}". Try searching by lab (e.g. OpenAI, Anthropic, Google DeepMind, DeepSeek, MiniMax, Zhipu AI).
               </div>
             )}
           </div>

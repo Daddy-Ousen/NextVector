@@ -7,1176 +7,1368 @@ NextVector evaluates foundation models and technical breakthroughs through an em
 
 ## Model Decision Guide (data checked 2026-12-16)
 Each pick comes from a stated rule over public data: arena.ai text leaderboard, OSWorld-Verified, SWE-bench Verified and list prices. NextVector does not run these tests.
-- Highest Arena score (released models): Gemini 4 Argon (Google DeepMind) — Arena 1528 (±5, #1); list price $4.00 / $20.00 per 1M tokens. Rule: Highest arena.ai text score among generally released models we track.
-- Best Arena score under $1 blended: MiMo-V2.6-Pro (Xiaomi AI) — Arena 1493 at $0.54 blended; list price $0.435 / $0.87 per 1M tokens. Rule: Highest Arena score with a blended list price under $1 per 1M tokens (3 input : 1 output).
+- Highest Arena score (released models): GPT-6.3 Astra (OpenAI) — Arena 1546 (±15, #1); list price $8.00 / $40.00 per 1M tokens. Rule: Highest arena.ai text score among generally released models we track.
+- Best Arena score under $1 blended: MiMo-V2.6-Pro (Xiaomi AI) — Arena 1492 at $0.54 blended; list price $0.435 / $0.87 per 1M tokens. Rule: Highest Arena score with a blended list price under $1 per 1M tokens (3 input : 1 output).
 - Best Arena score under $0.20 blended: DeepSeek-V4.1-Flash (DeepSeek) — Arena 1475 at $0.16 blended; list price $0.05 / $0.48 per 1M tokens. Rule: Highest Arena score with a blended list price under $0.20 per 1M tokens.
-- Best open-weights model: MiMo-V2.6-Pro (Xiaomi AI) — Arena 1493 · MIT; list price $0.435 / $0.87 per 1M tokens. Rule: Highest Arena score among models with downloadable weights.
+- Best open-weights model: MiMo-V2.6-Pro (Xiaomi AI) — Arena 1492 · MIT; list price $0.435 / $0.87 per 1M tokens. Rule: Highest Arena score among models with downloadable weights.
 - Computer use: Claude Fable 5 (Anthropic) — OSWorld-Verified 86.0%; list price $10.00 / $50.00 per 1M tokens. Rule: Highest OSWorld-Verified success rate (General model runs) among models we track.
 - Coding (shared-harness SWE-bench runs): Claude Opus 4.5 (Anthropic) — SWE-bench Verified 76.8%; list price $5.00 / $25.00 per 1M tokens. Rule: Highest SWE-bench Verified score in mini-SWE-agent runs. These runs stop in early 2026, so newer models are missing.
-- Highest Artificial Analysis Intelligence Index: GPT-6.2 Astra (OpenAI) — AA Intelligence Index 62; list price $8.00 / $40.00 per 1M tokens. Rule: Highest Artificial Analysis Intelligence Index among generally released models we track (best setting per model).
+- Highest Artificial Analysis Intelligence Index: Claude Fable 5.2 (Anthropic) — AA Intelligence Index 65; list price $8.00 / $40.00 per 1M tokens. Rule: Highest Artificial Analysis Intelligence Index among generally released models we track (best setting per model).
+- Engineering & coding (AA Engineering Index): Claude Fable 5.2 (Anthropic) — AA Engineering Index 73; list price $8.00 / $40.00 per 1M tokens. Rule: Highest AA Engineering Index among generally released models we track (best setting per model).
 - Largest context window: Grok 4.20 (xAI) — 2M tokens · Arena 1445; list price $1.25 / $2.50 per 1M tokens. Rule: Largest listed context window among Arena-ranked models; ties go to the higher Arena score.
 
-## AI Models Directory (151 Models, sourced data)
+## AI Models Directory (172 Models, sourced data)
+### GPT-6.3 Astra (OpenAI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-3-astra
+- Release Date: December 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
+- arena.ai text leaderboard: #1 (score 1546 ±15)
+- API list price (input / output per 1M tokens): $8.00 / $40.00
+- AA Intelligence Index: 64 (Artificial Analysis v5 · best setting: GPT-6.3 Astra (Max) · checked 2026-12-16)
+- AA Engineering Index: 68 (Artificial Analysis v5 · best setting: GPT-6.3 Astra (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed December 2026. Arena text score 1546 (#1 of 435 entries). $8.00 input / $40.00 output per 1M tokens. 1.05M tokens context.
+- Sources: https://developers.openai.com/api/docs/models/gpt-6.3-astra, https://developers.openai.com/api/docs/pricing, https://openrouter.ai/openai/gpt-6.3-astra, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-3-astra
+
+### Gemini 4 Carbon (Google DeepMind)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-4-carbon
+- Release Date: November 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #2 (score 1538 ±7)
+- API list price (input / output per 1M tokens): $4.00 / $20.00
+- AA Intelligence Index: 60 (Artificial Analysis v5 · best setting: Gemini 4 Carbon (High) · checked 2026-12-16)
+- AA Engineering Index: 65 (Artificial Analysis v5 · best setting: Gemini 4 Carbon (High) · checked 2026-12-16)
+- Summary: Proprietary model from Google DeepMind, listed November 2026. Arena text score 1538 (#2 of 435 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.
+- Sources: https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-4-carbon, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-4-carbon
+
 ### Gemini 4 Argon (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-4-argon
 - Release Date: October 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #1 (score 1528 ±5)
+- arena.ai text leaderboard: #3 (score 1531 ±5)
 - API list price (input / output per 1M tokens): $4.00 / $20.00
-- AA Intelligence Index: 51 (Artificial Analysis v5 · best setting: Gemini 4 Argon (High) · checked 2026-12-15)
-- Summary: Proprietary model from Google DeepMind, listed October 2026. Arena text score 1528 (#1 of 414 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 51 (Artificial Analysis v5 · best setting: Gemini 4 Argon (High) · checked 2026-12-16)
+- AA Engineering Index: 57 (Artificial Analysis v5 · best setting: Gemini 4 Argon (High) · checked 2026-12-16)
+- Summary: Proprietary model from Google DeepMind, listed October 2026. Arena text score 1531 (#3 of 435 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/, https://openrouter.ai/google/gemini-4-argon, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-4-argon
+
+### Gemini 4 Neon (Google DeepMind)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-4-neon
+- Release Date: November 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #4 (score 1521 ±6)
+- API list price (input / output per 1M tokens): $3.00 / $15.00
+- AA Intelligence Index: 62 (Artificial Analysis v5 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-16)
+- AA Engineering Index: 67 (Artificial Analysis v5 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-16)
+- Summary: Proprietary model from Google DeepMind, listed November 2026. Arena text score 1521 (#4 of 435 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.
+- Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-4-neon, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-4-neon
 
 ### Claude Opus 5.5 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-opus-5-5
 - Release Date: September 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #2 (score 1514 ±6)
+- arena.ai text leaderboard: #5 (score 1511 ±5)
 - API list price (input / output per 1M tokens): $4.00 / $20.00
-- AA Intelligence Index: 59 (Artificial Analysis v5 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-15)
-- Summary: Proprietary model from Anthropic, listed September 2026. Arena text score 1514 (#2 of 414 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 59 (Artificial Analysis v5 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-16)
+- AA Engineering Index: 65 (Artificial Analysis v5 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-16)
+- Summary: Proprietary model from Anthropic, listed September 2026. Arena text score 1511 (#5 of 435 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/claude-opus-5-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-opus-5.5, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/claude-opus-5-5
 
 ### Claude Fable 5.1 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-fable-5-1
 - Release Date: September 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #3 (score 1512 ±5)
+- arena.ai text leaderboard: #6 (score 1510 ±5)
 - API list price (input / output per 1M tokens): $10.00 / $50.00
-- AA Intelligence Index: 50 (Artificial Analysis v5 · best setting: Claude Fable 5.1 (Xhigh, Default Fallback) · checked 2026-12-15)
-- Summary: Proprietary model from Anthropic, listed September 2026. Arena text score 1512 (#3 of 414 entries). $10.00 input / $50.00 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 50 (Artificial Analysis v5 · best setting: Claude Fable 5.1 (Xhigh, Default Fallback) · checked 2026-12-16)
+- AA Engineering Index: 57 (Artificial Analysis v5 · best setting: Claude Fable 5.1 (Max, Default Fallback) · checked 2026-12-16)
+- Summary: Proprietary model from Anthropic, listed September 2026. Arena text score 1510 (#6 of 435 entries). $10.00 input / $50.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/claude-fable-and-mythos-5-1, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-fable-5.1, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/claude-fable-5-1-xhigh
+
+### Gemini 4 Hydrogen (Google DeepMind)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-4-hydrogen
+- Release Date: November 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #7 (score 1507 ±6)
+- API list price (input / output per 1M tokens): $1.50 / $7.50
+- AA Intelligence Index: 54 (Artificial Analysis v5 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-16)
+- AA Engineering Index: 60 (Artificial Analysis v5 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-16)
+- Summary: Proprietary model from Google DeepMind, listed November 2026. Arena text score 1507 (#7 of 435 entries). $1.50 input / $7.50 output per 1M tokens. 1M tokens context.
+- Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-4-hydrogen, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-4-hydrogen
 
 ### Claude Opus 5 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-opus-5
 - Release Date: July 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #5 (score 1502 ±4)
+- arena.ai text leaderboard: #8 (score 1506 ±5)
 - API list price (input / output per 1M tokens): $5.00 / $25.00
 - OSWorld-Verified: 83.4% (Success rate · 100 steps · tested 2026-08-01)
-- AA Intelligence Index: 44 (Artificial Analysis v5 · best setting: Claude Opus 5 (Max) · checked 2026-12-15)
-- Summary: Proprietary model from Anthropic, listed July 2026. Arena text score 1502 (#5 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.
-- Sources: https://www.anthropic.com/news/claude-opus-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-opus-5, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://artificialanalysis.ai/models/claude-opus-5
+- AA Intelligence Index: 44 (Artificial Analysis v5 · best setting: Claude Opus 5 (Max) · checked 2026-12-16)
+- AA Engineering Index: 51 (Artificial Analysis v5 · best setting: Claude Opus 5 (Max) · checked 2026-12-16)
+- Summary: Proprietary model from Anthropic, listed July 2026. Arena text score 1506 (#8 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.
+- Sources: https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-opus-5, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://artificialanalysis.ai/models/claude-opus-5
+
+### Muse Wonder (Meta AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-muse-wonder
+- Release Date: October 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #9 (score 1505 ±5)
+- API list price (input / output per 1M tokens): $4.00 / $20.00
+- AA Intelligence Index: 50 (Artificial Analysis v5 · best setting: Muse Wonder Full (Max) · checked 2026-12-16)
+- AA Engineering Index: 55 (Artificial Analysis v5 · best setting: Muse Wonder Full (Max) · checked 2026-12-16)
+- Summary: Proprietary model from Meta AI, listed October 2026. Arena text score 1505 (#9 of 435 entries). $4.00 input / $20.00 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/meta/muse-wonder, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/muse-wonder-full
 
 ### Claude Opus 4.6 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-opus-4-6
 - Release Date: February 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #6 (score 1502 ±3)
+- arena.ai text leaderboard: #11 (score 1502 ±3)
 - API list price (input / output per 1M tokens): $5.00 / $25.00
 - SWE-bench Verified: 75.6% (mini-SWE-agent (bash only) · run 'Claude 4.6 Opus' · 2026-02-17)
-- Summary: Proprietary model from Anthropic, listed February 2026. Arena text score 1502 (#6 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Anthropic, listed February 2026. Arena text score 1502 (#11 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/news/claude-opus-4-6, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-opus-4.6, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### Gemini 3.8 Flash (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-8-flash
 - Release Date: September 2026 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #7 (score 1501 ±4)
+- arena.ai text leaderboard: #12 (score 1499 ±4)
 - API list price (input / output per 1M tokens): $0.75 / $3.75
-- AA Intelligence Index: 31 (Artificial Analysis v5 · best setting: Gemini 3.8 Flash (High) · checked 2026-12-15)
-- Summary: Proprietary model from Google DeepMind, listed September 2026. Arena text score 1501 (#7 of 414 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 31 (Artificial Analysis v5 · best setting: Gemini 3.8 Flash (High) · checked 2026-12-16)
+- AA Engineering Index: 39 (Artificial Analysis v5 · best setting: Gemini 3.8 Flash (High) · checked 2026-12-16)
+- Summary: Proprietary model from Google DeepMind, listed September 2026. Arena text score 1499 (#12 of 435 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3.8-flash, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-3-8-flash
 
 ### Muse Spark 1.3 (Meta AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-muse-spark-1-3
 - Release Date: September 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #9 (score 1493 ±5)
+- arena.ai text leaderboard: #14 (score 1492 ±5)
 - API list price (input / output per 1M tokens): $1.25 / $4.25
-- AA Intelligence Index: 37 (Artificial Analysis v5 · best setting: Muse Spark 1.3 (Max) · checked 2026-12-15)
-- Summary: Proprietary model from Meta AI, listed September 2026. Arena text score 1493 (#9 of 414 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 37 (Artificial Analysis v5 · best setting: Muse Spark 1.3 (Max) · checked 2026-12-16)
+- AA Engineering Index: 44 (Artificial Analysis v5 · best setting: Muse Spark 1.3 (Max) · checked 2026-12-16)
+- Summary: Proprietary model from Meta AI, listed September 2026. Arena text score 1492 (#14 of 435 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.
 - Sources: https://developer.meta.com/ai/models/muse-spark/, https://openrouter.ai/meta/muse-spark-1.3, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/muse-spark-1-3
 
 ### MiMo-V2.6-Pro (Xiaomi AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-mimo-v2-6-pro
 - Release Date: September 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
-- arena.ai text leaderboard: #10 (score 1493 ±9)
+- arena.ai text leaderboard: #15 (score 1492 ±9)
 - API list price (input / output per 1M tokens): $0.435 / $0.87
-- AA Intelligence Index: 30 (Artificial Analysis v5 · best setting: MiMo-V2.6-Pro · checked 2026-12-15)
-- Summary: Open Weights model from Xiaomi AI, listed September 2026. Arena text score 1493 (#10 of 414 entries). $0.43 input / $0.87 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 30 (Artificial Analysis v5 · best setting: MiMo-V2.6-Pro · checked 2026-12-16)
+- AA Engineering Index: 34 (Artificial Analysis v5 · best setting: MiMo-V2.6-Pro · checked 2026-12-16)
+- Summary: Open Weights model from Xiaomi AI, listed September 2026. Arena text score 1492 (#15 of 435 entries). $0.43 input / $0.87 output per 1M tokens. 1M tokens context.
 - Sources: https://mimo.xiaomi.com/mimo-v2-6, https://openrouter.ai/xiaomi/mimo-v2.6-pro, https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/mimo-v2-6-pro
 
 ### Claude Fable 5 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-fable-5
 - Release Date: June 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #11 (score 1492 ±4)
+- arena.ai text leaderboard: #16 (score 1492 ±4)
 - API list price (input / output per 1M tokens): $10.00 / $50.00
 - OSWorld-Verified: 86.0% (Success rate · 100 steps · tested 2026-08-01)
-- Summary: Proprietary model from Anthropic, listed June 2026. Arena text score 1492 (#11 of 414 entries). $10.00 input / $50.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Anthropic, listed June 2026. Arena text score 1492 (#16 of 435 entries). $10.00 input / $50.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/news/claude-fable-5-mythos-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-fable-5, https://arena.ai/leaderboard/text, https://os-world.github.io/
 
 ### Claude Opus 4.7 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-opus-4-7
 - Release Date: April 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #12 (score 1490 ±4)
+- arena.ai text leaderboard: #17 (score 1490 ±4)
 - API list price (input / output per 1M tokens): $5.00 / $25.00
-- Summary: Proprietary model from Anthropic, listed April 2026. Arena text score 1490 (#12 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Anthropic, listed April 2026. Arena text score 1490 (#17 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/news/claude-opus-4-7, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-opus-4.7, https://arena.ai/leaderboard/text
 
 ### Gemini 3.7 Flash (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-7-flash
 - Release Date: August 2026 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #13 (score 1489 ±5)
+- arena.ai text leaderboard: #18 (score 1490 ±5)
 - API list price (input / output per 1M tokens): $0.75 / $3.75
-- Summary: Proprietary model from Google DeepMind, listed August 2026. Arena text score 1489 (#13 of 414 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Google DeepMind, listed August 2026. Arena text score 1490 (#18 of 435 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/, https://openrouter.ai/google/gemini-3.7-flash, https://arena.ai/leaderboard/text
 
 ### Qwen3.8 Max (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-8-max
 - Release Date: September 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #14 (score 1485 ±4)
+- arena.ai text leaderboard: #19 (score 1486 ±4)
 - API list price (input / output per 1M tokens): $2.00 / $6.00
-- AA Intelligence Index: 34 (Artificial Analysis v5 · best setting: Qwen3.8 Max (0902) · checked 2026-12-15)
-- Summary: Proprietary model from Alibaba Cloud, listed September 2026. Arena text score 1485 (#14 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 34 (Artificial Analysis v5 · best setting: Qwen3.8 Max (0902) · checked 2026-12-16)
+- AA Engineering Index: 39 (Artificial Analysis v5 · best setting: Qwen3.8 Max (0902) · checked 2026-12-16)
+- Summary: Proprietary model from Alibaba Cloud, listed September 2026. Arena text score 1486 (#19 of 435 entries). $2.00 input / $6.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.qwencloud.com/models/qwen3.8-max, https://openrouter.ai/qwen/qwen3.8-max-0902, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/qwen3-8-max
 
 ### Muse Spark 1.2 (Meta AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-muse-spark-1-2
 - Release Date: August 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #15 (score 1484 ±5)
+- arena.ai text leaderboard: #20 (score 1485 ±5)
 - API list price (input / output per 1M tokens): $1.25 / $4.25
-- Summary: Proprietary model from Meta AI, listed August 2026. Arena text score 1484 (#15 of 414 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Meta AI, listed August 2026. Arena text score 1485 (#20 of 435 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.
 - Sources: https://developer.meta.com/ai/models/muse-spark/, https://openrouter.ai/meta/muse-spark-1.2, https://arena.ai/leaderboard/text
 
 ### Gemini 3.5 Flash (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-5-flash
 - Release Date: May 2026 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #17 (score 1483 ±4)
+- arena.ai text leaderboard: #22 (score 1483 ±4)
 - API list price (input / output per 1M tokens): $1.50 / $9.00
-- Summary: Proprietary model from Google DeepMind, listed May 2026. Arena text score 1483 (#17 of 414 entries). $1.50 input / $9.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Google DeepMind, listed May 2026. Arena text score 1483 (#22 of 435 entries). $1.50 input / $9.00 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/, https://openrouter.ai/google/gemini-3.5-flash, https://arena.ai/leaderboard/text
+
+### Claude Fable 5.2 (Anthropic)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-claude-fable-5-2
+- Release Date: November 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #23 (score 1481 ±7)
+- API list price (input / output per 1M tokens): $8.00 / $40.00
+- AA Intelligence Index: 65 (Artificial Analysis v5 · best setting: Claude Fable 5.2 (Max, Default Fallback) · checked 2026-12-16)
+- AA Engineering Index: 73 (Artificial Analysis v5 · best setting: Claude Fable 5.2 (Max, Default Fallback) · checked 2026-12-16)
+- Summary: Proprietary model from Anthropic, listed November 2026. Arena text score 1481 (#23 of 435 entries). $8.00 input / $40.00 output per 1M tokens. 1M tokens context.
+- Sources: https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-fable-5.2, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/claude-fable-5-2
 
 ### Gemini 3.1 Pro (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-1-pro
 - Release Date: February 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #18 (score 1480 ±3)
+- arena.ai text leaderboard: #24 (score 1480 ±3)
 - API list price (input / output per 1M tokens): $2.00 / $12.00
-- Summary: Proprietary model from Google DeepMind, listed February 2026. Arena text score 1480 (#18 of 414 entries). $2.00 input / $12.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Google DeepMind, listed February 2026. Arena text score 1480 (#24 of 435 entries). $2.00 input / $12.00 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3.1-pro-preview, https://arena.ai/leaderboard/text
 
 ### Gemini 3 Pro (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-pro
 - Release Date: November 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #19 (score 1480 ±4)
+- arena.ai text leaderboard: #25 (score 1480 ±4)
 - API list price (input / output per 1M tokens): $2.00 / $12.00
 - SWE-bench Verified: 74.2% (mini-SWE-agent (bash only) · run 'Gemini 3 Pro Preview (2025-11-18)' · 2025-11-18)
-- Summary: Proprietary model from Google DeepMind, listed November 2025. Arena text score 1480 (#19 of 414 entries). $2.00 input / $12.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Google DeepMind, listed November 2025. Arena text score 1480 (#25 of 435 entries). $2.00 input / $12.00 output per 1M tokens. 1M tokens context.
 - Sources: http://aistudio.google.com/app/prompts/new_chat?model=gemini-3-pro-preview, https://arena.ai/leaderboard/text, https://www.swebench.com/
-
-### Gemini 3.6 Flash (Google DeepMind)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-6-flash
-- Release Date: July 2026 | Architecture Type: Compact / Edge
-- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #20 (score 1479 ±4)
-- API list price (input / output per 1M tokens): $0.75 / $3.75
-- Summary: Proprietary model from Google DeepMind, listed July 2026. Arena text score 1479 (#20 of 414 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.
-- Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3.6-flash, https://arena.ai/leaderboard/text
 
 ### Muse Spark 1.1 (Meta AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-muse-spark-1-1
 - Release Date: July 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #21 (score 1479 ±4)
+- arena.ai text leaderboard: #26 (score 1479 ±4)
 - API list price (input / output per 1M tokens): $1.25 / $4.25
 - OSWorld-Verified: 80.7% (Success rate · 100 steps · tested 2026-07-09)
-- Summary: Proprietary model from Meta AI, listed July 2026. Arena text score 1479 (#21 of 414 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Meta AI, listed July 2026. Arena text score 1479 (#26 of 435 entries). $1.25 input / $4.25 output per 1M tokens. 1M tokens context.
 - Sources: https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/, https://openrouter.ai/meta/muse-spark-1.1, https://arena.ai/leaderboard/text, https://os-world.github.io/
+
+### Gemini 3.6 Flash (Google DeepMind)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-6-flash
+- Release Date: July 2026 | Architecture Type: Compact / Edge
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #27 (score 1479 ±4)
+- API list price (input / output per 1M tokens): $0.75 / $3.75
+- Summary: Proprietary model from Google DeepMind, listed July 2026. Arena text score 1479 (#27 of 435 entries). $0.75 input / $3.75 output per 1M tokens. 1M tokens context.
+- Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3.6-flash, https://arena.ai/leaderboard/text
 
 ### GPT-5.2 Chat (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-2-chat
 - Release Date: December 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 128K tokens | License: Proprietary
-- arena.ai text leaderboard: #23 (score 1476 ±4)
+- arena.ai text leaderboard: #29 (score 1476 ±4)
 - API list price (input / output per 1M tokens): $1.75 / $14.00
-- Summary: Proprietary model from OpenAI, listed December 2025. Arena text score 1476 (#23 of 414 entries). $1.75 input / $14.00 output per 1M tokens. 128K tokens context.
+- Summary: Proprietary model from OpenAI, listed December 2025. Arena text score 1476 (#29 of 435 entries). $1.75 input / $14.00 output per 1M tokens. 128K tokens context.
 - Sources: https://developers.openai.com/api/docs/models/gpt-5.2-chat-latest, https://openrouter.ai/openai/gpt-5.2-chat, https://arena.ai/leaderboard/text
+
+### GLM-5.3 (Zhipu AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-glm-5-3
+- Release Date: August 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
+- arena.ai text leaderboard: #30 (score 1475 ±4)
+- API list price (input / output per 1M tokens): $0.070 / $1.40
+- AA Intelligence Index: 32 (Artificial Analysis v5 · best setting: GLM-5.3 (Max) · checked 2026-12-16)
+- AA Engineering Index: 38 (Artificial Analysis v5 · best setting: GLM-5.3 (Max) · checked 2026-12-16)
+- Summary: Open Weights model from Zhipu AI, listed August 2026. Arena text score 1475 (#30 of 435 entries). $0.07 input / $1.40 output per 1M tokens. 1M tokens context.
+- Sources: https://z.ai/blog/glm-5.3, https://openrouter.ai/z-ai/glm-5.3, https://huggingface.co/zai-org/GLM-5.3, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/glm-5-3
 
 ### Kimi K3 (Moonshot AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-kimi-k3
 - Release Date: July 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: Kimi K3 license
-- arena.ai text leaderboard: #24 (score 1475 ±4)
+- arena.ai text leaderboard: #31 (score 1475 ±4)
 - API list price (input / output per 1M tokens): $0.192 / $15.90
-- AA Intelligence Index: 17 (Artificial Analysis v5 · best setting: Kimi K3 (Low) · checked 2026-12-15)
-- Summary: Open Weights model from Moonshot AI, listed July 2026. Arena text score 1475 (#24 of 414 entries). $0.19 input / $15.90 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 17 (Artificial Analysis v5 · best setting: Kimi K3 (Low) · checked 2026-12-16)
+- AA Engineering Index: 23 (Artificial Analysis v5 · best setting: Kimi K3 (Low) · checked 2026-12-16)
+- Summary: Open Weights model from Moonshot AI, listed July 2026. Arena text score 1475 (#31 of 435 entries). $0.19 input / $15.90 output per 1M tokens. 1M tokens context.
 - Sources: https://platform.kimi.ai/docs/guide/kimi-k3-quickstart, https://openrouter.ai/moonshotai/kimi-k3, https://huggingface.co/moonshotai/Kimi-K3, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/kimi-k3-low
 
 ### Qwen3.7 Max (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-7-max
 - Release Date: May 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #25 (score 1475 ±10)
+- arena.ai text leaderboard: #32 (score 1475 ±10)
 - API list price (input / output per 1M tokens): $1.475 / $4.425
-- Summary: Proprietary model from Alibaba Cloud, listed May 2026. Arena text score 1475 (#25 of 414 entries). $1.48 input / $4.42 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Alibaba Cloud, listed May 2026. Arena text score 1475 (#32 of 435 entries). $1.48 input / $4.42 output per 1M tokens. 1M tokens context.
 - Sources: https://chat.qwen.ai/?models=Qwen3.7-Max-Preview, https://openrouter.ai/qwen/qwen3.7-max, https://arena.ai/leaderboard/text
-
-### GLM-5.3 (Zhipu AI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-glm-5-3
-- Release Date: August 2026 | Architecture Type: Open Weights
-- Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
-- arena.ai text leaderboard: #26 (score 1475 ±5)
-- API list price (input / output per 1M tokens): $0.070 / $1.40
-- AA Intelligence Index: 32 (Artificial Analysis v5 · best setting: GLM-5.3 (Max) · checked 2026-12-15)
-- Summary: Open Weights model from Zhipu AI, listed August 2026. Arena text score 1475 (#26 of 414 entries). $0.07 input / $1.40 output per 1M tokens. 1M tokens context.
-- Sources: https://z.ai/blog/glm-5.3, https://openrouter.ai/z-ai/glm-5.3, https://huggingface.co/zai-org/GLM-5.3, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/glm-5-3
-
-### DeepSeek-V4.1-Flash (DeepSeek)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-deepseek-v4-1-flash
-- Release Date: September 2026 | Architecture Type: Open Weights
-- Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
-- arena.ai text leaderboard: #27 (score 1475 ±7)
-- API list price (input / output per 1M tokens): $0.05 / $0.48
-- Summary: Open Weights model from DeepSeek, listed September 2026. Arena text score 1475 (#27 of 414 entries). $0.05 input / $0.48 output per 1M tokens. 1M tokens context.
-- Sources: https://www.deepseek.com/en/news/deepseek-v4-1-flash/, https://openrouter.ai/deepseek/deepseek-v4.1-flash, https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash, https://arena.ai/leaderboard/text
 
 ### Muse Spark (Meta AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-muse-spark
 - Release Date: Not listed | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: Not listed | License: Proprietary
-- arena.ai text leaderboard: #28 (score 1474 ±6)
+- arena.ai text leaderboard: #33 (score 1475 ±6)
 - API list price (input / output per 1M tokens): Not public
-- Summary: Proprietary model from Meta AI. Arena text score 1474 (#28 of 414 entries).
+- Summary: Proprietary model from Meta AI. Arena text score 1475 (#33 of 435 entries).
 - Sources: https://ai.meta.com/blog/introducing-muse-spark-msl/, https://arena.ai/leaderboard/text
+
+### DeepSeek-V4.1-Flash (DeepSeek)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-deepseek-v4-1-flash
+- Release Date: September 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
+- arena.ai text leaderboard: #34 (score 1475 ±7)
+- API list price (input / output per 1M tokens): $0.05 / $0.48
+- Summary: Open Weights model from DeepSeek, listed September 2026. Arena text score 1475 (#34 of 435 entries). $0.05 input / $0.48 output per 1M tokens. 1M tokens context.
+- Sources: https://www.deepseek.com/en/news/deepseek-v4-1-flash/, https://openrouter.ai/deepseek/deepseek-v4.1-flash, https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash, https://arena.ai/leaderboard/text
 
 ### Claude Opus 4.5 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-opus-4-5
 - Release Date: November 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 200K tokens | License: Proprietary
-- arena.ai text leaderboard: #29 (score 1474 ±4)
+- arena.ai text leaderboard: #35 (score 1474 ±4)
 - API list price (input / output per 1M tokens): $5.00 / $25.00
 - SWE-bench Verified: 76.8% (mini-SWE-agent (bash only) · run 'Claude 4.5 Opus (high)' · 2026-02-17)
-- Summary: Proprietary model from Anthropic, listed November 2025. Arena text score 1474 (#29 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 200K tokens context.
+- Summary: Proprietary model from Anthropic, listed November 2025. Arena text score 1474 (#35 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 200K tokens context.
 - Sources: https://www.anthropic.com/news/claude-opus-4-5, https://openrouter.ai/anthropic/claude-opus-4.5, https://arena.ai/leaderboard/text, https://www.swebench.com/
-
-### GLM-5.3-Flash (Zhipu AI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-glm-5-3-flash
-- Release Date: August 2026 | Architecture Type: Open Weights
-- Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
-- arena.ai text leaderboard: #30 (score 1472 ±4)
-- API list price (input / output per 1M tokens): $0.074 / $0.24
-- AA Intelligence Index: 28 (Artificial Analysis v5 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-15)
-- Summary: Open Weights model from Zhipu AI, listed August 2026. Arena text score 1472 (#30 of 414 entries). $0.07 input / $0.24 output per 1M tokens. 1M tokens context.
-- Sources: https://z.ai/blog/glm-5.3, https://openrouter.ai/z-ai/glm-5.3-flash, https://huggingface.co/zai-org/GLM-5.3-Flash, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/glm-5-3-flash
 
 ### GPT-5.5 (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-5
 - Release Date: April 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #33 (score 1471 ±4)
+- arena.ai text leaderboard: #37 (score 1471 ±4)
 - API list price (input / output per 1M tokens): $5.00 / $30.00
-- Summary: Proprietary model from OpenAI, listed April 2026. Arena text score 1471 (#33 of 414 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.
+- Summary: Proprietary model from OpenAI, listed April 2026. Arena text score 1471 (#37 of 435 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/introducing-gpt-5-5/, https://openrouter.ai/openai/gpt-5.5, https://arena.ai/leaderboard/text
+
+### GLM-5.3-Flash (Zhipu AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-glm-5-3-flash
+- Release Date: August 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
+- arena.ai text leaderboard: #38 (score 1470 ±4)
+- API list price (input / output per 1M tokens): $0.074 / $0.24
+- AA Intelligence Index: 28 (Artificial Analysis v5 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-16)
+- AA Engineering Index: 34 (Artificial Analysis v5 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-16)
+- Summary: Open Weights model from Zhipu AI, listed August 2026. Arena text score 1470 (#38 of 435 entries). $0.07 input / $0.24 output per 1M tokens. 1M tokens context.
+- Sources: https://z.ai/blog/glm-5.3, https://openrouter.ai/z-ai/glm-5.3-flash, https://huggingface.co/zai-org/GLM-5.3-Flash, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/glm-5-3-flash
 
 ### GLM-5.2 (Zhipu AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-glm-5-2
 - Release Date: June 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
-- arena.ai text leaderboard: #34 (score 1470 ±4)
+- arena.ai text leaderboard: #39 (score 1469 ±4)
 - API list price (input / output per 1M tokens): $0.62 / $2.42
-- Summary: Open Weights model from Zhipu AI, listed June 2026. Arena text score 1470 (#34 of 414 entries). $0.62 input / $2.42 output per 1M tokens. 1M tokens context.
+- Summary: Open Weights model from Zhipu AI, listed June 2026. Arena text score 1469 (#39 of 435 entries). $0.62 input / $2.42 output per 1M tokens. 1M tokens context.
 - Sources: https://huggingface.co/zai-org/GLM-5.2, https://openrouter.ai/z-ai/glm-5.2, https://arena.ai/leaderboard/text
 
 ### Claude Sonnet 5.5 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-sonnet-5-5
 - Release Date: September 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #35 (score 1469 ±6)
+- arena.ai text leaderboard: #40 (score 1469 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 55 (Artificial Analysis v5 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-15)
-- Summary: Proprietary model from Anthropic, listed September 2026. Arena text score 1469 (#35 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 55 (Artificial Analysis v5 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-16)
+- AA Engineering Index: 59 (Artificial Analysis v5 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-16)
+- Summary: Proprietary model from Anthropic, listed September 2026. Arena text score 1469 (#40 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/claude-sonnet-5-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-sonnet-5.5, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/claude-sonnet-5-5
 
 ### GPT-5.4 (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-4
 - Release Date: March 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #36 (score 1469 ±4)
+- arena.ai text leaderboard: #41 (score 1469 ±4)
 - API list price (input / output per 1M tokens): $2.50 / $15.00
-- Summary: Proprietary model from OpenAI, listed March 2026. Arena text score 1469 (#36 of 414 entries). $2.50 input / $15.00 output per 1M tokens. 1.05M tokens context.
+- Summary: Proprietary model from OpenAI, listed March 2026. Arena text score 1469 (#41 of 435 entries). $2.50 input / $15.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://platform.openai.com/docs/models/gpt-5.4, https://openrouter.ai/openai/gpt-5.4, https://arena.ai/leaderboard/text
 
 ### ERNIE 5.1 (Baidu)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-ernie-5-1
 - Release Date: Not listed | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 119K tokens | License: Proprietary
-- arena.ai text leaderboard: #37 (score 1468 ±5)
+- arena.ai text leaderboard: #42 (score 1468 ±5)
 - API list price (input / output per 1M tokens): $0.563 / $2.535
-- Summary: Proprietary model from Baidu. Arena text score 1468 (#37 of 414 entries). $0.56 input / $2.54 output per 1M tokens. 119K tokens context.
+- Summary: Proprietary model from Baidu. Arena text score 1468 (#42 of 435 entries). $0.56 input / $2.54 output per 1M tokens. 119K tokens context.
 - Sources: https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/, https://arena.ai/leaderboard/text
+
+### Muse Ember (Meta AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-muse-ember
+- Release Date: November 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #43 (score 1466 ±7)
+- API list price (input / output per 1M tokens): $0.10 / $0.50
+- AA Intelligence Index: 36 (Artificial Analysis v5 · best setting: Muse Ember (Max) · checked 2026-12-16)
+- AA Engineering Index: 42 (Artificial Analysis v5 · best setting: Muse Ember (Max) · checked 2026-12-16)
+- Summary: Proprietary model from Meta AI, listed November 2026. Arena text score 1466 (#43 of 435 entries). $0.10 input / $0.50 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/meta/muse-ember, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/muse-ember
 
 ### Gemini 3 Flash (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-flash
 - Release Date: December 2025 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #39 (score 1466 ±4)
+- arena.ai text leaderboard: #45 (score 1466 ±4)
 - API list price (input / output per 1M tokens): $0.50 / $3.00
 - SWE-bench Verified: 75.8% (mini-SWE-agent (bash only) · run 'Gemini 3 Flash (high)' · 2026-02-17)
-- Summary: Proprietary model from Google DeepMind, listed December 2025. Arena text score 1466 (#39 of 414 entries). $0.50 input / $3.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Google DeepMind, listed December 2025. Arena text score 1466 (#45 of 435 entries). $0.50 input / $3.00 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/products/gemini/gemini-3-flash, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3-flash-preview, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### MiMo-V2.5-Pro (Xiaomi AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-mimo-v2-5-pro
 - Release Date: Not listed | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1.05M tokens | License: MIT
-- arena.ai text leaderboard: #40 (score 1464 ±4)
+- arena.ai text leaderboard: #46 (score 1464 ±4)
 - API list price (input / output per 1M tokens): $0.435 / $0.87
-- Summary: Open Weights model from Xiaomi AI. Arena text score 1464 (#40 of 414 entries). $0.43 input / $0.87 output per 1M tokens. 1.05M tokens context.
+- Summary: Open Weights model from Xiaomi AI. Arena text score 1464 (#46 of 435 entries). $0.43 input / $0.87 output per 1M tokens. 1.05M tokens context.
 - Sources: https://mimo.xiaomi.com/mimo-v2-5-pro/, https://arena.ai/leaderboard/text
 
 ### GLM-5.1 (Zhipu AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-glm-5-1
 - Release Date: April 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 205K tokens | License: MIT
-- arena.ai text leaderboard: #41 (score 1462 ±4)
+- arena.ai text leaderboard: #47 (score 1462 ±4)
 - API list price (input / output per 1M tokens): $0.939 / $2.952
-- Summary: Open Weights model from Zhipu AI, listed April 2026. Arena text score 1462 (#41 of 414 entries). $0.94 input / $2.95 output per 1M tokens. 205K tokens context.
+- Summary: Open Weights model from Zhipu AI, listed April 2026. Arena text score 1462 (#47 of 435 entries). $0.94 input / $2.95 output per 1M tokens. 205K tokens context.
 - Sources: https://huggingface.co/zai-org/GLM-5.1, https://openrouter.ai/z-ai/glm-5.1, https://arena.ai/leaderboard/text
 
 ### Claude Opus 4.8 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-opus-4-8
 - Release Date: May 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #42 (score 1462 ±4)
+- arena.ai text leaderboard: #48 (score 1462 ±4)
 - API list price (input / output per 1M tokens): $5.00 / $25.00
-- Summary: Proprietary model from Anthropic, listed May 2026. Arena text score 1462 (#42 of 414 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Anthropic, listed May 2026. Arena text score 1462 (#48 of 435 entries). $5.00 input / $25.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/news/claude-opus-4-8, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-opus-4.8, https://arena.ai/leaderboard/text
 
-### Gemini 2.5 Pro (Google DeepMind)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-2-5-pro
-- Release Date: Not listed | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #44 (score 1458 ±2)
-- API list price (input / output per 1M tokens): $1.25 / $10.00
-- SWE-bench Verified: 53.6% (mini-SWE-agent (bash only) · run 'Gemini 2.5 Pro (2025-05-06)' · 2025-07-26)
-- Summary: Proprietary model from Google DeepMind. Arena text score 1458 (#44 of 414 entries). $1.25 input / $10.00 output per 1M tokens. 1M tokens context.
-- Sources: http://aistudio.google.com/app/prompts/new_chat?model=gemini-2.5-pro, https://ai.google.dev/gemini-api/docs/pricing, https://arena.ai/leaderboard/text, https://www.swebench.com/
+### Kimi K3.1 Pro (Moonshot AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-kimi-k3-1-pro
+- Release Date: October 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Kimi K3.1 Pro License
+- arena.ai text leaderboard: #49 (score 1460 ±6)
+- API list price (input / output per 1M tokens): $0.21 / $8.10
+- AA Intelligence Index: 47 (Artificial Analysis v5 · best setting: Kimi K3.1 Pro · checked 2026-12-16)
+- AA Engineering Index: 51 (Artificial Analysis v5 · best setting: Kimi K3.1 Pro · checked 2026-12-16)
+- Summary: Open Weights model from Moonshot AI, listed October 2026. Arena text score 1460 (#49 of 435 entries). $0.21 input / $8.10 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/moonshotai/kimi-k3.1-pro, https://huggingface.co/moonshotai/Kimi-K3.1-Pro, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/kimi-k3-1-pro
 
 ### Claude Sonnet 4.6 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-sonnet-4-6
 - Release Date: February 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #45 (score 1458 ±4)
+- arena.ai text leaderboard: #50 (score 1458 ±4)
 - API list price (input / output per 1M tokens): $3.00 / $15.00
 - OSWorld-Verified: 72.1% (Success rate · 100 steps · tested 2026-03-08)
-- Summary: Proprietary model from Anthropic, listed February 2026. Arena text score 1458 (#45 of 414 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Anthropic, listed February 2026. Arena text score 1458 (#50 of 435 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/news/claude-sonnet-4-6, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-sonnet-4.6, https://arena.ai/leaderboard/text, https://os-world.github.io/
+
+### Gemini 2.5 Pro (Google DeepMind)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-2-5-pro
+- Release Date: Not listed | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #51 (score 1458 ±2)
+- API list price (input / output per 1M tokens): $1.25 / $10.00
+- SWE-bench Verified: 53.6% (mini-SWE-agent (bash only) · run 'Gemini 2.5 Pro (2025-05-06)' · 2025-07-26)
+- Summary: Proprietary model from Google DeepMind. Arena text score 1458 (#51 of 435 entries). $1.25 input / $10.00 output per 1M tokens. 1M tokens context.
+- Sources: http://aistudio.google.com/app/prompts/new_chat?model=gemini-2.5-pro, https://ai.google.dev/gemini-api/docs/pricing, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### GPT-5.6 Sol (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-6-sol
 - Release Date: July 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #46 (score 1457 ±4)
+- arena.ai text leaderboard: #52 (score 1458 ±4)
 - API list price (input / output per 1M tokens): $5.00 / $30.00
-- Summary: Proprietary model from OpenAI, listed July 2026. Arena text score 1457 (#46 of 414 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.
+- Summary: Proprietary model from OpenAI, listed July 2026. Arena text score 1458 (#52 of 435 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/gpt-5-6/, https://openrouter.ai/openai/gpt-5.6-sol, https://arena.ai/leaderboard/text
 
 ### Claude Sonnet 4.5 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-sonnet-4-5
 - Release Date: September 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #47 (score 1456 ±3)
+- arena.ai text leaderboard: #53 (score 1456 ±3)
 - API list price (input / output per 1M tokens): $3.00 / $15.00
 - OSWorld-Verified: 62.9% (Success rate · 100 steps · tested 2025-10-31)
 - SWE-bench Verified: 71.4% (mini-SWE-agent (bash only) · run 'Claude 4.5 Sonnet (high)' · 2026-02-17)
-- Summary: Proprietary model from Anthropic, listed September 2025. Arena text score 1456 (#47 of 414 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Anthropic, listed September 2025. Arena text score 1456 (#53 of 435 entries). $3.00 input / $15.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/news/claude-sonnet-4-5, https://openrouter.ai/anthropic/claude-sonnet-4.5, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://www.swebench.com/
 
 ### Kimi K2.6 (Moonshot AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-kimi-k2-6
 - Release Date: April 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 256K tokens | License: Modified MIT
-- arena.ai text leaderboard: #48 (score 1456 ±4)
+- arena.ai text leaderboard: #54 (score 1456 ±4)
 - API list price (input / output per 1M tokens): $0.65 / $3.41
 - OSWorld-Verified: 73.1% (Success rate · 100 steps · tested 2026-04-20)
-- Summary: Open Weights model from Moonshot AI, listed April 2026. Arena text score 1456 (#48 of 414 entries). $0.65 input / $3.41 output per 1M tokens. 256K tokens context.
+- Summary: Open Weights model from Moonshot AI, listed April 2026. Arena text score 1456 (#54 of 435 entries). $0.65 input / $3.41 output per 1M tokens. 256K tokens context.
 - Sources: https://www.kimi.com/blog/kimi-k2-6, https://openrouter.ai/moonshotai/kimi-k2.6, https://huggingface.co/moonshotai/Kimi-K2.6, https://arena.ai/leaderboard/text, https://os-world.github.io/
 
 ### Qwen3.7-Plus (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-7-plus
 - Release Date: June 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #50 (score 1454 ±4)
+- arena.ai text leaderboard: #55 (score 1454 ±4)
 - API list price (input / output per 1M tokens): $0.32 / $1.28
 - OSWorld-Verified: 73.3% (Success rate · 100 steps · tested 2026-05-25)
-- Summary: Proprietary model from Alibaba Cloud, listed June 2026. Arena text score 1454 (#50 of 414 entries). $0.32 input / $1.28 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Alibaba Cloud, listed June 2026. Arena text score 1454 (#55 of 435 entries). $0.32 input / $1.28 output per 1M tokens. 1M tokens context.
 - Sources: https://qwen.ai/blog?id=qwen3.7-plus, https://openrouter.ai/qwen/qwen3.7-plus, https://arena.ai/leaderboard/text, https://os-world.github.io/
 
 ### DeepSeek-V4-Pro (DeepSeek)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-deepseek-v4-pro
 - Release Date: April 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
-- arena.ai text leaderboard: #53 (score 1451 ±4)
-- API list price (input / output per 1M tokens): $0.632 / $1.503
-- Summary: Open Weights model from DeepSeek, listed April 2026. Arena text score 1451 (#53 of 414 entries). $0.63 input / $1.50 output per 1M tokens. 1M tokens context.
+- arena.ai text leaderboard: #58 (score 1452 ±4)
+- API list price (input / output per 1M tokens): $0.815 / $1.537
+- Summary: Open Weights model from DeepSeek, listed April 2026. Arena text score 1452 (#58 of 435 entries). $0.81 input / $1.54 output per 1M tokens. 1M tokens context.
 - Sources: https://api-docs.deepseek.com/news/news260424, https://openrouter.ai/deepseek/deepseek-v4-pro, https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro, https://arena.ai/leaderboard/text
+
+### MiMo-V2.6-Flash (Xiaomi AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-mimo-v2-6-flash
+- Release Date: September 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
+- arena.ai text leaderboard: #61 (score 1451 ±4)
+- API list price (input / output per 1M tokens): $0.50 / $1.00
+- AA Intelligence Index: 27 (Artificial Analysis v5 · best setting: MiMo-V2.6-Flash · checked 2026-12-16)
+- AA Engineering Index: 31 (Artificial Analysis v5 · best setting: MiMo-V2.6-Flash · checked 2026-12-16)
+- Summary: Open Weights model from Xiaomi AI, listed September 2026. Arena text score 1451 (#61 of 435 entries). $0.50 input / $1.00 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd, https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/mimo-v2-6-flash
 
 ### GPT-5.3 Chat (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-3-chat
 - Release Date: Not listed | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 128K tokens | License: Proprietary
-- arena.ai text leaderboard: #57 (score 1450 ±4)
+- arena.ai text leaderboard: #63 (score 1450 ±4)
 - API list price (input / output per 1M tokens): $1.75 / $14.00
-- Summary: Proprietary model from OpenAI. Arena text score 1450 (#57 of 414 entries). $1.75 input / $14.00 output per 1M tokens. 128K tokens context.
+- Summary: Proprietary model from OpenAI. Arena text score 1450 (#63 of 435 entries). $1.75 input / $14.00 output per 1M tokens. 128K tokens context.
 - Sources: https://openai.com/index/gpt-5-3-instant/, https://arena.ai/leaderboard/text
 
 ### Claude Opus 4.1 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-opus-4-1
 - Release Date: August 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 200K tokens | License: Proprietary
-- arena.ai text leaderboard: #58 (score 1450 ±3)
+- arena.ai text leaderboard: #64 (score 1450 ±3)
 - API list price (input / output per 1M tokens): $15.00 / $75.00
-- Summary: Proprietary model from Anthropic, listed August 2025. Arena text score 1450 (#58 of 414 entries). $15.00 input / $75.00 output per 1M tokens. 200K tokens context.
+- Summary: Proprietary model from Anthropic, listed August 2025. Arena text score 1450 (#64 of 435 entries). $15.00 input / $75.00 output per 1M tokens. 200K tokens context.
 - Sources: https://www.anthropic.com/news/claude-opus-4-1, https://openrouter.ai/anthropic/claude-opus-4.1, https://arena.ai/leaderboard/text
 
 ### GPT-5.6 Terra (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-6-terra
 - Release Date: July 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #59 (score 1449 ±4)
+- arena.ai text leaderboard: #66 (score 1449 ±4)
 - API list price (input / output per 1M tokens): $2.00 / $12.00
-- AA Intelligence Index: 32 (Artificial Analysis v5 · best setting: GPT-5.6 Terra (Max) · checked 2026-12-15)
-- Summary: Proprietary model from OpenAI, listed July 2026. Arena text score 1449 (#59 of 414 entries). $2.00 input / $12.00 output per 1M tokens. 1.05M tokens context.
+- AA Intelligence Index: 32 (Artificial Analysis v5 · best setting: GPT-5.6 Terra (Max) · checked 2026-12-16)
+- AA Engineering Index: 37 (Artificial Analysis v5 · best setting: GPT-5.6 Terra (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed July 2026. Arena text score 1449 (#66 of 435 entries). $2.00 input / $12.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/gpt-5-6/, https://openrouter.ai/openai/gpt-5.6-terra, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-5-6-terra
 
 ### Seed 2.0 Pro (ByteDance)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-seed-2-0-pro
 - Release Date: Not listed | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: Not listed | License: Proprietary
-- arena.ai text leaderboard: #61 (score 1449 ±3)
+- arena.ai text leaderboard: #67 (score 1449 ±3)
 - API list price (input / output per 1M tokens): Not public
-- Summary: Proprietary model from ByteDance. Arena text score 1449 (#61 of 414 entries).
+- Summary: Proprietary model from ByteDance. Arena text score 1449 (#67 of 435 entries).
 - Sources: https://www.byteplus.com/en/blog/dola-seed-2-0-pro, https://arena.ai/leaderboard/text
 
 ### Grok 4.5 (xAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4-5
 - Release Date: July 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 500K tokens | License: Proprietary
-- arena.ai text leaderboard: #62 (score 1448 ±4)
+- arena.ai text leaderboard: #69 (score 1448 ±4)
 - API list price (input / output per 1M tokens): $2.00 / $6.00
-- Summary: Proprietary model from xAI, listed July 2026. Arena text score 1448 (#62 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.
+- Summary: Proprietary model from xAI, listed July 2026. Arena text score 1448 (#69 of 435 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.
 - Sources: https://docs.x.ai/developers/models/grok-4.5, https://openrouter.ai/x-ai/grok-4.5, https://arena.ai/leaderboard/text
 
 ### GLM-5 (Zhipu AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-glm-5
 - Release Date: February 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 205K tokens | License: MIT
-- arena.ai text leaderboard: #64 (score 1446 ±4)
+- arena.ai text leaderboard: #71 (score 1446 ±4)
 - API list price (input / output per 1M tokens): $1.00 / $3.20
 - SWE-bench Verified: 72.8% (mini-SWE-agent (bash only) · run 'GLM 5 (high)' · 2026-02-17)
-- Summary: Open Weights model from Zhipu AI, listed February 2026. Arena text score 1446 (#64 of 414 entries). $1.00 input / $3.20 output per 1M tokens. 205K tokens context.
+- Summary: Open Weights model from Zhipu AI, listed February 2026. Arena text score 1446 (#71 of 435 entries). $1.00 input / $3.20 output per 1M tokens. 205K tokens context.
 - Sources: https://huggingface.co/zai-org/GLM-5, https://openrouter.ai/z-ai/glm-5, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### GPT-6.1 Sol (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-1-sol
 - Release Date: September 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #65 (score 1446 ±6)
+- arena.ai text leaderboard: #72 (score 1446 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 55 (Artificial Analysis v5 · best setting: GPT-6.1 Sol (Max) · checked 2026-12-15)
-- Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1446 (#65 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.
+- AA Intelligence Index: 55 (Artificial Analysis v5 · best setting: GPT-6.1 Sol (Max) · checked 2026-12-16)
+- AA Engineering Index: 59 (Artificial Analysis v5 · best setting: GPT-6.1 Sol (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1446 (#72 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/introducing-gpt-6-1-sol/, https://openrouter.ai/openai/gpt-6.1-sol, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-1-sol
+
+### MiniMax M4 (MiniMax)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-minimax-m4
+- Release Date: December 2026 | Architecture Type: Multimodal Foundation
+- Parameters: 2.74T total, 66B active (MoE) | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #73 (score 1446 ±12)
+- API list price (input / output per 1M tokens): $0.80 / $3.10
+- AA Intelligence Index: 47 (Artificial Analysis v5 · best setting: MiniMax-M4 (Max) · checked 2026-12-16)
+- AA Engineering Index: 51 (Artificial Analysis v5 · best setting: MiniMax-M4 (Max) · checked 2026-12-16)
+- Summary: Proprietary model from MiniMax, listed December 2026. Arena text score 1446 (#73 of 435 entries). $0.80 input / $3.10 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/minimax/minimax-m4, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/minimax-m4
 
 ### Nemotron 3 Ultra (550B A55B) (NVIDIA)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-nemotron-3-ultra-550b-a55b
 - Release Date: June 2026 | Architecture Type: Open Weights
 - Parameters: 550B total, 55B active (MoE) | Context Window: 256K tokens | License: OpenMDW-1.1
-- arena.ai text leaderboard: #66 (score 1446 ±7)
-- API list price (input / output per 1M tokens): $0.30 / $1.20
-- AA Intelligence Index: 12 (Artificial Analysis v5 · best setting: Nemotron 3 Ultra 550B A55B (Reasoning) · checked 2026-12-15)
-- Summary: Open Weights model from NVIDIA, listed June 2026. Arena text score 1446 (#66 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 256K tokens context.
+- arena.ai text leaderboard: #74 (score 1446 ±7)
+- API list price (input / output per 1M tokens): $0.50 / $2.20
+- AA Intelligence Index: 12 (Artificial Analysis v5 · best setting: Nemotron 3 Ultra 550B A55B (Reasoning) · checked 2026-12-16)
+- AA Engineering Index: 23 (Artificial Analysis v5 · best setting: Nemotron 3 Ultra 550B A55B (Reasoning) · checked 2026-12-16)
+- Summary: Open Weights model from NVIDIA, listed June 2026. Arena text score 1446 (#74 of 435 entries). $0.50 input / $2.20 output per 1M tokens. 256K tokens context.
 - Sources: https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16, https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b
-
-### Kimi K2.5 (Moonshot AI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-kimi-k2-5
-- Release Date: January 2026 | Architecture Type: Open Weights
-- Parameters: Not listed in our sources | Context Window: 256K tokens | License: Modified MIT
-- arena.ai text leaderboard: #67 (score 1445 ±3)
-- API list price (input / output per 1M tokens): $0.50 / $2.50
-- OSWorld-Verified: 63.3% (Success rate · 100 steps · tested 2026-01-31)
-- SWE-bench Verified: 70.8% (mini-SWE-agent (bash only) · run 'Kimi K2.5 (high)' · 2026-02-17)
-- Summary: Open Weights model from Moonshot AI, listed January 2026. Arena text score 1445 (#67 of 414 entries). $0.50 input / $2.50 output per 1M tokens. 256K tokens context.
-- Sources: https://www.kimi.com/blog/kimi-k2-5.html, https://openrouter.ai/moonshotai/kimi-k2.5, https://huggingface.co/moonshotai/Kimi-K2.5, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://www.swebench.com/
-
-### Grok 4.20 (xAI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4-20
-- Release Date: March 2026 | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 2M tokens | License: Proprietary
-- arena.ai text leaderboard: #68 (score 1445 ±5)
-- API list price (input / output per 1M tokens): $1.25 / $2.50
-- Summary: Proprietary model from xAI, listed March 2026. Arena text score 1445 (#68 of 414 entries). $1.25 input / $2.50 output per 1M tokens. 2M tokens context.
-- Sources: https://grok.com/, https://openrouter.ai/x-ai/grok-4.20, https://arena.ai/leaderboard/text
 
 ### DeepSeek-V4-Pro-0813 (DeepSeek)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-deepseek-v4-pro-0813
 - Release Date: August 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
-- arena.ai text leaderboard: #69 (score 1445 ±7)
-- API list price (input / output per 1M tokens): $0.55 / $2.00
-- AA Intelligence Index: 23 (Artificial Analysis v5 · best setting: DeepSeek V4 Pro 0813 (Max) · checked 2026-12-15)
-- Summary: Open Weights model from DeepSeek, listed August 2026. Arena text score 1445 (#69 of 414 entries). $0.55 input / $2.00 output per 1M tokens. 1M tokens context.
+- arena.ai text leaderboard: #76 (score 1445 ±7)
+- API list price (input / output per 1M tokens): $0.66 / $1.98
+- AA Intelligence Index: 23 (Artificial Analysis v5 · best setting: DeepSeek V4 Pro 0813 (Max) · checked 2026-12-16)
+- AA Engineering Index: 30 (Artificial Analysis v5 · best setting: DeepSeek V4 Pro 0813 (Max) · checked 2026-12-16)
+- Summary: Open Weights model from DeepSeek, listed August 2026. Arena text score 1445 (#76 of 435 entries). $0.66 input / $1.98 output per 1M tokens. 1M tokens context.
 - Sources: https://api-docs.deepseek.com/updates/#date-2026-08-13, https://openrouter.ai/deepseek/deepseek-v4-pro-0813, https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/deepseek-v4-pro
+
+### Grok 4.20 (xAI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4-20
+- Release Date: March 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 2M tokens | License: Proprietary
+- arena.ai text leaderboard: #77 (score 1445 ±5)
+- API list price (input / output per 1M tokens): $1.25 / $2.50
+- Summary: Proprietary model from xAI, listed March 2026. Arena text score 1445 (#77 of 435 entries). $1.25 input / $2.50 output per 1M tokens. 2M tokens context.
+- Sources: https://grok.com/, https://openrouter.ai/x-ai/grok-4.20, https://arena.ai/leaderboard/text
+
+### Kimi K2.5 (Moonshot AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-kimi-k2-5
+- Release Date: January 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 256K tokens | License: Modified MIT
+- arena.ai text leaderboard: #78 (score 1445 ±3)
+- API list price (input / output per 1M tokens): $0.50 / $2.50
+- OSWorld-Verified: 63.3% (Success rate · 100 steps · tested 2026-01-31)
+- SWE-bench Verified: 70.8% (mini-SWE-agent (bash only) · run 'Kimi K2.5 (high)' · 2026-02-17)
+- Summary: Open Weights model from Moonshot AI, listed January 2026. Arena text score 1445 (#78 of 435 entries). $0.50 input / $2.50 output per 1M tokens. 256K tokens context.
+- Sources: https://www.kimi.com/blog/kimi-k2-5.html, https://openrouter.ai/moonshotai/kimi-k2.5, https://huggingface.co/moonshotai/Kimi-K2.5, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://www.swebench.com/
 
 ### ERNIE 5.0 (Baidu)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-ernie-5-0
 - Release Date: Not listed | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: Not listed | License: Proprietary
-- arena.ai text leaderboard: #70 (score 1444 ±4)
+- arena.ai text leaderboard: #79 (score 1444 ±4)
 - API list price (input / output per 1M tokens): Not public
-- Summary: Proprietary model from Baidu. Arena text score 1444 (#70 of 414 entries).
+- Summary: Proprietary model from Baidu. Arena text score 1444 (#79 of 435 entries).
 - Sources: https://ernie.baidu.com/blog/posts/ernie-5.0-0110-release-on-lmarena/, https://arena.ai/leaderboard/text
 
-### Inkling (Thinking Machines Lab)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-inkling
-- Release Date: July 2026 | Architecture Type: Open Weights
-- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Apache 2.0
-- arena.ai text leaderboard: #71 (score 1444 ±4)
-- API list price (input / output per 1M tokens): $1.20 / $5.00
-- AA Intelligence Index: 13 (Artificial Analysis v5 · best setting: Inkling (Xhigh) · checked 2026-12-15)
-- Summary: Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1444 (#71 of 414 entries). $1.20 input / $5.00 output per 1M tokens. 1M tokens context.
-- Sources: https://thinkingmachines.ai/news/introducing-inkling/, https://openrouter.ai/thinkingmachines/inkling, https://huggingface.co/thinkingmachines/Inkling, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/inkling
-
-### Step 5 Preview (StepFun)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-step-5-preview
-- Release Date: Not listed | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #72 (score 1444 ±6)
-- API list price (input / output per 1M tokens): $1.00 / $2.70
-- AA Intelligence Index: 40 (Artificial Analysis v5 · best setting: Step 5 · checked 2026-12-15)
-- Summary: Proprietary model from StepFun. Arena text score 1444 (#72 of 414 entries). $1.00 input / $2.70 output per 1M tokens. 1M tokens context.
-- Sources: https://stepfun.ai/, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/step-5
+### GPT-6 Astra (OpenAI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-astra
+- Release Date: September 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
+- arena.ai text leaderboard: #80 (score 1444 ±5)
+- API list price (input / output per 1M tokens): $10.00 / $50.00
+- AA Intelligence Index: 57 (Artificial Analysis v5 · best setting: GPT-6 Astra (Max) · checked 2026-12-16)
+- AA Engineering Index: 62 (Artificial Analysis v5 · best setting: GPT-6 Astra (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1444 (#80 of 435 entries). $10.00 input / $50.00 output per 1M tokens. 1.05M tokens context.
+- Sources: https://openai.com/index/gpt-6-astra/, https://openrouter.ai/openai/gpt-6-astra, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-astra
 
 ### Gemma 4 31B (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemma-4-31b
 - Release Date: April 2026 | Architecture Type: Open Weights
 - Parameters: 31B (dense) | Context Window: 256K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #73 (score 1443 ±7)
+- arena.ai text leaderboard: #81 (score 1443 ±7)
 - API list price (input / output per 1M tokens): $0.20 / $0.40
-- AA Intelligence Index: 4 (Artificial Analysis v5 · best setting: Gemma 4 31B (Reasoning) · checked 2026-12-15)
-- Summary: Open Weights model from Google DeepMind, listed April 2026. Arena text score 1443 (#73 of 414 entries). $0.20 input / $0.40 output per 1M tokens. 256K tokens context.
+- AA Intelligence Index: 4 (Artificial Analysis v5 · best setting: Gemma 4 31B (Reasoning) · checked 2026-12-16)
+- AA Engineering Index: 12 (Artificial Analysis v5 · best setting: Gemma 4 31B (Reasoning) · checked 2026-12-16)
+- Summary: Open Weights model from Google DeepMind, listed April 2026. Arena text score 1443 (#81 of 435 entries). $0.20 input / $0.40 output per 1M tokens. 256K tokens context.
 - Sources: https://aistudio.google.com/app/prompts/new_chat?model=gemma-4-31b-it, https://openrouter.ai/google/gemma-4-31b-it, https://huggingface.co/google/gemma-4-31B-it, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemma-4-31b
+
+### Step 5 Preview (StepFun)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-step-5-preview
+- Release Date: Not listed | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #82 (score 1443 ±6)
+- API list price (input / output per 1M tokens): $1.00 / $2.70
+- AA Intelligence Index: 29 (Artificial Analysis v5 · best setting: Step 5 Preview · checked 2026-12-16)
+- AA Engineering Index: 37 (Artificial Analysis v5 · best setting: Step 5 Preview · checked 2026-12-16)
+- Summary: Proprietary model from StepFun. Arena text score 1443 (#82 of 435 entries). $1.00 input / $2.70 output per 1M tokens. 1M tokens context.
+- Sources: https://stepfun.ai/, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/step-5-preview
+
+### Inkling (Thinking Machines Lab)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-inkling
+- Release Date: July 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Apache 2.0
+- arena.ai text leaderboard: #83 (score 1443 ±4)
+- API list price (input / output per 1M tokens): $1.20 / $5.00
+- AA Intelligence Index: 13 (Artificial Analysis v5 · best setting: Inkling (Xhigh) · checked 2026-12-16)
+- AA Engineering Index: 22 (Artificial Analysis v5 · best setting: Inkling (Xhigh) · checked 2026-12-16)
+- Summary: Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1443 (#83 of 435 entries). $1.20 input / $5.00 output per 1M tokens. 1M tokens context.
+- Sources: https://thinkingmachines.ai/news/introducing-inkling/, https://openrouter.ai/thinkingmachines/inkling, https://huggingface.co/thinkingmachines/Inkling, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/inkling
 
 ### GPT-5.1 (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-1
 - Release Date: November 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 400K tokens | License: Proprietary
-- arena.ai text leaderboard: #75 (score 1442 ±4)
+- arena.ai text leaderboard: #84 (score 1443 ±4)
 - API list price (input / output per 1M tokens): $1.25 / $10.00
 - SWE-bench Verified: 66.0% (mini-SWE-agent (bash only) · run 'GPT 5.1 (2025-11-13) (medium)' · 2025-11-20)
-- Summary: Proprietary model from OpenAI, listed November 2025. Arena text score 1442 (#75 of 414 entries). $1.25 input / $10.00 output per 1M tokens. 400K tokens context.
+- Summary: Proprietary model from OpenAI, listed November 2025. Arena text score 1443 (#84 of 435 entries). $1.25 input / $10.00 output per 1M tokens. 400K tokens context.
 - Sources: https://openai.com/index/gpt-5-1/, https://openrouter.ai/openai/gpt-5.1, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### Claude Sonnet 5 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-sonnet-5
 - Release Date: June 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #76 (score 1442 ±4)
+- arena.ai text leaderboard: #87 (score 1442 ±4)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- Summary: Proprietary model from Anthropic, listed June 2026. Arena text score 1442 (#76 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Anthropic, listed June 2026. Arena text score 1442 (#87 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1M tokens context.
 - Sources: https://www.anthropic.com/news/claude-sonnet-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-sonnet-5, https://arena.ai/leaderboard/text
-
-### GPT-6 Astra (OpenAI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-astra
-- Release Date: September 2026 | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #77 (score 1441 ±5)
-- API list price (input / output per 1M tokens): $10.00 / $50.00
-- AA Intelligence Index: 57 (Artificial Analysis v5 · best setting: GPT-6 Astra (Max) · checked 2026-12-15)
-- Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1441 (#77 of 414 entries). $10.00 input / $50.00 output per 1M tokens. 1.05M tokens context.
-- Sources: https://openai.com/index/gpt-6-astra/, https://openrouter.ai/openai/gpt-6-astra, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-astra
 
 ### Hy3 (Tencent Hunyuan)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-hy3
 - Release Date: Not listed | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 256K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #78 (score 1440 ±5)
+- arena.ai text leaderboard: #88 (score 1442 ±5)
 - API list price (input / output per 1M tokens): $0.132 / $0.528
-- Summary: Open Weights model from Tencent Hunyuan. Arena text score 1440 (#78 of 414 entries). $0.13 input / $0.53 output per 1M tokens. 256K tokens context.
+- Summary: Open Weights model from Tencent Hunyuan. Arena text score 1442 (#88 of 435 entries). $0.13 input / $0.53 output per 1M tokens. 256K tokens context.
 - Sources: https://huggingface.co/tencent/Hy3, https://arena.ai/leaderboard/text
 
 ### GLM-4.6 (Zhipu AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-glm-4-6
 - Release Date: September 2025 | Architecture Type: Open Weights
 - Parameters: 355B total, 32B active (MoE) | Context Window: 203K tokens | License: MIT
-- arena.ai text leaderboard: #79 (score 1440 ±4)
+- arena.ai text leaderboard: #89 (score 1440 ±4)
 - API list price (input / output per 1M tokens): $0.50 / $2.00
 - SWE-bench Verified: 55.4% (mini-SWE-agent (bash only) · run 'GLM 4.6 (T=1)' · 2025-12-01)
-- Summary: Open Weights model from Zhipu AI, listed September 2025. Arena text score 1440 (#79 of 414 entries). $0.50 input / $2.00 output per 1M tokens. 203K tokens context.
+- Summary: Open Weights model from Zhipu AI, listed September 2025. Arena text score 1440 (#89 of 435 entries). $0.50 input / $2.00 output per 1M tokens. 203K tokens context.
 - Sources: https://docs.z.ai/guides/llm/glm-4.6, https://openrouter.ai/z-ai/glm-4.6, https://huggingface.co/zai-org/GLM-4.6, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### GLM-5V-Turbo (Zhipu AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-glm-5v-turbo
 - Release Date: April 2026 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 203K tokens | License: Proprietary
-- arena.ai text leaderboard: #83 (score 1438 ±6)
+- arena.ai text leaderboard: #93 (score 1438 ±6)
 - API list price (input / output per 1M tokens): $1.20 / $4.00
-- Summary: Proprietary model from Zhipu AI, listed April 2026. Arena text score 1438 (#83 of 414 entries). $1.20 input / $4.00 output per 1M tokens. 203K tokens context.
+- Summary: Proprietary model from Zhipu AI, listed April 2026. Arena text score 1438 (#93 of 435 entries). $1.20 input / $4.00 output per 1M tokens. 203K tokens context.
 - Sources: https://docs.z.ai/guides/vlm/glm-5v-turbo, https://openrouter.ai/z-ai/glm-5v-turbo, https://arena.ai/leaderboard/text
 
 ### Qwen3.8-27B (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-8-27b
 - Release Date: August 2026 | Architecture Type: Open Weights
 - Parameters: 27B (dense) | Context Window: 1.02M tokens | License: Apache 2.0
-- arena.ai text leaderboard: #84 (score 1438 ±4)
+- arena.ai text leaderboard: #94 (score 1438 ±4)
 - API list price (input / output per 1M tokens): $0.035 / $1.50
-- AA Intelligence Index: 20 (Artificial Analysis v5 · best setting: Qwen3.8 27B (Xhigh) · checked 2026-12-15)
-- Summary: Open Weights model from Alibaba Cloud, listed August 2026. Arena text score 1438 (#84 of 414 entries). $0.04 input / $1.50 output per 1M tokens. 1.02M tokens context.
+- AA Intelligence Index: 20 (Artificial Analysis v5 · best setting: Qwen3.8 27B (Xhigh) · checked 2026-12-16)
+- AA Engineering Index: 28 (Artificial Analysis v5 · best setting: Qwen3.8 27B (Xhigh) · checked 2026-12-16)
+- Summary: Open Weights model from Alibaba Cloud, listed August 2026. Arena text score 1438 (#94 of 435 entries). $0.04 input / $1.50 output per 1M tokens. 1.02M tokens context.
 - Sources: https://huggingface.co/Qwen/Qwen3.8-27B, https://openrouter.ai/qwen/qwen3.8-27b, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/qwen3-8-27b
 
 ### Qwen3.5-397B-A17B (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-5-397b-a17b
 - Release Date: February 2026 | Architecture Type: Open Weights
 - Parameters: 397B total, 17B active (MoE) | Context Window: 256K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #85 (score 1438 ±3)
+- arena.ai text leaderboard: #95 (score 1438 ±3)
 - API list price (input / output per 1M tokens): $0.60 / $3.60
-- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1438 (#85 of 414 entries). $0.60 input / $3.60 output per 1M tokens. 256K tokens context.
+- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1438 (#95 of 435 entries). $0.60 input / $3.60 output per 1M tokens. 256K tokens context.
 - Sources: https://huggingface.co/Qwen/Qwen3.5-397B-A17B, https://openrouter.ai/qwen/qwen3.5-397b-a17b, https://arena.ai/leaderboard/text
 
 ### Grok 4.1 (xAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4-1
 - Release Date: November 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: Not listed | License: Proprietary
-- arena.ai text leaderboard: #86 (score 1437 ±3)
+- arena.ai text leaderboard: #96 (score 1437 ±3)
 - API list price (input / output per 1M tokens): Not public
-- Summary: Proprietary model from xAI, listed November 2025. Arena text score 1437 (#86 of 414 entries).
+- Summary: Proprietary model from xAI, listed November 2025. Arena text score 1437 (#96 of 435 entries).
 - Sources: https://x.ai/news/grok-4-1, https://arena.ai/leaderboard/text
 
 ### MiMo-V2-Pro (Xiaomi AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-mimo-v2-pro
 - Release Date: Not listed | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #88 (score 1436 ±5)
+- arena.ai text leaderboard: #97 (score 1436 ±5)
 - API list price (input / output per 1M tokens): $1.10 / $3.30
-- Summary: Proprietary model from Xiaomi AI. Arena text score 1436 (#88 of 414 entries). $1.10 input / $3.30 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Xiaomi AI. Arena text score 1436 (#97 of 435 entries). $1.10 input / $3.30 output per 1M tokens. 1M tokens context.
 - Sources: https://mimo.xiaomi.com/mimo-v2-pro, https://arena.ai/leaderboard/text
 
 ### Qwen3.6 Plus (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-6-plus
 - Release Date: April 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #90 (score 1436 ±4)
+- arena.ai text leaderboard: #98 (score 1436 ±4)
 - API list price (input / output per 1M tokens): $0.325 / $1.95
-- Summary: Proprietary model from Alibaba Cloud, listed April 2026. Arena text score 1436 (#90 of 414 entries). $0.33 input / $1.95 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from Alibaba Cloud, listed April 2026. Arena text score 1436 (#98 of 435 entries). $0.33 input / $1.95 output per 1M tokens. 1M tokens context.
 - Sources: https://qwen.ai/blog?id=qwen3.6, https://openrouter.ai/qwen/qwen3.6-plus, https://arena.ai/leaderboard/text
 
 ### GLM-4.7 (Zhipu AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-glm-4-7
 - Release Date: December 2025 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 203K tokens | License: MIT
-- arena.ai text leaderboard: #91 (score 1435 ±6)
-- API list price (input / output per 1M tokens): $0.60 / $2.20
-- Summary: Open Weights model from Zhipu AI, listed December 2025. Arena text score 1435 (#91 of 414 entries). $0.60 input / $2.20 output per 1M tokens. 203K tokens context.
+- arena.ai text leaderboard: #100 (score 1436 ±6)
+- API list price (input / output per 1M tokens): $0.40 / $1.75
+- Summary: Open Weights model from Zhipu AI, listed December 2025. Arena text score 1436 (#100 of 435 entries). $0.40 input / $1.75 output per 1M tokens. 203K tokens context.
 - Sources: https://huggingface.co/zai-org/GLM-4.7, https://openrouter.ai/z-ai/glm-4.7, https://arena.ai/leaderboard/text
 
 ### Gemini 3.5 Flash-Lite (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-5-flash-lite
 - Release Date: July 2026 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #92 (score 1435 ±4)
+- arena.ai text leaderboard: #101 (score 1435 ±5)
 - API list price (input / output per 1M tokens): $0.30 / $2.50
-- AA Intelligence Index: 12 (Artificial Analysis v5 · best setting: Gemini 3.5 Flash-Lite · checked 2026-12-15)
-- Summary: Proprietary model from Google DeepMind, listed July 2026. Arena text score 1435 (#92 of 414 entries). $0.30 input / $2.50 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 12 (Artificial Analysis v5 · best setting: Gemini 3.5 Flash-Lite · checked 2026-12-16)
+- AA Engineering Index: 21 (Artificial Analysis v5 · best setting: Gemini 3.5 Flash-Lite · checked 2026-12-16)
+- Summary: Proprietary model from Google DeepMind, listed July 2026. Arena text score 1435 (#101 of 435 entries). $0.30 input / $2.50 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3.5-flash-lite, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-3-5-flash-lite
 
 ### Gemma 4 26B-A4B (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemma-4-26b-a4b
 - Release Date: April 2026 | Architecture Type: Open Weights
 - Parameters: 26B total, 4B active (MoE) | Context Window: 256K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #93 (score 1434 ±7)
-- API list price (input / output per 1M tokens): $0.076 / $0.230
-- AA Intelligence Index: 4 (Artificial Analysis v5 · best setting: Gemma 4 26B A4B (Reasoning) · checked 2026-12-15)
-- Summary: Open Weights model from Google DeepMind, listed April 2026. Arena text score 1434 (#93 of 414 entries). $0.08 input / $0.23 output per 1M tokens. 256K tokens context.
+- arena.ai text leaderboard: #102 (score 1435 ±7)
+- API list price (input / output per 1M tokens): $0.09 / $0.27
+- AA Intelligence Index: 4 (Artificial Analysis v5 · best setting: Gemma 4 26B A4B (Reasoning) · checked 2026-12-16)
+- AA Engineering Index: 11 (Artificial Analysis v5 · best setting: Gemma 4 26B A4B (Reasoning) · checked 2026-12-16)
+- Summary: Open Weights model from Google DeepMind, listed April 2026. Arena text score 1435 (#102 of 435 entries). $0.09 input / $0.27 output per 1M tokens. 256K tokens context.
 - Sources: https://aistudio.google.com/app/prompts/new_chat?model=gemma-4-26b-a4b-it, https://openrouter.ai/google/gemma-4-26b-a4b-it, https://huggingface.co/google/gemma-4-26B-A4B-it, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemma-4-26b-a4b
 
 ### DeepSeek-V4-Flash (DeepSeek)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-deepseek-v4-flash
 - Release Date: April 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: MIT
-- arena.ai text leaderboard: #94 (score 1432 ±4)
+- arena.ai text leaderboard: #104 (score 1432 ±4)
 - API list price (input / output per 1M tokens): $0.09 / $0.18
-- Summary: Open Weights model from DeepSeek, listed April 2026. Arena text score 1432 (#94 of 414 entries). $0.09 input / $0.18 output per 1M tokens. 1M tokens context.
+- Summary: Open Weights model from DeepSeek, listed April 2026. Arena text score 1432 (#104 of 435 entries). $0.09 input / $0.18 output per 1M tokens. 1M tokens context.
 - Sources: https://api-docs.deepseek.com/news/news260424, https://openrouter.ai/deepseek/deepseek-v4-flash, https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash, https://arena.ai/leaderboard/text
 
 ### GPT-5.6 Luna (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-6-luna
 - Release Date: July 2026 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #95 (score 1431 ±4)
+- arena.ai text leaderboard: #105 (score 1431 ±4)
 - API list price (input / output per 1M tokens): $0.20 / $1.20
-- AA Intelligence Index: 24 (Artificial Analysis v5 · best setting: GPT-5.6 Luna (Max) · checked 2026-12-15)
-- Summary: Proprietary model from OpenAI, listed July 2026. Arena text score 1431 (#95 of 414 entries). $0.20 input / $1.20 output per 1M tokens. 1.05M tokens context.
+- AA Intelligence Index: 24 (Artificial Analysis v5 · best setting: GPT-5.6 Luna (Max) · checked 2026-12-16)
+- AA Engineering Index: 29 (Artificial Analysis v5 · best setting: GPT-5.6 Luna (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed July 2026. Arena text score 1431 (#105 of 435 entries). $0.20 input / $1.20 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/gpt-5-6/, https://openrouter.ai/openai/gpt-5.6-luna, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-5-6-luna
 
 ### GLM-4.5 (Zhipu AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-glm-4-5
 - Release Date: July 2025 | Architecture Type: Open Weights
 - Parameters: 355B total, 32B active (MoE) | Context Window: 128K tokens | License: MIT
-- arena.ai text leaderboard: #96 (score 1430 ±5)
+- arena.ai text leaderboard: #106 (score 1430 ±5)
 - API list price (input / output per 1M tokens): $0.60 / $2.20
 - SWE-bench Verified: 54.2% (mini-SWE-agent (bash only) · run 'GLM 4.5 (2025-08-22)' · 2025-08-22)
-- Summary: Open Weights model from Zhipu AI, listed July 2025. Arena text score 1430 (#96 of 414 entries). $0.60 input / $2.20 output per 1M tokens. 128K tokens context.
+- Summary: Open Weights model from Zhipu AI, listed July 2025. Arena text score 1430 (#106 of 435 entries). $0.60 input / $2.20 output per 1M tokens. 128K tokens context.
 - Sources: https://z.ai/blog/glm-4.5, https://openrouter.ai/z-ai/glm-4.5, https://huggingface.co/zai-org/GLM-4.5, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### Grok 4.6 (xAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4-6
 - Release Date: August 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 500K tokens | License: Proprietary
-- arena.ai text leaderboard: #97 (score 1430 ±5)
+- arena.ai text leaderboard: #107 (score 1430 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $6.00
-- AA Intelligence Index: 31 (Artificial Analysis v5 · best setting: Grok 4.6 (Xhigh) · checked 2026-12-15)
-- Summary: Proprietary model from xAI, listed August 2026. Arena text score 1430 (#97 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.
+- AA Intelligence Index: 31 (Artificial Analysis v5 · best setting: Grok 4.6 (Xhigh) · checked 2026-12-16)
+- AA Engineering Index: 37 (Artificial Analysis v5 · best setting: Grok 4.6 (Xhigh) · checked 2026-12-16)
+- Summary: Proprietary model from xAI, listed August 2026. Arena text score 1430 (#107 of 435 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.
 - Sources: https://docs.x.ai/developers/models/grok-4.6, https://openrouter.ai/x-ai/grok-4.6, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/grok-4-6-xhigh
 
 ### Mistral Large 3 (Mistral AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-mistral-large-3
 - Release Date: December 2025 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 256K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #99 (score 1429 ±3)
+- arena.ai text leaderboard: #109 (score 1429 ±3)
 - API list price (input / output per 1M tokens): $0.50 / $1.50
-- Summary: Open Weights model from Mistral AI, listed December 2025. Arena text score 1429 (#99 of 414 entries). $0.50 input / $1.50 output per 1M tokens. 256K tokens context.
+- Summary: Open Weights model from Mistral AI, listed December 2025. Arena text score 1429 (#109 of 435 entries). $0.50 input / $1.50 output per 1M tokens. 256K tokens context.
 - Sources: https://mistral.ai/news/mistral-3, https://openrouter.ai/mistralai/mistral-large-2512, https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512, https://arena.ai/leaderboard/text
 
 ### MiMo-V2.5 (Xiaomi AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-mimo-v2-5
 - Release Date: Not listed | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1.05M tokens | License: MIT
-- arena.ai text leaderboard: #102 (score 1428 ±4)
+- arena.ai text leaderboard: #111 (score 1428 ±4)
 - API list price (input / output per 1M tokens): $0.14 / $0.28
-- Summary: Open Weights model from Xiaomi AI. Arena text score 1428 (#102 of 414 entries). $0.14 input / $0.28 output per 1M tokens. 1.05M tokens context.
+- Summary: Open Weights model from Xiaomi AI. Arena text score 1428 (#111 of 435 entries). $0.14 input / $0.28 output per 1M tokens. 1.05M tokens context.
 - Sources: https://mimo.xiaomi.com/mimo-v2-5/, https://arena.ai/leaderboard/text
 
 ### Claude Opus 4 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-opus-4
 - Release Date: May 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 200K tokens | License: Proprietary
-- arena.ai text leaderboard: #103 (score 1426 ±4)
+- arena.ai text leaderboard: #114 (score 1426 ±4)
 - API list price (input / output per 1M tokens): $15.00 / $75.00
 - SWE-bench Verified: 67.6% (mini-SWE-agent (bash only) · run 'Claude 4 Opus (20250514)' · 2025-08-02)
-- Summary: Proprietary model from Anthropic, listed May 2025. Arena text score 1426 (#103 of 414 entries). $15.00 input / $75.00 output per 1M tokens. 200K tokens context.
+- Summary: Proprietary model from Anthropic, listed May 2025. Arena text score 1426 (#114 of 435 entries). $15.00 input / $75.00 output per 1M tokens. 200K tokens context.
 - Sources: https://www.anthropic.com/news/claude-4, https://platform.claude.com/docs/en/about-claude/pricing, https://arena.ai/leaderboard/text, https://www.swebench.com/
-
-### MiniMax M3 (MiniMax)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-minimax-m3
-- Release Date: May 2026 | Architecture Type: Open Weights
-- Parameters: Not listed in our sources | Context Window: 1M tokens | License: MiniMax Community License
-- arena.ai text leaderboard: #104 (score 1426 ±4)
-- API list price (input / output per 1M tokens): $0.30 / $1.20
-- OSWorld-Verified: 75.2% (Success rate · 100 steps · tested 2026-06-08)
-- AA Intelligence Index: 19 (Artificial Analysis v5 · best setting: MiniMax-M3 · checked 2026-12-15)
-- Summary: Open Weights model from MiniMax, listed May 2026. Arena text score 1426 (#104 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 1M tokens context.
-- Sources: https://www.minimax.io/models/text/m3, https://openrouter.ai/minimax/minimax-m3, https://huggingface.co/MiniMaxAI/Minimax-M3, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://artificialanalysis.ai/models/minimax-m3
 
 ### Grok 3 (xAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-grok-3
 - Release Date: February 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 128K tokens | License: Proprietary
-- arena.ai text leaderboard: #105 (score 1426 ±4)
+- arena.ai text leaderboard: #115 (score 1426 ±4)
 - API list price (input / output per 1M tokens): $3.00 / $15.00
-- Summary: Proprietary model from xAI, listed February 2025. Arena text score 1426 (#105 of 414 entries). $3.00 input / $15.00 output per 1M tokens. 128K tokens context.
+- Summary: Proprietary model from xAI, listed February 2025. Arena text score 1426 (#115 of 435 entries). $3.00 input / $15.00 output per 1M tokens. 128K tokens context.
 - Sources: https://x.ai/blog/grok-3, https://arena.ai/leaderboard/text
 
 ### DeepSeek-V3.2-Exp (DeepSeek)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-deepseek-v3-2-exp
 - Release Date: September 2025 | Architecture Type: Open Weights
 - Parameters: 671B total, 37B active (MoE) | Context Window: 164K tokens | License: MIT
-- arena.ai text leaderboard: #106 (score 1425 ±7)
+- arena.ai text leaderboard: #116 (score 1425 ±7)
 - API list price (input / output per 1M tokens): $0.27 / $0.41
-- Summary: Open Weights model from DeepSeek, listed September 2025. Arena text score 1425 (#106 of 414 entries). $0.27 input / $0.41 output per 1M tokens. 164K tokens context.
+- Summary: Open Weights model from DeepSeek, listed September 2025. Arena text score 1425 (#116 of 435 entries). $0.27 input / $0.41 output per 1M tokens. 164K tokens context.
 - Sources: https://api-docs.deepseek.com/news/news250929, https://openrouter.ai/deepseek/deepseek-v3.2-exp, https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp, https://arena.ai/leaderboard/text
 
 ### DeepSeek-V3.2 (DeepSeek)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-deepseek-v3-2
 - Release Date: December 2025 | Architecture Type: Open Weights
 - Parameters: 671B total, 37B active (MoE) | Context Window: 164K tokens | License: MIT
-- arena.ai text leaderboard: #107 (score 1425 ±3)
+- arena.ai text leaderboard: #118 (score 1425 ±3)
 - API list price (input / output per 1M tokens): $0.28 / $0.42
 - SWE-bench Verified: 70.0% (mini-SWE-agent (bash only) · run 'DeepSeek V3.2 (high)' · 2026-02-17)
-- Summary: Open Weights model from DeepSeek, listed December 2025. Arena text score 1425 (#107 of 414 entries). $0.28 input / $0.42 output per 1M tokens. 164K tokens context.
+- Summary: Open Weights model from DeepSeek, listed December 2025. Arena text score 1425 (#118 of 435 entries). $0.28 input / $0.42 output per 1M tokens. 164K tokens context.
 - Sources: https://api-docs.deepseek.com/news/news250929, https://openrouter.ai/deepseek/deepseek-v3.2, https://huggingface.co/deepseek-ai/DeepSeek-V3.2, https://arena.ai/leaderboard/text, https://www.swebench.com/
+
+### MiniMax M3 (MiniMax)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-minimax-m3
+- Release Date: May 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: MiniMax Community License
+- arena.ai text leaderboard: #119 (score 1425 ±3)
+- API list price (input / output per 1M tokens): $0.30 / $1.20
+- OSWorld-Verified: 75.2% (Success rate · 100 steps · tested 2026-06-08)
+- AA Intelligence Index: 19 (Artificial Analysis v5 · best setting: MiniMax-M3 · checked 2026-12-16)
+- AA Engineering Index: 26 (Artificial Analysis v5 · best setting: MiniMax-M3 · checked 2026-12-16)
+- Summary: Open Weights model from MiniMax, listed May 2026. Arena text score 1425 (#119 of 435 entries). $0.30 input / $1.20 output per 1M tokens. 1M tokens context.
+- Sources: https://www.minimax.io/models/text/m3, https://openrouter.ai/minimax/minimax-m3, https://huggingface.co/MiniMaxAI/Minimax-M3, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://artificialanalysis.ai/models/minimax-m3
+
+### GPT-6.1 Terra (OpenAI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-1-terra
+- Release Date: October 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
+- arena.ai text leaderboard: #121 (score 1424 ±7)
+- API list price (input / output per 1M tokens): $1.00 / $5.00
+- AA Intelligence Index: 51 (Artificial Analysis v5 · best setting: GPT-6.1 Terra (Max) · checked 2026-12-16)
+- AA Engineering Index: 55 (Artificial Analysis v5 · best setting: GPT-6.1 Terra (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed October 2026. Arena text score 1424 (#121 of 435 entries). $1.00 input / $5.00 output per 1M tokens. 1.05M tokens context.
+- Sources: https://openrouter.ai/openai/gpt-6.1-terra, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-1-terra
 
 ### MiMo-V2-Omni (Xiaomi AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-mimo-v2-omni
 - Release Date: Not listed | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 256K tokens | License: Proprietary
-- arena.ai text leaderboard: #108 (score 1423 ±6)
+- arena.ai text leaderboard: #122 (score 1423 ±6)
 - API list price (input / output per 1M tokens): $0.44 / $2.20
-- Summary: Proprietary model from Xiaomi AI. Arena text score 1423 (#108 of 414 entries). $0.44 input / $2.20 output per 1M tokens. 256K tokens context.
+- Summary: Proprietary model from Xiaomi AI. Arena text score 1423 (#122 of 435 entries). $0.44 input / $2.20 output per 1M tokens. 256K tokens context.
 - Sources: https://mimo.xiaomi.com/mimo-v2-omni, https://arena.ai/leaderboard/text
+
+### Beam 1.0 (501B A23B) (Reflection AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-beam-1-0-501b-a23b
+- Release Date: October 2026 | Architecture Type: Open Weights
+- Parameters: 501B total, 23B active (MoE) | Context Window: 1M tokens | License: Apache 2.0
+- arena.ai text leaderboard: #123 (score 1423 ±10)
+- API list price (input / output per 1M tokens): $0.30 / $1.00
+- Summary: Open Weights model from Reflection AI, listed October 2026. Arena text score 1423 (#123 of 435 entries). $0.30 input / $1.00 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/reflection/beam-1.0-501b-a23b, https://huggingface.co/reflection/Beam-1.0-501B-A23B, https://arena.ai/leaderboard/text
 
 ### GPT-5.5 Instant (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-5-instant
 - Release Date: Not listed | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #119 (score 1419 ±5)
+- arena.ai text leaderboard: #133 (score 1419 ±5)
 - API list price (input / output per 1M tokens): $5.00 / $30.00
-- Summary: Proprietary model from OpenAI. Arena text score 1419 (#119 of 414 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.
+- Summary: Proprietary model from OpenAI. Arena text score 1419 (#133 of 435 entries). $5.00 input / $30.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/gpt-5-5-instant, https://arena.ai/leaderboard/text
 
 ### Qwen3.5-122B-A10B (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-5-122b-a10b
 - Release Date: February 2026 | Architecture Type: Open Weights
 - Parameters: 122B total, 10B active (MoE) | Context Window: 256K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #126 (score 1418 ±4)
+- arena.ai text leaderboard: #138 (score 1418 ±4)
 - API list price (input / output per 1M tokens): $0.26 / $2.08
-- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1418 (#126 of 414 entries). $0.26 input / $2.08 output per 1M tokens. 256K tokens context.
+- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1418 (#138 of 435 entries). $0.26 input / $2.08 output per 1M tokens. 256K tokens context.
 - Sources: https://huggingface.co/Qwen/Qwen3.5-122B-A10B, https://openrouter.ai/qwen/qwen3.5-122b-a10b, https://arena.ai/leaderboard/text
 
 ### GPT-5.2 (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-2
 - Release Date: December 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 400K tokens | License: Proprietary
-- arena.ai text leaderboard: #131 (score 1416 ±4)
+- arena.ai text leaderboard: #144 (score 1416 ±4)
 - API list price (input / output per 1M tokens): $1.75 / $14.00
 - SWE-bench Verified: 72.8% (mini-SWE-agent (bash only) · run 'GPT 5.2 (high)' · 2026-02-17)
-- Summary: Proprietary model from OpenAI, listed December 2025. Arena text score 1416 (#131 of 414 entries). $1.75 input / $14.00 output per 1M tokens. 400K tokens context.
+- Summary: Proprietary model from OpenAI, listed December 2025. Arena text score 1416 (#144 of 435 entries). $1.75 input / $14.00 output per 1M tokens. 400K tokens context.
 - Sources: https://openai.com/index/introducing-gpt-5-2, https://openrouter.ai/openai/gpt-5.2, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### Gemini 3.1 Flash-Lite (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-1-flash-lite
 - Release Date: May 2026 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #132 (score 1416 ±4)
+- arena.ai text leaderboard: #145 (score 1416 ±4)
 - API list price (input / output per 1M tokens): $0.25 / $1.50
-- AA Intelligence Index: 6 (Artificial Analysis v5 · best setting: Gemini 3.1 Flash-Lite · checked 2026-12-15)
-- Summary: Proprietary model from Google DeepMind, listed May 2026. Arena text score 1416 (#132 of 414 entries). $0.25 input / $1.50 output per 1M tokens. 1M tokens context.
+- AA Intelligence Index: 6 (Artificial Analysis v5 · best setting: Gemini 3.1 Flash-Lite · checked 2026-12-16)
+- AA Engineering Index: 15 (Artificial Analysis v5 · best setting: Gemini 3.1 Flash-Lite · checked 2026-12-16)
+- Summary: Proprietary model from Google DeepMind, listed May 2026. Arena text score 1416 (#145 of 435 entries). $0.25 input / $1.50 output per 1M tokens. 1M tokens context.
 - Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-3.1-flash-lite, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gemini-3-1-flash-lite-preview
+
+### Mistral Large 4 (Mistral AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-mistral-large-4
+- Release Date: October 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Modified MIT
+- arena.ai text leaderboard: #146 (score 1416 ±6)
+- API list price (input / output per 1M tokens): $0.70 / $2.10
+- AA Intelligence Index: 26 (Artificial Analysis v5 · best setting: Mistral Large 4 (High) · checked 2026-12-16)
+- AA Engineering Index: 33 (Artificial Analysis v5 · best setting: Mistral Large 4 (High) · checked 2026-12-16)
+- Summary: Open Weights model from Mistral AI, listed October 2026. Arena text score 1416 (#146 of 435 entries). $0.70 input / $2.10 output per 1M tokens. 1M tokens context.
+- Sources: https://mistral.ai/news/mistral-large-4/, https://openrouter.ai/mistralai/mistral-large-4-0, https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/mistral-large-4
 
 ### Qwen3-235B-A22B-Thinking-2507 (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-235b-a22b-thinking-2507
 - Release Date: Not listed | Architecture Type: Open Weights
 - Parameters: 235B total, 22B active (MoE) | Context Window: 128K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #133 (score 1415 ±7)
+- arena.ai text leaderboard: #147 (score 1415 ±7)
 - API list price (input / output per 1M tokens): $0.45 / $3.50
-- Summary: Open Weights model from Alibaba Cloud. Arena text score 1415 (#133 of 414 entries). $0.45 input / $3.50 output per 1M tokens. 128K tokens context.
+- Summary: Open Weights model from Alibaba Cloud. Arena text score 1415 (#147 of 435 entries). $0.45 input / $3.50 output per 1M tokens. 128K tokens context.
 - Sources: https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507, https://arena.ai/leaderboard/text
+
+### GPT-6.2 Sol (OpenAI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-2-sol
+- Release Date: November 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
+- arena.ai text leaderboard: #149 (score 1415 ±5)
+- API list price (input / output per 1M tokens): $2.00 / $10.00
+- AA Intelligence Index: 57 (Artificial Analysis v5 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-16)
+- AA Engineering Index: 61 (Artificial Analysis v5 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed November 2026. Arena text score 1415 (#149 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.
+- Sources: https://developers.openai.com/api/docs/models/gpt-6.2-sol, https://openrouter.ai/openai/gpt-6.2-sol, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-2-sol
 
 ### Kimi K2 Thinking (Moonshot AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-kimi-k2-thinking
 - Release Date: Not listed | Architecture Type: Open Weights
 - Parameters: 1T total, 32B active (MoE) | Context Window: 128K tokens | License: Modified MIT
-- arena.ai text leaderboard: #135 (score 1414 ±3)
+- arena.ai text leaderboard: #150 (score 1414 ±3)
 - API list price (input / output per 1M tokens): $0.57 / $2.30
 - SWE-bench Verified: 63.4% (mini-SWE-agent (bash only) · run 'Kimi K2 Thinking' · 2025-12-10)
-- Summary: Open Weights model from Moonshot AI. Arena text score 1414 (#135 of 414 entries). $0.57 input / $2.30 output per 1M tokens. 128K tokens context.
+- Summary: Open Weights model from Moonshot AI. Arena text score 1414 (#150 of 435 entries). $0.57 input / $2.30 output per 1M tokens. 128K tokens context.
 - Sources: https://huggingface.co/moonshotai/Kimi-K2-Thinking, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### Inkling Small (Thinking Machines Lab)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-inkling-small
 - Release Date: July 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 512K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #136 (score 1414 ±5)
+- arena.ai text leaderboard: #151 (score 1414 ±5)
 - API list price (input / output per 1M tokens): $0.45 / $1.20
-- AA Intelligence Index: 13 (Artificial Analysis v5 · best setting: Inkling Small · checked 2026-12-15)
-- Summary: Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1414 (#136 of 414 entries). $0.45 input / $1.20 output per 1M tokens. 512K tokens context.
+- AA Intelligence Index: 13 (Artificial Analysis v5 · best setting: Inkling Small · checked 2026-12-16)
+- AA Engineering Index: 23 (Artificial Analysis v5 · best setting: Inkling Small · checked 2026-12-16)
+- Summary: Open Weights model from Thinking Machines Lab, listed July 2026. Arena text score 1414 (#151 of 435 entries). $0.45 input / $1.20 output per 1M tokens. 512K tokens context.
 - Sources: https://thinkingmachines.ai/news/inkling-small/, https://openrouter.ai/thinkingmachines/inkling-small, https://huggingface.co/thinkingmachines/Inkling-Small, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/inkling-small
-
-### Mistral Large 4 (Mistral AI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-mistral-large-4
-- Release Date: October 2026 | Architecture Type: Open Weights
-- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #137 (score 1414 ±7)
-- API list price (input / output per 1M tokens): $0.70 / $2.10
-- AA Intelligence Index: 26 (Artificial Analysis v5 · best setting: Mistral Large 4 (High) · checked 2026-12-15)
-- Summary: Open Weights model from Mistral AI, listed October 2026. Arena text score 1414 (#137 of 414 entries). $0.70 input / $2.10 output per 1M tokens. 1M tokens context.
-- Sources: https://mistral.ai/news/mistral-large-4/, https://openrouter.ai/mistralai/mistral-large-4-0, https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/mistral-large-4
 
 ### GPT-5.4 mini (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-4-mini
 - Release Date: March 2026 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 400K tokens | License: Proprietary
-- arena.ai text leaderboard: #140 (score 1412 ±4)
+- arena.ai text leaderboard: #154 (score 1412 ±4)
 - API list price (input / output per 1M tokens): $0.75 / $4.50
-- Summary: Proprietary model from OpenAI, listed March 2026. Arena text score 1412 (#140 of 414 entries). $0.75 input / $4.50 output per 1M tokens. 400K tokens context.
+- Summary: Proprietary model from OpenAI, listed March 2026. Arena text score 1412 (#154 of 435 entries). $0.75 input / $4.50 output per 1M tokens. 400K tokens context.
 - Sources: https://openai.com/index/introducing-gpt-5-4-mini-and-nano/, https://openrouter.ai/openai/gpt-5.4-mini, https://arena.ai/leaderboard/text
 
 ### Grok 4 (xAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4
 - Release Date: July 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 256K tokens | License: Proprietary
-- arena.ai text leaderboard: #141 (score 1411 ±4)
+- arena.ai text leaderboard: #155 (score 1411 ±4)
 - API list price (input / output per 1M tokens): $1.25 / $2.50
-- Summary: Proprietary model from xAI, listed July 2025. Arena text score 1411 (#141 of 414 entries). $1.25 input / $2.50 output per 1M tokens. 256K tokens context.
+- Summary: Proprietary model from xAI, listed July 2025. Arena text score 1411 (#155 of 435 entries). $1.25 input / $2.50 output per 1M tokens. 256K tokens context.
 - Sources: https://docs.x.ai/docs/models/grok-4-0709, https://arena.ai/leaderboard/text
+
+### MiMo-V2-Flash (Xiaomi AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-mimo-v2-flash
+- Release Date: Not listed | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: Not listed | License: MIT
+- arena.ai text leaderboard: #156 (score 1411 ±3)
+- API list price (input / output per 1M tokens): Not public
+- Summary: Open Weights model from Xiaomi AI. Arena text score 1411 (#156 of 435 entries).
+- Sources: https://arena.ai/leaderboard/text
 
 ### o3 (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-o3
 - Release Date: Not listed | Architecture Type: Reasoning
 - Parameters: Not disclosed | Context Window: 200K tokens | License: Proprietary
-- arena.ai text leaderboard: #143 (score 1410 ±4)
+- arena.ai text leaderboard: #157 (score 1410 ±4)
 - API list price (input / output per 1M tokens): $2.00 / $8.00
 - OSWorld-Verified: 23.0% (Success rate · 100 steps · tested 2025-07-28)
 - SWE-bench Verified: 58.4% (mini-SWE-agent (bash only) · run 'o3 (2025-04-16)' · 2025-07-26)
-- Summary: Proprietary model from OpenAI. Arena text score 1410 (#143 of 414 entries). $2.00 input / $8.00 output per 1M tokens. 200K tokens context.
+- Summary: Proprietary model from OpenAI. Arena text score 1410 (#157 of 435 entries). $2.00 input / $8.00 output per 1M tokens. 200K tokens context.
 - Sources: https://openai.com/index/introducing-o3-and-o4-mini/, https://arena.ai/leaderboard/text, https://os-world.github.io/, https://www.swebench.com/
 
 ### Qwen3.5-27B (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-5-27b
 - Release Date: February 2026 | Architecture Type: Open Weights
 - Parameters: 27B (dense) | Context Window: 256K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #145 (score 1409 ±4)
+- arena.ai text leaderboard: #158 (score 1409 ±4)
 - API list price (input / output per 1M tokens): $0.26 / $2.60
-- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1409 (#145 of 414 entries). $0.26 input / $2.60 output per 1M tokens. 256K tokens context.
+- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1409 (#158 of 435 entries). $0.26 input / $2.60 output per 1M tokens. 256K tokens context.
 - Sources: https://huggingface.co/Qwen/Qwen3.5-27B, https://openrouter.ai/qwen/qwen3.5-27b, https://arena.ai/leaderboard/text
+
+### Grok 4 Fast (xAI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4-fast
+- Release Date: September 2025 | Architecture Type: Compact / Edge
+- Parameters: Not disclosed | Context Window: Not listed | License: Proprietary
+- arena.ai text leaderboard: #161 (score 1407 ±8)
+- API list price (input / output per 1M tokens): Not public
+- Summary: Proprietary model from xAI, listed September 2025. Arena text score 1407 (#161 of 435 entries).
+- Sources: https://arena.ai/leaderboard/text
 
 ### GPT-5 (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5
 - Release Date: August 2025 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 400K tokens | License: Proprietary
-- arena.ai text leaderboard: #149 (score 1406 ±4)
+- arena.ai text leaderboard: #163 (score 1406 ±4)
 - API list price (input / output per 1M tokens): $1.25 / $10.00
 - SWE-bench Verified: 65.0% (mini-SWE-agent (bash only) · run 'GPT 5 (2025-08-07) (medium)' · 2025-08-07)
-- Summary: Proprietary model from OpenAI, listed August 2025. Arena text score 1406 (#149 of 414 entries). $1.25 input / $10.00 output per 1M tokens. 400K tokens context.
+- Summary: Proprietary model from OpenAI, listed August 2025. Arena text score 1406 (#163 of 435 entries). $1.25 input / $10.00 output per 1M tokens. 400K tokens context.
 - Sources: https://platform.openai.com/docs/models/gpt-5, https://openrouter.ai/openai/gpt-5, https://arena.ai/leaderboard/text, https://www.swebench.com/
+
+### GPT-6.2 Astra (OpenAI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-2-astra
+- Release Date: November 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
+- arena.ai text leaderboard: #165 (score 1406 ±6)
+- API list price (input / output per 1M tokens): $8.00 / $40.00
+- AA Intelligence Index: 62 (Artificial Analysis v5 · best setting: GPT-6.2 Astra (Max) · checked 2026-12-16)
+- AA Engineering Index: 67 (Artificial Analysis v5 · best setting: GPT-6.2 Astra (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed November 2026. Arena text score 1406 (#165 of 435 entries). $8.00 input / $40.00 output per 1M tokens. 1.05M tokens context.
+- Sources: https://developers.openai.com/api/docs/models/gpt-6.2-astra, https://openrouter.ai/openai/gpt-6.2-astra, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-2-astra
 
 ### MiniMax M2.7 (MiniMax)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-minimax-m2-7
 - Release Date: March 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 197K tokens | License: Modified MIT
-- arena.ai text leaderboard: #151 (score 1405 ±3)
+- arena.ai text leaderboard: #166 (score 1405 ±3)
 - API list price (input / output per 1M tokens): $0.60 / $1.80
-- Summary: Open Weights model from MiniMax, listed March 2026. Arena text score 1405 (#151 of 414 entries). $0.60 input / $1.80 output per 1M tokens. 197K tokens context.
+- Summary: Open Weights model from MiniMax, listed March 2026. Arena text score 1405 (#166 of 435 entries). $0.60 input / $1.80 output per 1M tokens. 197K tokens context.
 - Sources: https://www.minimax.io/news/minimax-m27-en, https://openrouter.ai/minimax/minimax-m2.7, https://huggingface.co/MiniMaxAI/MiniMax-M2.7, https://arena.ai/leaderboard/text
 
 ### Step-3.5-Flash (StepFun)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-step-3-5-flash
 - Release Date: Not listed | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 256K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #153 (score 1403 ±4)
+- arena.ai text leaderboard: #168 (score 1403 ±4)
 - API list price (input / output per 1M tokens): $0.10 / $0.30
-- Summary: Open Weights model from StepFun. Arena text score 1403 (#153 of 414 entries). $0.10 input / $0.30 output per 1M tokens. 256K tokens context.
+- Summary: Open Weights model from StepFun. Arena text score 1403 (#168 of 435 entries). $0.10 input / $0.30 output per 1M tokens. 256K tokens context.
 - Sources: https://huggingface.co/stepfun-ai/Step-3.5-Flash, https://arena.ai/leaderboard/text
+
+### Inkling 2 Small (Thinking Machines Lab)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-inkling-2-small
+- Release Date: November 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Apache 2.0
+- arena.ai text leaderboard: #169 (score 1402 ±12)
+- API list price (input / output per 1M tokens): $0.15 / $0.50
+- AA Intelligence Index: 31 (Artificial Analysis v5 · best setting: Inkling 2 Small · checked 2026-12-16)
+- AA Engineering Index: 39 (Artificial Analysis v5 · best setting: Inkling 2 Small · checked 2026-12-16)
+- Summary: Open Weights model from Thinking Machines Lab, listed November 2026. Arena text score 1402 (#169 of 435 entries). $0.15 input / $0.50 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/thinkingmachines/inkling-2-small, https://huggingface.co/thinkingmachines/Inkling-2-Small, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/inkling-2-small
 
 ### Grok 4.7 (xAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4-7
 - Release Date: September 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 500K tokens | License: Proprietary
-- arena.ai text leaderboard: #158 (score 1401 ±5)
+- arena.ai text leaderboard: #174 (score 1399 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $6.00
-- AA Intelligence Index: 35 (Artificial Analysis v5 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-15)
-- Summary: Proprietary model from xAI, listed September 2026. Arena text score 1401 (#158 of 414 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.
+- AA Intelligence Index: 35 (Artificial Analysis v5 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-16)
+- AA Engineering Index: 42 (Artificial Analysis v5 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-16)
+- Summary: Proprietary model from xAI, listed September 2026. Arena text score 1399 (#174 of 435 entries). $2.00 input / $6.00 output per 1M tokens. 500K tokens context.
 - Sources: https://docs.x.ai/developers/models/grok-4.7, https://openrouter.ai/x-ai/grok-4.7, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/grok-4-7
-
-### Grok 4 Fast (xAI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4-fast
-- Release Date: September 2025 | Architecture Type: Compact / Edge
-- Parameters: Not disclosed | Context Window: Not listed | License: Proprietary
-- arena.ai text leaderboard: #159 (score 1400 ±5)
-- API list price (input / output per 1M tokens): $0.20 / $0.50
-- Summary: Proprietary model from xAI, listed September 2025. Arena text score 1400 (#159 of 414 entries). $0.20 input / $0.50 output per 1M tokens.
-- Sources: https://x.ai/news/grok-4-fast, https://arena.ai/leaderboard/text
 
 ### GPT-6 Sol (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-sol
 - Release Date: September 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #160 (score 1398 ±5)
+- arena.ai text leaderboard: #175 (score 1399 ±5)
 - API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 44 (Artificial Analysis v5 · best setting: GPT-6 Sol (Max) · checked 2026-12-15)
-- Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1398 (#160 of 414 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.
+- AA Intelligence Index: 44 (Artificial Analysis v5 · best setting: GPT-6 Sol (Max) · checked 2026-12-16)
+- AA Engineering Index: 49 (Artificial Analysis v5 · best setting: GPT-6 Sol (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1399 (#175 of 435 entries). $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.
 - Sources: https://openai.com/index/introducing-gpt-6-sol-and-luna/, https://openrouter.ai/openai/gpt-6-sol, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-sol
+
+### Claude Haiku 5.5 (Anthropic)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-claude-haiku-5-5
+- Release Date: October 2026 | Architecture Type: Compact / Edge
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: #176 (score 1399 ±5)
+- API list price (input / output per 1M tokens): $0.10 / $0.50
+- AA Intelligence Index: 37 (Artificial Analysis v5 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-16)
+- AA Engineering Index: 43 (Artificial Analysis v5 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-16)
+- Summary: Proprietary model from Anthropic, listed October 2026. Arena text score 1399 (#176 of 435 entries). $0.10 input / $0.50 output per 1M tokens. 1M tokens context.
+- Sources: https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-haiku-5.5, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/claude-haiku-5-5
 
 ### Grok 4.3 (xAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-grok-4-3
 - Release Date: April 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: #162 (score 1397 ±4)
+- arena.ai text leaderboard: #178 (score 1397 ±4)
 - API list price (input / output per 1M tokens): $1.25 / $2.50
-- Summary: Proprietary model from xAI, listed April 2026. Arena text score 1397 (#162 of 414 entries). $1.25 input / $2.50 output per 1M tokens. 1M tokens context.
+- Summary: Proprietary model from xAI, listed April 2026. Arena text score 1397 (#178 of 435 entries). $1.25 input / $2.50 output per 1M tokens. 1M tokens context.
 - Sources: https://docs.x.ai/developers/models/grok-4.3, https://openrouter.ai/x-ai/grok-4.3, https://arena.ai/leaderboard/text
 
 ### Claude Haiku 4.5 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-haiku-4-5
 - Release Date: October 2025 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 200K tokens | License: Proprietary
-- arena.ai text leaderboard: #163 (score 1397 ±2)
+- arena.ai text leaderboard: #179 (score 1396 ±2)
 - API list price (input / output per 1M tokens): $1.00 / $5.00
 - SWE-bench Verified: 66.6% (mini-SWE-agent (bash only) · run 'Claude 4.5 Haiku (high)' · 2026-02-17)
-- AA Intelligence Index: 7 (Artificial Analysis v5 · best setting: Claude 4.5 Haiku (Reasoning) · checked 2026-12-15)
-- Summary: Proprietary model from Anthropic, listed October 2025. Arena text score 1397 (#163 of 414 entries). $1.00 input / $5.00 output per 1M tokens. 200K tokens context.
+- AA Intelligence Index: 7 (Artificial Analysis v5 · best setting: Claude 4.5 Haiku (Reasoning) · checked 2026-12-16)
+- AA Engineering Index: 17 (Artificial Analysis v5 · best setting: Claude 4.5 Haiku (Reasoning) · checked 2026-12-16)
+- Summary: Proprietary model from Anthropic, listed October 2025. Arena text score 1396 (#179 of 435 entries). $1.00 input / $5.00 output per 1M tokens. 200K tokens context.
 - Sources: https://www.anthropic.com/news/claude-haiku-4-5, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-haiku-4.5, https://arena.ai/leaderboard/text, https://www.swebench.com/, https://artificialanalysis.ai/models/claude-4-5-haiku-reasoning
-
-### MiMo-V2-Flash (Xiaomi AI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-mimo-v2-flash
-- Release Date: Not listed | Architecture Type: Open Weights
-- Parameters: Not listed in our sources | Context Window: 256K tokens | License: MIT
-- arena.ai text leaderboard: #165 (score 1395 ±6)
-- API list price (input / output per 1M tokens): $0.10 / $0.30
-- Summary: Open Weights model from Xiaomi AI. Arena text score 1395 (#165 of 414 entries). $0.10 input / $0.30 output per 1M tokens. 256K tokens context.
-- Sources: https://mimo.xiaomi.com/blog/mimo-v2-flash, https://arena.ai/leaderboard/text
 
 ### Qwen3.5-35B-A3B (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-5-35b-a3b
 - Release Date: February 2026 | Architecture Type: Open Weights
 - Parameters: 35B total, 3B active (MoE) | Context Window: 256K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #166 (score 1395 ±4)
-- API list price (input / output per 1M tokens): $0.14 / $1.00
-- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1395 (#166 of 414 entries). $0.14 input / $1.00 output per 1M tokens. 256K tokens context.
+- arena.ai text leaderboard: #180 (score 1395 ±4)
+- API list price (input / output per 1M tokens): $0.065 / $0.75
+- Summary: Open Weights model from Alibaba Cloud, listed February 2026. Arena text score 1395 (#180 of 435 entries). $0.07 input / $0.75 output per 1M tokens. 256K tokens context.
 - Sources: https://huggingface.co/Qwen/Qwen3.5-35B-A3B, https://openrouter.ai/qwen/qwen3.5-35b-a3b, https://arena.ai/leaderboard/text
 
 ### MiniMax M2.1 (MiniMax)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-minimax-m2-1
 - Release Date: Not listed | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 205K tokens | License: MIT
-- arena.ai text leaderboard: #168 (score 1392 ±5)
+- arena.ai text leaderboard: #185 (score 1392 ±5)
 - API list price (input / output per 1M tokens): $0.30 / $1.20
-- Summary: Open Weights model from MiniMax. Arena text score 1392 (#168 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 205K tokens context.
+- Summary: Open Weights model from MiniMax. Arena text score 1392 (#185 of 435 entries). $0.30 input / $1.20 output per 1M tokens. 205K tokens context.
 - Sources: https://www.minimax.io/news/minimax-m21, https://arena.ai/leaderboard/text
-
-### GPT-6 Luna (OpenAI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-luna
-- Release Date: September 2026 | Architecture Type: Compact / Edge
-- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: #169 (score 1391 ±4)
-- API list price (input / output per 1M tokens): $0.10 / $0.50
-- AA Intelligence Index: 28 (Artificial Analysis v5 · best setting: GPT-6 Luna (Max) · checked 2026-12-15)
-- Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1391 (#169 of 414 entries). $0.10 input / $0.50 output per 1M tokens. 1.05M tokens context.
-- Sources: https://openai.com/index/introducing-gpt-6-sol-and-luna/, https://openrouter.ai/openai/gpt-6-luna, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-luna
 
 ### Muse Glimmer 30B (Meta AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-muse-glimmer-30b
 - Release Date: August 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 128K tokens | License: Apache-2.0
-- arena.ai text leaderboard: #170 (score 1389 ±10)
+- arena.ai text leaderboard: #186 (score 1390 ±10)
 - API list price (input / output per 1M tokens): $0.13 / $0.90
-- AA Intelligence Index: 6 (Artificial Analysis v5 · best setting: Muse Glimmer (High) · checked 2026-12-15)
-- Summary: Open Weights model from Meta AI, listed August 2026. Arena text score 1389 (#170 of 414 entries). $0.13 input / $0.90 output per 1M tokens. 128K tokens context.
+- AA Intelligence Index: 6 (Artificial Analysis v5 · best setting: Muse Glimmer (High) · checked 2026-12-16)
+- AA Engineering Index: 15 (Artificial Analysis v5 · best setting: Muse Glimmer (High) · checked 2026-12-16)
+- Summary: Open Weights model from Meta AI, listed August 2026. Arena text score 1390 (#186 of 435 entries). $0.13 input / $0.90 output per 1M tokens. 128K tokens context.
 - Sources: https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model, https://openrouter.ai/meta/muse-glimmer-30b, https://huggingface.co/meta-models/Muse-Glimmer-30B, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/muse-glimmer
+
+### GPT-6 Luna (OpenAI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-luna
+- Release Date: September 2026 | Architecture Type: Compact / Edge
+- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
+- arena.ai text leaderboard: #188 (score 1389 ±4)
+- API list price (input / output per 1M tokens): $0.10 / $0.50
+- AA Intelligence Index: 28 (Artificial Analysis v5 · best setting: GPT-6 Luna (Max) · checked 2026-12-16)
+- AA Engineering Index: 33 (Artificial Analysis v5 · best setting: GPT-6 Luna (Max) · checked 2026-12-16)
+- Summary: Proprietary model from OpenAI, listed September 2026. Arena text score 1389 (#188 of 435 entries). $0.10 input / $0.50 output per 1M tokens. 1.05M tokens context.
+- Sources: https://openai.com/index/introducing-gpt-6-sol-and-luna/, https://openrouter.ai/openai/gpt-6-luna, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/gpt-6-luna
 
 ### Solar Pro 4 (Upstage)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-solar-pro-4
 - Release Date: August 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 512K tokens | License: Proprietary
-- arena.ai text leaderboard: #171 (score 1388 ±5)
+- arena.ai text leaderboard: #189 (score 1388 ±5)
 - API list price (input / output per 1M tokens): $0.15 / $0.60
-- AA Intelligence Index: 14 (Artificial Analysis v5 · best setting: Solar Pro 4 · checked 2026-12-15)
-- Summary: Proprietary model from Upstage, listed August 2026. Arena text score 1388 (#171 of 414 entries). $0.15 input / $0.60 output per 1M tokens. 512K tokens context.
+- AA Intelligence Index: 14 (Artificial Analysis v5 · best setting: Solar Pro 4 · checked 2026-12-16)
+- AA Engineering Index: 24 (Artificial Analysis v5 · best setting: Solar Pro 4 · checked 2026-12-16)
+- Summary: Proprietary model from Upstage, listed August 2026. Arena text score 1388 (#189 of 435 entries). $0.15 input / $0.60 output per 1M tokens. 512K tokens context.
 - Sources: https://www.upstage.ai/blog/en/solar-pro-4, https://openrouter.ai/upstage/solar-pro4, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/solar-pro4
 
 ### GPT-5 mini (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-mini
 - Release Date: August 2025 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 400K tokens | License: Proprietary
-- arena.ai text leaderboard: #183 (score 1374 ±5)
+- arena.ai text leaderboard: #200 (score 1374 ±5)
 - API list price (input / output per 1M tokens): $0.25 / $2.00
 - SWE-bench Verified: 59.8% (mini-SWE-agent (bash only) · run 'GPT 5 mini (2025-08-07) (medium)' · 2025-08-07)
-- Summary: Proprietary model from OpenAI, listed August 2025. Arena text score 1374 (#183 of 414 entries). $0.25 input / $2.00 output per 1M tokens. 400K tokens context.
+- Summary: Proprietary model from OpenAI, listed August 2025. Arena text score 1374 (#200 of 435 entries). $0.25 input / $2.00 output per 1M tokens. 400K tokens context.
 - Sources: https://platform.openai.com/docs/models/gpt-5-mini, https://openrouter.ai/openai/gpt-5-mini, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### Grok 3 Mini (xAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-grok-3-mini
 - Release Date: February 2025 | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: Not listed | License: Proprietary
-- arena.ai text leaderboard: #186 (score 1370 ±5)
+- arena.ai text leaderboard: #205 (score 1370 ±5)
 - API list price (input / output per 1M tokens): $0.25 / $1.27
-- Summary: Proprietary model from xAI, listed February 2025. Arena text score 1370 (#186 of 414 entries). $0.25 input / $1.27 output per 1M tokens.
+- Summary: Proprietary model from xAI, listed February 2025. Arena text score 1370 (#205 of 435 entries). $0.25 input / $1.27 output per 1M tokens.
 - Sources: https://docs.x.ai/docs/models, https://arena.ai/leaderboard/text
 
 ### gpt-oss-120b (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-oss-120b
 - Release Date: August 2025 | Architecture Type: Open Weights
 - Parameters: 117B total, 5.1B active (MoE) | Context Window: 128K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #192 (score 1365 ±4)
+- arena.ai text leaderboard: #212 (score 1365 ±4)
 - API list price (input / output per 1M tokens): $0.09 / $0.36
 - SWE-bench Verified: 26.0% (mini-SWE-agent (bash only) · run 'gpt-oss-120b' · 2025-08-07)
-- AA Intelligence Index: 4 (Artificial Analysis v5 · best setting: gpt-oss-120b (High) · checked 2026-12-15)
-- Summary: Open Weights model from OpenAI, listed August 2025. Arena text score 1365 (#192 of 414 entries). $0.09 input / $0.36 output per 1M tokens. 128K tokens context.
+- AA Intelligence Index: 4 (Artificial Analysis v5 · best setting: gpt-oss-120b (High) · checked 2026-12-16)
+- AA Engineering Index: 11 (Artificial Analysis v5 · best setting: gpt-oss-120b (High) · checked 2026-12-16)
+- Summary: Open Weights model from OpenAI, listed August 2025. Arena text score 1365 (#212 of 435 entries). $0.09 input / $0.36 output per 1M tokens. 128K tokens context.
 - Sources: https://openai.com/index/introducing-gpt-oss/, https://openrouter.ai/openai/gpt-oss-120b, https://huggingface.co/openai/gpt-oss-120b, https://arena.ai/leaderboard/text, https://www.swebench.com/, https://artificialanalysis.ai/models/gpt-oss-120b
 
 ### MiniMax M2.5 (MiniMax)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-minimax-m2-5
 - Release Date: February 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 64K tokens | License: Modified MIT
-- arena.ai text leaderboard: #197 (score 1359 ±4)
+- arena.ai text leaderboard: #218 (score 1359 ±4)
 - API list price (input / output per 1M tokens): $0.30 / $1.20
 - SWE-bench Verified: 75.8% (mini-SWE-agent (bash only) · run 'MiniMax M2.5 (high)' · 2026-02-17)
-- Summary: Open Weights model from MiniMax, listed February 2026. Arena text score 1359 (#197 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 64K tokens context.
+- Summary: Open Weights model from MiniMax, listed February 2026. Arena text score 1359 (#218 of 435 entries). $0.30 input / $1.20 output per 1M tokens. 64K tokens context.
 - Sources: https://www.minimax.io/news/minimax-m25, https://openrouter.ai/minimax/minimax-m2.5, https://huggingface.co/MiniMaxAI/MiniMax-M2.5, https://arena.ai/leaderboard/text, https://www.swebench.com/
 
 ### o4-mini (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-o4-mini
 - Release Date: Not listed | Architecture Type: Compact / Edge
 - Parameters: Not disclosed | Context Window: 200K tokens | License: Proprietary
-- arena.ai text leaderboard: #204 (score 1353 ±4)
+- arena.ai text leaderboard: #224 (score 1353 ±4)
 - API list price (input / output per 1M tokens): $1.10 / $4.40
 - SWE-bench Verified: 45.0% (mini-SWE-agent (bash only) · run 'o4-mini (2025-04-16)' · 2025-07-26)
-- Summary: Proprietary model from OpenAI. Arena text score 1353 (#204 of 414 entries). $1.10 input / $4.40 output per 1M tokens. 200K tokens context.
+- Summary: Proprietary model from OpenAI. Arena text score 1353 (#224 of 435 entries). $1.10 input / $4.40 output per 1M tokens. 200K tokens context.
 - Sources: https://openai.com/index/introducing-o3-and-o4-mini/, https://arena.ai/leaderboard/text, https://www.swebench.com/
+
+### Inkling 2 Mini (Thinking Machines Lab)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-inkling-2-mini
+- Release Date: November 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Apache 2.0
+- arena.ai text leaderboard: #230 (score 1344 ±8)
+- API list price (input / output per 1M tokens): $0.075 / $0.30
+- AA Intelligence Index: 20 (Artificial Analysis v5 · best setting: Inkling 2 Mini · checked 2026-12-16)
+- AA Engineering Index: 28 (Artificial Analysis v5 · best setting: Inkling 2 Mini · checked 2026-12-16)
+- Summary: Open Weights model from Thinking Machines Lab, listed November 2026. Arena text score 1344 (#230 of 435 entries). $0.07 input / $0.30 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/thinkingmachines/inkling-2-mini, https://huggingface.co/thinkingmachines/Inkling-2-Mini, https://arena.ai/leaderboard/text, https://artificialanalysis.ai/models/inkling-2-mini
 
 ### MiniMax M2 (MiniMax)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-minimax-m2
 - Release Date: Not listed | Architecture Type: Open Weights
 - Parameters: 230B total, 10B active (MoE) | Context Window: 205K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #213 (score 1340 ±8)
+- arena.ai text leaderboard: #235 (score 1340 ±8)
 - API list price (input / output per 1M tokens): $0.30 / $1.20
 - SWE-bench Verified: 61.0% (mini-SWE-agent (bash only) · run 'MiniMax M2' · 2025-11-24)
-- Summary: Open Weights model from MiniMax. Arena text score 1340 (#213 of 414 entries). $0.30 input / $1.20 output per 1M tokens. 205K tokens context.
+- Summary: Open Weights model from MiniMax. Arena text score 1340 (#235 of 435 entries). $0.30 input / $1.20 output per 1M tokens. 205K tokens context.
 - Sources: https://www.minimax.io/news/minimax-m2, https://arena.ai/leaderboard/text, https://www.swebench.com/, https://huggingface.co/MiniMaxAI/MiniMax-M2
 
 ### gpt-oss-20b (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-oss-20b
 - Release Date: August 2025 | Architecture Type: Open Weights
 - Parameters: 21B total, 3.6B active (MoE) | Context Window: 128K tokens | License: Apache 2.0
-- arena.ai text leaderboard: #261 (score 1288 ±6)
+- arena.ai text leaderboard: #280 (score 1288 ±6)
 - API list price (input / output per 1M tokens): $0.03 / $0.13
-- Summary: Open Weights model from OpenAI, listed August 2025. Arena text score 1288 (#261 of 414 entries). $0.03 input / $0.13 output per 1M tokens. 128K tokens context.
+- Summary: Open Weights model from OpenAI, listed August 2025. Arena text score 1288 (#280 of 435 entries). $0.03 input / $0.13 output per 1M tokens. 128K tokens context.
 - Sources: https://openai.com/index/introducing-gpt-oss/, https://openrouter.ai/openai/gpt-oss-20b, https://huggingface.co/openai/gpt-oss-20b, https://arena.ai/leaderboard/text
+
+### Claude Mythos 5.2 (Anthropic)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-claude-mythos-5-2
+- Release Date: November 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $8.00 / $40.00
+- Summary: Proprietary model from Anthropic, listed November 2026. $8.00 input / $40.00 output per 1M tokens. 1M tokens context. Project Glasswing / restricted access.
+- Sources: https://www.anthropic.com/glasswing, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-mythos-5.2
 
 ### Claude Mythos 5.1 (Anthropic)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-claude-mythos-5-1
-- Release Date: Not listed | Architecture Type: Multimodal Foundation
+- Release Date: October 2026 | Architecture Type: Multimodal Foundation
 - Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $10.00 / $50.00
-- Summary: Proprietary model from Anthropic. $10.00 input / $50.00 output per 1M tokens. 1M tokens context. Project Glasswing only (restricted access).
-- Sources: https://www.anthropic.com/glasswing, https://platform.claude.com/docs/en/about-claude/pricing
-
-### Claude Haiku 5.5 (Anthropic)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-claude-haiku-5-5
-- Release Date: October 2026 | Architecture Type: Compact / Edge
-- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $0.10 / $0.50
-- AA Intelligence Index: 37 (Artificial Analysis v5 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-15)
-- Summary: Proprietary model from Anthropic, listed October 2026. $0.10 input / $0.50 output per 1M tokens. 1M tokens context.
-- Sources: https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-haiku-5.5, https://artificialanalysis.ai/models/claude-haiku-5-5
-
-### GPT-6.2 Astra (OpenAI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-2-astra
-- Release Date: November 2026 | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $8.00 / $40.00
-- AA Intelligence Index: 62 (Artificial Analysis v5 · best setting: GPT-6.2 Astra (Max) · checked 2026-12-15)
-- Summary: Proprietary model from OpenAI, listed November 2026. $8.00 input / $40.00 output per 1M tokens. 1.05M tokens context.
-- Sources: https://developers.openai.com/api/docs/models/gpt-6.2-astra, https://openrouter.ai/openai/gpt-6.2-astra, https://artificialanalysis.ai/models/gpt-6-2-astra
-
-### GPT-6.2 Sol (OpenAI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-2-sol
-- Release Date: November 2026 | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 57 (Artificial Analysis v5 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-15)
-- Summary: Proprietary model from OpenAI, listed November 2026. $2.00 input / $10.00 output per 1M tokens. 1.05M tokens context.
-- Sources: https://developers.openai.com/api/docs/models/gpt-6.2-sol, https://openrouter.ai/openai/gpt-6.2-sol, https://artificialanalysis.ai/models/gpt-6-2-sol
-
-### GPT-6.1 Terra (OpenAI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-6-1-terra
-- Release Date: October 2026 | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1.05M tokens | License: Proprietary
-- arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $1.00 / $5.00
-- Summary: Proprietary model from OpenAI, listed October 2026. $1.00 input / $5.00 output per 1M tokens. 1.05M tokens context.
-- Sources: https://openrouter.ai/openai/gpt-6.1-terra
+- Summary: Proprietary model from Anthropic, listed October 2026. $10.00 input / $50.00 output per 1M tokens. 1M tokens context. Project Glasswing only (restricted access).
+- Sources: https://www.anthropic.com/glasswing, https://platform.claude.com/docs/en/about-claude/pricing, https://openrouter.ai/anthropic/claude-mythos-5.1
 
 ### GPT-5.5 Pro (OpenAI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gpt-5-5-pro
@@ -1225,35 +1417,23 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Summary: Proprietary model from OpenAI, listed November 2025. $1.25 input / $10.00 output per 1M tokens. 400K tokens context.
 - Sources: https://openrouter.ai/openai/gpt-5.1-codex, https://www.swebench.com/
 
-### Gemini 4 Neon (Google DeepMind)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-4-neon
+### Gemini 4 Live (Google DeepMind)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-4-live
 - Release Date: November 2026 | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- Parameters: Not disclosed | Context Window: Not listed | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $3.00 / $15.00
-- AA Intelligence Index: 62 (Artificial Analysis v5 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-15)
-- Summary: Proprietary model from Google DeepMind, listed November 2026. $3.00 input / $15.00 output per 1M tokens. 1M tokens context.
-- Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/, https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-4-neon, https://artificialanalysis.ai/models/gemini-4-neon
+- API list price (input / output per 1M tokens): $0.75 / $4.50
+- Summary: Proprietary model from Google DeepMind, listed November 2026. $0.75 input / $4.50 output per 1M tokens.
+- Sources: https://ai.google.dev/gemini-api/docs/pricing
 
-### Gemini 4 Carbon (Google DeepMind)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-4-carbon
-- Release Date: November 2026 | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+### Gemini Omni 1.2 Flash (Google DeepMind)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-omni-1-2-flash
+- Release Date: November 2026 | Architecture Type: Compact / Edge
+- Parameters: Not disclosed | Context Window: 128K tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $2.00 / $10.00
-- AA Intelligence Index: 60 (Artificial Analysis v5 · best setting: Gemini 4 Carbon (High) · checked 2026-12-15)
-- Summary: Proprietary model from Google DeepMind, listed November 2026. $2.00 input / $10.00 output per 1M tokens. 1M tokens context.
-- Sources: https://ai.google.dev/gemini-api/docs/pricing, https://artificialanalysis.ai/models/gemini-4-carbon
-
-### Gemini 4 Hydrogen (Google DeepMind)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-4-hydrogen
-- Release Date: November 2026 | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $1.50 / $7.50
-- AA Intelligence Index: 54 (Artificial Analysis v5 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-15)
-- Summary: Proprietary model from Google DeepMind, listed November 2026. $1.50 input / $7.50 output per 1M tokens. 1M tokens context.
-- Sources: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/, https://ai.google.dev/gemini-api/docs/pricing, https://artificialanalysis.ai/models/gemini-4-hydrogen
+- API list price (input / output per 1M tokens): $1.50 / $9.00
+- Summary: Proprietary model from Google DeepMind, listed November 2026. $1.50 input / $9.00 output per 1M tokens. 128K tokens context.
+- Sources: https://ai.google.dev/gemini-api/docs/pricing, https://openrouter.ai/google/gemini-omni-1.2-flash
 
 ### Gemini 3.8 Live (Google DeepMind)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-gemini-3-8-live
@@ -1273,33 +1453,27 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Summary: Proprietary model from Google DeepMind, listed September 2026. $0.75 input / $4.50 output per 1M tokens.
 - Sources: https://ai.google.dev/gemini-api/docs/pricing
 
+### Muse Ember 1.1 (Meta AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-muse-ember-1-1
+- Release Date: December 2026 | Architecture Type: Multimodal Foundation
+- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $0.07 / $0.35
+- AA Intelligence Index: 41 (Artificial Analysis v5 · best setting: Muse Ember 1.1 (Max) · checked 2026-12-16)
+- AA Engineering Index: 46 (Artificial Analysis v5 · best setting: Muse Ember 1.1 (Max) · checked 2026-12-16)
+- Summary: Proprietary model from Meta AI, listed December 2026. $0.07 input / $0.35 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/meta/muse-ember-1.1, https://artificialanalysis.ai/models/muse-ember-1-1
+
 ### Muse Spark Open (Meta AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-muse-spark-open
 - Release Date: October 2026 | Architecture Type: Open Weights
 - Parameters: 816B total, 42B active (MoE) | Context Window: 1M tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $1.25 / $4.25
+- AA Intelligence Index: 25 (Artificial Analysis v5 · best setting: Muse Spark Open (Xhigh) · checked 2026-12-16)
+- AA Engineering Index: 35 (Artificial Analysis v5 · best setting: Muse Spark Open (Xhigh) · checked 2026-12-16)
 - Summary: Open Weights model from Meta AI, listed October 2026. $1.25 input / $4.25 output per 1M tokens. 1M tokens context.
-- Sources: https://openrouter.ai/meta/muse-spark-open, https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B, https://research.meta.ai/blog/muse-spark-open
-
-### Muse Wonder (Meta AI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-muse-wonder
-- Release Date: October 2026 | Architecture Type: Multimodal Foundation
-- Parameters: Not disclosed | Context Window: 1M tokens | License: Proprietary
-- arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $4.00 / $20.00
-- Summary: Proprietary model from Meta AI, listed October 2026. $4.00 input / $20.00 output per 1M tokens. 1M tokens context.
-- Sources: https://openrouter.ai/meta/muse-wonder
-
-### Kimi K3.1 Pro (Moonshot AI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-kimi-k3-1-pro
-- Release Date: October 2026 | Architecture Type: Open Weights
-- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Open weights (see Hugging Face)
-- arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $0.21 / $8.10
-- AA Intelligence Index: 47 (Artificial Analysis v5 · best setting: Kimi K3.1 Pro · checked 2026-12-15)
-- Summary: Open Weights model from Moonshot AI, listed October 2026. $0.21 input / $8.10 output per 1M tokens. 1M tokens context.
-- Sources: https://openrouter.ai/moonshotai/kimi-k3.1-pro, https://huggingface.co/moonshotai/Kimi-K3.1-Pro, https://artificialanalysis.ai/models/kimi-k3-1-pro
+- Sources: https://openrouter.ai/meta/muse-spark-open, https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B, https://artificialanalysis.ai/models/muse-spark-open, https://research.meta.ai/blog/muse-spark-open
 
 ### Kimi K2.7 Code (Moonshot AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-kimi-k2-7-code
@@ -1310,13 +1484,25 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Summary: Open Weights model from Moonshot AI, listed June 2026. $0.63 input / $3.50 output per 1M tokens. 256K tokens context.
 - Sources: https://openrouter.ai/moonshotai/kimi-k2.7-code, https://huggingface.co/moonshotai/Kimi-K2.7-Code
 
+### GLM-5.4 (Zhipu AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-glm-5-4
+- Release Date: December 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Open weights (see Hugging Face)
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $1.40 / $4.40
+- AA Intelligence Index: 42 (Artificial Analysis v5 · best setting: GLM-5.4 (Max) · checked 2026-12-16)
+- AA Engineering Index: 48 (Artificial Analysis v5 · best setting: GLM-5.4 (Max) · checked 2026-12-16)
+- Summary: Open Weights model from Zhipu AI, listed December 2026. $1.40 input / $4.40 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/z-ai/glm-5.4, https://huggingface.co/zai-org/GLM-5.4, https://artificialanalysis.ai/models/glm-5-4
+
 ### DeepSeek-V4.1-Flash-1214 (DeepSeek)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-deepseek-v4-1-flash-1214
 - Release Date: December 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $0.15 / $0.60
-- AA Intelligence Index: 41 (Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-15)
+- AA Intelligence Index: 41 (Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-16)
+- AA Engineering Index: 45 (Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-16)
 - Summary: Open Weights model from DeepSeek, listed December 2026. $0.15 input / $0.60 output per 1M tokens. 1M tokens context.
 - Sources: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214, https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214, https://artificialanalysis.ai/models/deepseek-v4-1-flash
 
@@ -1325,9 +1511,10 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: October 2026 | Architecture Type: Open Weights
 - Parameters: Not listed in our sources | Context Window: 1M tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $0.036 / $0.50
-- AA Intelligence Index: 32 (Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-15)
-- Summary: Open Weights model from DeepSeek, listed October 2026. $0.04 input / $0.50 output per 1M tokens. 1M tokens context.
+- API list price (input / output per 1M tokens): $0.045 / $0.25
+- AA Intelligence Index: 32 (Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-16)
+- AA Engineering Index: 37 (Artificial Analysis v5 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-16)
+- Summary: Open Weights model from DeepSeek, listed October 2026. $0.04 input / $0.25 output per 1M tokens. 1M tokens context.
 - Sources: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017, https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017, https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017
 
 ### DeepSeek-V4-Flash-Vision-Exp (DeepSeek)
@@ -1354,9 +1541,32 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: 2.4T backbone (+328B N-gram), 71B active (MoE) | Context Window: 1M tokens | License: Proprietary
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $1.425 / $4.275
-- AA Intelligence Index: 43 (Artificial Analysis v5 · best setting: Qwen4 Max · checked 2026-12-15)
+- AA Intelligence Index: 43 (Artificial Analysis v5 · best setting: Qwen4 Max · checked 2026-12-16)
+- AA Engineering Index: 50 (Artificial Analysis v5 · best setting: Qwen4 Max · checked 2026-12-16)
 - Summary: Proprietary model from Alibaba Cloud, listed November 2026. $1.43 input / $4.28 output per 1M tokens. 1M tokens context.
 - Sources: https://qwen.ai/blog?id=qwen4-max, https://openrouter.ai/qwen/qwen4-max, https://artificialanalysis.ai/models/qwen4-max
+
+### Qwen4-35B-A3B (Alibaba Cloud)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-qwen4-35b-a3b
+- Release Date: December 2026 | Architecture Type: Open Weights
+- Parameters: 35B total, 3B active (MoE) | Context Window: 1M tokens | License: Open weights (see Hugging Face)
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $0.024 / $0.144
+- AA Intelligence Index: 25 (Artificial Analysis v5 · best setting: Qwen4 35B A3B (Xhigh) · checked 2026-12-16)
+- AA Engineering Index: 32 (Artificial Analysis v5 · best setting: Qwen4 35B A3B (Xhigh) · checked 2026-12-16)
+- Summary: Open Weights model from Alibaba Cloud, listed December 2026. $0.02 input / $0.14 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/qwen/qwen4-35b-a3b, https://huggingface.co/Qwen/Qwen4-35B-A3B, https://artificialanalysis.ai/models/qwen4-35b-a3b
+
+### Qwen3.8-Flash-Next (Alibaba Cloud)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-8-flash-next
+- Release Date: August 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 256K tokens | License: Open weights (see Hugging Face)
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $0.15 / $0.50
+- AA Intelligence Index: 28 (Artificial Analysis v5 · best setting: Qwen3.8-Flash-Next · checked 2026-12-16)
+- AA Engineering Index: 33 (Artificial Analysis v5 · best setting: Qwen3.8-Flash-Next · checked 2026-12-16)
+- Summary: Open Weights model from Alibaba Cloud, listed August 2026. $0.15 input / $0.50 output per 1M tokens. 256K tokens context.
+- Sources: https://openrouter.ai/qwen/qwen3.8-flash-next, https://huggingface.co/Qwen/Qwen3.8-Flash-Next, https://artificialanalysis.ai/models/qwen3-8-flash-next
 
 ### Qwen3.8 Flash (Alibaba Cloud)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-qwen3-8-flash
@@ -1381,8 +1591,8 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Release Date: April 2026 | Architecture Type: Open Weights
 - Parameters: 35B total, 3B active (MoE) | Context Window: 256K tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $0.12 / $0.90
-- Summary: Open Weights model from Alibaba Cloud, listed April 2026. $0.12 input / $0.90 output per 1M tokens. 256K tokens context.
+- API list price (input / output per 1M tokens): $0.117 / $0.878
+- Summary: Open Weights model from Alibaba Cloud, listed April 2026. $0.12 input / $0.88 output per 1M tokens. 256K tokens context.
 - Sources: https://openrouter.ai/qwen/qwen3.6-35b-a3b, https://huggingface.co/Qwen/Qwen3.6-35B-A3B
 
 ### Hy4 (Tencent Hunyuan)
@@ -1391,7 +1601,8 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Parameters: 770B total, 49B active (MoE) | Context Window: 1M tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
 - API list price (input / output per 1M tokens): $0.417 / $1.250
-- AA Intelligence Index: 35 (Artificial Analysis v5 · best setting: Tencent Hy4 · checked 2026-12-15)
+- AA Intelligence Index: 35 (Artificial Analysis v5 · best setting: Tencent Hy4 · checked 2026-12-16)
+- AA Engineering Index: 41 (Artificial Analysis v5 · best setting: Tencent Hy4 · checked 2026-12-16)
 - Summary: Open Weights model from Tencent Hunyuan, listed November 2026. $0.42 input / $1.25 output per 1M tokens. 1M tokens context.
 - Sources: https://hy.tencent.ai/research/hy4, https://openrouter.ai/tencent/hy4, https://huggingface.co/tencent/Hy4, https://artificialanalysis.ai/models/tencent-hy4, https://huggingface.co/tencent/Hy4-base
 
@@ -1422,6 +1633,28 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Summary: Proprietary model from ByteDance, listed March 2026. $0.25 input / $2.00 output per 1M tokens. 256K tokens context.
 - Sources: https://openrouter.ai/bytedance-seed/seed-2.0-lite
 
+### ERNIE 5.5 Flash (Baidu)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-ernie-5-5-flash
+- Release Date: November 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1.02M tokens | License: Open weights (see Hugging Face)
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $0.28 / $1.13
+- AA Intelligence Index: 31 (Artificial Analysis v5 · best setting: ERNIE 5.5 Flash Preview · checked 2026-12-16)
+- AA Engineering Index: 36 (Artificial Analysis v5 · best setting: ERNIE 5.5 Flash Preview · checked 2026-12-16)
+- Summary: Open Weights model from Baidu, listed November 2026. $0.28 input / $1.13 output per 1M tokens. 1.02M tokens context.
+- Sources: https://openrouter.ai/baidu/ernie-5.5-flash-preview, https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview, https://artificialanalysis.ai/models/ernie-5-5-flash
+
+### Amazon Ergo (Amazon)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-amazon-ergo
+- Release Date: December 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Open weights (see Hugging Face)
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $1.00 / $3.00
+- AA Intelligence Index: 38 (Artificial Analysis v5 · best setting: Amazon Ergo · checked 2026-12-16)
+- AA Engineering Index: 43 (Artificial Analysis v5 · best setting: Amazon Ergo · checked 2026-12-16)
+- Summary: Open Weights model from Amazon, listed December 2026. $1.00 input / $3.00 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/amazon/ergo-1.0, https://huggingface.co/Amazon-FMR/Ergo, https://artificialanalysis.ai/models/amazon-ergo
+
 ### Sakana Namazu (Sakana AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-sakana-namazu
 - Release Date: August 2026 | Architecture Type: Multimodal Foundation
@@ -1430,6 +1663,48 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - API list price (input / output per 1M tokens): $1.90 / $6.00
 - Summary: Proprietary model from Sakana AI, listed August 2026. $1.90 input / $6.00 output per 1M tokens. 256K tokens context.
 - Sources: https://openrouter.ai/sakana/sakana-namazu
+
+### Step 5 (StepFun)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-step-5
+- Release Date: November 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 1M tokens | License: Open weights (see Hugging Face)
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $1.00 / $2.70
+- AA Intelligence Index: 40 (Artificial Analysis v5 · best setting: Step 5 · checked 2026-12-16)
+- AA Engineering Index: 48 (Artificial Analysis v5 · best setting: Step 5 · checked 2026-12-16)
+- Summary: Open Weights model from StepFun, listed November 2026. $1.00 input / $2.70 output per 1M tokens. 1M tokens context.
+- Sources: https://openrouter.ai/stepfun/step-5, https://huggingface.co/stepfun-ai/Step-5, https://artificialanalysis.ai/models/step-5
+
+### Solar Mini 4.5 (Upstage)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-solar-mini-4-5
+- Release Date: November 2026 | Architecture Type: Compact / Edge
+- Parameters: Not disclosed | Context Window: 512K tokens | License: Proprietary
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $0.03 / $0.12
+- AA Intelligence Index: 24 (Artificial Analysis v5 · best setting: Solar Mini 4.5 · checked 2026-12-16)
+- AA Engineering Index: 32 (Artificial Analysis v5 · best setting: Solar Mini 4.5 · checked 2026-12-16)
+- Summary: Proprietary model from Upstage, listed November 2026. $0.03 input / $0.12 output per 1M tokens. 512K tokens context.
+- Sources: https://openrouter.ai/upstage/solar-mini-4-5, https://artificialanalysis.ai/models/solar-mini-4-5
+
+### Ling 3.2 Flash (InclusionAI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-ling-3-2-flash
+- Release Date: November 2026 | Architecture Type: Open Weights
+- Parameters: Not listed in our sources | Context Window: 256K tokens | License: Open weights (see Hugging Face)
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $0.30 / $0.90
+- AA Intelligence Index: 33 (Artificial Analysis v5 · best setting: Ling 3.2 Flash · checked 2026-12-16)
+- AA Engineering Index: 37 (Artificial Analysis v5 · best setting: Ling 3.2 Flash · checked 2026-12-16)
+- Summary: Open Weights model from InclusionAI, listed November 2026. $0.30 input / $0.90 output per 1M tokens. 256K tokens context.
+- Sources: https://openrouter.ai/inclusionai/ling-3.2-flash, https://huggingface.co/inclusionAI/Ling-3.2-flash, https://artificialanalysis.ai/models/ling-3-2-flash
+
+### LFM3-1.7B (Liquid AI)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-lfm-3-1-7b
+- Release Date: November 2026 | Architecture Type: Open Weights
+- Parameters: 1.7B | Context Window: 256K tokens | License: Open weights (see Hugging Face)
+- arena.ai text leaderboard: Unranked (not on Arena)
+- API list price (input / output per 1M tokens): $0.08 / $0.20
+- Summary: Open Weights model from Liquid AI, listed November 2026. $0.08 input / $0.20 output per 1M tokens. 256K tokens context.
+- Sources: https://openrouter.ai/liquid/lfm-3-1.7b, https://huggingface.co/LiquidAI/LFM3-1.7B
 
 ### LFM2.5-24B-A2B (Liquid AI)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-lfm-2-5-24b-a2b
@@ -1440,14 +1715,14 @@ Each pick comes from a stated rule over public data: arena.ai text leaderboard, 
 - Summary: Open Weights model from Liquid AI, listed October 2026. $0.05 input / $0.70 output per 1M tokens. 128K tokens context.
 - Sources: https://openrouter.ai/liquid/lfm-2.5-24b-a2b, https://huggingface.co/LiquidAI/LFM2.5-24B-A2B
 
-### Beam 1.0 (501B A23B) (Reflection AI)
-- Model Detail Page: https://nextvector.rhasan.online/models/model-beam-1-0-501b-a23b
-- Release Date: October 2026 | Architecture Type: Open Weights
-- Parameters: 501B total, 23B active (MoE) | Context Window: 1M tokens | License: Open weights (see Hugging Face)
+### Ripple-65B Preview (Ricursive Intelligence)
+- Model Detail Page: https://nextvector.rhasan.online/models/model-ripple-65b-preview
+- Release Date: November 2026 | Architecture Type: Open Weights
+- Parameters: 65B | Context Window: 128K tokens | License: Open weights (see Hugging Face)
 - arena.ai text leaderboard: Unranked (not on Arena)
-- API list price (input / output per 1M tokens): $0.30 / $1.00
-- Summary: Open Weights model from Reflection AI, listed October 2026. $0.30 input / $1.00 output per 1M tokens. 1M tokens context.
-- Sources: https://openrouter.ai/reflection/beam-1.0-501b-a23b, https://huggingface.co/reflection/Beam-1.0-501B-A23B
+- API list price (input / output per 1M tokens): $0.20 / $0.60
+- Summary: Open Weights model from Ricursive Intelligence, listed November 2026. $0.20 input / $0.60 output per 1M tokens. 128K tokens context.
+- Sources: https://openrouter.ai/ricursiveai/ripple-65b-preview, https://huggingface.co/ricursiveAI/Ripple-65B-Preview
 
 ### Glimpse (Elorian)
 - Model Detail Page: https://nextvector.rhasan.online/models/model-elorian-glimpse

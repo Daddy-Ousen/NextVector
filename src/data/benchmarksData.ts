@@ -1119,33 +1119,60 @@ export const OSWORLD_ALL_RUNS_ENTRIES: LeaderboardEntry[] = [
 export const PRICE_PERFORMANCE_LEADERBOARD_ENTRIES: LeaderboardEntry[] = [
   {
     "rank": 1,
-    "modelName": "Gemini 4 Argon",
-    "developer": "Google DeepMind",
-    "score": 1528,
+    "modelName": "GPT-6.3 Astra",
+    "developer": "OpenAI",
+    "score": 1546,
     "date": "Dec 2026",
-    "modelId": "model-gemini-4-argon",
-    "costPerRun": "$8.00 / 1M blended"
+    "modelId": "model-gpt-6-3-astra",
+    "costPerRun": "$16.00 / 1M blended"
   },
   {
     "rank": 2,
+    "modelName": "Gemini 4 Carbon",
+    "developer": "Google DeepMind",
+    "score": 1538,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-carbon",
+    "costPerRun": "$8.00 / 1M blended"
+  },
+  {
+    "rank": 3,
+    "modelName": "Gemini 4 Neon",
+    "developer": "Google DeepMind",
+    "score": 1521,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-neon",
+    "costPerRun": "$6.00 / 1M blended"
+  },
+  {
+    "rank": 4,
+    "modelName": "Gemini 4 Hydrogen",
+    "developer": "Google DeepMind",
+    "score": 1507,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-hydrogen",
+    "costPerRun": "$3.00 / 1M blended"
+  },
+  {
+    "rank": 5,
     "modelName": "Gemini 3.8 Flash",
     "developer": "Google DeepMind",
-    "score": 1501,
+    "score": 1499,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-8-flash",
     "costPerRun": "$1.50 / 1M blended"
   },
   {
-    "rank": 3,
+    "rank": 6,
     "modelName": "MiMo-V2.6-Pro",
     "developer": "Xiaomi AI",
-    "score": 1493,
+    "score": 1492,
     "date": "Dec 2026",
     "modelId": "model-mimo-v2-6-pro",
     "costPerRun": "$0.54 / 1M blended"
   },
   {
-    "rank": 4,
+    "rank": 7,
     "modelName": "DeepSeek-V4.1-Flash",
     "developer": "DeepSeek",
     "score": 1475,
@@ -1154,25 +1181,16 @@ export const PRICE_PERFORMANCE_LEADERBOARD_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.16 / 1M blended"
   },
   {
-    "rank": 5,
+    "rank": 8,
     "modelName": "GLM-5.3-Flash",
     "developer": "Zhipu AI",
-    "score": 1472,
+    "score": 1470,
     "date": "Dec 2026",
     "modelId": "model-glm-5-3-flash",
     "costPerRun": "$0.12 / 1M blended"
   },
   {
-    "rank": 6,
-    "modelName": "Gemma 4 26B-A4B",
-    "developer": "Google DeepMind",
-    "score": 1434,
-    "date": "Dec 2026",
-    "modelId": "model-gemma-4-26b-a4b",
-    "costPerRun": "$0.11 / 1M blended"
-  },
-  {
-    "rank": 7,
+    "rank": 9,
     "modelName": "DeepSeek-V4-Flash",
     "developer": "DeepSeek",
     "score": 1432,
@@ -1181,7 +1199,7 @@ export const PRICE_PERFORMANCE_LEADERBOARD_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.11 / 1M blended"
   },
   {
-    "rank": 8,
+    "rank": 10,
     "modelName": "gpt-oss-20b",
     "developer": "OpenAI",
     "score": 1288,
@@ -1194,43 +1212,91 @@ export const PRICE_PERFORMANCE_LEADERBOARD_ENTRIES: LeaderboardEntry[] = [
 export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
   {
     "rank": 1,
-    "modelName": "Gemini 4 Argon",
-    "developer": "Google DeepMind",
-    "score": 1528,
+    "modelName": "GPT-6.3 Astra",
+    "developer": "OpenAI",
+    "score": 1546,
     "date": "Dec 2026",
-    "modelId": "model-gemini-4-argon",
-    "costPerRun": "$8.00 / 1M blended",
+    "modelId": "model-gpt-6-3-astra",
+    "costPerRun": "$16.00 / 1M blended",
     "note": "on frontier"
   },
   {
     "rank": 2,
+    "modelName": "Gemini 4 Carbon",
+    "developer": "Google DeepMind",
+    "score": 1538,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-carbon",
+    "costPerRun": "$8.00 / 1M blended",
+    "note": "on frontier"
+  },
+  {
+    "rank": 3,
+    "modelName": "Gemini 4 Argon",
+    "developer": "Google DeepMind",
+    "score": 1531,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-argon",
+    "costPerRun": "$8.00 / 1M blended"
+  },
+  {
+    "rank": 4,
+    "modelName": "Gemini 4 Neon",
+    "developer": "Google DeepMind",
+    "score": 1521,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-neon",
+    "costPerRun": "$6.00 / 1M blended",
+    "note": "on frontier"
+  },
+  {
+    "rank": 5,
     "modelName": "Claude Opus 5.5",
     "developer": "Anthropic",
-    "score": 1514,
+    "score": 1511,
     "date": "Dec 2026",
     "modelId": "model-claude-opus-5-5",
     "costPerRun": "$8.00 / 1M blended"
   },
   {
-    "rank": 3,
+    "rank": 6,
     "modelName": "Claude Fable 5.1",
     "developer": "Anthropic",
-    "score": 1512,
+    "score": 1510,
     "date": "Dec 2026",
     "modelId": "model-claude-fable-5-1",
     "costPerRun": "$20.00 / 1M blended"
   },
   {
-    "rank": 4,
+    "rank": 7,
+    "modelName": "Gemini 4 Hydrogen",
+    "developer": "Google DeepMind",
+    "score": 1507,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-hydrogen",
+    "costPerRun": "$3.00 / 1M blended",
+    "note": "on frontier"
+  },
+  {
+    "rank": 8,
     "modelName": "Claude Opus 5",
     "developer": "Anthropic",
-    "score": 1502,
+    "score": 1506,
     "date": "Dec 2026",
     "modelId": "model-claude-opus-5",
     "costPerRun": "$10.00 / 1M blended"
   },
   {
-    "rank": 5,
+    "rank": 9,
+    "modelName": "Muse Wonder",
+    "developer": "Meta AI",
+    "score": 1505,
+    "date": "Dec 2026",
+    "modelId": "model-muse-wonder",
+    "costPerRun": "$8.00 / 1M blended"
+  },
+  {
+    "rank": 10,
     "modelName": "Claude Opus 4.6",
     "developer": "Anthropic",
     "score": 1502,
@@ -1239,36 +1305,36 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$10.00 / 1M blended"
   },
   {
-    "rank": 6,
+    "rank": 11,
     "modelName": "Gemini 3.8 Flash",
     "developer": "Google DeepMind",
-    "score": 1501,
+    "score": 1499,
     "date": "Dec 2026",
     "modelId": "model-gemini-3-8-flash",
     "costPerRun": "$1.50 / 1M blended",
     "note": "on frontier"
   },
   {
-    "rank": 7,
+    "rank": 12,
     "modelName": "MiMo-V2.6-Pro",
     "developer": "Xiaomi AI",
-    "score": 1493,
+    "score": 1492,
     "date": "Dec 2026",
     "modelId": "model-mimo-v2-6-pro",
     "costPerRun": "$0.54 / 1M blended",
     "note": "on frontier"
   },
   {
-    "rank": 8,
+    "rank": 13,
     "modelName": "Muse Spark 1.3",
     "developer": "Meta AI",
-    "score": 1493,
+    "score": 1492,
     "date": "Dec 2026",
     "modelId": "model-muse-spark-1-3",
     "costPerRun": "$2.00 / 1M blended"
   },
   {
-    "rank": 9,
+    "rank": 14,
     "modelName": "Claude Fable 5",
     "developer": "Anthropic",
     "score": 1492,
@@ -1277,7 +1343,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$20.00 / 1M blended"
   },
   {
-    "rank": 10,
+    "rank": 15,
+    "modelName": "Gemini 3.7 Flash",
+    "developer": "Google DeepMind",
+    "score": 1490,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-3-7-flash",
+    "costPerRun": "$1.50 / 1M blended"
+  },
+  {
+    "rank": 16,
     "modelName": "Claude Opus 4.7",
     "developer": "Anthropic",
     "score": 1490,
@@ -1286,34 +1361,25 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$10.00 / 1M blended"
   },
   {
-    "rank": 11,
-    "modelName": "Gemini 3.7 Flash",
-    "developer": "Google DeepMind",
-    "score": 1489,
-    "date": "Dec 2026",
-    "modelId": "model-gemini-3-7-flash",
-    "costPerRun": "$1.50 / 1M blended"
-  },
-  {
-    "rank": 12,
+    "rank": 17,
     "modelName": "Qwen3.8 Max",
     "developer": "Alibaba Cloud",
-    "score": 1485,
+    "score": 1486,
     "date": "Dec 2026",
     "modelId": "model-qwen3-8-max",
     "costPerRun": "$3.00 / 1M blended"
   },
   {
-    "rank": 13,
+    "rank": 18,
     "modelName": "Muse Spark 1.2",
     "developer": "Meta AI",
-    "score": 1484,
+    "score": 1485,
     "date": "Dec 2026",
     "modelId": "model-muse-spark-1-2",
     "costPerRun": "$2.00 / 1M blended"
   },
   {
-    "rank": 14,
+    "rank": 19,
     "modelName": "Gemini 3.5 Flash",
     "developer": "Google DeepMind",
     "score": 1483,
@@ -1322,7 +1388,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$3.38 / 1M blended"
   },
   {
-    "rank": 15,
+    "rank": 20,
+    "modelName": "Claude Fable 5.2",
+    "developer": "Anthropic",
+    "score": 1481,
+    "date": "Dec 2026",
+    "modelId": "model-claude-fable-5-2",
+    "costPerRun": "$16.00 / 1M blended"
+  },
+  {
+    "rank": 21,
     "modelName": "Gemini 3.1 Pro",
     "developer": "Google DeepMind",
     "score": 1480,
@@ -1331,7 +1406,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.50 / 1M blended"
   },
   {
-    "rank": 16,
+    "rank": 22,
     "modelName": "Gemini 3 Pro",
     "developer": "Google DeepMind",
     "score": 1480,
@@ -1340,7 +1415,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.50 / 1M blended"
   },
   {
-    "rank": 17,
+    "rank": 23,
     "modelName": "Gemini 3.6 Flash",
     "developer": "Google DeepMind",
     "score": 1479,
@@ -1349,7 +1424,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.50 / 1M blended"
   },
   {
-    "rank": 18,
+    "rank": 24,
     "modelName": "Muse Spark 1.1",
     "developer": "Meta AI",
     "score": 1479,
@@ -1358,7 +1433,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$2.00 / 1M blended"
   },
   {
-    "rank": 19,
+    "rank": 25,
     "modelName": "GPT-5.2 Chat",
     "developer": "OpenAI",
     "score": 1476,
@@ -1367,7 +1442,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.81 / 1M blended"
   },
   {
-    "rank": 20,
+    "rank": 26,
     "modelName": "DeepSeek-V4.1-Flash",
     "developer": "DeepSeek",
     "score": 1475,
@@ -1377,7 +1452,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "note": "on frontier"
   },
   {
-    "rank": 21,
+    "rank": 27,
     "modelName": "GLM-5.3",
     "developer": "Zhipu AI",
     "score": 1475,
@@ -1386,7 +1461,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.40 / 1M blended"
   },
   {
-    "rank": 22,
+    "rank": 28,
     "modelName": "Qwen3.7 Max",
     "developer": "Alibaba Cloud",
     "score": 1475,
@@ -1395,7 +1470,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$2.21 / 1M blended"
   },
   {
-    "rank": 23,
+    "rank": 29,
     "modelName": "Kimi K3",
     "developer": "Moonshot AI",
     "score": 1475,
@@ -1404,7 +1479,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.12 / 1M blended"
   },
   {
-    "rank": 24,
+    "rank": 30,
     "modelName": "Claude Opus 4.5",
     "developer": "Anthropic",
     "score": 1474,
@@ -1413,17 +1488,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$10.00 / 1M blended"
   },
   {
-    "rank": 25,
-    "modelName": "GLM-5.3-Flash",
-    "developer": "Zhipu AI",
-    "score": 1472,
-    "date": "Dec 2026",
-    "modelId": "model-glm-5-3-flash",
-    "costPerRun": "$0.12 / 1M blended",
-    "note": "on frontier"
-  },
-  {
-    "rank": 26,
+    "rank": 31,
     "modelName": "GPT-5.5",
     "developer": "OpenAI",
     "score": 1471,
@@ -1432,16 +1497,26 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$11.25 / 1M blended"
   },
   {
-    "rank": 27,
-    "modelName": "GLM-5.2",
+    "rank": 32,
+    "modelName": "GLM-5.3-Flash",
     "developer": "Zhipu AI",
     "score": 1470,
+    "date": "Dec 2026",
+    "modelId": "model-glm-5-3-flash",
+    "costPerRun": "$0.12 / 1M blended",
+    "note": "on frontier"
+  },
+  {
+    "rank": 33,
+    "modelName": "GLM-5.2",
+    "developer": "Zhipu AI",
+    "score": 1469,
     "date": "Dec 2026",
     "modelId": "model-glm-5-2",
     "costPerRun": "$1.07 / 1M blended"
   },
   {
-    "rank": 28,
+    "rank": 34,
     "modelName": "Claude Sonnet 5.5",
     "developer": "Anthropic",
     "score": 1469,
@@ -1450,7 +1525,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.00 / 1M blended"
   },
   {
-    "rank": 29,
+    "rank": 35,
     "modelName": "GPT-5.4",
     "developer": "OpenAI",
     "score": 1469,
@@ -1459,7 +1534,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$5.62 / 1M blended"
   },
   {
-    "rank": 30,
+    "rank": 36,
     "modelName": "ERNIE 5.1",
     "developer": "Baidu",
     "score": 1468,
@@ -1468,7 +1543,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.06 / 1M blended"
   },
   {
-    "rank": 31,
+    "rank": 37,
+    "modelName": "Muse Ember",
+    "developer": "Meta AI",
+    "score": 1466,
+    "date": "Dec 2026",
+    "modelId": "model-muse-ember",
+    "costPerRun": "$0.20 / 1M blended"
+  },
+  {
+    "rank": 38,
     "modelName": "Gemini 3 Flash",
     "developer": "Google DeepMind",
     "score": 1466,
@@ -1477,7 +1561,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.12 / 1M blended"
   },
   {
-    "rank": 32,
+    "rank": 39,
     "modelName": "MiMo-V2.5-Pro",
     "developer": "Xiaomi AI",
     "score": 1464,
@@ -1486,7 +1570,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.54 / 1M blended"
   },
   {
-    "rank": 33,
+    "rank": 40,
     "modelName": "GLM-5.1",
     "developer": "Zhipu AI",
     "score": 1462,
@@ -1495,7 +1579,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.44 / 1M blended"
   },
   {
-    "rank": 34,
+    "rank": 41,
     "modelName": "Claude Opus 4.8",
     "developer": "Anthropic",
     "score": 1462,
@@ -1504,7 +1588,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$10.00 / 1M blended"
   },
   {
-    "rank": 35,
+    "rank": 42,
+    "modelName": "Kimi K3.1 Pro",
+    "developer": "Moonshot AI",
+    "score": 1460,
+    "date": "Dec 2026",
+    "modelId": "model-kimi-k3-1-pro",
+    "costPerRun": "$2.18 / 1M blended"
+  },
+  {
+    "rank": 43,
     "modelName": "Gemini 2.5 Pro",
     "developer": "Google DeepMind",
     "score": 1458,
@@ -1513,7 +1606,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$3.44 / 1M blended"
   },
   {
-    "rank": 36,
+    "rank": 44,
     "modelName": "Claude Sonnet 4.6",
     "developer": "Anthropic",
     "score": 1458,
@@ -1522,16 +1615,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$6.00 / 1M blended"
   },
   {
-    "rank": 37,
+    "rank": 45,
     "modelName": "GPT-5.6 Sol",
     "developer": "OpenAI",
-    "score": 1457,
+    "score": 1458,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-6-sol",
     "costPerRun": "$11.25 / 1M blended"
   },
   {
-    "rank": 38,
+    "rank": 46,
     "modelName": "Kimi K2.6",
     "developer": "Moonshot AI",
     "score": 1456,
@@ -1540,7 +1633,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.34 / 1M blended"
   },
   {
-    "rank": 39,
+    "rank": 47,
     "modelName": "Claude Sonnet 4.5",
     "developer": "Anthropic",
     "score": 1456,
@@ -1549,7 +1642,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$6.00 / 1M blended"
   },
   {
-    "rank": 40,
+    "rank": 48,
     "modelName": "Qwen3.7-Plus",
     "developer": "Alibaba Cloud",
     "score": 1454,
@@ -1558,16 +1651,25 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.56 / 1M blended"
   },
   {
-    "rank": 41,
+    "rank": 49,
     "modelName": "DeepSeek-V4-Pro",
     "developer": "DeepSeek",
-    "score": 1451,
+    "score": 1452,
     "date": "Dec 2026",
     "modelId": "model-deepseek-v4-pro",
-    "costPerRun": "$0.85 / 1M blended"
+    "costPerRun": "$1.00 / 1M blended"
   },
   {
-    "rank": 42,
+    "rank": 50,
+    "modelName": "MiMo-V2.6-Flash",
+    "developer": "Xiaomi AI",
+    "score": 1451,
+    "date": "Dec 2026",
+    "modelId": "model-mimo-v2-6-flash",
+    "costPerRun": "$0.62 / 1M blended"
+  },
+  {
+    "rank": 51,
     "modelName": "GPT-5.3 Chat",
     "developer": "OpenAI",
     "score": 1450,
@@ -1576,7 +1678,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.81 / 1M blended"
   },
   {
-    "rank": 43,
+    "rank": 52,
     "modelName": "Claude Opus 4.1",
     "developer": "Anthropic",
     "score": 1450,
@@ -1585,7 +1687,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$30.00 / 1M blended"
   },
   {
-    "rank": 44,
+    "rank": 53,
     "modelName": "GPT-5.6 Terra",
     "developer": "OpenAI",
     "score": 1449,
@@ -1594,7 +1696,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.50 / 1M blended"
   },
   {
-    "rank": 45,
+    "rank": 54,
     "modelName": "Grok 4.5",
     "developer": "xAI",
     "score": 1448,
@@ -1603,16 +1705,25 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$3.00 / 1M blended"
   },
   {
-    "rank": 46,
+    "rank": 55,
     "modelName": "Nemotron 3 Ultra (550B A55B)",
     "developer": "NVIDIA",
     "score": 1446,
     "date": "Dec 2026",
     "modelId": "model-nemotron-3-ultra-550b-a55b",
-    "costPerRun": "$0.52 / 1M blended"
+    "costPerRun": "$0.93 / 1M blended"
   },
   {
-    "rank": 47,
+    "rank": 56,
+    "modelName": "MiniMax M4",
+    "developer": "MiniMax",
+    "score": 1446,
+    "date": "Dec 2026",
+    "modelId": "model-minimax-m4",
+    "costPerRun": "$1.38 / 1M blended"
+  },
+  {
+    "rank": 57,
     "modelName": "GLM-5",
     "developer": "Zhipu AI",
     "score": 1446,
@@ -1621,7 +1732,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.55 / 1M blended"
   },
   {
-    "rank": 48,
+    "rank": 58,
     "modelName": "GPT-6.1 Sol",
     "developer": "OpenAI",
     "score": 1446,
@@ -1630,16 +1741,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.00 / 1M blended"
   },
   {
-    "rank": 49,
+    "rank": 59,
     "modelName": "DeepSeek-V4-Pro-0813",
     "developer": "DeepSeek",
     "score": 1445,
     "date": "Dec 2026",
     "modelId": "model-deepseek-v4-pro-0813",
-    "costPerRun": "$0.91 / 1M blended"
+    "costPerRun": "$0.99 / 1M blended"
   },
   {
-    "rank": 50,
+    "rank": 60,
     "modelName": "Kimi K2.5",
     "developer": "Moonshot AI",
     "score": 1445,
@@ -1648,7 +1759,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.00 / 1M blended"
   },
   {
-    "rank": 51,
+    "rank": 61,
     "modelName": "Grok 4.20",
     "developer": "xAI",
     "score": 1445,
@@ -1657,25 +1768,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.56 / 1M blended"
   },
   {
-    "rank": 52,
-    "modelName": "Step 5 Preview",
-    "developer": "StepFun",
+    "rank": 62,
+    "modelName": "GPT-6 Astra",
+    "developer": "OpenAI",
     "score": 1444,
     "date": "Dec 2026",
-    "modelId": "model-step-5-preview",
-    "costPerRun": "$1.43 / 1M blended"
+    "modelId": "model-gpt-6-astra",
+    "costPerRun": "$20.00 / 1M blended"
   },
   {
-    "rank": 53,
-    "modelName": "Inkling",
-    "developer": "Thinking Machines Lab",
-    "score": 1444,
-    "date": "Dec 2026",
-    "modelId": "model-inkling",
-    "costPerRun": "$2.15 / 1M blended"
-  },
-  {
-    "rank": 54,
+    "rank": 63,
     "modelName": "Gemma 4 31B",
     "developer": "Google DeepMind",
     "score": 1443,
@@ -1684,16 +1786,43 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.25 / 1M blended"
   },
   {
-    "rank": 55,
+    "rank": 64,
+    "modelName": "Step 5 Preview",
+    "developer": "StepFun",
+    "score": 1443,
+    "date": "Dec 2026",
+    "modelId": "model-step-5-preview",
+    "costPerRun": "$1.43 / 1M blended"
+  },
+  {
+    "rank": 65,
+    "modelName": "Inkling",
+    "developer": "Thinking Machines Lab",
+    "score": 1443,
+    "date": "Dec 2026",
+    "modelId": "model-inkling",
+    "costPerRun": "$2.15 / 1M blended"
+  },
+  {
+    "rank": 66,
     "modelName": "GPT-5.1",
     "developer": "OpenAI",
-    "score": 1442,
+    "score": 1443,
     "date": "Dec 2026",
     "modelId": "model-gpt-5-1",
     "costPerRun": "$3.44 / 1M blended"
   },
   {
-    "rank": 56,
+    "rank": 67,
+    "modelName": "Hy3",
+    "developer": "Tencent Hunyuan",
+    "score": 1442,
+    "date": "Dec 2026",
+    "modelId": "model-hy3",
+    "costPerRun": "$0.23 / 1M blended"
+  },
+  {
+    "rank": 68,
     "modelName": "Claude Sonnet 5",
     "developer": "Anthropic",
     "score": 1442,
@@ -1702,25 +1831,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.00 / 1M blended"
   },
   {
-    "rank": 57,
-    "modelName": "GPT-6 Astra",
-    "developer": "OpenAI",
-    "score": 1441,
-    "date": "Dec 2026",
-    "modelId": "model-gpt-6-astra",
-    "costPerRun": "$20.00 / 1M blended"
-  },
-  {
-    "rank": 58,
-    "modelName": "Hy3",
-    "developer": "Tencent Hunyuan",
-    "score": 1440,
-    "date": "Dec 2026",
-    "modelId": "model-hy3",
-    "costPerRun": "$0.23 / 1M blended"
-  },
-  {
-    "rank": 59,
+    "rank": 69,
     "modelName": "GLM-4.6",
     "developer": "Zhipu AI",
     "score": 1440,
@@ -1729,7 +1840,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.88 / 1M blended"
   },
   {
-    "rank": 60,
+    "rank": 70,
     "modelName": "Qwen3.8-27B",
     "developer": "Alibaba Cloud",
     "score": 1438,
@@ -1738,7 +1849,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.40 / 1M blended"
   },
   {
-    "rank": 61,
+    "rank": 71,
     "modelName": "Qwen3.5-397B-A17B",
     "developer": "Alibaba Cloud",
     "score": 1438,
@@ -1747,7 +1858,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.35 / 1M blended"
   },
   {
-    "rank": 62,
+    "rank": 72,
     "modelName": "GLM-5V-Turbo",
     "developer": "Zhipu AI",
     "score": 1438,
@@ -1756,7 +1867,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.90 / 1M blended"
   },
   {
-    "rank": 63,
+    "rank": 73,
     "modelName": "Qwen3.6 Plus",
     "developer": "Alibaba Cloud",
     "score": 1436,
@@ -1765,7 +1876,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.73 / 1M blended"
   },
   {
-    "rank": 64,
+    "rank": 74,
+    "modelName": "GLM-4.7",
+    "developer": "Zhipu AI",
+    "score": 1436,
+    "date": "Dec 2026",
+    "modelId": "model-glm-4-7",
+    "costPerRun": "$0.74 / 1M blended"
+  },
+  {
+    "rank": 75,
     "modelName": "MiMo-V2-Pro",
     "developer": "Xiaomi AI",
     "score": 1436,
@@ -1774,7 +1894,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.65 / 1M blended"
   },
   {
-    "rank": 65,
+    "rank": 76,
+    "modelName": "Gemma 4 26B-A4B",
+    "developer": "Google DeepMind",
+    "score": 1435,
+    "date": "Dec 2026",
+    "modelId": "model-gemma-4-26b-a4b",
+    "costPerRun": "$0.14 / 1M blended"
+  },
+  {
+    "rank": 77,
     "modelName": "Gemini 3.5 Flash-Lite",
     "developer": "Google DeepMind",
     "score": 1435,
@@ -1783,26 +1912,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.85 / 1M blended"
   },
   {
-    "rank": 66,
-    "modelName": "GLM-4.7",
-    "developer": "Zhipu AI",
-    "score": 1435,
-    "date": "Dec 2026",
-    "modelId": "model-glm-4-7",
-    "costPerRun": "$1.00 / 1M blended"
-  },
-  {
-    "rank": 67,
-    "modelName": "Gemma 4 26B-A4B",
-    "developer": "Google DeepMind",
-    "score": 1434,
-    "date": "Dec 2026",
-    "modelId": "model-gemma-4-26b-a4b",
-    "costPerRun": "$0.11 / 1M blended",
-    "note": "on frontier"
-  },
-  {
-    "rank": 68,
+    "rank": 78,
     "modelName": "DeepSeek-V4-Flash",
     "developer": "DeepSeek",
     "score": 1432,
@@ -1812,7 +1922,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "note": "on frontier"
   },
   {
-    "rank": 69,
+    "rank": 79,
     "modelName": "GPT-5.6 Luna",
     "developer": "OpenAI",
     "score": 1431,
@@ -1821,7 +1931,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.45 / 1M blended"
   },
   {
-    "rank": 70,
+    "rank": 80,
     "modelName": "GLM-4.5",
     "developer": "Zhipu AI",
     "score": 1430,
@@ -1830,7 +1940,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.00 / 1M blended"
   },
   {
-    "rank": 71,
+    "rank": 81,
     "modelName": "Grok 4.6",
     "developer": "xAI",
     "score": 1430,
@@ -1839,7 +1949,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$3.00 / 1M blended"
   },
   {
-    "rank": 72,
+    "rank": 82,
     "modelName": "Mistral Large 3",
     "developer": "Mistral AI",
     "score": 1429,
@@ -1848,7 +1958,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.75 / 1M blended"
   },
   {
-    "rank": 73,
+    "rank": 83,
     "modelName": "MiMo-V2.5",
     "developer": "Xiaomi AI",
     "score": 1428,
@@ -1857,16 +1967,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.18 / 1M blended"
   },
   {
-    "rank": 74,
-    "modelName": "MiniMax M3",
-    "developer": "MiniMax",
-    "score": 1426,
-    "date": "Dec 2026",
-    "modelId": "model-minimax-m3",
-    "costPerRun": "$0.52 / 1M blended"
-  },
-  {
-    "rank": 75,
+    "rank": 84,
     "modelName": "Grok 3",
     "developer": "xAI",
     "score": 1426,
@@ -1875,7 +1976,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$6.00 / 1M blended"
   },
   {
-    "rank": 76,
+    "rank": 85,
     "modelName": "Claude Opus 4",
     "developer": "Anthropic",
     "score": 1426,
@@ -1884,7 +1985,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$30.00 / 1M blended"
   },
   {
-    "rank": 77,
+    "rank": 86,
     "modelName": "DeepSeek-V3.2-Exp",
     "developer": "DeepSeek",
     "score": 1425,
@@ -1893,7 +1994,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.30 / 1M blended"
   },
   {
-    "rank": 78,
+    "rank": 87,
     "modelName": "DeepSeek-V3.2",
     "developer": "DeepSeek",
     "score": 1425,
@@ -1902,7 +2003,34 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.32 / 1M blended"
   },
   {
-    "rank": 79,
+    "rank": 88,
+    "modelName": "MiniMax M3",
+    "developer": "MiniMax",
+    "score": 1425,
+    "date": "Dec 2026",
+    "modelId": "model-minimax-m3",
+    "costPerRun": "$0.52 / 1M blended"
+  },
+  {
+    "rank": 89,
+    "modelName": "GPT-6.1 Terra",
+    "developer": "OpenAI",
+    "score": 1424,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-1-terra",
+    "costPerRun": "$2.00 / 1M blended"
+  },
+  {
+    "rank": 90,
+    "modelName": "Beam 1.0 (501B A23B)",
+    "developer": "Reflection AI",
+    "score": 1423,
+    "date": "Dec 2026",
+    "modelId": "model-beam-1-0-501b-a23b",
+    "costPerRun": "$0.47 / 1M blended"
+  },
+  {
+    "rank": 91,
     "modelName": "MiMo-V2-Omni",
     "developer": "Xiaomi AI",
     "score": 1423,
@@ -1911,7 +2039,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.88 / 1M blended"
   },
   {
-    "rank": 80,
+    "rank": 92,
     "modelName": "GPT-5.5 Instant",
     "developer": "OpenAI",
     "score": 1419,
@@ -1920,7 +2048,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$11.25 / 1M blended"
   },
   {
-    "rank": 81,
+    "rank": 93,
     "modelName": "Qwen3.5-122B-A10B",
     "developer": "Alibaba Cloud",
     "score": 1418,
@@ -1929,7 +2057,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.72 / 1M blended"
   },
   {
-    "rank": 82,
+    "rank": 94,
     "modelName": "Gemini 3.1 Flash-Lite",
     "developer": "Google DeepMind",
     "score": 1416,
@@ -1938,7 +2066,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.56 / 1M blended"
   },
   {
-    "rank": 83,
+    "rank": 95,
+    "modelName": "Mistral Large 4",
+    "developer": "Mistral AI",
+    "score": 1416,
+    "date": "Dec 2026",
+    "modelId": "model-mistral-large-4",
+    "costPerRun": "$1.05 / 1M blended"
+  },
+  {
+    "rank": 96,
     "modelName": "GPT-5.2",
     "developer": "OpenAI",
     "score": 1416,
@@ -1947,7 +2084,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$4.81 / 1M blended"
   },
   {
-    "rank": 84,
+    "rank": 97,
     "modelName": "Qwen3-235B-A22B-Thinking-2507",
     "developer": "Alibaba Cloud",
     "score": 1415,
@@ -1956,7 +2093,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.21 / 1M blended"
   },
   {
-    "rank": 85,
+    "rank": 98,
+    "modelName": "GPT-6.2 Sol",
+    "developer": "OpenAI",
+    "score": 1415,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-2-sol",
+    "costPerRun": "$4.00 / 1M blended"
+  },
+  {
+    "rank": 99,
     "modelName": "Inkling Small",
     "developer": "Thinking Machines Lab",
     "score": 1414,
@@ -1965,7 +2111,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.64 / 1M blended"
   },
   {
-    "rank": 86,
+    "rank": 100,
     "modelName": "Kimi K2 Thinking",
     "developer": "Moonshot AI",
     "score": 1414,
@@ -1974,16 +2120,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.00 / 1M blended"
   },
   {
-    "rank": 87,
-    "modelName": "Mistral Large 4",
-    "developer": "Mistral AI",
-    "score": 1414,
-    "date": "Dec 2026",
-    "modelId": "model-mistral-large-4",
-    "costPerRun": "$1.05 / 1M blended"
-  },
-  {
-    "rank": 88,
+    "rank": 101,
     "modelName": "GPT-5.4 mini",
     "developer": "OpenAI",
     "score": 1412,
@@ -1992,7 +2129,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.69 / 1M blended"
   },
   {
-    "rank": 89,
+    "rank": 102,
     "modelName": "Grok 4",
     "developer": "xAI",
     "score": 1411,
@@ -2001,7 +2138,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.56 / 1M blended"
   },
   {
-    "rank": 90,
+    "rank": 103,
     "modelName": "o3",
     "developer": "OpenAI",
     "score": 1410,
@@ -2010,7 +2147,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$3.50 / 1M blended"
   },
   {
-    "rank": 91,
+    "rank": 104,
     "modelName": "Qwen3.5-27B",
     "developer": "Alibaba Cloud",
     "score": 1409,
@@ -2019,7 +2156,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.84 / 1M blended"
   },
   {
-    "rank": 92,
+    "rank": 105,
     "modelName": "GPT-5",
     "developer": "OpenAI",
     "score": 1406,
@@ -2028,7 +2165,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$3.44 / 1M blended"
   },
   {
-    "rank": 93,
+    "rank": 106,
+    "modelName": "GPT-6.2 Astra",
+    "developer": "OpenAI",
+    "score": 1406,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-2-astra",
+    "costPerRun": "$16.00 / 1M blended"
+  },
+  {
+    "rank": 107,
     "modelName": "MiniMax M2.7",
     "developer": "MiniMax",
     "score": 1405,
@@ -2037,7 +2183,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.90 / 1M blended"
   },
   {
-    "rank": 94,
+    "rank": 108,
     "modelName": "Step-3.5-Flash",
     "developer": "StepFun",
     "score": 1403,
@@ -2046,34 +2192,43 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.15 / 1M blended"
   },
   {
-    "rank": 95,
+    "rank": 109,
+    "modelName": "Inkling 2 Small",
+    "developer": "Thinking Machines Lab",
+    "score": 1402,
+    "date": "Dec 2026",
+    "modelId": "model-inkling-2-small",
+    "costPerRun": "$0.24 / 1M blended"
+  },
+  {
+    "rank": 110,
+    "modelName": "Claude Haiku 5.5",
+    "developer": "Anthropic",
+    "score": 1399,
+    "date": "Dec 2026",
+    "modelId": "model-claude-haiku-5-5",
+    "costPerRun": "$0.20 / 1M blended"
+  },
+  {
+    "rank": 111,
     "modelName": "Grok 4.7",
     "developer": "xAI",
-    "score": 1401,
+    "score": 1399,
     "date": "Dec 2026",
     "modelId": "model-grok-4-7",
     "costPerRun": "$3.00 / 1M blended"
   },
   {
-    "rank": 96,
-    "modelName": "Grok 4 Fast",
-    "developer": "xAI",
-    "score": 1400,
-    "date": "Dec 2026",
-    "modelId": "model-grok-4-fast",
-    "costPerRun": "$0.28 / 1M blended"
-  },
-  {
-    "rank": 97,
+    "rank": 112,
     "modelName": "GPT-6 Sol",
     "developer": "OpenAI",
-    "score": 1398,
+    "score": 1399,
     "date": "Dec 2026",
     "modelId": "model-gpt-6-sol",
     "costPerRun": "$4.00 / 1M blended"
   },
   {
-    "rank": 98,
+    "rank": 113,
     "modelName": "Grok 4.3",
     "developer": "xAI",
     "score": 1397,
@@ -2082,34 +2237,25 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.56 / 1M blended"
   },
   {
-    "rank": 99,
+    "rank": 114,
     "modelName": "Claude Haiku 4.5",
     "developer": "Anthropic",
-    "score": 1397,
+    "score": 1396,
     "date": "Dec 2026",
     "modelId": "model-claude-haiku-4-5",
     "costPerRun": "$2.00 / 1M blended"
   },
   {
-    "rank": 100,
-    "modelName": "MiMo-V2-Flash",
-    "developer": "Xiaomi AI",
-    "score": 1395,
-    "date": "Dec 2026",
-    "modelId": "model-mimo-v2-flash",
-    "costPerRun": "$0.15 / 1M blended"
-  },
-  {
-    "rank": 101,
+    "rank": 115,
     "modelName": "Qwen3.5-35B-A3B",
     "developer": "Alibaba Cloud",
     "score": 1395,
     "date": "Dec 2026",
     "modelId": "model-qwen3-5-35b-a3b",
-    "costPerRun": "$0.35 / 1M blended"
+    "costPerRun": "$0.24 / 1M blended"
   },
   {
-    "rank": 102,
+    "rank": 116,
     "modelName": "MiniMax M2.1",
     "developer": "MiniMax",
     "score": 1392,
@@ -2118,25 +2264,25 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.52 / 1M blended"
   },
   {
-    "rank": 103,
-    "modelName": "GPT-6 Luna",
-    "developer": "OpenAI",
-    "score": 1391,
-    "date": "Dec 2026",
-    "modelId": "model-gpt-6-luna",
-    "costPerRun": "$0.20 / 1M blended"
-  },
-  {
-    "rank": 104,
+    "rank": 117,
     "modelName": "Muse Glimmer 30B",
     "developer": "Meta AI",
-    "score": 1389,
+    "score": 1390,
     "date": "Dec 2026",
     "modelId": "model-muse-glimmer-30b",
     "costPerRun": "$0.32 / 1M blended"
   },
   {
-    "rank": 105,
+    "rank": 118,
+    "modelName": "GPT-6 Luna",
+    "developer": "OpenAI",
+    "score": 1389,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-luna",
+    "costPerRun": "$0.20 / 1M blended"
+  },
+  {
+    "rank": 119,
     "modelName": "Solar Pro 4",
     "developer": "Upstage",
     "score": 1388,
@@ -2145,7 +2291,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.26 / 1M blended"
   },
   {
-    "rank": 106,
+    "rank": 120,
     "modelName": "GPT-5 mini",
     "developer": "OpenAI",
     "score": 1374,
@@ -2154,7 +2300,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.69 / 1M blended"
   },
   {
-    "rank": 107,
+    "rank": 121,
     "modelName": "Grok 3 Mini",
     "developer": "xAI",
     "score": 1370,
@@ -2163,7 +2309,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.51 / 1M blended"
   },
   {
-    "rank": 108,
+    "rank": 122,
     "modelName": "gpt-oss-120b",
     "developer": "OpenAI",
     "score": 1365,
@@ -2172,7 +2318,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.16 / 1M blended"
   },
   {
-    "rank": 109,
+    "rank": 123,
     "modelName": "MiniMax M2.5",
     "developer": "MiniMax",
     "score": 1359,
@@ -2181,7 +2327,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.52 / 1M blended"
   },
   {
-    "rank": 110,
+    "rank": 124,
     "modelName": "o4-mini",
     "developer": "OpenAI",
     "score": 1353,
@@ -2190,7 +2336,16 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$1.93 / 1M blended"
   },
   {
-    "rank": 111,
+    "rank": 125,
+    "modelName": "Inkling 2 Mini",
+    "developer": "Thinking Machines Lab",
+    "score": 1344,
+    "date": "Dec 2026",
+    "modelId": "model-inkling-2-mini",
+    "costPerRun": "$0.13 / 1M blended"
+  },
+  {
+    "rank": 126,
     "modelName": "MiniMax M2",
     "developer": "MiniMax",
     "score": 1340,
@@ -2199,7 +2354,7 @@ export const PRICE_ALL_PRICED_ENTRIES: LeaderboardEntry[] = [
     "costPerRun": "$0.52 / 1M blended"
   },
   {
-    "rank": 112,
+    "rank": 127,
     "modelName": "gpt-oss-20b",
     "developer": "OpenAI",
     "score": 1288,
@@ -2228,20 +2383,28 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": true
   },
   {
-    "modelId": "model-gemma-4-26b-a4b",
-    "modelName": "Gemma 4 26B-A4B",
-    "developer": "Google DeepMind",
-    "price": 0.1147,
-    "score": 1434,
-    "frontier": true
-  },
-  {
     "modelId": "model-glm-5-3-flash",
     "modelName": "GLM-5.3-Flash",
     "developer": "Zhipu AI",
     "price": 0.1155,
-    "score": 1472,
+    "score": 1470,
     "frontier": true
+  },
+  {
+    "modelId": "model-inkling-2-mini",
+    "modelName": "Inkling 2 Mini",
+    "developer": "Thinking Machines Lab",
+    "price": 0.1312,
+    "score": 1344,
+    "frontier": false
+  },
+  {
+    "modelId": "model-gemma-4-26b-a4b",
+    "modelName": "Gemma 4 26B-A4B",
+    "developer": "Google DeepMind",
+    "price": 0.135,
+    "score": 1435,
+    "frontier": false
   },
   {
     "modelId": "model-step-3-5-flash",
@@ -2249,14 +2412,6 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "developer": "StepFun",
     "price": 0.15,
     "score": 1403,
-    "frontier": false
-  },
-  {
-    "modelId": "model-mimo-v2-flash",
-    "modelName": "MiMo-V2-Flash",
-    "developer": "Xiaomi AI",
-    "price": 0.15,
-    "score": 1395,
     "frontier": false
   },
   {
@@ -2284,11 +2439,27 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-muse-ember",
+    "modelName": "Muse Ember",
+    "developer": "Meta AI",
+    "price": 0.2,
+    "score": 1466,
+    "frontier": false
+  },
+  {
+    "modelId": "model-claude-haiku-5-5",
+    "modelName": "Claude Haiku 5.5",
+    "developer": "Anthropic",
+    "price": 0.2,
+    "score": 1399,
+    "frontier": false
+  },
+  {
     "modelId": "model-gpt-6-luna",
     "modelName": "GPT-6 Luna",
     "developer": "OpenAI",
     "price": 0.2,
-    "score": 1391,
+    "score": 1389,
     "frontier": false
   },
   {
@@ -2296,7 +2467,23 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Hy3",
     "developer": "Tencent Hunyuan",
     "price": 0.231,
-    "score": 1440,
+    "score": 1442,
+    "frontier": false
+  },
+  {
+    "modelId": "model-qwen3-5-35b-a3b",
+    "modelName": "Qwen3.5-35B-A3B",
+    "developer": "Alibaba Cloud",
+    "price": 0.2363,
+    "score": 1395,
+    "frontier": false
+  },
+  {
+    "modelId": "model-inkling-2-small",
+    "modelName": "Inkling 2 Small",
+    "developer": "Thinking Machines Lab",
+    "price": 0.2375,
+    "score": 1402,
     "frontier": false
   },
   {
@@ -2313,14 +2500,6 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "developer": "Upstage",
     "price": 0.2625,
     "score": 1388,
-    "frontier": false
-  },
-  {
-    "modelId": "model-grok-4-fast",
-    "modelName": "Grok 4 Fast",
-    "developer": "xAI",
-    "price": 0.275,
-    "score": 1400,
     "frontier": false
   },
   {
@@ -2344,15 +2523,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Muse Glimmer 30B",
     "developer": "Meta AI",
     "price": 0.3225,
-    "score": 1389,
-    "frontier": false
-  },
-  {
-    "modelId": "model-qwen3-5-35b-a3b",
-    "modelName": "Qwen3.5-35B-A3B",
-    "developer": "Alibaba Cloud",
-    "price": 0.355,
-    "score": 1395,
+    "score": 1390,
     "frontier": false
   },
   {
@@ -2380,6 +2551,14 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-beam-1-0-501b-a23b",
+    "modelName": "Beam 1.0 (501B A23B)",
+    "developer": "Reflection AI",
+    "price": 0.475,
+    "score": 1423,
+    "frontier": false
+  },
+  {
     "modelId": "model-grok-3-mini",
     "modelName": "Grok 3 Mini",
     "developer": "xAI",
@@ -2388,19 +2567,11 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
-    "modelId": "model-nemotron-3-ultra-550b-a55b",
-    "modelName": "Nemotron 3 Ultra (550B A55B)",
-    "developer": "NVIDIA",
-    "price": 0.525,
-    "score": 1446,
-    "frontier": false
-  },
-  {
     "modelId": "model-minimax-m3",
     "modelName": "MiniMax M3",
     "developer": "MiniMax",
     "price": 0.525,
-    "score": 1426,
+    "score": 1425,
     "frontier": false
   },
   {
@@ -2432,7 +2603,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "MiMo-V2.6-Pro",
     "developer": "Xiaomi AI",
     "price": 0.5437,
-    "score": 1493,
+    "score": 1492,
     "frontier": true
   },
   {
@@ -2457,6 +2628,14 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "developer": "Google DeepMind",
     "price": 0.5625,
     "score": 1416,
+    "frontier": false
+  },
+  {
+    "modelId": "model-mimo-v2-6-flash",
+    "modelName": "MiMo-V2.6-Flash",
+    "developer": "Xiaomi AI",
+    "price": 0.625,
+    "score": 1451,
     "frontier": false
   },
   {
@@ -2492,6 +2671,14 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-glm-4-7",
+    "modelName": "GLM-4.7",
+    "developer": "Zhipu AI",
+    "price": 0.7375,
+    "score": 1436,
+    "frontier": false
+  },
+  {
     "modelId": "model-mistral-large-3",
     "modelName": "Mistral Large 3",
     "developer": "Mistral AI",
@@ -2505,14 +2692,6 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "developer": "Alibaba Cloud",
     "price": 0.845,
     "score": 1409,
-    "frontier": false
-  },
-  {
-    "modelId": "model-deepseek-v4-pro",
-    "modelName": "DeepSeek-V4-Pro",
-    "developer": "DeepSeek",
-    "price": 0.8498,
-    "score": 1451,
     "frontier": false
   },
   {
@@ -2548,11 +2727,27 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-nemotron-3-ultra-550b-a55b",
+    "modelName": "Nemotron 3 Ultra (550B A55B)",
+    "developer": "NVIDIA",
+    "price": 0.925,
+    "score": 1446,
+    "frontier": false
+  },
+  {
     "modelId": "model-deepseek-v4-pro-0813",
     "modelName": "DeepSeek-V4-Pro-0813",
     "developer": "DeepSeek",
-    "price": 0.9125,
+    "price": 0.99,
     "score": 1445,
+    "frontier": false
+  },
+  {
+    "modelId": "model-deepseek-v4-pro",
+    "modelName": "DeepSeek-V4-Pro",
+    "developer": "DeepSeek",
+    "price": 0.9952,
+    "score": 1452,
     "frontier": false
   },
   {
@@ -2561,14 +2756,6 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "developer": "Moonshot AI",
     "price": 1.0,
     "score": 1445,
-    "frontier": false
-  },
-  {
-    "modelId": "model-glm-4-7",
-    "modelName": "GLM-4.7",
-    "developer": "Zhipu AI",
-    "price": 1.0,
-    "score": 1435,
     "frontier": false
   },
   {
@@ -2592,7 +2779,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Mistral Large 4",
     "developer": "Mistral AI",
     "price": 1.05,
-    "score": 1414,
+    "score": 1416,
     "frontier": false
   },
   {
@@ -2608,7 +2795,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "GLM-5.2",
     "developer": "Zhipu AI",
     "price": 1.07,
-    "score": 1470,
+    "score": 1469,
     "frontier": false
   },
   {
@@ -2644,11 +2831,19 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-minimax-m4",
+    "modelName": "MiniMax M4",
+    "developer": "MiniMax",
+    "price": 1.375,
+    "score": 1446,
+    "frontier": false
+  },
+  {
     "modelId": "model-step-5-preview",
     "modelName": "Step 5 Preview",
     "developer": "StepFun",
     "price": 1.425,
-    "score": 1444,
+    "score": 1443,
     "frontier": false
   },
   {
@@ -2664,7 +2859,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Gemini 3.8 Flash",
     "developer": "Google DeepMind",
     "price": 1.5,
-    "score": 1501,
+    "score": 1499,
     "frontier": true
   },
   {
@@ -2672,7 +2867,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Gemini 3.7 Flash",
     "developer": "Google DeepMind",
     "price": 1.5,
-    "score": 1489,
+    "score": 1490,
     "frontier": false
   },
   {
@@ -2752,7 +2947,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Muse Spark 1.3",
     "developer": "Meta AI",
     "price": 2.0,
-    "score": 1493,
+    "score": 1492,
     "frontier": false
   },
   {
@@ -2760,7 +2955,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Muse Spark 1.2",
     "developer": "Meta AI",
     "price": 2.0,
-    "score": 1484,
+    "score": 1485,
     "frontier": false
   },
   {
@@ -2772,11 +2967,19 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-gpt-6-1-terra",
+    "modelName": "GPT-6.1 Terra",
+    "developer": "OpenAI",
+    "price": 2.0,
+    "score": 1424,
+    "frontier": false
+  },
+  {
     "modelId": "model-claude-haiku-4-5",
     "modelName": "Claude Haiku 4.5",
     "developer": "Anthropic",
     "price": 2.0,
-    "score": 1397,
+    "score": 1396,
     "frontier": false
   },
   {
@@ -2784,7 +2987,15 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Inkling",
     "developer": "Thinking Machines Lab",
     "price": 2.15,
-    "score": 1444,
+    "score": 1443,
+    "frontier": false
+  },
+  {
+    "modelId": "model-kimi-k3-1-pro",
+    "modelName": "Kimi K3.1 Pro",
+    "developer": "Moonshot AI",
+    "price": 2.1825,
+    "score": 1460,
     "frontier": false
   },
   {
@@ -2796,11 +3007,19 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-gemini-4-hydrogen",
+    "modelName": "Gemini 4 Hydrogen",
+    "developer": "Google DeepMind",
+    "price": 3.0,
+    "score": 1507,
+    "frontier": true
+  },
+  {
     "modelId": "model-qwen3-8-max",
     "modelName": "Qwen3.8 Max",
     "developer": "Alibaba Cloud",
     "price": 3.0,
-    "score": 1485,
+    "score": 1486,
     "frontier": false
   },
   {
@@ -2824,7 +3043,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Grok 4.7",
     "developer": "xAI",
     "price": 3.0,
-    "score": 1401,
+    "score": 1399,
     "frontier": false
   },
   {
@@ -2848,7 +3067,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "GPT-5.1",
     "developer": "OpenAI",
     "price": 3.4375,
-    "score": 1442,
+    "score": 1443,
     "frontier": false
   },
   {
@@ -2892,11 +3111,19 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-gpt-6-2-sol",
+    "modelName": "GPT-6.2 Sol",
+    "developer": "OpenAI",
+    "price": 4.0,
+    "score": 1415,
+    "frontier": false
+  },
+  {
     "modelId": "model-gpt-6-sol",
     "modelName": "GPT-6 Sol",
     "developer": "OpenAI",
     "price": 4.0,
-    "score": 1398,
+    "score": 1399,
     "frontier": false
   },
   {
@@ -2964,6 +3191,14 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-gemini-4-neon",
+    "modelName": "Gemini 4 Neon",
+    "developer": "Google DeepMind",
+    "price": 6.0,
+    "score": 1521,
+    "frontier": true
+  },
+  {
     "modelId": "model-claude-sonnet-4-6",
     "modelName": "Claude Sonnet 4.6",
     "developer": "Anthropic",
@@ -2988,19 +3223,35 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-gemini-4-carbon",
+    "modelName": "Gemini 4 Carbon",
+    "developer": "Google DeepMind",
+    "price": 8.0,
+    "score": 1538,
+    "frontier": true
+  },
+  {
     "modelId": "model-gemini-4-argon",
     "modelName": "Gemini 4 Argon",
     "developer": "Google DeepMind",
     "price": 8.0,
-    "score": 1528,
-    "frontier": true
+    "score": 1531,
+    "frontier": false
   },
   {
     "modelId": "model-claude-opus-5-5",
     "modelName": "Claude Opus 5.5",
     "developer": "Anthropic",
     "price": 8.0,
-    "score": 1514,
+    "score": 1511,
+    "frontier": false
+  },
+  {
+    "modelId": "model-muse-wonder",
+    "modelName": "Muse Wonder",
+    "developer": "Meta AI",
+    "price": 8.0,
+    "score": 1505,
     "frontier": false
   },
   {
@@ -3008,7 +3259,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "Claude Opus 5",
     "developer": "Anthropic",
     "price": 10.0,
-    "score": 1502,
+    "score": 1506,
     "frontier": false
   },
   {
@@ -3056,7 +3307,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "GPT-5.6 Sol",
     "developer": "OpenAI",
     "price": 11.25,
-    "score": 1457,
+    "score": 1458,
     "frontier": false
   },
   {
@@ -3068,11 +3319,35 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "frontier": false
   },
   {
+    "modelId": "model-gpt-6-3-astra",
+    "modelName": "GPT-6.3 Astra",
+    "developer": "OpenAI",
+    "price": 16.0,
+    "score": 1546,
+    "frontier": true
+  },
+  {
+    "modelId": "model-claude-fable-5-2",
+    "modelName": "Claude Fable 5.2",
+    "developer": "Anthropic",
+    "price": 16.0,
+    "score": 1481,
+    "frontier": false
+  },
+  {
+    "modelId": "model-gpt-6-2-astra",
+    "modelName": "GPT-6.2 Astra",
+    "developer": "OpenAI",
+    "price": 16.0,
+    "score": 1406,
+    "frontier": false
+  },
+  {
     "modelId": "model-claude-fable-5-1",
     "modelName": "Claude Fable 5.1",
     "developer": "Anthropic",
     "price": 20.0,
-    "score": 1512,
+    "score": 1510,
     "frontier": false
   },
   {
@@ -3088,7 +3363,7 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
     "modelName": "GPT-6 Astra",
     "developer": "OpenAI",
     "price": 20.0,
-    "score": 1441,
+    "score": 1444,
     "frontier": false
   },
   {
@@ -3109,384 +3384,1199 @@ export const PRICE_SCORE_POINTS: PriceScorePoint[] = [
   }
 ];
 
-export const AA_DATA_AS_OF = '2026-12-15';
+export const AA_DATA_AS_OF = '2026-12-16';
 export const AA_INDEX_VERSION = '5';
 
 export const AA_LEADERBOARD_ENTRIES: LeaderboardEntry[] = [
   {
     "rank": 1,
+    "modelName": "Claude Fable 5.2",
+    "developer": "Anthropic",
+    "score": 65,
+    "date": "Dec 2026",
+    "modelId": "model-claude-fable-5-2",
+    "note": "Engineering 73"
+  },
+  {
+    "rank": 2,
+    "modelName": "GPT-6.3 Astra",
+    "developer": "OpenAI",
+    "score": 64,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-3-astra",
+    "note": "Engineering 68"
+  },
+  {
+    "rank": 3,
     "modelName": "GPT-6.2 Astra",
     "developer": "OpenAI",
     "score": 62,
     "date": "Dec 2026",
-    "modelId": "model-gpt-6-2-astra"
+    "modelId": "model-gpt-6-2-astra",
+    "note": "Engineering 67"
   },
   {
-    "rank": 2,
+    "rank": 4,
     "modelName": "Gemini 4 Neon",
     "developer": "Google DeepMind",
     "score": 62,
     "date": "Dec 2026",
-    "modelId": "model-gemini-4-neon"
+    "modelId": "model-gemini-4-neon",
+    "note": "Engineering 67"
   },
   {
-    "rank": 3,
+    "rank": 5,
     "modelName": "Gemini 4 Carbon",
     "developer": "Google DeepMind",
     "score": 60,
     "date": "Dec 2026",
-    "modelId": "model-gemini-4-carbon"
+    "modelId": "model-gemini-4-carbon",
+    "note": "Engineering 65"
   },
   {
-    "rank": 4,
+    "rank": 6,
     "modelName": "Claude Opus 5.5",
     "developer": "Anthropic",
     "score": 59,
     "date": "Dec 2026",
-    "modelId": "model-claude-opus-5-5"
+    "modelId": "model-claude-opus-5-5",
+    "note": "Engineering 65"
   },
   {
-    "rank": 5,
+    "rank": 7,
     "modelName": "GPT-6.2 Sol",
     "developer": "OpenAI",
     "score": 57,
     "date": "Dec 2026",
-    "modelId": "model-gpt-6-2-sol"
+    "modelId": "model-gpt-6-2-sol",
+    "note": "Engineering 61"
   },
   {
-    "rank": 6,
+    "rank": 8,
     "modelName": "GPT-6 Astra",
     "developer": "OpenAI",
     "score": 57,
     "date": "Dec 2026",
-    "modelId": "model-gpt-6-astra"
+    "modelId": "model-gpt-6-astra",
+    "note": "Engineering 62"
   },
   {
-    "rank": 7,
+    "rank": 9,
     "modelName": "Claude Sonnet 5.5",
     "developer": "Anthropic",
     "score": 55,
     "date": "Dec 2026",
-    "modelId": "model-claude-sonnet-5-5"
+    "modelId": "model-claude-sonnet-5-5",
+    "note": "Engineering 59"
   },
   {
-    "rank": 8,
+    "rank": 10,
     "modelName": "GPT-6.1 Sol",
     "developer": "OpenAI",
     "score": 55,
     "date": "Dec 2026",
-    "modelId": "model-gpt-6-1-sol"
+    "modelId": "model-gpt-6-1-sol",
+    "note": "Engineering 59"
+  },
+  {
+    "rank": 11,
+    "modelName": "Gemini 4 Hydrogen",
+    "developer": "Google DeepMind",
+    "score": 54,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-hydrogen",
+    "note": "Engineering 60"
+  },
+  {
+    "rank": 12,
+    "modelName": "GPT-6.1 Terra",
+    "developer": "OpenAI",
+    "score": 51,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-1-terra",
+    "note": "Engineering 55"
+  },
+  {
+    "rank": 13,
+    "modelName": "Gemini 4 Argon",
+    "developer": "Google DeepMind",
+    "score": 51,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-argon",
+    "note": "Engineering 57"
+  },
+  {
+    "rank": 14,
+    "modelName": "Claude Fable 5.1",
+    "developer": "Anthropic",
+    "score": 50,
+    "date": "Dec 2026",
+    "modelId": "model-claude-fable-5-1",
+    "note": "Engineering 57"
+  },
+  {
+    "rank": 15,
+    "modelName": "Muse Wonder",
+    "developer": "Meta AI",
+    "score": 50,
+    "date": "Dec 2026",
+    "modelId": "model-muse-wonder",
+    "note": "Engineering 55"
+  },
+  {
+    "rank": 16,
+    "modelName": "Kimi K3.1 Pro",
+    "developer": "Moonshot AI",
+    "score": 47,
+    "date": "Dec 2026",
+    "modelId": "model-kimi-k3-1-pro",
+    "note": "Engineering 51"
+  },
+  {
+    "rank": 17,
+    "modelName": "MiniMax M4",
+    "developer": "MiniMax",
+    "score": 47,
+    "date": "Dec 2026",
+    "modelId": "model-minimax-m4",
+    "note": "Engineering 51"
+  },
+  {
+    "rank": 18,
+    "modelName": "Claude Opus 5",
+    "developer": "Anthropic",
+    "score": 44,
+    "date": "Dec 2026",
+    "modelId": "model-claude-opus-5",
+    "note": "Engineering 51"
+  },
+  {
+    "rank": 19,
+    "modelName": "GPT-6 Sol",
+    "developer": "OpenAI",
+    "score": 44,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-sol",
+    "note": "Engineering 49"
+  },
+  {
+    "rank": 20,
+    "modelName": "Qwen4 Max",
+    "developer": "Alibaba Cloud",
+    "score": 43,
+    "date": "Dec 2026",
+    "modelId": "model-qwen4-max",
+    "note": "Engineering 50"
+  },
+  {
+    "rank": 21,
+    "modelName": "GLM-5.4",
+    "developer": "Zhipu AI",
+    "score": 42,
+    "date": "Dec 2026",
+    "modelId": "model-glm-5-4",
+    "note": "Engineering 48"
+  },
+  {
+    "rank": 22,
+    "modelName": "Muse Ember 1.1",
+    "developer": "Meta AI",
+    "score": 41,
+    "date": "Dec 2026",
+    "modelId": "model-muse-ember-1-1",
+    "note": "Engineering 46"
+  },
+  {
+    "rank": 23,
+    "modelName": "DeepSeek-V4.1-Flash-1214",
+    "developer": "DeepSeek",
+    "score": 41,
+    "date": "Dec 2026",
+    "modelId": "model-deepseek-v4-1-flash-1214",
+    "note": "Engineering 45"
+  },
+  {
+    "rank": 24,
+    "modelName": "Step 5",
+    "developer": "StepFun",
+    "score": 40,
+    "date": "Dec 2026",
+    "modelId": "model-step-5",
+    "note": "Engineering 48"
+  },
+  {
+    "rank": 25,
+    "modelName": "Amazon Ergo",
+    "developer": "Amazon",
+    "score": 38,
+    "date": "Dec 2026",
+    "modelId": "model-amazon-ergo",
+    "note": "Engineering 43"
+  },
+  {
+    "rank": 26,
+    "modelName": "Claude Haiku 5.5",
+    "developer": "Anthropic",
+    "score": 37,
+    "date": "Dec 2026",
+    "modelId": "model-claude-haiku-5-5",
+    "note": "Engineering 43"
+  },
+  {
+    "rank": 27,
+    "modelName": "Muse Spark 1.3",
+    "developer": "Meta AI",
+    "score": 37,
+    "date": "Dec 2026",
+    "modelId": "model-muse-spark-1-3",
+    "note": "Engineering 44"
+  },
+  {
+    "rank": 28,
+    "modelName": "Muse Ember",
+    "developer": "Meta AI",
+    "score": 36,
+    "date": "Dec 2026",
+    "modelId": "model-muse-ember",
+    "note": "Engineering 42"
+  },
+  {
+    "rank": 29,
+    "modelName": "Grok 4.7",
+    "developer": "xAI",
+    "score": 35,
+    "date": "Dec 2026",
+    "modelId": "model-grok-4-7",
+    "note": "Engineering 42"
+  },
+  {
+    "rank": 30,
+    "modelName": "Hy4",
+    "developer": "Tencent Hunyuan",
+    "score": 35,
+    "date": "Dec 2026",
+    "modelId": "model-hy4",
+    "note": "Engineering 41"
+  },
+  {
+    "rank": 31,
+    "modelName": "Qwen3.8 Max",
+    "developer": "Alibaba Cloud",
+    "score": 34,
+    "date": "Dec 2026",
+    "modelId": "model-qwen3-8-max",
+    "note": "Engineering 39"
+  },
+  {
+    "rank": 32,
+    "modelName": "Ling 3.2 Flash",
+    "developer": "InclusionAI",
+    "score": 33,
+    "date": "Dec 2026",
+    "modelId": "model-ling-3-2-flash",
+    "note": "Engineering 37"
+  },
+  {
+    "rank": 33,
+    "modelName": "GPT-5.6 Terra",
+    "developer": "OpenAI",
+    "score": 32,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-5-6-terra",
+    "note": "Engineering 37"
+  },
+  {
+    "rank": 34,
+    "modelName": "GLM-5.3",
+    "developer": "Zhipu AI",
+    "score": 32,
+    "date": "Dec 2026",
+    "modelId": "model-glm-5-3",
+    "note": "Engineering 38"
+  },
+  {
+    "rank": 35,
+    "modelName": "DeepSeek-V4.1-Flash-1017",
+    "developer": "DeepSeek",
+    "score": 32,
+    "date": "Dec 2026",
+    "modelId": "model-deepseek-v4-1-flash-1017",
+    "note": "Engineering 37"
+  },
+  {
+    "rank": 36,
+    "modelName": "Gemini 3.8 Flash",
+    "developer": "Google DeepMind",
+    "score": 31,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-3-8-flash",
+    "note": "Engineering 39"
+  },
+  {
+    "rank": 37,
+    "modelName": "Grok 4.6",
+    "developer": "xAI",
+    "score": 31,
+    "date": "Dec 2026",
+    "modelId": "model-grok-4-6",
+    "note": "Engineering 37"
+  },
+  {
+    "rank": 38,
+    "modelName": "ERNIE 5.5 Flash",
+    "developer": "Baidu",
+    "score": 31,
+    "date": "Dec 2026",
+    "modelId": "model-ernie-5-5-flash",
+    "note": "Engineering 36"
+  },
+  {
+    "rank": 39,
+    "modelName": "Inkling 2 Small",
+    "developer": "Thinking Machines Lab",
+    "score": 31,
+    "date": "Dec 2026",
+    "modelId": "model-inkling-2-small",
+    "note": "Engineering 39"
+  },
+  {
+    "rank": 40,
+    "modelName": "MiMo-V2.6-Pro",
+    "developer": "Xiaomi AI",
+    "score": 30,
+    "date": "Dec 2026",
+    "modelId": "model-mimo-v2-6-pro",
+    "note": "Engineering 34"
+  },
+  {
+    "rank": 41,
+    "modelName": "Step 5 Preview",
+    "developer": "StepFun",
+    "score": 29,
+    "date": "Dec 2026",
+    "modelId": "model-step-5-preview",
+    "note": "Engineering 37"
+  },
+  {
+    "rank": 42,
+    "modelName": "GPT-6 Luna",
+    "developer": "OpenAI",
+    "score": 28,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-luna",
+    "note": "Engineering 33"
+  },
+  {
+    "rank": 43,
+    "modelName": "GLM-5.3-Flash",
+    "developer": "Zhipu AI",
+    "score": 28,
+    "date": "Dec 2026",
+    "modelId": "model-glm-5-3-flash",
+    "note": "Engineering 34"
+  },
+  {
+    "rank": 44,
+    "modelName": "Qwen3.8-Flash-Next",
+    "developer": "Alibaba Cloud",
+    "score": 28,
+    "date": "Dec 2026",
+    "modelId": "model-qwen3-8-flash-next",
+    "note": "Engineering 33"
+  },
+  {
+    "rank": 45,
+    "modelName": "MiMo-V2.6-Flash",
+    "developer": "Xiaomi AI",
+    "score": 27,
+    "date": "Dec 2026",
+    "modelId": "model-mimo-v2-6-flash",
+    "note": "Engineering 31"
+  },
+  {
+    "rank": 46,
+    "modelName": "Mistral Large 4",
+    "developer": "Mistral AI",
+    "score": 26,
+    "date": "Dec 2026",
+    "modelId": "model-mistral-large-4",
+    "note": "Engineering 33"
+  },
+  {
+    "rank": 47,
+    "modelName": "Muse Spark Open",
+    "developer": "Meta AI",
+    "score": 25,
+    "date": "Dec 2026",
+    "modelId": "model-muse-spark-open",
+    "note": "Engineering 35"
+  },
+  {
+    "rank": 48,
+    "modelName": "Qwen4-35B-A3B",
+    "developer": "Alibaba Cloud",
+    "score": 25,
+    "date": "Dec 2026",
+    "modelId": "model-qwen4-35b-a3b",
+    "note": "Engineering 32"
+  },
+  {
+    "rank": 49,
+    "modelName": "GPT-5.6 Luna",
+    "developer": "OpenAI",
+    "score": 24,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-5-6-luna",
+    "note": "Engineering 29"
+  },
+  {
+    "rank": 50,
+    "modelName": "Solar Mini 4.5",
+    "developer": "Upstage",
+    "score": 24,
+    "date": "Dec 2026",
+    "modelId": "model-solar-mini-4-5",
+    "note": "Engineering 32"
+  },
+  {
+    "rank": 51,
+    "modelName": "DeepSeek-V4-Pro-0813",
+    "developer": "DeepSeek",
+    "score": 23,
+    "date": "Dec 2026",
+    "modelId": "model-deepseek-v4-pro-0813",
+    "note": "Engineering 30"
+  },
+  {
+    "rank": 52,
+    "modelName": "Qwen3.8-27B",
+    "developer": "Alibaba Cloud",
+    "score": 20,
+    "date": "Dec 2026",
+    "modelId": "model-qwen3-8-27b",
+    "note": "Engineering 28"
+  },
+  {
+    "rank": 53,
+    "modelName": "Inkling 2 Mini",
+    "developer": "Thinking Machines Lab",
+    "score": 20,
+    "date": "Dec 2026",
+    "modelId": "model-inkling-2-mini",
+    "note": "Engineering 28"
+  },
+  {
+    "rank": 54,
+    "modelName": "MiniMax M3",
+    "developer": "MiniMax",
+    "score": 19,
+    "date": "Dec 2026",
+    "modelId": "model-minimax-m3",
+    "note": "Engineering 26"
+  },
+  {
+    "rank": 55,
+    "modelName": "Kimi K3",
+    "developer": "Moonshot AI",
+    "score": 17,
+    "date": "Dec 2026",
+    "modelId": "model-kimi-k3",
+    "note": "Engineering 23"
+  },
+  {
+    "rank": 56,
+    "modelName": "Solar Pro 4",
+    "developer": "Upstage",
+    "score": 14,
+    "date": "Dec 2026",
+    "modelId": "model-solar-pro-4",
+    "note": "Engineering 24"
+  },
+  {
+    "rank": 57,
+    "modelName": "Inkling",
+    "developer": "Thinking Machines Lab",
+    "score": 13,
+    "date": "Dec 2026",
+    "modelId": "model-inkling",
+    "note": "Engineering 22"
+  },
+  {
+    "rank": 58,
+    "modelName": "Inkling Small",
+    "developer": "Thinking Machines Lab",
+    "score": 13,
+    "date": "Dec 2026",
+    "modelId": "model-inkling-small",
+    "note": "Engineering 23"
+  },
+  {
+    "rank": 59,
+    "modelName": "Gemini 3.5 Flash-Lite",
+    "developer": "Google DeepMind",
+    "score": 12,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-3-5-flash-lite",
+    "note": "Engineering 21"
+  },
+  {
+    "rank": 60,
+    "modelName": "Nemotron 3 Ultra (550B A55B)",
+    "developer": "NVIDIA",
+    "score": 12,
+    "date": "Dec 2026",
+    "modelId": "model-nemotron-3-ultra-550b-a55b",
+    "note": "Engineering 23"
+  },
+  {
+    "rank": 61,
+    "modelName": "Claude Haiku 4.5",
+    "developer": "Anthropic",
+    "score": 7,
+    "date": "Dec 2026",
+    "modelId": "model-claude-haiku-4-5",
+    "note": "Engineering 17"
+  },
+  {
+    "rank": 62,
+    "modelName": "Gemini 3.1 Flash-Lite",
+    "developer": "Google DeepMind",
+    "score": 6,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-3-1-flash-lite",
+    "note": "Engineering 15"
+  },
+  {
+    "rank": 63,
+    "modelName": "Muse Glimmer 30B",
+    "developer": "Meta AI",
+    "score": 6,
+    "date": "Dec 2026",
+    "modelId": "model-muse-glimmer-30b",
+    "note": "Engineering 15"
+  },
+  {
+    "rank": 64,
+    "modelName": "gpt-oss-120b",
+    "developer": "OpenAI",
+    "score": 4,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-oss-120b",
+    "note": "Engineering 11"
+  },
+  {
+    "rank": 65,
+    "modelName": "Gemma 4 31B",
+    "developer": "Google DeepMind",
+    "score": 4,
+    "date": "Dec 2026",
+    "modelId": "model-gemma-4-31b",
+    "note": "Engineering 12"
+  },
+  {
+    "rank": 66,
+    "modelName": "Gemma 4 26B-A4B",
+    "developer": "Google DeepMind",
+    "score": 4,
+    "date": "Dec 2026",
+    "modelId": "model-gemma-4-26b-a4b",
+    "note": "Engineering 11"
+  }
+];
+
+export const AA_ENGINEERING_LEADERBOARD_ENTRIES: LeaderboardEntry[] = [
+  {
+    "rank": 1,
+    "modelName": "Claude Fable 5.2",
+    "developer": "Anthropic",
+    "score": 73,
+    "date": "Dec 2026",
+    "modelId": "model-claude-fable-5-2",
+    "note": "Intelligence 65"
+  },
+  {
+    "rank": 2,
+    "modelName": "GPT-6.3 Astra",
+    "developer": "OpenAI",
+    "score": 68,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-3-astra",
+    "note": "Intelligence 64"
+  },
+  {
+    "rank": 3,
+    "modelName": "GPT-6.2 Astra",
+    "developer": "OpenAI",
+    "score": 67,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-2-astra",
+    "note": "Intelligence 62"
+  },
+  {
+    "rank": 4,
+    "modelName": "Gemini 4 Neon",
+    "developer": "Google DeepMind",
+    "score": 67,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-neon",
+    "note": "Intelligence 62"
+  },
+  {
+    "rank": 5,
+    "modelName": "Claude Opus 5.5",
+    "developer": "Anthropic",
+    "score": 65,
+    "date": "Dec 2026",
+    "modelId": "model-claude-opus-5-5",
+    "note": "Intelligence 59"
+  },
+  {
+    "rank": 6,
+    "modelName": "Gemini 4 Carbon",
+    "developer": "Google DeepMind",
+    "score": 65,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-4-carbon",
+    "note": "Intelligence 60"
+  },
+  {
+    "rank": 7,
+    "modelName": "GPT-6 Astra",
+    "developer": "OpenAI",
+    "score": 62,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-astra",
+    "note": "Intelligence 57"
+  },
+  {
+    "rank": 8,
+    "modelName": "GPT-6.2 Sol",
+    "developer": "OpenAI",
+    "score": 61,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-6-2-sol",
+    "note": "Intelligence 57"
   },
   {
     "rank": 9,
     "modelName": "Gemini 4 Hydrogen",
     "developer": "Google DeepMind",
-    "score": 54,
+    "score": 60,
     "date": "Dec 2026",
-    "modelId": "model-gemini-4-hydrogen"
+    "modelId": "model-gemini-4-hydrogen",
+    "note": "Intelligence 54"
   },
   {
     "rank": 10,
-    "modelName": "Gemini 4 Argon",
-    "developer": "Google DeepMind",
-    "score": 51,
+    "modelName": "Claude Sonnet 5.5",
+    "developer": "Anthropic",
+    "score": 59,
     "date": "Dec 2026",
-    "modelId": "model-gemini-4-argon"
+    "modelId": "model-claude-sonnet-5-5",
+    "note": "Intelligence 55"
   },
   {
     "rank": 11,
-    "modelName": "Claude Fable 5.1",
-    "developer": "Anthropic",
-    "score": 50,
+    "modelName": "GPT-6.1 Sol",
+    "developer": "OpenAI",
+    "score": 59,
     "date": "Dec 2026",
-    "modelId": "model-claude-fable-5-1"
+    "modelId": "model-gpt-6-1-sol",
+    "note": "Intelligence 55"
   },
   {
     "rank": 12,
-    "modelName": "Kimi K3.1 Pro",
-    "developer": "Moonshot AI",
-    "score": 47,
+    "modelName": "Claude Fable 5.1",
+    "developer": "Anthropic",
+    "score": 57,
     "date": "Dec 2026",
-    "modelId": "model-kimi-k3-1-pro"
+    "modelId": "model-claude-fable-5-1",
+    "note": "Intelligence 50"
   },
   {
     "rank": 13,
-    "modelName": "Claude Opus 5",
-    "developer": "Anthropic",
-    "score": 44,
+    "modelName": "Gemini 4 Argon",
+    "developer": "Google DeepMind",
+    "score": 57,
     "date": "Dec 2026",
-    "modelId": "model-claude-opus-5"
+    "modelId": "model-gemini-4-argon",
+    "note": "Intelligence 51"
   },
   {
     "rank": 14,
-    "modelName": "GPT-6 Sol",
+    "modelName": "GPT-6.1 Terra",
     "developer": "OpenAI",
-    "score": 44,
+    "score": 55,
     "date": "Dec 2026",
-    "modelId": "model-gpt-6-sol"
+    "modelId": "model-gpt-6-1-terra",
+    "note": "Intelligence 51"
   },
   {
     "rank": 15,
-    "modelName": "Qwen4 Max",
-    "developer": "Alibaba Cloud",
-    "score": 43,
+    "modelName": "Muse Wonder",
+    "developer": "Meta AI",
+    "score": 55,
     "date": "Dec 2026",
-    "modelId": "model-qwen4-max"
+    "modelId": "model-muse-wonder",
+    "note": "Intelligence 50"
   },
   {
     "rank": 16,
-    "modelName": "DeepSeek-V4.1-Flash-1214",
-    "developer": "DeepSeek",
-    "score": 41,
+    "modelName": "Claude Opus 5",
+    "developer": "Anthropic",
+    "score": 51,
     "date": "Dec 2026",
-    "modelId": "model-deepseek-v4-1-flash-1214"
+    "modelId": "model-claude-opus-5",
+    "note": "Intelligence 44"
   },
   {
     "rank": 17,
-    "modelName": "Step 5 Preview",
-    "developer": "StepFun",
-    "score": 40,
+    "modelName": "Kimi K3.1 Pro",
+    "developer": "Moonshot AI",
+    "score": 51,
     "date": "Dec 2026",
-    "modelId": "model-step-5-preview"
+    "modelId": "model-kimi-k3-1-pro",
+    "note": "Intelligence 47"
   },
   {
     "rank": 18,
-    "modelName": "Claude Haiku 5.5",
-    "developer": "Anthropic",
-    "score": 37,
+    "modelName": "MiniMax M4",
+    "developer": "MiniMax",
+    "score": 51,
     "date": "Dec 2026",
-    "modelId": "model-claude-haiku-5-5"
+    "modelId": "model-minimax-m4",
+    "note": "Intelligence 47"
   },
   {
     "rank": 19,
-    "modelName": "Muse Spark 1.3",
-    "developer": "Meta AI",
-    "score": 37,
+    "modelName": "Qwen4 Max",
+    "developer": "Alibaba Cloud",
+    "score": 50,
     "date": "Dec 2026",
-    "modelId": "model-muse-spark-1-3"
+    "modelId": "model-qwen4-max",
+    "note": "Intelligence 43"
   },
   {
     "rank": 20,
-    "modelName": "Grok 4.7",
-    "developer": "xAI",
-    "score": 35,
+    "modelName": "GPT-6 Sol",
+    "developer": "OpenAI",
+    "score": 49,
     "date": "Dec 2026",
-    "modelId": "model-grok-4-7"
+    "modelId": "model-gpt-6-sol",
+    "note": "Intelligence 44"
   },
   {
     "rank": 21,
-    "modelName": "Hy4",
-    "developer": "Tencent Hunyuan",
-    "score": 35,
+    "modelName": "GLM-5.4",
+    "developer": "Zhipu AI",
+    "score": 48,
     "date": "Dec 2026",
-    "modelId": "model-hy4"
+    "modelId": "model-glm-5-4",
+    "note": "Intelligence 42"
   },
   {
     "rank": 22,
-    "modelName": "Qwen3.8 Max",
-    "developer": "Alibaba Cloud",
-    "score": 34,
+    "modelName": "Step 5",
+    "developer": "StepFun",
+    "score": 48,
     "date": "Dec 2026",
-    "modelId": "model-qwen3-8-max"
+    "modelId": "model-step-5",
+    "note": "Intelligence 40"
   },
   {
     "rank": 23,
-    "modelName": "GPT-5.6 Terra",
-    "developer": "OpenAI",
-    "score": 32,
+    "modelName": "Muse Ember 1.1",
+    "developer": "Meta AI",
+    "score": 46,
     "date": "Dec 2026",
-    "modelId": "model-gpt-5-6-terra"
+    "modelId": "model-muse-ember-1-1",
+    "note": "Intelligence 41"
   },
   {
     "rank": 24,
-    "modelName": "GLM-5.3",
-    "developer": "Zhipu AI",
-    "score": 32,
+    "modelName": "DeepSeek-V4.1-Flash-1214",
+    "developer": "DeepSeek",
+    "score": 45,
     "date": "Dec 2026",
-    "modelId": "model-glm-5-3"
+    "modelId": "model-deepseek-v4-1-flash-1214",
+    "note": "Intelligence 41"
   },
   {
     "rank": 25,
-    "modelName": "DeepSeek-V4.1-Flash-1017",
-    "developer": "DeepSeek",
-    "score": 32,
+    "modelName": "Muse Spark 1.3",
+    "developer": "Meta AI",
+    "score": 44,
     "date": "Dec 2026",
-    "modelId": "model-deepseek-v4-1-flash-1017"
+    "modelId": "model-muse-spark-1-3",
+    "note": "Intelligence 37"
   },
   {
     "rank": 26,
-    "modelName": "Gemini 3.8 Flash",
-    "developer": "Google DeepMind",
-    "score": 31,
+    "modelName": "Claude Haiku 5.5",
+    "developer": "Anthropic",
+    "score": 43,
     "date": "Dec 2026",
-    "modelId": "model-gemini-3-8-flash"
+    "modelId": "model-claude-haiku-5-5",
+    "note": "Intelligence 37"
   },
   {
     "rank": 27,
-    "modelName": "Grok 4.6",
-    "developer": "xAI",
-    "score": 31,
+    "modelName": "Amazon Ergo",
+    "developer": "Amazon",
+    "score": 43,
     "date": "Dec 2026",
-    "modelId": "model-grok-4-6"
+    "modelId": "model-amazon-ergo",
+    "note": "Intelligence 38"
   },
   {
     "rank": 28,
-    "modelName": "MiMo-V2.6-Pro",
-    "developer": "Xiaomi AI",
-    "score": 30,
+    "modelName": "Grok 4.7",
+    "developer": "xAI",
+    "score": 42,
     "date": "Dec 2026",
-    "modelId": "model-mimo-v2-6-pro"
+    "modelId": "model-grok-4-7",
+    "note": "Intelligence 35"
   },
   {
     "rank": 29,
-    "modelName": "GPT-6 Luna",
-    "developer": "OpenAI",
-    "score": 28,
+    "modelName": "Muse Ember",
+    "developer": "Meta AI",
+    "score": 42,
     "date": "Dec 2026",
-    "modelId": "model-gpt-6-luna"
+    "modelId": "model-muse-ember",
+    "note": "Intelligence 36"
   },
   {
     "rank": 30,
-    "modelName": "GLM-5.3-Flash",
-    "developer": "Zhipu AI",
-    "score": 28,
+    "modelName": "Hy4",
+    "developer": "Tencent Hunyuan",
+    "score": 41,
     "date": "Dec 2026",
-    "modelId": "model-glm-5-3-flash"
+    "modelId": "model-hy4",
+    "note": "Intelligence 35"
   },
   {
     "rank": 31,
-    "modelName": "Mistral Large 4",
-    "developer": "Mistral AI",
-    "score": 26,
+    "modelName": "Gemini 3.8 Flash",
+    "developer": "Google DeepMind",
+    "score": 39,
     "date": "Dec 2026",
-    "modelId": "model-mistral-large-4"
+    "modelId": "model-gemini-3-8-flash",
+    "note": "Intelligence 31"
   },
   {
     "rank": 32,
-    "modelName": "GPT-5.6 Luna",
-    "developer": "OpenAI",
-    "score": 24,
+    "modelName": "Qwen3.8 Max",
+    "developer": "Alibaba Cloud",
+    "score": 39,
     "date": "Dec 2026",
-    "modelId": "model-gpt-5-6-luna"
+    "modelId": "model-qwen3-8-max",
+    "note": "Intelligence 34"
   },
   {
     "rank": 33,
-    "modelName": "DeepSeek-V4-Pro-0813",
-    "developer": "DeepSeek",
-    "score": 23,
+    "modelName": "Inkling 2 Small",
+    "developer": "Thinking Machines Lab",
+    "score": 39,
     "date": "Dec 2026",
-    "modelId": "model-deepseek-v4-pro-0813"
+    "modelId": "model-inkling-2-small",
+    "note": "Intelligence 31"
   },
   {
     "rank": 34,
-    "modelName": "Qwen3.8-27B",
-    "developer": "Alibaba Cloud",
-    "score": 20,
+    "modelName": "GLM-5.3",
+    "developer": "Zhipu AI",
+    "score": 38,
     "date": "Dec 2026",
-    "modelId": "model-qwen3-8-27b"
+    "modelId": "model-glm-5-3",
+    "note": "Intelligence 32"
   },
   {
     "rank": 35,
-    "modelName": "MiniMax M3",
-    "developer": "MiniMax",
-    "score": 19,
+    "modelName": "GPT-5.6 Terra",
+    "developer": "OpenAI",
+    "score": 37,
     "date": "Dec 2026",
-    "modelId": "model-minimax-m3"
+    "modelId": "model-gpt-5-6-terra",
+    "note": "Intelligence 32"
   },
   {
     "rank": 36,
-    "modelName": "Kimi K3",
-    "developer": "Moonshot AI",
-    "score": 17,
+    "modelName": "Grok 4.6",
+    "developer": "xAI",
+    "score": 37,
     "date": "Dec 2026",
-    "modelId": "model-kimi-k3"
+    "modelId": "model-grok-4-6",
+    "note": "Intelligence 31"
   },
   {
     "rank": 37,
-    "modelName": "Solar Pro 4",
-    "developer": "Upstage",
-    "score": 14,
+    "modelName": "DeepSeek-V4.1-Flash-1017",
+    "developer": "DeepSeek",
+    "score": 37,
     "date": "Dec 2026",
-    "modelId": "model-solar-pro-4"
+    "modelId": "model-deepseek-v4-1-flash-1017",
+    "note": "Intelligence 32"
   },
   {
     "rank": 38,
-    "modelName": "Inkling",
-    "developer": "Thinking Machines Lab",
-    "score": 13,
+    "modelName": "Step 5 Preview",
+    "developer": "StepFun",
+    "score": 37,
     "date": "Dec 2026",
-    "modelId": "model-inkling"
+    "modelId": "model-step-5-preview",
+    "note": "Intelligence 29"
   },
   {
     "rank": 39,
-    "modelName": "Inkling Small",
-    "developer": "Thinking Machines Lab",
-    "score": 13,
+    "modelName": "Ling 3.2 Flash",
+    "developer": "InclusionAI",
+    "score": 37,
     "date": "Dec 2026",
-    "modelId": "model-inkling-small"
+    "modelId": "model-ling-3-2-flash",
+    "note": "Intelligence 33"
   },
   {
     "rank": 40,
-    "modelName": "Gemini 3.5 Flash-Lite",
-    "developer": "Google DeepMind",
-    "score": 12,
+    "modelName": "ERNIE 5.5 Flash",
+    "developer": "Baidu",
+    "score": 36,
     "date": "Dec 2026",
-    "modelId": "model-gemini-3-5-flash-lite"
+    "modelId": "model-ernie-5-5-flash",
+    "note": "Intelligence 31"
   },
   {
     "rank": 41,
-    "modelName": "Nemotron 3 Ultra (550B A55B)",
-    "developer": "NVIDIA",
-    "score": 12,
+    "modelName": "Muse Spark Open",
+    "developer": "Meta AI",
+    "score": 35,
     "date": "Dec 2026",
-    "modelId": "model-nemotron-3-ultra-550b-a55b"
+    "modelId": "model-muse-spark-open",
+    "note": "Intelligence 25"
   },
   {
     "rank": 42,
-    "modelName": "Claude Haiku 4.5",
-    "developer": "Anthropic",
-    "score": 7,
+    "modelName": "GLM-5.3-Flash",
+    "developer": "Zhipu AI",
+    "score": 34,
     "date": "Dec 2026",
-    "modelId": "model-claude-haiku-4-5"
+    "modelId": "model-glm-5-3-flash",
+    "note": "Intelligence 28"
   },
   {
     "rank": 43,
-    "modelName": "Gemini 3.1 Flash-Lite",
-    "developer": "Google DeepMind",
-    "score": 6,
+    "modelName": "MiMo-V2.6-Pro",
+    "developer": "Xiaomi AI",
+    "score": 34,
     "date": "Dec 2026",
-    "modelId": "model-gemini-3-1-flash-lite"
+    "modelId": "model-mimo-v2-6-pro",
+    "note": "Intelligence 30"
   },
   {
     "rank": 44,
-    "modelName": "Muse Glimmer 30B",
-    "developer": "Meta AI",
-    "score": 6,
+    "modelName": "GPT-6 Luna",
+    "developer": "OpenAI",
+    "score": 33,
     "date": "Dec 2026",
-    "modelId": "model-muse-glimmer-30b"
+    "modelId": "model-gpt-6-luna",
+    "note": "Intelligence 28"
   },
   {
     "rank": 45,
-    "modelName": "gpt-oss-120b",
-    "developer": "OpenAI",
-    "score": 4,
+    "modelName": "Qwen3.8-Flash-Next",
+    "developer": "Alibaba Cloud",
+    "score": 33,
     "date": "Dec 2026",
-    "modelId": "model-gpt-oss-120b"
+    "modelId": "model-qwen3-8-flash-next",
+    "note": "Intelligence 28"
   },
   {
     "rank": 46,
-    "modelName": "Gemma 4 31B",
-    "developer": "Google DeepMind",
-    "score": 4,
+    "modelName": "Mistral Large 4",
+    "developer": "Mistral AI",
+    "score": 33,
     "date": "Dec 2026",
-    "modelId": "model-gemma-4-31b"
+    "modelId": "model-mistral-large-4",
+    "note": "Intelligence 26"
   },
   {
     "rank": 47,
+    "modelName": "Qwen4-35B-A3B",
+    "developer": "Alibaba Cloud",
+    "score": 32,
+    "date": "Dec 2026",
+    "modelId": "model-qwen4-35b-a3b",
+    "note": "Intelligence 25"
+  },
+  {
+    "rank": 48,
+    "modelName": "Solar Mini 4.5",
+    "developer": "Upstage",
+    "score": 32,
+    "date": "Dec 2026",
+    "modelId": "model-solar-mini-4-5",
+    "note": "Intelligence 24"
+  },
+  {
+    "rank": 49,
+    "modelName": "MiMo-V2.6-Flash",
+    "developer": "Xiaomi AI",
+    "score": 31,
+    "date": "Dec 2026",
+    "modelId": "model-mimo-v2-6-flash",
+    "note": "Intelligence 27"
+  },
+  {
+    "rank": 50,
+    "modelName": "DeepSeek-V4-Pro-0813",
+    "developer": "DeepSeek",
+    "score": 30,
+    "date": "Dec 2026",
+    "modelId": "model-deepseek-v4-pro-0813",
+    "note": "Intelligence 23"
+  },
+  {
+    "rank": 51,
+    "modelName": "GPT-5.6 Luna",
+    "developer": "OpenAI",
+    "score": 29,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-5-6-luna",
+    "note": "Intelligence 24"
+  },
+  {
+    "rank": 52,
+    "modelName": "Qwen3.8-27B",
+    "developer": "Alibaba Cloud",
+    "score": 28,
+    "date": "Dec 2026",
+    "modelId": "model-qwen3-8-27b",
+    "note": "Intelligence 20"
+  },
+  {
+    "rank": 53,
+    "modelName": "Inkling 2 Mini",
+    "developer": "Thinking Machines Lab",
+    "score": 28,
+    "date": "Dec 2026",
+    "modelId": "model-inkling-2-mini",
+    "note": "Intelligence 20"
+  },
+  {
+    "rank": 54,
+    "modelName": "MiniMax M3",
+    "developer": "MiniMax",
+    "score": 26,
+    "date": "Dec 2026",
+    "modelId": "model-minimax-m3",
+    "note": "Intelligence 19"
+  },
+  {
+    "rank": 55,
+    "modelName": "Solar Pro 4",
+    "developer": "Upstage",
+    "score": 24,
+    "date": "Dec 2026",
+    "modelId": "model-solar-pro-4",
+    "note": "Intelligence 14"
+  },
+  {
+    "rank": 56,
+    "modelName": "Kimi K3",
+    "developer": "Moonshot AI",
+    "score": 23,
+    "date": "Dec 2026",
+    "modelId": "model-kimi-k3",
+    "note": "Intelligence 17"
+  },
+  {
+    "rank": 57,
+    "modelName": "Inkling Small",
+    "developer": "Thinking Machines Lab",
+    "score": 23,
+    "date": "Dec 2026",
+    "modelId": "model-inkling-small",
+    "note": "Intelligence 13"
+  },
+  {
+    "rank": 58,
+    "modelName": "Nemotron 3 Ultra (550B A55B)",
+    "developer": "NVIDIA",
+    "score": 23,
+    "date": "Dec 2026",
+    "modelId": "model-nemotron-3-ultra-550b-a55b",
+    "note": "Intelligence 12"
+  },
+  {
+    "rank": 59,
+    "modelName": "Inkling",
+    "developer": "Thinking Machines Lab",
+    "score": 22,
+    "date": "Dec 2026",
+    "modelId": "model-inkling",
+    "note": "Intelligence 13"
+  },
+  {
+    "rank": 60,
+    "modelName": "Gemini 3.5 Flash-Lite",
+    "developer": "Google DeepMind",
+    "score": 21,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-3-5-flash-lite",
+    "note": "Intelligence 12"
+  },
+  {
+    "rank": 61,
+    "modelName": "Claude Haiku 4.5",
+    "developer": "Anthropic",
+    "score": 17,
+    "date": "Dec 2026",
+    "modelId": "model-claude-haiku-4-5",
+    "note": "Intelligence 7"
+  },
+  {
+    "rank": 62,
+    "modelName": "Gemini 3.1 Flash-Lite",
+    "developer": "Google DeepMind",
+    "score": 15,
+    "date": "Dec 2026",
+    "modelId": "model-gemini-3-1-flash-lite",
+    "note": "Intelligence 6"
+  },
+  {
+    "rank": 63,
+    "modelName": "Muse Glimmer 30B",
+    "developer": "Meta AI",
+    "score": 15,
+    "date": "Dec 2026",
+    "modelId": "model-muse-glimmer-30b",
+    "note": "Intelligence 6"
+  },
+  {
+    "rank": 64,
+    "modelName": "Gemma 4 31B",
+    "developer": "Google DeepMind",
+    "score": 12,
+    "date": "Dec 2026",
+    "modelId": "model-gemma-4-31b",
+    "note": "Intelligence 4"
+  },
+  {
+    "rank": 65,
+    "modelName": "gpt-oss-120b",
+    "developer": "OpenAI",
+    "score": 11,
+    "date": "Dec 2026",
+    "modelId": "model-gpt-oss-120b",
+    "note": "Intelligence 4"
+  },
+  {
+    "rank": 66,
     "modelName": "Gemma 4 26B-A4B",
     "developer": "Google DeepMind",
-    "score": 4,
+    "score": 11,
     "date": "Dec 2026",
-    "modelId": "model-gemma-4-26b-a4b"
+    "modelId": "model-gemma-4-26b-a4b",
+    "note": "Intelligence 4"
   }
 ];

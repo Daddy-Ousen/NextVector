@@ -138,11 +138,6 @@
       "permanent": true
     },
     {
-      "source": "/models/model-qwen3-8-flash-next",
-      "destination": "/models",
-      "permanent": true
-    },
-    {
       "source": "/models/model-seed-2-1-pro",
       "destination": "/models",
       "permanent": true

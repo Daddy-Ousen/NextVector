@@ -96,11 +96,10 @@ const ComparePageContent: React.FC<ComparePageProps> = ({
         schemaData={faqSchema}
         tags={[
           'AI Comparison',
-          'Claude vs ChatGPT',
-          'Opus vs GPT 6',
-          'Gemini vs ChatGPT',
-          'Grok vs ChatGPT',
-          'DeepSeek vs OpenAI',
+          'Claude Fable 5.2 vs GPT-6.3 Astra',
+          'Gemini 4 Carbon vs GPT-6.3 Astra',
+          'DeepSeek V4.1 vs OpenAI',
+          'MiniMax M4 vs GLM-5.4',
           'AI Benchmarks 2026',
           'Best AI Models',
         ]}
@@ -324,7 +323,7 @@ const ComparePageContent: React.FC<ComparePageProps> = ({
                 <td className="p-4 border-l border-zinc-800">{modelA.modalities.join(', ')}</td>
                 <td className="p-4 border-l border-zinc-800">{modelB.modalities.join(', ')}</td>
               </tr>
-              {['OSWorld-Verified', 'SWE-bench Verified'].map((bench) => {
+              {['AA Intelligence Index', 'AA Engineering Index', 'OSWorld-Verified', 'SWE-bench Verified'].map((bench) => {
                 const a = findBenchmark(modelA, bench);
                 const b = findBenchmark(modelB, bench);
                 return (
@@ -381,7 +380,7 @@ const ComparePageContent: React.FC<ComparePageProps> = ({
             Need Help Choosing an AI Plan or Budget Tier?
           </h3>
           <p className="text-xs sm:text-sm text-zinc-400 font-sans">
-            Explore our comprehensive $20/mo, $100/mo, and $200/mo subscription trade-off matrix.
+            Explore our comprehensive $20, $30, $100, and $200/mo subscription trade-off matrix.
           </p>
         </div>
         <button

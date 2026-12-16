@@ -112,6 +112,7 @@ export interface AIModel {
   preRelease?: boolean;
   // Artificial Analysis indexes (best setting per model); credit artificialanalysis.ai wherever shown
   aaIntelligence?: number;
+  aaEngineering?: number;
   aaCoding?: number;
   aaAgentic?: number;
   aaVariant?: string; // AA setting behind the Intelligence score, e.g. "GPT-6 Astra (Max)"

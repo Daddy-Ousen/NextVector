@@ -141,11 +141,8 @@ export const ModelsDirectoryPage: React.FC<ModelsDirectoryPageProps> = ({
           }`}
         >
           <Compass className="w-4 h-4 text-emerald-400 shrink-0" />
-          <span className="hidden sm:inline">Decision Matrix & $20 Tradeoff Guide</span>
+          <span className="hidden sm:inline">Decision Matrix &amp; Buyer&apos;s Guide</span>
           <span className="sm:hidden">Decision Guide</span>
-          <span className="hidden sm:inline text-2xs px-1.5 py-0.2 rounded-lg bg-emerald-500/20 text-emerald-300 font-semibold border border-emerald-500/30">
-            Buyer's Guide
-          </span>
         </button>
       </div>
 
@@ -162,7 +159,7 @@ export const ModelsDirectoryPage: React.FC<ModelsDirectoryPageProps> = ({
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder={`Search across ${MODEL_COUNT} models (e.g. GPT-6, Fable 5.1, Sakana, DeepSeek, Kimi)...`}
+              placeholder={`Search across ${MODEL_COUNT} models (e.g. GPT-6.3, Fable 5.2, Gemini 4, DeepSeek, MiniMax M4)...`}
               className="w-full bg-zinc-900 border border-zinc-800 rounded-lg pl-10 pr-4 py-2 text-xs text-zinc-100 placeholder-zinc-500 outline-none focus:border-emerald-500 transition-colors"
             />
           </div>

@@ -6,50 +6,54 @@ Editorial charter: Less noise. More signal. Sourced benchmarks over marketing cl
 
 ## Core Hubs
 - [NextVector Home](https://nextvector.rhasan.online/): Latest AI news, newest first, with the lead story on top.
-- [AI Models Directory](https://nextvector.rhasan.online/models): 151 tracked AI models with sourced list prices, context windows, licences and arena.ai text scores.
+- [AI Models Directory](https://nextvector.rhasan.online/models): 172 tracked AI models with sourced list prices, context windows, licences and arena.ai text scores.
 - [Model Showdowns & Comparisons](https://nextvector.rhasan.online/compare): Head-to-head comparisons built from the same data (arena.ai score, list price, context, licence).
-- [AI Subscription Buyer's Guide](https://nextvector.rhasan.online/subscriptions): Plain-English guide to ChatGPT Plus, Claude Pro, Google AI Pro, Cursor Pro and the $100-$200 plans, with budget options. Plan prices checked on vendor pages October 12, 2026.
-- [Benchmark Leaderboards](https://nextvector.rhasan.online/benchmarks): arena.ai text, the Artificial Analysis Intelligence Index, OSWorld-Verified (computer use), SWE-bench Verified (code, bash-only runs) and a price vs Arena score frontier.
+- [AI Subscription Buyer's Guide](https://nextvector.rhasan.online/subscriptions): Plain-English guide to ChatGPT Plus, Claude Pro/Max/Ultra, Google AI Pro/Ultra, Grok Build (formerly Cursor) and the $100–$500 power plans, with budget options. Plan prices checked on vendor pages December 16, 2026.
+- [Benchmark Leaderboards](https://nextvector.rhasan.online/benchmarks): 6 leaderboards — arena.ai text, Artificial Analysis Intelligence Index & Engineering Index, OSWorld-Verified (computer use), SWE-bench Verified (code, bash-only runs) and a price vs Arena score frontier.
 - [AI Breakthrough Timeline](https://nextvector.rhasan.online/timeline): Chronological record of major AI and computing milestones.
 - [Daily Intelligence Briefing](https://nextvector.rhasan.online/briefing): A short scan of the day's main AI stories.
 - [Research Explained](https://nextvector.rhasan.online/research): Plain-language explanations of research papers.
 - [Story Archive](https://nextvector.rhasan.online/archive): Crawlable list of every published story.
 
 ## Model Decision Guide (data checked 2026-12-16)
-- Highest Arena score (released models): [Gemini 4 Argon](https://nextvector.rhasan.online/models/model-gemini-4-argon) (Google DeepMind): Arena 1528 (±5, #1); list price $4.00 / $20.00 per 1M tokens.
-- Best Arena score under $1 blended: [MiMo-V2.6-Pro](https://nextvector.rhasan.online/models/model-mimo-v2-6-pro) (Xiaomi AI): Arena 1493 at $0.54 blended; list price $0.435 / $0.87 per 1M tokens.
+- Highest Arena score (released models): [GPT-6.3 Astra](https://nextvector.rhasan.online/models/model-gpt-6-3-astra) (OpenAI): Arena 1546 (±15, #1); list price $8.00 / $40.00 per 1M tokens.
+- Best Arena score under $1 blended: [MiMo-V2.6-Pro](https://nextvector.rhasan.online/models/model-mimo-v2-6-pro) (Xiaomi AI): Arena 1492 at $0.54 blended; list price $0.435 / $0.87 per 1M tokens.
 - Best Arena score under $0.20 blended: [DeepSeek-V4.1-Flash](https://nextvector.rhasan.online/models/model-deepseek-v4-1-flash) (DeepSeek): Arena 1475 at $0.16 blended; list price $0.05 / $0.48 per 1M tokens.
-- Best open-weights model: [MiMo-V2.6-Pro](https://nextvector.rhasan.online/models/model-mimo-v2-6-pro) (Xiaomi AI): Arena 1493 · MIT; list price $0.435 / $0.87 per 1M tokens.
+- Best open-weights model: [MiMo-V2.6-Pro](https://nextvector.rhasan.online/models/model-mimo-v2-6-pro) (Xiaomi AI): Arena 1492 · MIT; list price $0.435 / $0.87 per 1M tokens.
 - Computer use: [Claude Fable 5](https://nextvector.rhasan.online/models/model-claude-fable-5) (Anthropic): OSWorld-Verified 86.0%; list price $10.00 / $50.00 per 1M tokens.
 - Coding (shared-harness SWE-bench runs): [Claude Opus 4.5](https://nextvector.rhasan.online/models/model-claude-opus-4-5) (Anthropic): SWE-bench Verified 76.8%; list price $5.00 / $25.00 per 1M tokens.
-- Highest Artificial Analysis Intelligence Index: [GPT-6.2 Astra](https://nextvector.rhasan.online/models/model-gpt-6-2-astra) (OpenAI): AA Intelligence Index 62; list price $8.00 / $40.00 per 1M tokens.
+- Highest Artificial Analysis Intelligence Index: [Claude Fable 5.2](https://nextvector.rhasan.online/models/model-claude-fable-5-2) (Anthropic): AA Intelligence Index 65; list price $8.00 / $40.00 per 1M tokens.
+- Engineering & coding (AA Engineering Index): [Claude Fable 5.2](https://nextvector.rhasan.online/models/model-claude-fable-5-2) (Anthropic): AA Engineering Index 73; list price $8.00 / $40.00 per 1M tokens.
 - Largest context window: [Grok 4.20](https://nextvector.rhasan.online/models/model-grok-4-20) (xAI): 2M tokens · Arena 1445; list price $1.25 / $2.50 per 1M tokens.
 
 ## Top Released Models by arena.ai Text Score (data checked 2026-12-16)
-- [Gemini 4 Argon](https://nextvector.rhasan.online/models/model-gemini-4-argon) (Google DeepMind): arena.ai text score 1528 ±5 (#1 of 414), $4.00 / $20.00 per 1M tokens (input / output), 1M tokens context.
-- [Claude Opus 5.5](https://nextvector.rhasan.online/models/model-claude-opus-5-5) (Anthropic): arena.ai text score 1514 ±6 (#2 of 414), $4.00 / $20.00 per 1M tokens (input / output), 1M tokens context.
-- [Claude Fable 5.1](https://nextvector.rhasan.online/models/model-claude-fable-5-1) (Anthropic): arena.ai text score 1512 ±5 (#3 of 414), $10.00 / $50.00 per 1M tokens (input / output), 1M tokens context.
-- [Claude Opus 5](https://nextvector.rhasan.online/models/model-claude-opus-5) (Anthropic): arena.ai text score 1502 ±4 (#5 of 414), $5.00 / $25.00 per 1M tokens (input / output), 1M tokens context.
-- [Claude Opus 4.6](https://nextvector.rhasan.online/models/model-claude-opus-4-6) (Anthropic): arena.ai text score 1502 ±3 (#6 of 414), $5.00 / $25.00 per 1M tokens (input / output), 1M tokens context.
+- [GPT-6.3 Astra](https://nextvector.rhasan.online/models/model-gpt-6-3-astra) (OpenAI): arena.ai text score 1546 ±15 (#1 of 435), $8.00 / $40.00 per 1M tokens (input / output), 1.05M tokens context.
+- [Gemini 4 Carbon](https://nextvector.rhasan.online/models/model-gemini-4-carbon) (Google DeepMind): arena.ai text score 1538 ±7 (#2 of 435), $4.00 / $20.00 per 1M tokens (input / output), 1M tokens context.
+- [Gemini 4 Argon](https://nextvector.rhasan.online/models/model-gemini-4-argon) (Google DeepMind): arena.ai text score 1531 ±5 (#3 of 435), $4.00 / $20.00 per 1M tokens (input / output), 1M tokens context.
+- [Gemini 4 Neon](https://nextvector.rhasan.online/models/model-gemini-4-neon) (Google DeepMind): arena.ai text score 1521 ±6 (#4 of 435), $3.00 / $15.00 per 1M tokens (input / output), 1M tokens context.
+- [Claude Opus 5.5](https://nextvector.rhasan.online/models/model-claude-opus-5-5) (Anthropic): arena.ai text score 1511 ±5 (#5 of 435), $4.00 / $20.00 per 1M tokens (input / output), 1M tokens context.
 
 ## Leaderboards (top 3 each)
-- [arena.ai text leaderboard (tracked models, real arena.ai rank)](https://nextvector.rhasan.online/benchmarks): #1 [Gemini 4 Argon](https://nextvector.rhasan.online/models/model-gemini-4-argon) 1528 (Dec 2026); #2 [Claude Opus 5.5](https://nextvector.rhasan.online/models/model-claude-opus-5-5) 1514 (Dec 2026); #3 [Claude Fable 5.1](https://nextvector.rhasan.online/models/model-claude-fable-5-1) 1512 (Dec 2026).
-- [Artificial Analysis Intelligence Index v5 (data: Artificial Analysis, https://artificialanalysis.ai)](https://nextvector.rhasan.online/benchmarks): #1 [GPT-6.2 Astra](https://nextvector.rhasan.online/models/model-gpt-6-2-astra) 62 (Dec 2026); #2 [Gemini 4 Neon](https://nextvector.rhasan.online/models/model-gemini-4-neon) 62 (Dec 2026); #3 [Gemini 4 Carbon](https://nextvector.rhasan.online/models/model-gemini-4-carbon) 60 (Dec 2026).
+- [arena.ai text leaderboard (tracked models, real arena.ai rank)](https://nextvector.rhasan.online/benchmarks): #1 [GPT-6.3 Astra](https://nextvector.rhasan.online/models/model-gpt-6-3-astra) 1546 (Dec 2026); #2 [Gemini 4 Carbon](https://nextvector.rhasan.online/models/model-gemini-4-carbon) 1538 (Dec 2026); #3 [Gemini 4 Argon](https://nextvector.rhasan.online/models/model-gemini-4-argon) 1531 (Dec 2026).
+- [Artificial Analysis Intelligence Index v5 (data: Artificial Analysis, https://artificialanalysis.ai)](https://nextvector.rhasan.online/benchmarks): #1 [Claude Fable 5.2](https://nextvector.rhasan.online/models/model-claude-fable-5-2) 65 (Dec 2026); #2 [GPT-6.3 Astra](https://nextvector.rhasan.online/models/model-gpt-6-3-astra) 64 (Dec 2026); #3 [GPT-6.2 Astra](https://nextvector.rhasan.online/models/model-gpt-6-2-astra) 62 (Dec 2026).
+- [Artificial Analysis Engineering Index (data: Artificial Analysis, https://artificialanalysis.ai)](https://nextvector.rhasan.online/benchmarks): #1 [Claude Fable 5.2](https://nextvector.rhasan.online/models/model-claude-fable-5-2) 73 (Dec 2026); #2 [GPT-6.3 Astra](https://nextvector.rhasan.online/models/model-gpt-6-3-astra) 68 (Dec 2026); #3 [GPT-6.2 Astra](https://nextvector.rhasan.online/models/model-gpt-6-2-astra) 67 (Dec 2026).
 - [OSWorld-Verified (computer use, success rate)](https://nextvector.rhasan.online/benchmarks): #1 [Claude Fable 5](https://nextvector.rhasan.online/models/model-claude-fable-5) 85.96% (Aug 2026); #2 [Claude Opus 5](https://nextvector.rhasan.online/models/model-claude-opus-5) 83.39% (Aug 2026); #3 Coasty CUA v1 82.81% (Jul 2026).
 - [SWE-bench Verified (bash-only runs, % resolved)](https://nextvector.rhasan.online/benchmarks): #1 [Claude Opus 4.5](https://nextvector.rhasan.online/models/model-claude-opus-4-5) 76.8% (Feb 2026); #2 [Gemini 3 Flash](https://nextvector.rhasan.online/models/model-gemini-3-flash) 75.8% (Feb 2026); #3 [MiniMax M2.5](https://nextvector.rhasan.online/models/model-minimax-m2-5) 75.8% (Feb 2026).
-- [Price vs Arena score frontier (NextVector calculation over list prices)](https://nextvector.rhasan.online/benchmarks): #1 [Gemini 4 Argon](https://nextvector.rhasan.online/models/model-gemini-4-argon) 1528 ($8.00 / 1M blended, Dec 2026); #2 [Gemini 3.8 Flash](https://nextvector.rhasan.online/models/model-gemini-3-8-flash) 1501 ($1.50 / 1M blended, Dec 2026); #3 [MiMo-V2.6-Pro](https://nextvector.rhasan.online/models/model-mimo-v2-6-pro) 1493 ($0.54 / 1M blended, Dec 2026).
+- [Price vs Arena score frontier (NextVector calculation over list prices)](https://nextvector.rhasan.online/benchmarks): #1 [GPT-6.3 Astra](https://nextvector.rhasan.online/models/model-gpt-6-3-astra) 1546 ($16.00 / 1M blended, Dec 2026); #2 [Gemini 4 Carbon](https://nextvector.rhasan.online/models/model-gemini-4-carbon) 1538 ($8.00 / 1M blended, Dec 2026); #3 [Gemini 4 Neon](https://nextvector.rhasan.online/models/model-gemini-4-neon) 1521 ($6.00 / 1M blended, Dec 2026).
 
 ## Model Showdowns
-- [Claude vs ChatGPT (Opus 5.5 vs GPT-6 Astra)](https://nextvector.rhasan.online/compare/claude-vs-chatgpt): On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and GPT-6 Astra scores 1441 (±5, #77).
-- [Claude Opus 5.5 vs GPT-6.1 Sol](https://nextvector.rhasan.online/compare/opus-vs-gpt-6): On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and GPT-6.1 Sol scores 1446 (±6, #65).
-- [Gemini 3.1 Pro vs GPT-6 Astra](https://nextvector.rhasan.online/compare/gemini-vs-chatgpt): On the arena.ai text leaderboard, Gemini 3.1 Pro scores 1480 (±3, #18) and GPT-6 Astra scores 1441 (±5, #77).
-- [Claude Opus 5.5 vs Gemini 3.1 Pro](https://nextvector.rhasan.online/compare/claude-vs-gemini): On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and Gemini 3.1 Pro scores 1480 (±3, #18).
-- [Grok 4.7 vs GPT-6 Astra](https://nextvector.rhasan.online/compare/grok-vs-chatgpt): On the arena.ai text leaderboard, Grok 4.7 scores 1401 (±5, #158) and GPT-6 Astra scores 1441 (±5, #77).
-- [Grok 4.7 vs Claude Opus 5.5](https://nextvector.rhasan.online/compare/grok-vs-claude): On the arena.ai text leaderboard, Grok 4.7 scores 1401 (±5, #158) and Claude Opus 5.5 scores 1514 (±6, #2).
-- [DeepSeek-V4.1-Flash vs GPT-6 Sol](https://nextvector.rhasan.online/compare/deepseek-vs-openai): On the arena.ai text leaderboard, DeepSeek-V4.1-Flash scores 1475 (±7, #27) and GPT-6 Sol scores 1398 (±5, #160).
-- [DeepSeek-V4-Pro-0813 vs Claude Opus 5.5](https://nextvector.rhasan.online/compare/deepseek-vs-claude): On the arena.ai text leaderboard, DeepSeek-V4-Pro-0813 scores 1445 (±7, #69) and Claude Opus 5.5 scores 1514 (±6, #2).
-- [Claude Opus 5.5 vs Claude Sonnet 5.5](https://nextvector.rhasan.online/compare/opus-vs-sonnet): On the arena.ai text leaderboard, Claude Opus 5.5 scores 1514 (±6, #2) and Claude Sonnet 5.5 scores 1469 (±6, #35).
-- [Mistral Large 3 vs Qwen3.5-397B-A17B](https://nextvector.rhasan.online/compare/mistral-vs-qwen): On the arena.ai text leaderboard, Mistral Large 3 scores 1429 (±3, #99) and Qwen3.5-397B-A17B scores 1438 (±3, #85).
+- [Claude vs ChatGPT (Fable 5.2 vs GPT-6.3 Astra)](https://nextvector.rhasan.online/compare/claude-vs-chatgpt): On the arena.ai text leaderboard, Claude Fable 5.2 scores 1481 (±7, #23) and GPT-6.3 Astra scores 1546 (±15, #1).
+- [Claude Opus 5.5 vs GPT-6.2 Sol](https://nextvector.rhasan.online/compare/opus-vs-gpt-6): On the arena.ai text leaderboard, Claude Opus 5.5 scores 1511 (±5, #5) and GPT-6.2 Sol scores 1415 (±5, #149).
+- [Gemini vs ChatGPT (Gemini 4 Carbon vs GPT-6.3 Astra)](https://nextvector.rhasan.online/compare/gemini-vs-chatgpt): On the arena.ai text leaderboard, Gemini 4 Carbon scores 1538 (±7, #2) and GPT-6.3 Astra scores 1546 (±15, #1).
+- [Claude vs Gemini (Fable 5.2 vs Gemini 4 Neon)](https://nextvector.rhasan.online/compare/claude-vs-gemini): On the arena.ai text leaderboard, Claude Fable 5.2 scores 1481 (±7, #23) and Gemini 4 Neon scores 1521 (±6, #4).
+- [Grok 4.7 vs GPT-6.3 Astra](https://nextvector.rhasan.online/compare/grok-vs-chatgpt): On the arena.ai text leaderboard, Grok 4.7 scores 1399 (±5, #174) and GPT-6.3 Astra scores 1546 (±15, #1).
+- [Grok 4.7 vs Claude Opus 5.5](https://nextvector.rhasan.online/compare/grok-vs-claude): On the arena.ai text leaderboard, Grok 4.7 scores 1399 (±5, #174) and Claude Opus 5.5 scores 1511 (±5, #5).
+- [DeepSeek-V4.1-Flash-1214 vs GPT-6.2 Sol](https://nextvector.rhasan.online/compare/deepseek-vs-openai): DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena.
+- [DeepSeek-V4.1-Flash-1214 vs Claude Sonnet 5.5](https://nextvector.rhasan.online/compare/deepseek-vs-claude): DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena.
+- [Claude Opus 5.5 vs Claude Sonnet 5.5](https://nextvector.rhasan.online/compare/opus-vs-sonnet): On the arena.ai text leaderboard, Claude Opus 5.5 scores 1511 (±5, #5) and Claude Sonnet 5.5 scores 1469 (±5, #40).
+- [Mistral Large 4 vs Qwen4 Max](https://nextvector.rhasan.online/compare/mistral-vs-qwen): Qwen4 Max has no arena.ai text score yet, so we cannot compare them on Arena.
+- [Gemini 4 Neon vs Gemini 4 Carbon](https://nextvector.rhasan.online/compare/gemini-neon-vs-carbon): On the arena.ai text leaderboard, Gemini 4 Neon scores 1521 (±6, #4) and Gemini 4 Carbon scores 1538 (±7, #2).
+- [MiniMax M4 vs GLM-5.4](https://nextvector.rhasan.online/compare/minimax-vs-glm): GLM-5.4 has no arena.ai text score yet, so we cannot compare them on Arena.
 
 ## Latest Stories
 - [MIT Mathematician Verifies All 41 Alpöge–Anonymous–Claude Lean Proofs Across 14.58M Lines](https://nextvector.rhasan.online/article/mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs) (2026-12-16): Andrew Sutherland confirms Lean's kernel accepts all 41 published statements—including ERH, abc, and Vojta's Conjecture—using only standard axioms across 100,327 modules.

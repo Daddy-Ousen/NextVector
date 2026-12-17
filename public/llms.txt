@@ -2,11 +2,11 @@
 
 > NextVector is an independent AI news site and model data hub. Stories use a three-question format (What happened? Why does it matter? What could happen next?). Model pages carry sourced data: arena.ai text scores, Artificial Analysis indexes (data: Artificial Analysis, https://artificialanalysis.ai), OSWorld-Verified and SWE-bench Verified results, list prices and context windows.
 
-Editorial charter: Less noise. More signal. Sourced benchmarks over marketing claims. Founded and edited by Robiul Hasan (https://rhasan.online). Every story links its primary sources and gets a 1–100 Signal Rating (formula on the About page). NextVector does not run benchmarks itself: model numbers come from public leaderboards and vendor price pages, saved as dated copies. Model data checked 2026-12-16.
+Editorial charter: Less noise. More signal. Sourced benchmarks over marketing claims. Founded and edited by Robiul Hasan (https://rhasan.online). Every story links its primary sources and gets a 1–100 Signal Rating (formula on the About page). NextVector does not run benchmarks itself: model numbers come from public leaderboards and vendor price pages, saved as dated copies. Model data checked 2026-12-17.
 
 ## Core Hubs
 - [NextVector Home](https://nextvector.rhasan.online/): Latest AI news, newest first, with the lead story on top.
-- [AI Models Directory](https://nextvector.rhasan.online/models): 172 tracked AI models with sourced list prices, context windows, licences and arena.ai text scores.
+- [AI Models Directory](https://nextvector.rhasan.online/models): 175 tracked AI models with sourced list prices, context windows, licences and arena.ai text scores.
 - [Model Showdowns & Comparisons](https://nextvector.rhasan.online/compare): Head-to-head comparisons built from the same data (arena.ai score, list price, context, licence).
 - [AI Subscription Buyer's Guide](https://nextvector.rhasan.online/subscriptions): Plain-English guide to ChatGPT Plus, Claude Pro/Max/Ultra, Google AI Pro/Ultra, Grok Build (formerly Cursor) and the $100–$500 power plans, with budget options. Plan prices checked on vendor pages December 16, 2026.
 - [Benchmark Leaderboards](https://nextvector.rhasan.online/benchmarks): 6 leaderboards — arena.ai text, Artificial Analysis Intelligence Index & Engineering Index, OSWorld-Verified (computer use), SWE-bench Verified (code, bash-only runs) and a price vs Arena score frontier.
@@ -15,7 +15,7 @@ Editorial charter: Less noise. More signal. Sourced benchmarks over marketing cl
 - [Research Explained](https://nextvector.rhasan.online/research): Plain-language explanations of research papers.
 - [Story Archive](https://nextvector.rhasan.online/archive): Crawlable list of every published story.
 
-## Model Decision Guide (data checked 2026-12-16)
+## Model Decision Guide (data checked 2026-12-17)
 - Highest Arena score (released models): [GPT-6.3 Astra](https://nextvector.rhasan.online/models/model-gpt-6-3-astra) (OpenAI): Arena 1546 (±15, #1); list price $8.00 / $40.00 per 1M tokens.
 - Best Arena score under $1 blended: [MiMo-V2.6-Pro](https://nextvector.rhasan.online/models/model-mimo-v2-6-pro) (Xiaomi AI): Arena 1492 at $0.54 blended; list price $0.435 / $0.87 per 1M tokens.
 - Best Arena score under $0.20 blended: [DeepSeek-V4.1-Flash](https://nextvector.rhasan.online/models/model-deepseek-v4-1-flash) (DeepSeek): Arena 1475 at $0.16 blended; list price $0.05 / $0.48 per 1M tokens.
@@ -26,7 +26,7 @@ Editorial charter: Less noise. More signal. Sourced benchmarks over marketing cl
 - Engineering & coding (AA Engineering Index): [Claude Fable 5.2](https://nextvector.rhasan.online/models/model-claude-fable-5-2) (Anthropic): AA Engineering Index 73; list price $8.00 / $40.00 per 1M tokens.
 - Largest context window: [Grok 4.20](https://nextvector.rhasan.online/models/model-grok-4-20) (xAI): 2M tokens · Arena 1445; list price $1.25 / $2.50 per 1M tokens.
 
-## Top Released Models by arena.ai Text Score (data checked 2026-12-16)
+## Top Released Models by arena.ai Text Score (data checked 2026-12-17)
 - [GPT-6.3 Astra](https://nextvector.rhasan.online/models/model-gpt-6-3-astra) (OpenAI): arena.ai text score 1546 ±15 (#1 of 435), $8.00 / $40.00 per 1M tokens (input / output), 1.05M tokens context.
 - [Gemini 4 Carbon](https://nextvector.rhasan.online/models/model-gemini-4-carbon) (Google DeepMind): arena.ai text score 1538 ±7 (#2 of 435), $4.00 / $20.00 per 1M tokens (input / output), 1M tokens context.
 - [Gemini 4 Argon](https://nextvector.rhasan.online/models/model-gemini-4-argon) (Google DeepMind): arena.ai text score 1531 ±5 (#3 of 435), $4.00 / $20.00 per 1M tokens (input / output), 1M tokens context.
@@ -56,11 +56,11 @@ Editorial charter: Less noise. More signal. Sourced benchmarks over marketing cl
 - [MiniMax M4 vs GLM-5.4](https://nextvector.rhasan.online/compare/minimax-vs-glm): GLM-5.4 has no arena.ai text score yet, so we cannot compare them on Arena.
 
 ## Latest Stories
-- [MIT Mathematician Verifies All 41 Alpöge–Anonymous–Claude Lean Proofs Across 14.58M Lines](https://nextvector.rhasan.online/article/mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs) (2026-12-16): Andrew Sutherland confirms Lean's kernel accepts all 41 published statements—including ERH, abc, and Vojta's Conjecture—using only standard axioms across 100,327 modules.
-- [OpenAI Publishes Manuscript and Lean Proof of Beal's Conjecture Inside 752-Paper Math Catalog](https://nextvector.rhasan.online/article/openai-beals-conjecture-preprint-lean-formalization) (2026-12-15): Merged December 15, the 45-page preprint and Lean formalization prove x^i + y^j = z^k shares a common prime factor and yield a new proof of Fermat's Last Theorem.
-- [DeepSeek Ships MIT-Licensed V4.1-Flash-1214 Jointly Trained on NVIDIA and Ascend 950DT GPUs](https://nextvector.rhasan.online/article/deepseek-v4-1-flash-1214-open-weights-nvidia-ascend-950dt) (2026-12-15): The December 14 open-weight upgrade adds parallel tool calling, jumps 21.9 points on Terminal-Bench 4.1, and reaches 83.3 on OSWorld V2.1 at $0.15/$0.60 pricing.
-- [Cloudflare Signs Seven-Year, $8.6+ Billion CPU Compute Agreement With Leading U.S. AI Company](https://nextvector.rhasan.online/article/cloudflare-8-6-billion-cpu-compute-agreement-ai-company) (2026-12-15): The deal pairs $7.9B in dedicated CPU infrastructure with over $750M in cloud services as Cloudflare projects AI agents will outnumber humans online 1,000 to 1.
-- [Anthropic Reports 43,000 Concurrent Internal Agents Driving 99.3% of Company Channel Messages](https://nextvector.rhasan.online/article/anthropic-scaling-agents-43000-concurrent-internal-agents) (2026-12-15): Anthropic Institute telemetry shows agents outnumbering its 5,300 staff 8-to-1, accelerating model capability gains 2.2x above trend while introducing new oversight bottlenecks.
+- [Four U.S. States Sue Nine Major AI Labs Seeking Court-Monitored Frontier Oversight](https://nextvector.rhasan.online/article/four-us-states-sue-major-ai-labs-ultrahazardous-ai-oversight) (2026-12-17): Attorneys general from New Mexico, Rhode Island, Kentucky, and New Hampshire file a federal preliminary injunction targeting high-risk model training, seeking independent monitors, strict liability, and a 10% safety compute mandate.
+- [Google DeepMind Introduces Gemini Titanium With 92.2% SEC-bench Pro Score for Fairwind Beacon Defenders](https://nextvector.rhasan.online/article/google-deepmind-gemini-titanium-frontier-cyber-defense-model) (2026-12-17): Priced at $6/$30 per 1M tokens for vetted critical infrastructure and security teams, Gemini Titanium found over 100 zero-days in a 48-hour researcher test and 140 unknown Chromium flaws.
+- [Google Agrees to Record $1B FTC Settlement and Adds AI-Free Search Option for Schools and Parents](https://nextvector.rhasan.online/article/google-1-billion-ftc-coppa-settlement-schools-ai-search-opt-out) (2026-12-17): Resolving COPPA charges over default child AI exposure, Google reverses its November school ultimatum and will let districts and Family Link accounts remove AI Overviews, AI Mode, and Lens.
+- [Dirty Wrap Flaw CVE-2026-145930 Exposes Eight Years of Linux Kernels to One-Second Root Escalation](https://nextvector.rhasan.online/article/linux-kernel-dirty-wrap-cve-2026-145930-ktls-root-escalation) (2026-12-17): Affecting every kernel from v4.20 to v7.4-rc6 across kTLS ring buffers, the memory-only exploit lets unprivileged users rewrite /bin/su in page cache and escape default Ubuntu containers.
+- [Google DeepMind Releases Gemini Live 1 and Full-Duplex Peer Model Gemini Live Duplex 1](https://nextvector.rhasan.online/article/google-deepmind-gemini-live-1-and-gemini-live-duplex-1) (2026-12-17): Ranked #1 and #3 on Artificial Analysis's Speech-to-Speech Index, Duplex 1 processes simultaneous audio, live video, and speech at $0.09–$0.105/min while Live 1 reaches 88.0% on Tau-Bench 3.0 Voice.
 
 ## Editorial Standards
 - [About NextVector & Robiul Hasan](https://nextvector.rhasan.online/about): Founder background, editorial principles and the 1–100 Signal Rating formula.

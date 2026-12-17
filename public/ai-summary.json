@@ -35,7 +35,7 @@
     "contact": "https://nextvector.rhasan.online/contact"
   },
   "modelPicks": {
-    "dataAsOf": "2026-12-16",
+    "dataAsOf": "2026-12-17",
     "method": "Each pick applies a stated rule to public data (arena.ai text leaderboard, Artificial Analysis indexes, OSWorld-Verified, SWE-bench Verified, list prices). NextVector does not run these tests.",
     "credit": "Artificial Analysis index data: https://artificialanalysis.ai",
     "picks": [

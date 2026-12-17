@@ -5,13 +5,103 @@
     <link>https://nextvector.rhasan.online</link>
     <description>Real-time AI news, sourced model benchmarks and prices, arena.ai rankings, model showdowns, and high-signal research.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:30:00 +0000</lastBuildDate>
     <atom:link href="https://nextvector.rhasan.online/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://nextvector.rhasan.online/brand/nextvector-logo.jpg</url>
       <title>NextVector</title>
       <link>https://nextvector.rhasan.online</link>
     </image>
+    <item>
+      <title>Four U.S. States Sue Nine Major AI Labs Seeking Court-Monitored Frontier Oversight</title>
+      <link>https://nextvector.rhasan.online/article/four-us-states-sue-major-ai-labs-ultrahazardous-ai-oversight</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/four-us-states-sue-major-ai-labs-ultrahazardous-ai-oversight</guid>
+      <description>Attorneys general from New Mexico, Rhode Island, Kentucky, and New Hampshire file a federal preliminary injunction targeting high-risk model training, seeking independent monitors, strict liability, and a 10% safety compute mandate.</description>
+      <category>AI</category>
+      <pubDate>Thu, 17 Dec 2026 03:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Google DeepMind Introduces Gemini Titanium With 92.2% SEC-bench Pro Score for Fairwind Beacon Defenders</title>
+      <link>https://nextvector.rhasan.online/article/google-deepmind-gemini-titanium-frontier-cyber-defense-model</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-deepmind-gemini-titanium-frontier-cyber-defense-model</guid>
+      <description>Priced at $6/$30 per 1M tokens for vetted critical infrastructure and security teams, Gemini Titanium found over 100 zero-days in a 48-hour researcher test and 140 unknown Chromium flaws.</description>
+      <category>AI</category>
+      <pubDate>Thu, 17 Dec 2026 03:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Google Agrees to Record $1B FTC Settlement and Adds AI-Free Search Option for Schools and Parents</title>
+      <link>https://nextvector.rhasan.online/article/google-1-billion-ftc-coppa-settlement-schools-ai-search-opt-out</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-1-billion-ftc-coppa-settlement-schools-ai-search-opt-out</guid>
+      <description>Resolving COPPA charges over default child AI exposure, Google reverses its November school ultimatum and will let districts and Family Link accounts remove AI Overviews, AI Mode, and Lens.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Dirty Wrap Flaw CVE-2026-145930 Exposes Eight Years of Linux Kernels to One-Second Root Escalation</title>
+      <link>https://nextvector.rhasan.online/article/linux-kernel-dirty-wrap-cve-2026-145930-ktls-root-escalation</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/linux-kernel-dirty-wrap-cve-2026-145930-ktls-root-escalation</guid>
+      <description>Affecting every kernel from v4.20 to v7.4-rc6 across kTLS ring buffers, the memory-only exploit lets unprivileged users rewrite /bin/su in page cache and escape default Ubuntu containers.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 17 Dec 2026 02:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Google DeepMind Releases Gemini Live 1 and Full-Duplex Peer Model Gemini Live Duplex 1</title>
+      <link>https://nextvector.rhasan.online/article/google-deepmind-gemini-live-1-and-gemini-live-duplex-1</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-deepmind-gemini-live-1-and-gemini-live-duplex-1</guid>
+      <description>Ranked #1 and #3 on Artificial Analysis&#x27;s Speech-to-Speech Index, Duplex 1 processes simultaneous audio, live video, and speech at $0.09–$0.105/min while Live 1 reaches 88.0% on Tau-Bench 3.0 Voice.</description>
+      <category>AI</category>
+      <pubDate>Thu, 17 Dec 2026 02:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Apple and Micron Sign $8.5B Agreement for First U.S.-Made LPDDR5X Modem Memory in Virginia</title>
+      <link>https://nextvector.rhasan.online/article/apple-micron-8-5-billion-us-lpddr5x-memory-virginia-fab</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/apple-micron-8-5-billion-us-lpddr5x-memory-virginia-fab</guid>
+      <description>Micron will invest over $1 billion to expand its Manassas fab on 1-alpha DRAM technology, targeting 2028 production for Apple&#x27;s in-house 5G cellular modems.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 17 Dec 2026 02:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>RadAIBench Finds Frontier and Medical AI Models Produce Major Errors in 81% to 96% of Full CT Reports</title>
+      <link>https://nextvector.rhasan.online/article/radaibench-frontier-ai-fails-81-to-96-percent-full-ct-reports</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/radaibench-frontier-ai-fails-81-to-96-percent-full-ct-reports</guid>
+      <description>Tested across 70 chest and abdominal CTs and 42 real radiologist dictations, GPT-6.3 Astra led with just 18.6% error-free reports while speech clinical errors jumped up to 22.2x on real voices.</description>
+      <category>RESEARCH</category>
+      <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Anthropic and Arm Expand Model Hardware Standard Across Industrial Robots, Sensors, and Cloud Toolkits</title>
+      <link>https://nextvector.rhasan.online/article/anthropic-arm-model-hardware-standard-ai-agents-physical-devices</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-arm-model-hardware-standard-ai-agents-physical-devices</guid>
+      <description>Built with HHMI Janelia and partners including Infineon, Universal Robots, and AWS Strands Agents, the specification is preparing to go open source.</description>
+      <category>AI</category>
+      <pubDate>Thu, 17 Dec 2026 01:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Redis Confirms CI/CD Breach Exposing 26 Customer Backups and Prompts APT/RPM Key Rotation</title>
+      <link>https://nextvector.rhasan.online/article/redis-confirms-github-actions-breach-208-repos-26-customer-backups</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/redis-confirms-github-actions-breach-208-repos-26-customer-backups</guid>
+      <description>After an attacker pushed malicious GitHub Actions workflows to 9 public repositories and stole 8.4 MB of entry-level backups, Redis moved open-source package signing keys to AWS KMS.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 17 Dec 2026 01:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>CU Boulder Scientists Discover Miipʉvʉchi Shrew, First New U.S. Land Mammal From Fresh Specimens in Over 80 Years</title>
+      <link>https://nextvector.rhasan.online/article/cu-boulder-discovers-miipuvuchi-shrew-first-new-us-mammal-80-years</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/cu-boulder-discovers-miipuvuchi-shrew-first-new-us-mammal-80-years</guid>
+      <description>Identified via micro-CT scans and genome sequencing from just nine specimens at 7,600–8,500 feet in Colorado&#x27;s San Juan Mountains, Sorex miipuvuchi measures 3 inches and weighs less than a nickel.</description>
+      <category>SCIENCE</category>
+      <pubDate>Thu, 17 Dec 2026 01:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
     <item>
       <title>MIT Mathematician Verifies All 41 Alpöge–Anonymous–Claude Lean Proofs Across 14.58M Lines</title>
       <link>https://nextvector.rhasan.online/article/mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs</link>
@@ -460,96 +550,6 @@
       <description>Located over 5,000 light-years away, long-period transient GPM J071507−114153 pairs a spinning white dwarf with a G-type stellar twin whose plasma storms modulate the radio signal.</description>
       <category>SCIENCE</category>
       <pubDate>Fri, 13 Nov 2026 02:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Rust 1.100.0 Stabilizes the Never Type (!), Core Allocator API, and Cargo Dependency Cooldowns</title>
-      <link>https://nextvector.rhasan.online/article/rust-1-100-stabilizes-never-type-allocator-api-cargo-cooldowns</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/rust-1-100-stabilizes-never-type-allocator-api-cargo-cooldowns</guid>
-      <description>Completing a decade-long stabilization effort, Rust 1.100 makes Infallible an alias to !, opens custom allocators for Vec and Box, and lets Cargo hold back newly published crates to blunt supply-chain attacks.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Fri, 13 Nov 2026 02:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Amazon Launches Open-Source AWS Emulator: Local Cloud Runtime Built by Autonomous AI Agents</title>
-      <link>https://nextvector.rhasan.online/article/amazon-launches-open-source-aws-emulator-built-by-agents</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/amazon-launches-open-source-aws-emulator-built-by-agents</guid>
-      <description>Built from 400+ Smithy models across 200+ AWS services, the CC0-licensed tool gives agents and developers offline testing.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Thu, 12 Nov 2026 00:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Google Unveils Gemini Decisions API: Fast Multimodal Bounded Choices with Zero Output Token Pricing</title>
-      <link>https://nextvector.rhasan.online/article/google-unveils-gemini-decisions-api-multimodal-routing</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-unveils-gemini-decisions-api-multimodal-routing</guid>
-      <description>Powered by Gemini Decision 1, the new endpoint evaluates up to 1,000 queries in a single pass at $0.10 per million input tokens.</description>
-      <category>AI</category>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>In Memoriam: Python Pioneer Tim Peters (1952–2026), Author of the Zen of Python and Timsort</title>
-      <link>https://nextvector.rhasan.online/article/in-memoriam-tim-peters-author-zen-of-python-timsort</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/in-memoriam-tim-peters-author-zen-of-python-timsort</guid>
-      <description>Guido van Rossum and Python core developers pay tribute to the legendary mathematician, compiler engineer, and early architect.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Wed, 11 Nov 2026 23:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>United Airlines Bans Autonomous AI Travel Agents from Booking Flights on Behalf of Travelers</title>
-      <link>https://nextvector.rhasan.online/article/united-airlines-bans-autonomous-ai-agents-booking-flights</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/united-airlines-bans-autonomous-ai-agents-booking-flights</guid>
-      <description>The carrier cites security risks, credential sharing, and FAA baggage check compliance rules while blocking bot booking traffic.</description>
-      <category>AI</category>
-      <pubDate>Wed, 11 Nov 2026 23:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Jane Street Datacenter Post-Mortem: False Smoke Alarm Exposes Dry-Pipe Fire Suppression Fragility</title>
-      <link>https://nextvector.rhasan.online/article/jane-street-datacenter-post-mortem-false-smoke-alarm-fragility</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/jane-street-datacenter-post-mortem-false-smoke-alarm-fragility</guid>
-      <description>Construction dust at 1 New York Plaza triggered pre-action sprinkler valves, shutting CRAC units and risking server dousing.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Wed, 11 Nov 2026 23:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Hardware Voltage Glitching Bypasses Firmware Restrictions on Nvidia CMP Mining Cards to Unleash A100 Compute</title>
-      <link>https://nextvector.rhasan.online/article/hardware-voltage-glitching-unlocks-nvidia-a100-mining-cards</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/hardware-voltage-glitching-unlocks-nvidia-a100-mining-cards</guid>
-      <description>Voltage fault injection on GA100 silicon flips anti-rollback fuses to convert CMP 170HX cards into 80GB accelerators.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Wed, 11 Nov 2026 23:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Google Opens Gemini 4 Carbon to General Availability with 1M Context and $2/$10 Pricing</title>
-      <link>https://nextvector.rhasan.online/article/google-opens-gemini-4-carbon-to-general-availability-pricing-benchmarks</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-opens-gemini-4-carbon-to-general-availability-pricing-benchmarks</guid>
-      <description>Following Fairwind preview, Google expands its frontier reasoning and cyber model across API, Antigravity, and Search.</description>
-      <category>AI</category>
-      <pubDate>Wed, 11 Nov 2026 03:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Google DeepMind Unveils AlphaProof Code: Formally Verifying Signal&#x27;s Cryptographic Core</title>
-      <link>https://nextvector.rhasan.online/article/google-deepmind-alphaproof-code-formally-verifies-signal-protocol</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-deepmind-alphaproof-code-formally-verifies-signal-protocol</guid>
-      <description>Multi-agent framework generates six million lines of Lean code to mathematically prove end-to-end messaging security.</description>
-      <category>RESEARCH</category>
-      <pubDate>Wed, 11 Nov 2026 03:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Notion Discloses Security Incident at Fireworks AI Exposing Workspace Chat Transcripts</title>
-      <link>https://nextvector.rhasan.online/article/notion-discloses-fireworks-ai-security-breach-exposing-workspace-chat-logs</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/notion-discloses-fireworks-ai-security-breach-exposing-workspace-chat-logs</guid>
-      <description>Inference vendor breach impacts under 1% of workspaces as contractual zero data retention guarantees fail.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Wed, 11 Nov 2026 03:15:00 +0000</pubDate>
       <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
     </item>
   </channel>

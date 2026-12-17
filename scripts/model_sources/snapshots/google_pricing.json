@@ -1,7 +1,7 @@
 {
  "source": "https://ai.google.dev/gemini-api/docs/pricing",
- "fetchedAt": "2026-12-16T17:14:37Z",
- "count": 37,
+ "fetchedAt": "2026-12-17T03:46:10Z",
+ "count": 38,
  "data": [
   {
    "title": "Gemini 4 Carbon",
@@ -23,6 +23,13 @@
    "input": "$1.50",
    "output": "$7.50",
    "cache": "$0.075 Implicit caching only (explicit caching is not supported)."
+  },
+  {
+   "title": "Gemini Live 1",
+   "ids": "gemini-live-1",
+   "input": "$0.75 (text) $3.00 or $0.005/min (audio) $1.00 or ~$0.015/min (image/video at 1 FPS)",
+   "output": "$4.50 (text) $12.00 or $0.018/min (audio)",
+   "cache": "$0.0375 (text) $0.15 (audio) $0.05 (image/video) Implicit caching only (95% discount; explicit caching is not supported)."
   },
   {
    "title": "Gemini 4 Live",

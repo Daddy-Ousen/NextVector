@@ -1,3 +1,42 @@
+# Handoff — 2026-12-17 (Daily Intelligence Pipeline Run: art-435 to art-444)
+
+## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`df13f45`, `7eb48ee`) — 10 Articles, 1 Timeline Event & 3 Google DeepMind Models Added (175 Models)
+**By:** Antigravity (Gemini 4 Neon) · **Date:** Thursday, December 17, 2026 (03:52 UTC)  
+**Repo:** `d:\AntigravityProjects\News` (Branch: `main`, Content Commit: `df13f45`, Newsletter Commit: `7eb48ee`, **PUSHED** cleanly to `origin/main`)  
+**Catalog State:** 444 articles (`art-1` to `art-444`), **175 curated models** (Arena-ranked `133`, AA Intelligence `66`, AA Engineering `66`, OSWorld `24`, SWE-bench `42`, Pareto frontier `11` of `127` priced), **6 leaderboards**, **12 showdowns**, **93 timeline events**, Daily Briefing & Live Signals synced to `Thursday, December 17, 2026`.
+
+### What Was Done
+1. **Live Intelligence Harvest & Official Newsroom Audit:** Ran `npm run harvest` (`pipeline_runs/harvest-2026-12-17.json`: HN 60, BBC 14, arXiv 30, OpenRouter 6 [4 untracked], HF 4) and audited `blog.google/technology/ai/rss/`, `blog.google/rss/`, `deepmind.google/blog/rss.xml`, `nvidianews.nvidia.com/releases.xml`, `openai.com/news/rss.xml`, `anthropic.com/news`, `mistral.ai/news/rss`, and `x.ai/news` (`ai.meta.com/blog/` returned HTTP 400 to scripted fetch).
+2. **Primary-Source Extraction & Self-Audit:** Opened and read primary disclosures/reports directly (`nmdoj.gov` press release + BBC News, `blog.google` Gemini Titanium announcement, `blog.google` Gemini Live 1 & Live Duplex 1 + `ai.google.dev/gemini-api/docs/pricing.md.txt`, `blog.google` Chris Phillips EdTech blog + BBC FTC report, `seclists.org/oss-sec/2026/q4/1214` + `agus.red/DirtyWrap`, `apple.com/newsroom/.../micron-and-apple-expand-partnership-with-american-made-memory/`, `radaibench.org`, `anthropic.com/news/model-hardware-standard-arm`, `redis.io/blog/security-incident-redis-development-systems-122026/`, `colorado.edu/today/2026/12/15/...`). Ran automated primary-source numeric audit confirming `missing_nums=[]` across all 10 articles.
+3. **Model Watch (`+3` Google DeepMind models -> 175 curated models):**
+   - Added `model-gemini-titanium` (`Gemini Titanium`, `$6/$30` per 1M tokens, Fairwind Beacon / restricted access), `model-gemini-live-1` (`Gemini Live 1`, `$0.75/$4.50` text, `$3.00/$12.00` audio, 95% implicit cache), and `model-gemini-live-duplex-1` (`Gemini Live Duplex 1`, `$1.50/$7.50` thinking tokens + `$0.09/min` audio or `$0.105/min` audio+video).
+   - **Audit exclusions (non-general-LLM or variant uploads):** `google/lyria-4` (music generation), `juice/juice-1` (UI page generator), `google/gemini-nano-banana-3` (image generation), `qwen/qwen4-35b-a3b:tee` (TEE variant of tracked `model-qwen4-35b-a3b`), `allenai/SamudrACE2-CM4` (climate emulator), `apple/FLiTo` (image-to-3D Gaussian splatting), `nvidia/Qwen4-35B-A3B-NVFP4` (quantization of tracked model), and `tencent/LIVoice-Simul-4B` (streaming speech translation). `qwen/qwen3.8-flash-next`, `deepseek/deepseek-v4.1-flash-1214`, and `meta/muse-ember-1.1` were already tracked.
+   - Refreshed all snapshots (`arena_text.json`: 435 rows, `openrouter.json`: 473, `osworld_verified.json`: 144, `swebench_verified.json`: 180, `google_pricing.json`: 38, `artificial_analysis.json`: 332 / 801 full) and ran `python scripts/build_model_data.py`.
+4. **Ten New Articles (`art-435`..`art-444`) + 1 Timeline Event (`time-2026-12-16-states-sue-ai-labs`) + Briefing + Ticker:**
+   - `art-435` *(Hero, ai/breaking, 95, Timeline `time-2026-12-16-states-sue-ai-labs`)* — `Four U.S. States Sue Nine Major AI Labs Seeking Court-Monitored Frontier Oversight` (`four-us-states-sue-major-ai-labs-ultrahazardous-ai-oversight`)
+   - `art-436` *(Featured, ai/model-report, 94, `relatedModelId: "model-gemini-titanium"`)* — `Google DeepMind Introduces Gemini Titanium With 92.2% SEC-bench Pro Score for Fairwind Beacon Defenders` (`google-deepmind-gemini-titanium-frontier-cyber-defense-model`)
+   - `art-437` *(Featured, technology/breaking, 93)* — `Google Agrees to Record $1B FTC Settlement and Adds AI-Free Search Option for Schools and Parents` (`google-1-billion-ftc-coppa-settlement-schools-ai-search-opt-out`)
+   - `art-438` *(technology/breaking, 93)* — `Dirty Wrap Flaw CVE-2026-145930 Exposes Eight Years of Linux Kernels to One-Second Root Escalation` (`linux-kernel-dirty-wrap-cve-2026-145930-ktls-root-escalation`)
+   - `art-439` *(ai/model-report, 92, `relatedModelId: "model-gemini-live-duplex-1"`)* — `Google DeepMind Releases Gemini Live 1 and Full-Duplex Peer Model Gemini Live Duplex 1` (`google-deepmind-gemini-live-1-and-gemini-live-duplex-1`)
+   - `art-440` *(technology/breaking, 91)* — `Apple and Micron Sign $8.5B Agreement for First U.S.-Made LPDDR5X Modem Memory in Virginia` (`apple-micron-8-5-billion-us-lpddr5x-memory-virginia-fab`)
+   - `art-441` *(research/benchmark-report, 90, `relatedModelId: "model-gpt-6-3-astra"`)* — `RadAIBench Finds Frontier and Medical AI Models Produce Major Errors in 81% to 96% of Full CT Reports` (`radaibench-frontier-ai-fails-81-to-96-percent-full-ct-reports`)
+   - `art-442` *(ai/analysis, 89)* — `Anthropic and Arm Expand Model Hardware Standard Across Industrial Robots, Sensors, and Cloud Toolkits` (`anthropic-arm-model-hardware-standard-ai-agents-physical-devices`)
+   - `art-443` *(technology/breaking, 88)* — `Redis Confirms CI/CD Breach Exposing 26 Customer Backups and Prompts APT/RPM Key Rotation` (`redis-confirms-github-actions-breach-208-repos-26-customer-backups`)
+   - `art-444` *(science/discovery, 87)* — `CU Boulder Scientists Discover Miipʉvʉchi Shrew, First New U.S. Land Mammal From Fresh Specimens in Over 80 Years` (`cu-boulder-discovers-miipuvuchi-shrew-first-new-us-mammal-80-years`)
+5. **Stories Audited & Dropped / Held:**
+   - *iOS Camera Permission Bypass (`CVE-2026-86990`)*: Apple patched the bug on October 26, 2026 (not a new vulnerability); excluded in favor of active Linux `CVE-2026-145930` ("Dirty Wrap").
+   - *Canada Bill C-22 / Windscribe exit*: Core topic already covered in `art-195`; excluded to avoid duplicate topic churn.
+   - *Allstate "attacked by AI tools" / Anna's Archive*: Allstate's `serviceupdate` page gave only a generic outage notice with no primary AI attribution; excluded lacking primary source details.
+   - *Meta Muse Ember 1.1*: OpenRouter listing dated December 8, 2026 and already tracked (`model-muse-ember-1-1`).
+   - *Anthropic Economic Index ("Undercurrents") & arXiv `2612.26319v1`*: Verified in-window, held in reserve to avoid over-concentrating Anthropic coverage (MHS + state lawsuit already included) and maintain category balance.
+6. **Checks Passed:** `python scripts/add_articles.py pipeline_runs/2026-12-17.json --check/write` -> `npm run images` (`Saved 0.0 MB`) -> `npm run build` (`2340` modules, `650` static HTML files, `sitemap.xml` `648` URLs, `rss.xml` `60` items) -> `npm run verify` (`ALL 8 RELEASE GATES PASSED`) -> `npm run lint` (`0` errors, `112` pre-existing warnings). Newsletter saved & pushed at `newsletters/2026-12-17-the-morning-vector.md` (`7eb48ee`).
+
+### Open Items & Gotchas
+- **Wikimedia Commons Sequential Downloads:** Sequential downloads without delay trigger HTTP 429 on `upload.wikimedia.org`. Pre-downloading covers locally with polite `User-Agent`, `2.5s` delay, and local dHash deduplication (`>= 12` bits vs catalog) resolved this cleanly; `art-443` primary image collided with `art-432` and switched automatically to backup.
+- **`meta` (`ai.meta.com/blog/`) Scripted Fetch:** Returns HTTP 400 to urllib; verify via OpenRouter/browser if Meta announces a headline launch next run.
+
+---
+
 # Handoff — 2026-12-16 (Full Model Tracker, Rankings, Showdowns & Buyer's Guide Overhaul)
 
 ## Latest: Model Registry Expanded to 172 Models (+21 Added, 18 Upgraded), AA v5 Engineering Board Added (6 Leaderboards), 12 Showdowns & Dec 16 Buyer's Guide Overhauled — Push Blocked on Local GitHub Auth (403)

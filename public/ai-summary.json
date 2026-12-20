@@ -35,7 +35,7 @@
     "contact": "https://nextvector.rhasan.online/contact"
   },
   "modelPicks": {
-    "dataAsOf": "2026-12-17",
+    "dataAsOf": "2026-12-20",
     "method": "Each pick applies a stated rule to public data (arena.ai text leaderboard, Artificial Analysis indexes, OSWorld-Verified, SWE-bench Verified, list prices). NextVector does not run these tests.",
     "credit": "Artificial Analysis index data: https://artificialanalysis.ai",
     "picks": [
@@ -44,7 +44,7 @@
         "rule": "Highest arena.ai text score among generally released models we track.",
         "model": "GPT-6.3 Astra",
         "developer": "OpenAI",
-        "metric": "Arena 1546 (±15, #1)",
+        "metric": "Arena 1545 (±11, #1)",
         "listPrice": "$8.00 / $40.00 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-gpt-6-3-astra"
       },
@@ -98,7 +98,7 @@
         "rule": "Highest Artificial Analysis Intelligence Index among generally released models we track (best setting per model).",
         "model": "Claude Fable 5.2",
         "developer": "Anthropic",
-        "metric": "AA Intelligence Index 65",
+        "metric": "AA Intelligence Index 62",
         "listPrice": "$8.00 / $40.00 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-claude-fable-5-2"
       },
@@ -107,7 +107,7 @@
         "rule": "Highest AA Engineering Index among generally released models we track (best setting per model).",
         "model": "Claude Fable 5.2",
         "developer": "Anthropic",
-        "metric": "AA Engineering Index 73",
+        "metric": "AA Engineering Index 68",
         "listPrice": "$8.00 / $40.00 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-claude-fable-5-2"
       },

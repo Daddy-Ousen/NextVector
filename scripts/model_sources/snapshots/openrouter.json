@@ -1,8 +1,178 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetchedAt": "2026-12-17T03:46:10Z",
- "count": 473,
+ "fetchedAt": "2026-12-20T15:12:39Z",
+ "count": 479,
  "data": [
+  {
+   "id": "prime-intellect/intellect-4",
+   "name": "Prime Intellect: INTELLECT-4",
+   "created": 1797646072,
+   "createdDate": "2026-12-19",
+   "context_length": 1048576,
+   "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+   "input": 0.1,
+   "output": 0.4,
+   "cache_read": 0.01,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "name": "Prime Intellect: INTELLECT-4 (free)",
+   "created": 1797646072,
+   "createdDate": "2026-12-19",
+   "context_length": 1048576,
+   "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+   "input": 0.0,
+   "output": 0.0,
+   "cache_read": null,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "meta/muse-glimmer-1.5",
+   "name": "Meta: Muse Glimmer 1.5",
+   "created": 1797630757,
+   "createdDate": "2026-12-18",
+   "context_length": 1048576,
+   "hugging_face_id": "meta-models/Muse-Glimmer-1.5-30B",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.04,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "~google/gemini-helium-latest",
+   "name": "Google: Gemini Helium Latest",
+   "created": 1797612338,
+   "createdDate": "2026-12-18",
+   "context_length": 1048576,
+   "hugging_face_id": null,
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075,
+   "input_modalities": [
+    "audio",
+    "file",
+    "image",
+    "text",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "google/gemini-helium",
+   "name": "Google: Gemini Helium",
+   "created": 1797612338,
+   "createdDate": "2026-12-18",
+   "context_length": 1048576,
+   "hugging_face_id": null,
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075,
+   "input_modalities": [
+    "audio",
+    "file",
+    "image",
+    "text",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "google/gemini-helium:batch",
+   "name": "Google: Gemini Helium (batch)",
+   "created": 1797612338,
+   "createdDate": "2026-12-18",
+   "context_length": 1048576,
+   "hugging_face_id": null,
+   "input": 0.75,
+   "output": 3.75,
+   "cache_read": 0.0375,
+   "input_modalities": [
+    "audio",
+    "file",
+    "image",
+    "text",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral: Mistral 5 Flash",
+   "created": 1797522689,
+   "createdDate": "2026-12-17",
+   "context_length": 1048576,
+   "hugging_face_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "input": 0.084,
+   "output": 0.24,
+   "cache_read": 0.01,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "name": "Mistral: Mistral 5 Nano",
+   "created": 1797522689,
+   "createdDate": "2026-12-17",
+   "context_length": 1048576,
+   "hugging_face_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "input": 0.042,
+   "output": 0.12,
+   "cache_read": 0.005,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "nex-agi/nex-ic",
+   "name": "Nex AGI: Nex-IC",
+   "created": 1797504610,
+   "createdDate": "2026-12-17",
+   "context_length": 262144,
+   "hugging_face_id": "nex-agi/Nex-IC",
+   "input": 0.6,
+   "output": 2.4,
+   "cache_read": 0.012,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
   {
    "id": "google/lyria-4",
    "name": "Google: Lyria 4",
@@ -41,25 +211,6 @@
    ]
   },
   {
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen: Qwen3.8 Flash Next",
-   "created": 1797366751,
-   "createdDate": "2026-12-15",
-   "context_length": 262144,
-   "hugging_face_id": "Qwen/Qwen3.8-Flash-Next",
-   "input": 0.15,
-   "output": 0.5,
-   "cache_read": 0.03,
-   "input_modalities": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "scaledown/toolcall-fast:free",
    "name": "ScaleDown: Toolcall Fast (free)",
    "created": 1797356898,
@@ -84,8 +235,8 @@
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "input": 0.034,
-   "output": 0.46,
-   "cache_read": 0.009,
+   "output": 0.6,
+   "cache_read": 0.0165,
    "input_modalities": [
     "text",
     "image"
@@ -101,9 +252,27 @@
    "createdDate": "2026-12-14",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "input": 0.05,
-   "output": 0.15,
-   "cache_read": 0.0,
+   "input": 0.045,
+   "output": 0.2,
+   "cache_read": 0.002,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+   "created": 1797250980,
+   "createdDate": "2026-12-14",
+   "context_length": 1048576,
+   "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "input": 0.55,
+   "output": 1.4,
+   "cache_read": 0.077,
    "input_modalities": [
     "text",
     "image"
@@ -199,9 +368,28 @@
    "createdDate": "2026-12-04",
    "context_length": 1048576,
    "hugging_face_id": "Qwen/Qwen4-35B-A3B",
-   "input": 0.024,
-   "output": 0.144,
-   "cache_read": 0.0012,
+   "input": 0.02,
+   "output": 0.15,
+   "cache_read": null,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:batch",
+   "name": "Qwen: Qwen4 35B A3B (batch)",
+   "created": 1796350868,
+   "createdDate": "2026-12-04",
+   "context_length": 1048576,
+   "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+   "input": 0.03,
+   "output": 0.18,
+   "cache_read": 0.002,
    "input_modalities": [
     "text",
     "image",
@@ -235,7 +423,7 @@
    "name": "MiniMax: MiniMax M4",
    "created": 1796311489,
    "createdDate": "2026-12-03",
-   "context_length": 1000000,
+   "context_length": 1048576,
    "hugging_face_id": null,
    "input": 0.8,
    "output": 3.1,
@@ -320,15 +508,32 @@
    ]
   },
   {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
+   "created": 1796147413,
+   "createdDate": "2026-12-01",
+   "context_length": 1048576,
+   "hugging_face_id": "Amazon-FMR/Ergo",
+   "input": 0.5,
+   "output": 1.5,
+   "cache_read": 0.015,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "amazon/ergo-1.0:tee",
    "name": "Amazon Ergo (TEE)",
    "created": 1796147413,
    "createdDate": "2026-12-01",
    "context_length": 1048576,
    "hugging_face_id": "Amazon-FMR/Ergo",
-   "input": 0.6375,
-   "output": 1.9875,
-   "cache_read": 0.021356,
+   "input": 0.85,
+   "output": 2.65,
+   "cache_read": 0.028475,
    "input_modalities": [
     "text"
    ],
@@ -348,27 +553,6 @@
    "cache_read": null,
    "input_modalities": [
     "text"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "~google/gemini-hydrogen-latest",
-   "name": "Google: Gemini Hydrogen Latest",
-   "created": 1796076157,
-   "createdDate": "2026-11-30",
-   "context_length": 1048576,
-   "hugging_face_id": null,
-   "input": 1.5,
-   "output": 7.5,
-   "cache_read": 0.075,
-   "input_modalities": [
-    "audio",
-    "file",
-    "image",
-    "text",
-    "video"
    ],
    "output_modalities": [
     "text"
@@ -423,9 +607,9 @@
    "createdDate": "2026-11-30",
    "context_length": 1048576,
    "hugging_face_id": null,
-   "input": 0.21,
+   "input": 0.207,
    "output": 8.1,
-   "cache_read": 0.18,
+   "cache_read": 0.155,
    "input_modalities": [
     "text",
     "image",
@@ -551,9 +735,9 @@
    "createdDate": "2026-11-21",
    "context_length": 1048576,
    "hugging_face_id": "thinkingmachines/Inkling-2-Mini",
-   "input": 0.075,
-   "output": 0.3,
-   "cache_read": 0.015,
+   "input": 0.02475,
+   "output": 0.099,
+   "cache_read": 0.01176,
    "input_modalities": [
     "text",
     "image"
@@ -569,9 +753,9 @@
    "createdDate": "2026-11-21",
    "context_length": 262144,
    "hugging_face_id": "thinkingmachines/Inkling-2-Mini",
-   "input": 0.0241,
-   "output": 0.0965,
-   "cache_read": 0.011399,
+   "input": 0.06,
+   "output": 0.24,
+   "cache_read": 0.02838,
    "input_modalities": [
     "text",
     "image"
@@ -587,9 +771,9 @@
    "createdDate": "2026-11-21",
    "context_length": 262144,
    "hugging_face_id": "RadixArk/DaisyRose-27B",
-   "input": 0.15,
-   "output": 1.875,
-   "cache_read": 0.0375,
+   "input": 0.2,
+   "output": 2.5,
+   "cache_read": 0.05,
    "input_modalities": [
     "text",
     "image"
@@ -1398,9 +1582,9 @@
    "createdDate": "2026-10-23",
    "context_length": 1048576,
    "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
-   "input": 0.21,
+   "input": 0.207,
    "output": 8.1,
-   "cache_read": 0.18,
+   "cache_read": 0.155,
    "input_modalities": [
     "text",
     "image",
@@ -1436,9 +1620,9 @@
    "createdDate": "2026-10-19",
    "context_length": 1048576,
    "hugging_face_id": "MiniMaxAI/MiniMax-M3.1-Flash",
-   "input": 0.15,
-   "output": 0.6,
-   "cache_read": 0.015,
+   "input": 0.075,
+   "output": 0.3,
+   "cache_read": 0.0075,
    "input_modalities": [
     "text",
     "image",
@@ -1455,9 +1639,9 @@
    "createdDate": "2026-10-17",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "input": 0.045,
-   "output": 0.25,
-   "cache_read": 0.0025,
+   "input": 0.098,
+   "output": 0.294,
+   "cache_read": 0.00294,
    "input_modalities": [
     "text",
     "image"
@@ -1528,9 +1712,9 @@
    "createdDate": "2026-10-16",
    "context_length": 1048576,
    "hugging_face_id": "reflection/Beam-1.0-501B-A23B",
-   "input": 0.26,
-   "output": 1.0,
-   "cache_read": 0.04,
+   "input": 0.125,
+   "output": 0.4,
+   "cache_read": 0.015,
    "input_modalities": [
     "text"
    ],
@@ -2454,9 +2638,9 @@
    "createdDate": "2026-09-14",
    "context_length": 1048576,
    "hugging_face_id": null,
-   "input": 1.32,
-   "output": 3.96,
-   "cache_read": 0.044,
+   "input": 0.66,
+   "output": 1.98,
+   "cache_read": 0.022,
    "input_modalities": [
     "text"
    ],
@@ -2472,8 +2656,8 @@
    "context_length": 1048576,
    "hugging_face_id": null,
    "input": 0.034,
-   "output": 0.46,
-   "cache_read": 0.009,
+   "output": 0.6,
+   "cache_read": 0.0165,
    "input_modalities": [
     "text",
     "image"
@@ -2489,9 +2673,9 @@
    "createdDate": "2026-09-14",
    "context_length": 1048576,
    "hugging_face_id": null,
-   "input": 0.3,
-   "output": 1.2,
-   "cache_read": 0.006,
+   "input": 0.55,
+   "output": 1.4,
+   "cache_read": 0.077,
    "input_modalities": [
     "text",
     "image"
@@ -2800,26 +2984,6 @@
    ]
   },
   {
-   "id": "meta/muse-spark-1.3-contributor",
-   "name": "Meta: Muse Spark 1.3 Contributor",
-   "created": 1788381519,
-   "createdDate": "2026-09-02",
-   "context_length": 1048576,
-   "hugging_face_id": null,
-   "input": 0.1,
-   "output": 0.2,
-   "cache_read": 0.002,
-   "input_modalities": [
-    "text",
-    "image",
-    "video",
-    "file"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "meta/muse-spark-1.3",
    "name": "Meta: Muse Spark 1.3",
    "created": 1788378359,
@@ -2943,9 +3107,9 @@
    "createdDate": "2026-08-27",
    "context_length": 1048576,
    "hugging_face_id": null,
-   "input": 0.074,
-   "output": 0.24,
-   "cache_read": 0.02,
+   "input": 0.042,
+   "output": 0.184,
+   "cache_read": 0.041,
    "input_modalities": [
     "text",
     "image",
@@ -3000,9 +3164,9 @@
    "createdDate": "2026-08-26",
    "context_length": 1048576,
    "hugging_face_id": "zai-org/GLM-5.3-Flash",
-   "input": 0.074,
-   "output": 0.24,
-   "cache_read": 0.02,
+   "input": 0.042,
+   "output": 0.184,
+   "cache_read": 0.041,
    "input_modalities": [
     "text",
     "image",
@@ -3045,26 +3209,6 @@
     "text",
     "image",
     "video"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "meta/muse-spark-1.2-contributor",
-   "name": "Meta: Muse Spark 1.2 Contributor",
-   "created": 1787336476,
-   "createdDate": "2026-08-21",
-   "context_length": 1048576,
-   "hugging_face_id": null,
-   "input": 0.1,
-   "output": 0.2,
-   "cache_read": 0.002,
-   "input_modalities": [
-    "text",
-    "image",
-    "video",
-    "file"
    ],
    "output_modalities": [
     "text"
@@ -3233,9 +3377,9 @@
    "createdDate": "2026-08-14",
    "context_length": 1024000,
    "hugging_face_id": "Qwen/Qwen3.8-27B",
-   "input": 0.035,
-   "output": 1.5,
-   "cache_read": 0.0175,
+   "input": 0.06,
+   "output": 1.96,
+   "cache_read": 0.059,
    "input_modalities": [
     "text",
     "image",
@@ -3271,9 +3415,9 @@
    "createdDate": "2026-08-14",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3.8-27B",
-   "input": 0.06,
-   "output": 1.25,
-   "cache_read": 0.01632,
+   "input": 0.075,
+   "output": 1.56,
+   "cache_read": 0.0204,
    "input_modalities": [
     "text",
     "image",
@@ -3368,9 +3512,9 @@
    "createdDate": "2026-08-12",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "input": 1.32,
-   "output": 3.96,
-   "cache_read": 0.044,
+   "input": 0.66,
+   "output": 1.98,
+   "cache_read": 0.022,
    "input_modalities": [
     "text"
    ],
@@ -3421,11 +3565,11 @@
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "created": 1786452751,
    "createdDate": "2026-08-11",
-   "context_length": 1048576,
+   "context_length": 262144,
    "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-   "input": 0.03,
-   "output": 0.15,
-   "cache_read": 0.006,
+   "input": 0.02,
+   "output": 0.096,
+   "cache_read": 0.01,
    "input_modalities": [
     "text"
    ],
@@ -3493,9 +3637,9 @@
    "createdDate": "2026-08-09",
    "context_length": 131072,
    "hugging_face_id": "meta-models/Muse-Glimmer-30B",
-   "input": 0.13,
-   "output": 0.9,
-   "cache_read": 0.02,
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.04,
    "input_modalities": [
     "text",
     "image"
@@ -3837,6 +3981,25 @@
    "input": 2.28,
    "output": 11.4,
    "cache_read": 0.228,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "moonshotai/kimi-k3:tee",
+   "name": "MoonshotAI: Kimi K3 (TEE)",
+   "created": 1784215858,
+   "createdDate": "2026-07-16",
+   "context_length": 1048576,
+   "hugging_face_id": "moonshotai/Kimi-K3",
+   "input": 1.85,
+   "output": 9.5,
+   "cache_read": 0.140045,
    "input_modalities": [
     "text",
     "image",
@@ -4869,6 +5032,25 @@
    ]
   },
   {
+   "id": "~moonshotai/kimi-latest:tee",
+   "name": "MoonshotAI: Kimi Latest (TEE)",
+   "created": 1777318428,
+   "createdDate": "2026-04-27",
+   "context_length": 1048576,
+   "hugging_face_id": null,
+   "input": 1.85,
+   "output": 9.5,
+   "cache_read": 0.140045,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "~google/gemini-flash-latest",
    "name": "Google: Gemini Flash Latest",
    "created": 1777318398,
@@ -4972,9 +5154,9 @@
    "createdDate": "2026-04-27",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3.6-27B",
-   "input": 0.32,
+   "input": 0.45,
    "output": 3.2,
-   "cache_read": null,
+   "cache_read": 0.1,
    "input_modalities": [
     "text",
     "image",
@@ -4991,9 +5173,9 @@
    "createdDate": "2026-04-27",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3.6-27B",
-   "input": 0.249,
-   "output": 2.43,
-   "cache_read": 0.09462,
+   "input": 0.31,
+   "output": 3.04,
+   "cache_read": 0.1178,
    "input_modalities": [
     "text",
     "image",
@@ -5086,7 +5268,7 @@
    "createdDate": "2026-04-24",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.888188,
+   "input": 0.881228,
    "output": 1.5082,
    "cache_read": 0.2,
    "input_modalities": [
@@ -5215,9 +5397,9 @@
    "createdDate": "2026-04-07",
    "context_length": 204800,
    "hugging_face_id": "zai-org/GLM-5.1",
-   "input": 1.4,
-   "output": 4.4,
-   "cache_read": 0.26,
+   "input": 0.966,
+   "output": 3.036,
+   "cache_read": 0.1794,
    "input_modalities": [
     "text"
    ],
@@ -5232,9 +5414,9 @@
    "createdDate": "2026-04-07",
    "context_length": 202752,
    "hugging_face_id": "zai-org/GLM-5.1",
-   "input": 0.94,
-   "output": 2.95,
-   "cache_read": 0.17014,
+   "input": 1.25,
+   "output": 4.0,
+   "cache_read": 0.2,
    "input_modalities": [
     "text"
    ],
@@ -5249,9 +5431,9 @@
    "createdDate": "2026-04-03",
    "context_length": 262144,
    "hugging_face_id": "google/gemma-4-26B-A4B-it",
-   "input": 0.0765,
-   "output": 0.2295,
-   "cache_read": 0.03825,
+   "input": 0.05625,
+   "output": 0.16875,
+   "cache_read": 0.028125,
    "input_modalities": [
     "image",
     "text",
@@ -5342,7 +5524,7 @@
    "name": "Google: Gemma 4 31B (TEE)",
    "created": 1775148486,
    "createdDate": "2026-04-02",
-   "context_length": 131072,
+   "context_length": 262144,
    "hugging_face_id": "google/gemma-4-31B-it",
    "input": 0.096,
    "output": 0.296,
@@ -5619,23 +5801,6 @@
    ]
   },
   {
-   "id": "z-ai/glm-5-turbo",
-   "name": "Z.ai: GLM 5 Turbo",
-   "created": 1773583573,
-   "createdDate": "2026-03-15",
-   "context_length": 202752,
-   "hugging_face_id": null,
-   "input": 1.2,
-   "output": 4.0,
-   "cache_read": 0.24,
-   "input_modalities": [
-    "text"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "nvidia/nemotron-3-super-120b-a12b",
    "name": "NVIDIA: Nemotron 3 Super",
    "created": 1773245239,
@@ -5678,9 +5843,9 @@
    "createdDate": "2026-03-10",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3.5-9B",
-   "input": 0.082,
-   "output": 0.121,
-   "cache_read": 0.074,
+   "input": 0.085,
+   "output": 0.125,
+   "cache_read": 0.0765,
    "input_modalities": [
     "text",
     "image",
@@ -5870,9 +6035,9 @@
    "createdDate": "2026-02-25",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3.5-27B",
-   "input": 0.18,
-   "output": 1.5,
-   "cache_read": 0.045,
+   "input": 0.225,
+   "output": 1.88,
+   "cache_read": 0.05625,
    "input_modalities": [
     "text",
     "image",
@@ -6119,9 +6284,9 @@
    "createdDate": "2026-02-11",
    "context_length": 204800,
    "hugging_face_id": "zai-org/GLM-5",
-   "input": 1.0,
-   "output": 3.2,
-   "cache_read": 0.2,
+   "input": 0.6,
+   "output": 1.92,
+   "cache_read": 0.12,
    "input_modalities": [
     "text"
    ],
@@ -6654,9 +6819,9 @@
    "createdDate": "2025-12-01",
    "context_length": 163840,
    "hugging_face_id": "deepseek-ai/DeepSeek-V3.2",
-   "input": 0.28,
-   "output": 0.42,
-   "cache_read": 0.028,
+   "input": 0.26,
+   "output": 0.38,
+   "cache_read": 0.13,
    "input_modalities": [
     "text"
    ],
@@ -7133,24 +7298,6 @@
    ]
   },
   {
-   "id": "z-ai/glm-4.5v",
-   "name": "Z.ai: GLM 4.5V",
-   "created": 1754922288,
-   "createdDate": "2025-08-11",
-   "context_length": 65536,
-   "hugging_face_id": "zai-org/GLM-4.5V",
-   "input": 0.6,
-   "output": 1.8,
-   "cache_read": 0.11,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "openai/gpt-5",
    "name": "OpenAI: GPT-5",
    "created": 1754587413,
@@ -7214,9 +7361,9 @@
    "createdDate": "2025-08-05",
    "context_length": 131072,
    "hugging_face_id": "openai/gpt-oss-120b",
-   "input": 0.09,
-   "output": 0.36,
-   "cache_read": null,
+   "input": 0.037,
+   "output": 0.17,
+   "cache_read": 0.0185,
    "input_modalities": [
     "text"
    ],
@@ -7376,23 +7523,6 @@
    "input": 0.1,
    "output": 0.3,
    "cache_read": 0.1,
-   "input_modalities": [
-    "text"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "z-ai/glm-4.5",
-   "name": "Z.ai: GLM 4.5",
-   "created": 1753471347,
-   "createdDate": "2025-07-25",
-   "context_length": 131072,
-   "hugging_face_id": "zai-org/GLM-4.5",
-   "input": 0.6,
-   "output": 2.2,
-   "cache_read": 0.11,
    "input_modalities": [
     "text"
    ],
@@ -7567,23 +7697,6 @@
    "hugging_face_id": null,
    "input": 0.8,
    "output": 1.2,
-   "cache_read": null,
-   "input_modalities": [
-    "text"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "morph/morph-v3-fast:batch",
-   "name": "Morph: Morph V3 Fast (batch)",
-   "created": 1751910002,
-   "createdDate": "2025-07-07",
-   "context_length": 81920,
-   "hugging_face_id": null,
-   "input": 0.4,
-   "output": 0.6,
    "cache_read": null,
    "input_modalities": [
     "text"
@@ -7889,9 +8002,9 @@
    "createdDate": "2025-03-13",
    "context_length": 131072,
    "hugging_face_id": "google/gemma-3-4b-it",
-   "input": 0.05,
-   "output": 0.1,
-   "cache_read": null,
+   "input": 0.04,
+   "output": 0.05,
+   "cache_read": 0.02,
    "input_modalities": [
     "text",
     "image"
@@ -7960,8 +8073,8 @@
    "context_length": 131072,
    "hugging_face_id": "google/gemma-3-27b-it",
    "input": 0.08,
-   "output": 0.16,
-   "cache_read": null,
+   "output": 0.45,
+   "cache_read": 0.04,
    "input_modalities": [
     "text",
     "image"

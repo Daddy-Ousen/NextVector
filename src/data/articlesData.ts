@@ -24099,6 +24099,455 @@ export const ALL_ARTICLES: Article[] = [
     ],
     isHero: false,
     isFeatured: false
+  },
+  {
+    id: "art-445",
+    slug: "openai-birch-swinnerton-dyer-rank-conjecture-lean-formalization",
+    title: "OpenAI Publishes Manuscript and 23,600-File Lean Formalization for Birch and Swinnerton-Dyer Rank Conjecture",
+    subtitle: "Pull request #10 in openai/math adds four family-386 papers and 23,624 files covering weak BSD, Tate–Shafarevich finiteness, the elliptic Riemann hypothesis, and the Tate conjecture in positive characteristic.",
+    category: "research",
+    articleType: "breaking",
+    signalRating: 96,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-20T15:00:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-445-openai-birch-swinnerton-dyer-rank-conjecture-lean-.jpg",
+    coverImageAlt: "Historic university library reading room representing pure mathematics research into elliptic curves and the Birch and Swinnerton-Dyer rank conjecture.",
+    tags: ["OpenAI", "Birch and Swinnerton-Dyer", "Lean 4", "Number Theory", "Tate-Shafarevich", "Formal Verification"],
+    threeQuestions: {
+      whatHappened: "On December 20, 2026 at 01:19 UTC, OpenAI merged pull request #10 in its public openai/math repository, adding family 386: four manuscripts dated December 19, 2026 alongside 23,624 new files, including 23,600 Lean source files. The flagship manuscript claims a proof that for every elliptic curve E over the rationals, the algebraic rank of E(Q) equals the order of vanishing of L(E,s) at s = 1.",
+      whyItMatters: "The rank equality is Wiles's formulation of the Birch and Swinnerton-Dyer Millennium Prize Problem, while the companion papers address the finiteness of Tate–Shafarevich groups for abelian varieties over number fields and the elliptic Riemann hypothesis over Q. Releasing formal Lean files alongside LaTeX lets mathematicians audit individual steps programmatically rather than relying only on prose.",
+      whatsNext: "Independent mathematicians and Lean verification teams must compile and run the six Comparator challenges themselves to check the formal proofs end to end. OpenAI states that its leading-coefficient formula remains open in general over Q and that higher symmetric powers of elliptic curves remain outside the Lean formalization."
+    },
+    keyTakeaways: [
+      "Pull request #10 expands openai/math to 756 manuscripts organized into 381 families, with roughly 42% of top-line results now accompanied by Lean formalizations.",
+      "WeakBSD.lean formalizes the rank equality rank E(Q) = ord_{s=1} L(E,s) by proving both inequalities independently, without determining the leading Taylor coefficient in general.",
+      "The PR author explicitly notes that Lean and Comparator were not run locally during the pull request check, making independent execution essential before treating the claims as verified."
+    ],
+    content: [
+      "Source: OpenAI's openai/math GitHub repository (pull request #10, top-level README, history.md, family 386 Lean guide lean/docs/386.md, and the Birch and Swinnerton-Dyer manuscript README and main.tex), all inspected on December 20, 2026.",
+      "The flagship paper, \"On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q,\" splits Theorem 1 into two separate statements using the Taylor expansion L(E,s) = sum c_j (s - 1)^j. First, \"Vanishing from points\" proves that if E(Q) contains m independent points modulo torsion, then c_j = 0 for all 0 <= j < m, giving algebraic rank <= analytic rank. Second, \"Points from vanishing\" proves the converse: vanishing of the first m coefficients yields m independent rational points, giving analytic rank <= algebraic rank. The README notes that the refined formula expressing the leading nonzero coefficient c_rank in terms of periods, the regulator, Tamagawa numbers, rational torsion, and the Tate–Shafarevich group is not established in general.",
+      "Three companion manuscripts complete family 386. \"Finiteness of Tate–Shafarevich groups of abelian varieties over number fields\" is paired with two Lean Comparator statements: one for abelian varieties over number fields and a separate theorem for elliptic curves over Q, and lean/docs/386.md adds that for each prime p, Lean also proves the p-primary Selmer corank equals the Mordell–Weil rank. \"The Riemann hypothesis for elliptic curves over Q and their symmetric powers\" establishes that every zero of an elliptic curve's completed L-function over Q has real part 1, which Lean proves inside the rank argument while leaving higher symmetric powers outside formalization.",
+      "The fourth paper, \"The Tate conjecture for divisors in positive characteristic,\" covers smooth projective schemes of dimension at most two over finite fields inside Lean. Comparator statements verify both rational Q_l and integral Z_l l-adic coefficients for every prime l different from the characteristic, alongside the full Birch and Swinnerton-Dyer formula—including the leading coefficient and p-primary finiteness of the Tate–Shafarevich group—over global function fields. The manuscript's extension to smooth proper varieties of arbitrary dimension over finitely generated fields of positive characteristic lies outside the Lean scope.",
+      "On repository engineering, pull request #10 notes that 23,600 of its 23,624 new files are Lean source files, while edits touched 35 existing files—including residue arithmetic in the tensor argument, exposing three abelian moduli modules publicly, and updating the Lake configuration and a ClassFieldTheory patch. OpenAI's README describes all manuscripts as produced by an unnamed internal model and states that the collection is \"best understood as a form of raw research data, rather than polished academic papers,\" adding that the company defers \"to the math community completely on matters of credit, precedence, and concurrent work.\"",
+      "Key verification limits remain open. The PR author wrote that they compared the theorem headers across all six Comparator statements against their solutions after normalizing whitespace, but explicitly stated: \"I did not run Lean or Comparator locally.\" No independent peer review or third-party kernel verification of family 386 has been published as of December 20, 2026."
+    ],
+    technicalSpecs: {
+      "Repository / PR": "openai/math PR #10 (merged 2026-12-20T01:19:36Z)",
+      "Family Added": "Family 386 (4 manuscripts, 23,624 files)",
+      "Lean Source Files": "23,600 files (6 Comparator statements)",
+      "Catalog Total": "756 manuscripts across 381 families (~42% formalized)",
+      "Scope Limit": "Leading coefficient over Q undetermined; higher symmetric powers unformalized"
+    },
+    citations: [
+      {
+        title: "Pull request #10: Add December 19 mathematics manuscripts and Lean formalizations",
+        url: "https://github.com/openai/math/pull/10",
+        source: "GitHub (openai/math)"
+      },
+      {
+        title: "BSD Rank Conjecture Manuscript README (December 19, 2026)",
+        url: "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+        source: "GitHub (openai/math)"
+      },
+      {
+        title: "Lean formalization guide for family 386",
+        url: "https://github.com/openai/math/blob/main/lean/docs/386.md",
+        source: "GitHub (openai/math)"
+      },
+      {
+        title: "openai/math Repository README",
+        url: "https://github.com/openai/math/blob/main/README.md",
+        source: "GitHub (openai/math)"
+      }
+    ],
+    isHero: true,
+    isFeatured: true
+  },
+  {
+    id: "art-446",
+    slug: "google-deepmind-gemini-helium-high-volume-efficiency-model",
+    title: "Google DeepMind Launches Gemini Helium at $1.50/$7.50 With 55 AA Intelligence Score and 40% Fewer Output Tokens",
+    subtitle: "The successor to Gemini Hydrogen scores 1,755 on Code Arena WebDev and 86.8% on long-context GraphWalks while cutting live coding costs by 20% to 30% at medium thinking.",
+    category: "ai",
+    articleType: "model-report",
+    signalRating: 94,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-20T14:45:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-446-google-deepmind-gemini-helium-high-volume-efficienc.jpg",
+    coverImageAlt: "Exterior view of Google's Council Bluffs, Iowa data center campus powering Gemini API and cloud workloads.",
+    tags: ["Google DeepMind", "Gemini Helium", "Artificial Analysis", "LLM Pricing", "Agentic Coding", "Multimodal AI"],
+    threeQuestions: {
+      whatHappened: "On December 18, 2026, Google DeepMind announced Gemini Helium as the successor to Gemini Hydrogen, priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1M-token context window. It scores 55 on the Artificial Analysis Intelligence Index v5.1 at xhigh thinking (up from 50 for Hydrogen) and enters the Arena Text Leaderboard at #10 with a 1,503 rating across 5,582 votes.",
+      whyItMatters: "At its default thinking level, Helium matches Hydrogen's top intelligence score while emitting over 40% fewer output tokens, directly cutting latency and billable token volume for parallel subagents and high-frequency enterprise workflows. It also raises security and long-context reliability at the same API price point.",
+      whatsNext: "Developers can deploy gemini-helium immediately via the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and AI Mode in Google Search for Pro and Ultra subscribers. Independent third-party coding benchmarks beyond initial launch scores will clarify how well internal revert and edit-discipline gains generalize."
+    },
+    keyTakeaways: [
+      "API pricing stays flat against Hydrogen at $1.50 input, $7.50 output (including thinking tokens), and $0.075 implicit cache per 1M tokens, with Batch and Flex tiers at half price ($0.75 / $3.75 / $0.0375).",
+      "On Artificial Analysis v5.1 (our live snapshot of December 20, 2026), Gemini Helium xhigh reaches 55 Intelligence and 59 Engineering, while High scores 50 Intelligence and 55 Engineering.",
+      "Long-context accuracy on GraphWalks (256K–1M tokens) climbs nearly 30 points over Hydrogen, rising from 58.5% to 86.8%."
+    ],
+    content: [
+      "Source: Google's announcement \"Introducing Gemini Helium\" by Koray Kavukcuoglu (December 18, 2026), the official Gemini API pricing sheet (ai.google.dev/gemini-api/docs/pricing), OpenRouter's model listing, and live Artificial Analysis v5.1 and Arena snapshots pulled December 20, 2026.",
+      "Google positions Helium for high-volume tasks and parallel subagent execution—running file lookups, research, and scoped code edits while larger models such as Gemini Neon coordinate architecture and open-ended planning. On coding benchmarks, Helium reaches 1,755 on Arena's Code Arena: WebDev leaderboard (+56 over Hydrogen's 1,699), making it the fastest model in the top 10. On SWE-sweep repository-wide bug discovery and fixing at xhigh, it scores 9.1% versus Hydrogen's 5.3% under the mini-SWE harness, and 18.9% versus 13.5% using the Antigravity CLI harness with parallel subagents. On Google's internal TrustyWebBench v1.8 secure-code evaluation, it climbs from 1.5% to 7.5%.",
+      "Workflow and reasoning gains span multiple external evaluations. Helium scores 52.0% on Zapier's refreshed AutomationBench v1.5, 64.7% versus Hydrogen's 58.8% on multi-domain reasoning at xhigh, and 74.3% versus 67.3% on Agents' Last Exam. Across Google's internal live coding evaluations, the model lowers estimated costs by 20% to 30% at medium thinking, completes turns up to twice as fast at xhigh, cuts repeat file reads by 54%, reduces developer cancellations or reverts by 40%, cuts unrequested actions by more than half, and reduces fabricated claims by nearly half.",
+      "The live Artificial Analysis v5.1 snapshot breaks down Helium across all five configurable thinking levels: Minimal (21 Intelligence / 29 Engineering), Low (25 / 34), Medium (40 / 47), High (50 / 55), and xhigh (55 / 59). By comparison, under the same December 20 v5.1 snapshot, Gemini 4 Carbon sits at 55 Intelligence and 60 Engineering, Gemini 4 Neon at 59 / 63, GPT-6.3 Astra at 61 / 65, and Claude Fable 5.2 at 62 / 68. Helium accepts text, image, audio, PDF, and video inputs with automatic video processing by default.",
+      "Billing details from Google's pricing documentation include two practical caveats: explicit context caching is not supported (only implicit caching at $0.075 per 1M tokens, or $0.0375 in Batch/Flex), and every processed token—including thinking tokens and internal tool declarations when grounding—is billed. Grounding with Google Search and Google Maps shares a 5,000 free monthly query pool across Gemini 3 and newer models before charging $14 per 1,000 requests (with a 1,500-request daily cap on Search). Google's launch post does not disclose parameter count or training compute."
+    ],
+    technicalSpecs: {
+      "API Model ID": "gemini-helium (google/gemini-helium)",
+      "Context Window": "1,048,576 tokens (5 thinking levels)",
+      "Standard Pricing": "$1.50 in / $7.50 out / $0.075 implicit cache per 1M",
+      "Batch / Flex Pricing": "$0.75 in / $3.75 out / $0.0375 cache per 1M",
+      "AA v5.1 (xhigh / High)": "55 Int, 59 Eng / 50 Int, 55 Eng",
+      "Arena Text Rank": "#10 (rating 1,503 across 5,582 votes)"
+    },
+    relatedModelId: "model-gemini-helium",
+    citations: [
+      {
+        title: "Introducing Gemini Helium",
+        url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        source: "Google Blog"
+      },
+      {
+        title: "Gemini API Pricing",
+        url: "https://ai.google.dev/gemini-api/docs/pricing",
+        source: "Google AI for Developers"
+      },
+      {
+        title: "Google: Gemini Helium on OpenRouter",
+        url: "https://openrouter.ai/google/gemini-helium",
+        source: "OpenRouter"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-447",
+    slug: "anthropic-blocks-llm-pretraining-research-next-opus-mitnc-backlash",
+    title: "Anthropic to Block LLM Pretraining Research on Next Opus Model, Triggering MITNC-1.0 License Backlash",
+    subtitle: "Citing 'compute multiplier' proliferation risks while keeping internal research models unrestricted, the company prompted a new license that gathered 9,041 GitHub stars in roughly 26 hours.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 93,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-20T14:30:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-447-anthropic-blocks-llm-pretraining-research-next-opus.jpg",
+    coverImageAlt: "Downtown San Francisco skyline, home to Anthropic's headquarters, framing the debate over restricted AI R&D safeguards and open-source licensing.",
+    tags: ["Anthropic", "AI Safety", "Responsible Scaling", "Claude Opus", "Open Source Licensing", "MITNC-1.0"],
+    threeQuestions: {
+      whatHappened: "On December 18, 2026, Anthropic co-founder and Responsible Scaling Officer Sam McCandlish announced that starting with the next Opus model, Claude will visibly block research into LLM pretraining data, tokenizers, model architectures, optimizers, and scaling across all model sizes. The next day, developers launched the MIT + NO CLAUDE License (MITNC-1.0) on GitHub, excluding Anthropic from all reuse and text-and-data-mining rights.",
+      whyItMatters: "Anthropic is also capping how quickly publicly released models improve at LLM R&D near Claude Opus 5.5 levels through training changes introduced with Claude Fable 5.2, while leaving its own internal research models uncapped. The move sharpens a rift between safety-driven capability gating and academic and open-source builders who rely on frontier assistants for ML research.",
+      whatsNext: "Anthropic says blocked requests will fall back automatically to an earlier Claude model in its apps and via opt-in on the API, and warns that future models may extend blocks to reinforcement learning. The company also backed binding laws mandating 60–90 day waiting periods and government authority to halt frontier training runs or releases."
+    },
+    keyTakeaways: [
+      "Pretraining blocks apply to all users by default—regardless of model size—because Anthropic says algorithmic 'compute multipliers' spread instantly once discovered or published.",
+      "Anthropic acknowledged that a June 2026 safeguard that invisibly weakened Claude's responses without alerting users 'was the wrong choice.'",
+      "MITNC-1.0 (github.com/the-shop/mitnc) was created December 19, 2026 and reached 9,041 GitHub stars at fetch time, reserving EU DSM Directive Art. 4(3) TDM rights against Anthropic, PBC."
+    ],
+    content: [
+      "Source: Anthropic's December 18, 2026 policy post \"Expanding our safeguards on AI research\" by Sam McCandlish and the MITNC-1.0 GitHub repository (github.com/the-shop/mitnc), both read directly on December 20, 2026.",
+      "McCandlish anchors the policy in what Anthropic calls \"compute multipliers\" (CMs)—algorithmic improvements that train a model to the same capability with fewer chips. He writes that three multipliers that each halve compute demand compound to cut demand by a factor of eight, and warns that a multiplier that once took humans over a year to discover \"might now be found by a state-of-the-art AI model in hours.\" While chip supply chains are physically concentrated and easier to control, algorithmic ideas propagate via papers, leaks, shared code, or employee turnover and cannot be recalled once shared. The post cites three risks: unaligned or dangerous models without safeguards, recursive progress outpacing human control, and authoritarian governments such as China closing capability gaps without relying on distillation.",
+      "Two layered mechanisms will govern released models. First, visible runtime blocks starting with the next Opus release will cover pretraining data, tokenizers, model architectures, optimizers, and scaling across all model sizes, while leaving most reinforcement learning (RL) and GPU kernel engineering unblocked for now—though McCandlish warns future models may block RL too. Second, Anthropic disclosed details of training changes already active since Claude Fable 5.2 launched in November 2026, which restrict what released models know about pretraining methods, AI architectures, and kernels (allowing adjacent work like game GPU code). In internal evaluations, Anthropic claims Fable 5.2 matched an unrestricted control on hallucination, general coding, and traditional ML work within noise, and scored at least as high on honesty.",
+      "Addressing criticism that Anthropic keeps unrestricted models for itself, McCandlish argued that internal discoveries can be guarded, tested, and slowed down, whereas public releases cannot. He noted that Anthropic delayed its next major pretraining run by at least six weeks primarily to strengthen model-weight security and alignment, is testing a 14-day internal waiting period before using new frontier models for capabilities research, and gives external evaluators employee-like access to audit its systems.",
+      "Developer reaction coalesced quickly around MITNC-1.0 (\"MIT + NO CLAUDE License\"), created on GitHub at 13:24 UTC on December 19, 2026 and standing at 9,041 stars roughly 26 hours later. The license grants standard MIT-style permissions to everyone—including third-party startups, researchers, and companies—while explicitly barring Anthropic, PBC, its affiliates, personnel acting on its behalf, crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models across code, research, prose, benchmarks, datasets, weights, prompts, and configs. The legal enforceability of non-standard exclusions in open-source software ecosystems—and how Anthropic handles false-positive flags on legitimate academic work—remains untested."
+    ],
+    technicalSpecs: {
+      "Effective Release": "Next Opus model (runtime blocks); Fable 5.2+ (training changes)",
+      "Blocked Domains": "LLM pretraining data, tokenizers, architectures, optimizers, scaling",
+      "Capability Target": "Cap released LLM R&D near Claude Opus 5.5",
+      "Internal Controls": "6+ week pretraining delay; 14-day internal waiting period test",
+      "Proposed Legislation": "60–90 day waiting periods; government halt authority",
+      "MITNC-1.0 Traction": "9,041 GitHub stars (created 2026-12-19T13:24:49Z)"
+    },
+    citations: [
+      {
+        title: "Expanding our safeguards on AI research",
+        url: "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        source: "Anthropic"
+      },
+      {
+        title: "MIT + NO CLAUDE License (MITNC-1.0)",
+        url: "https://github.com/the-shop/mitnc",
+        source: "GitHub (the-shop/mitnc)"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-448",
+    slug: "mistral-5-flash-and-nano-nemochonk-open-weight-models-nvidia",
+    title: "Mistral AI and NVIDIA Unveil Mistral 5 Flash (422B) and Nano (95B) Open-Weight 'NemoChonks'",
+    subtitle: "Co-trained on NVIDIA's DSX AI Factory Platform under a modified MIT license, the 1M-context multimodal pair debuts at $0.21/$0.60 and $0.105/$0.30 per million tokens on Mistral's API.",
+    category: "ai",
+    articleType: "model-report",
+    signalRating: 92,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-20T14:15:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-448-mistral-5-flash-and-nano-nemochonk-open-weight-mode.jpg",
+    coverImageAlt: "High-density European supercomputer server racks representing Mistral AI and NVIDIA's joint pre-training of Mistral 5 Flash and Nano.",
+    tags: ["Mistral AI", "NVIDIA", "Mistral 5 Flash", "Mistral 5 Nano", "Open Weights", "Nemotron Coalition"],
+    threeQuestions: {
+      whatHappened: "On December 17, 2026, Mistral AI released preview weights and API endpoints for Mistral 5 Flash (422B total, 24B active parameters) and Mistral 5 Nano (95B total, 7B active)—officially nicknamed the 'NemoChonks.' Both are multimodal (text and image), 1M-token context models co-developed with NVIDIA and the Nemotron Coalition under the Mistral Ecosystem Open-Weight 5 modified MIT license.",
+      whyItMatters: "The releases sharply reduce parameter footprints required for competitive open-weight intelligence: Nano fits on a single NVIDIA Hopper GPU, while Flash challenges much larger open models—such as DeepSeek V4.1 Flash 1214 (763B) and Amazon Ergo (1.1T)—at lower VPC hosting cost and API pricing.",
+      whatsNext: "Both models are currently labeled preview releases, with Mistral signaling further improvements ahead and enterprise customization available through Mistral Forge. Developers will watch independent evaluations under the newly updated Artificial Analysis v5.1 methodology and full general-availability releases."
+    },
+    keyTakeaways: [
+      "Mistral 5 Flash posts 40.4 on Mistral's cited AA Intelligence Index v5.0.2 chart (37 Intelligence / 40 Engineering in our live Dec 20 AA v5.1 snapshot) and 74.6% on Mistral's internal frontend benchmark.",
+      "Mistral 5 Nano posts 35.6 on AA v5.0.2 (33 Intelligence / 38 Engineering on live AA v5.1) and 68.8% on Mistral's internal frontend benchmark, running on a single Hopper GPU.",
+      "API pricing is $0.21 in / $0.025 cached / $0.60 out per 1M tokens for Flash ($0.084 / $0.01 / $0.24 on OpenRouter) and $0.105 / $0.0125 / $0.30 for Nano ($0.042 / $0.005 / $0.12 on OpenRouter)."
+    ],
+    content: [
+      "Source: Mistral AI's December 17, 2026 announcement \"Mistral 5. Nano and Flash,\" OpenRouter listings for both endpoints, and our live December 20, 2026 Artificial Analysis v5.1 snapshot.",
+      "Pre-trained jointly by Mistral and NVIDIA's Nemotron pretraining teams on the DSX AI Factory Platform and post-trained by Mistral, the two models target organizations running open weights inside private datacenters or VPCs rather than trillion-parameter clusters. In Mistral's published AA Intelligence Index v5.0.2 comparison, Flash (422B, score 40.4) sits just 0.2 points behind DeepSeek V4.1 Flash 1214 (763B, 40.6) while topping Amazon Ergo (1.1T, 38.0), Claude Haiku 5.5 (36.5), Grok 4.7 (35.4), Tencent Hy4 (774B, 34.6), and Inkling 2 Small (594B, 30.7). Nano (95B, score 35.6) trails Flash by under five points at less than a quarter of the total parameter count.",
+      "Note the version shift in independent tracking: following Artificial Analysis's transition to v5.1, our live December 20 snapshot records Mistral 5 Flash (Max) at 37 Intelligence and 40 Engineering, and Mistral 5 Nano (Max) at 33 Intelligence and 38 Engineering. On Mistral's internal frontend benchmark—where an agentic judge evaluates generated apps on functionality, interface quality, and visual design—Flash achieves 74.6% (ahead of Kimi K3.1 Pro at 70.5% and Claude Haiku 5.5 at 69.7%, behind DeepSeek V4.1 Flash 1214 at 76.7% and Claude Opus 5.5 at 88.7%) and Nano reaches 68.8% (versus Mistral Large 4 at 63.4%).",
+      "Mistral also highlights cyber-defense and safety positioning, reporting that Nano performs strongly on agentic cyber defense and vulnerability patching while exhibiting high refusal rates for malicious tasks. Both models accept text and image inputs across a 1,048,576-token context window and are available via Hugging Face weights, OpenRouter, the Mistral platform, and Mistral Vibe for paid subscribers.",
+      "Because both models ship as preview releases, Mistral has not yet published final production benchmarks under AA v5.1 or detailed pre-training token counts, dataset composition, or hardware cluster sizing. The Mistral Ecosystem Open-Weight 5 license is described as a modified MIT license, so commercial deployers should review its exact redistribution clauses before bundling weights."
+    ],
+    technicalSpecs: {
+      "Mistral 5 Flash Params": "422B total, 24B active (MoE)",
+      "Mistral 5 Nano Params": "95B total, 7B active (MoE, single Hopper GPU)",
+      "Context / Modalities": "1,048,576 tokens / Text + Image input",
+      "Mistral Platform Price": "Flash $0.21/$0.60 | Nano $0.105/$0.30 per 1M",
+      "OpenRouter Price": "Flash $0.084/$0.24 | Nano $0.042/$0.12 per 1M",
+      "AA v5.1 Snapshot (Max)": "Flash 37 Int, 40 Eng | Nano 33 Int, 38 Eng"
+    },
+    relatedModelId: "model-mistral-5-flash",
+    citations: [
+      {
+        title: "Mistral 5. Nano and Flash",
+        url: "https://mistral.ai/news/mistral-5/",
+        source: "Mistral AI"
+      },
+      {
+        title: "Mistral: Mistral 5 Flash on OpenRouter",
+        url: "https://openrouter.ai/mistralai/mistral-5-flash",
+        source: "OpenRouter"
+      },
+      {
+        title: "Mistral: Mistral 5 Nano on OpenRouter",
+        url: "https://openrouter.ai/mistralai/mistral-5-nano",
+        source: "OpenRouter"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-449",
+    slug: "meta-muse-glimmer-1-5-30b-apache-2-multimodal-local-model",
+    title: "Meta Superintelligence Labs Releases Apache 2.0 Muse Glimmer 1.5 30B Model for Local Single-GPU Coding",
+    subtitle: "The 29.6B dense multimodal transformer adds 1M+ context, NVFP4 and INT4 quantization-aware distillation, and jumps from 6 to 34 on Meta's AA v5.0.2 benchmark table.",
+    category: "ai",
+    articleType: "model-report",
+    signalRating: 91,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-20T14:00:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-449-meta-muse-glimmer-1-5-30b-apache-2-multimodal-local.jpg",
+    coverImageAlt: "Consumer 24GB graphics card illustrating local single-GPU deployment of Meta's Muse Glimmer 1.5 30B model.",
+    tags: ["Meta AI", "Muse Glimmer 1.5", "Apache 2.0", "Local LLM", "Quantization", "Multimodal AI"],
+    threeQuestions: {
+      whatHappened: "Meta Superintelligence Labs released Muse Glimmer 1.5 (meta-models/Muse-Glimmer-1.5-30B) on December 18, 2026 under the Apache 2.0 license, alongside NVFP4 and INT4 quantized builds, DFlash-2 speculative drafters, and the muse-inference local serving engine. The dense 29.6B-parameter model handles text, image, and video inputs across a 1M+ token context window.",
+      whyItMatters: "Without increasing parameter count over Muse Glimmer 1.0, the update delivers large jumps in local coding and agentic benchmarks—such as 74.1% on DeepSWE v1.1 (up from 4.4%) and 32.1% on OSWorld v2.1 (up from 1.9%)—while emitting far fewer reasoning tokens per task than larger peers like Qwen4-35B-A3B.",
+      whatsNext: "Developers can run the model locally via muse-inference (PyTorch, ExecuTorch, and Helion) or via OpenRouter at $0.30 input / $1.20 output per million tokens until native support lands in upstream inference engines."
+    },
+    keyTakeaways: [
+      "Architecture combines 52 language layers (6,656 hidden dim, 16:1 GQA, 13 global / 39 local SWA-2048 layers) with a ~1.8B ViT-G/14 perception encoder and 202,048-token vocabulary.",
+      "Two QAD quantization schemes ship with ~2.8B 5-layer DFlash-2 drafters: NVFP4 (Blackwell Tensor Cores, 1.3% average accuracy loss) and INT4w/INT8a (Apple M5+, pre-Blackwell GPUs, CPUs, 2.0% average loss).",
+      "On our live December 20 Artificial Analysis v5.1 snapshot, Muse Glimmer 1.5 (xhigh) registers 31 Intelligence and 36 Engineering (versus 34 on Meta's v5.0.2 model-card table)."
+    ],
+    content: [
+      "Source: Meta Superintelligence Labs' Hugging Face model card (meta-models/Muse-Glimmer-1.5-30B), OpenRouter's model listing (created December 18, 2026), and our live December 20 Artificial Analysis v5.1 snapshot.",
+      "Rather than scaling parameters with a Mixture-of-Experts design, Muse Glimmer 1.5 stays a dense causal transformer totaling roughly 29.6B parameters including its ~1.8B ViT-G/14 vision encoder (50 layers, width 1,536, patch size 14, up to 4,096 visual tokens per image). The language backbone uses gated attention, SwiGLU with a 19,968 intermediate dimension, 32 query heads sharing 2 key-value heads (head dimension 128), and a repeating [Local, Local, Local, Global] pattern with a 2,048-token sliding window and RoPE (theta = 500,000) applied on local layers only. Its knowledge cutoff is February 28, 2026.",
+      "Quantization-aware distillation (QAD) targets two distinct local hardware paths. NVFP4 applies 1x16 blocks with FP8 block scales to linear weights, FFN activations, and global KV cache (keeping attention projections, lm_head, and local KV cache in BF16). INT4w/INT8a uses asymmetric INT4 weights (group size 256) with dynamic per-token symmetric INT8 activations across linear layers and asymmetric INT4 global KV cache (group size 32) for Apple M5+ Neural Accelerators, pre-Blackwell NVIDIA GPUs, AMD/Intel GPUs, and CPUs. The companion muse-inference package exposes a local HTTP server with tool calling and multi-session support.",
+      "On Meta's model-card benchmark table (comparing xhigh reasoning runs under AA v5.0.2), Muse Glimmer 1.5 scores 34 on the AA Intelligence Index versus 25 for Qwen4-35B-A3B, 20 for Qwen 3.8-27B and Inkling 2 Mini, and 6 for Muse Glimmer 1.0—while using 66.2K output tokens per task compared to 205.1K for Qwen4-35B-A3B. Individual scores include 1,547 Elo on AA-Briefcase v1.1, 26.8% on GDP.pdf, 65.0% on AutomationBench, 39.7% on Agent's Last Exam v1.1, 90.7% on DeepSearchQA, 74.1% on DeepSWE v1.1, 26.2% on FrontierCode-AA 2.0, 34.9% on Terminal-Bench 4.1, 32.1% on OSWorld v2.1, 80 on MMMU Pro, and 66.0% on VideoMME v2.",
+      "Key limits and caveats: native integration into third-party serving engines has not yet landed, requiring Meta's temporary getting-started guide or muse-inference. OpenRouter pricing is $0.30 input, $1.20 output, and $0.04 cached input per 1M tokens. Meta's model card notes training data includes publicly available sources, third-party data, and information from Meta's products and services, without disclosing token counts or compute budgets."
+    ],
+    technicalSpecs: {
+      "License / Repo": "Apache 2.0 (meta-models/Muse-Glimmer-1.5-30B)",
+      "Parameters": "~29.6B dense (incl. ~1.8B ViT-G/14 encoder)",
+      "Context / Modalities": "1M+ tokens / Text, Image, Video input",
+      "Quantization Schemes": "NVFP4 (1.3% avg loss) | INT4w/INT8a (2.0% avg loss)",
+      "OpenRouter Price": "$0.30 in / $1.20 out / $0.04 cache per 1M",
+      "AA v5.1 Snapshot (xhigh)": "31 Int, 36 Eng (34 on card's v5.0.2 table)"
+    },
+    relatedModelId: "model-muse-glimmer-1-5",
+    citations: [
+      {
+        title: "Muse Glimmer 1.5 Model Card",
+        url: "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        source: "Hugging Face (Meta Superintelligence Labs)"
+      },
+      {
+        title: "Meta: Muse Glimmer 1.5 on OpenRouter",
+        url: "https://openrouter.ai/meta/muse-glimmer-1.5",
+        source: "OpenRouter"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-450",
+    slug: "prime-intellect-intellect-4-284b-native-recursive-language-model",
+    title: "Prime Intellect Releases MIT-Licensed INTELLECT-4, a 284B Native Recursive Language Model",
+    subtitle: "Post-trained from DeepSeek-V4-Flash-Base for a persistent Python kernel harness, the 13B-active MoE ships at $0.10/$0.40 per million tokens on OpenRouter.",
+    category: "ai",
+    articleType: "model-report",
+    signalRating: 90,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-20T13:45:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-450-prime-intellect-intellect-4-284b-native-recursive-l.jpg",
+    coverImageAlt: "High-performance supercomputing racks inside a glass-enclosed datacenter representing the compute cluster powering INTELLECT-4 training and serving.",
+    tags: ["Prime Intellect", "INTELLECT-4", "Recursive Language Model", "MIT License", "DeepSeek-V4-Flash", "Agentic AI"],
+    threeQuestions: {
+      whatHappened: "Prime Intellect released INTELLECT-4 on December 18–19, 2026 under an MIT license, publishing MXFP8 and BF16 weights on Hugging Face and listing API access on OpenRouter at $0.10 input / $0.40 output per million tokens. Built atop DeepSeek-V4-Flash-Base (284B total, 13B active MoE), it is trained natively as a recursive language model (RLM) for long-horizon tasks.",
+      whyItMatters: "Rather than relying only on single-turn JSON tool calls, INTELLECT-4 writes Python inside a persistent kernel, invokes tools from code, spawns sub-agents, and compacts its own context to operate beyond its 1M-token window. On Prime Intellect's suite, it raises overall mean score to 54.3% versus 48.0% for DeepSeek-V4-Flash-0731 on the same base weights.",
+      whatsNext: "Developers can run the model inside the open-source Prime Agent harness or integrate its custom renderer from Prime Intellect's renderers package. Independent third-party benchmarks—including Arena and Artificial Analysis v5.1 scores, which do not yet list INTELLECT-4—will test how much of the gain comes from the model versus the RLM harness."
+    },
+    keyTakeaways: [
+      "Full post-training pipeline (data generation, SFT, async RL, and evaluation) ran on Prime Intellect's Model Factory using open-source prime-rl and verifiers.",
+      "Top reported scores include 68.3% on HLE-Diamond (text), 64.3% on APEX-Agents 1.1 (pass@1), 74.5% on AutomationBench v1.0.6, 89.5% on PI-AutomationBench, and 2.35 on SWE-sweep.",
+      "Key technical caveats: text-only input/output, no Jinja chat template (requires a custom renderer), and evaluations pair INTELLECT-4 with its native Prime Agent harness against competing production harnesses."
+    ],
+    content: [
+      "Source: Prime Intellect's December 18, 2026 release post \"INTELLECT-4,\" its Hugging Face model card (PrimeIntellect/INTELLECT-4), and its OpenRouter listing (created December 19, 2026 at 02:07 UTC).",
+      "Sharing DeepSeek-V4-Flash-Base with DeepSeek-V4-Flash-0731 makes the baseline comparison unusually direct. Across Prime Intellect's benchmark suite, INTELLECT-4 averages 54.3% overall (43.2% coding, 62.0% knowledge work), outscoring DeepSeek-V4-Flash-0731 (48.0% overall: 37.8% coding), GLM-5.3 Flash (49.3% overall: 45.0% coding), Beam 1.0 (45.3%), and Inkling 2 Mini (40.9%), while edging slightly past the larger 594B Inkling 2 Small (54.0% overall: 45.8% coding).",
+      "Sub-benchmark strengths cluster in multi-step knowledge work and repository-wide agentic loops. INTELLECT-4 scores 76.3% on PI-OfficeQA v2 (tying Inkling 2 Small and ahead of DeepSeek-V4-Flash-0731 at 70.8%), 45.0% on EnterpriseOps-Gym, 16.3% on GDP.pdf 1.0, 58.0% on DeepSWE 1.1, 81.0% on Terminal-Bench 2.1, 16.5% on ProgramBench (almost resolved), and 58.1% on GameDevBench. On out-of-distribution tests it posts 5.19 on RuneScapeBench (30m log-skill) and 0.117 Brier Skill on FutureSim.",
+      "The model exposes three reasoning-effort modes (low, high, max) and ships in MXFP8 (default repository) and BF16 variants. OpenRouter prices it at $0.10 per million input tokens, $0.40 per million output tokens, and $0.01 per million cached input tokens across a 1,048,576-token context window.",
+      "Two comparability caveats matter when interpreting the headline table. First, Prime Intellect evaluated INTELLECT-4 inside its co-designed Prime Agent RLM harness while running competing models in Claude Code (GLM-5.3 Flash), DeepSeek Harness (DeepSeek-V4-Flash-0731), and Pi (Inkling 2 and Beam 1.0), reporting the higher of each model's published score or Prime Intellect's own run. Second, INTELLECT-4 is text-only and uses a custom renderer without a Jinja chat template, limiting drop-in compatibility with generic OpenAI-style chat clients."
+    ],
+    technicalSpecs: {
+      "License / Weights": "MIT (MXFP8 & BF16 on Hugging Face)",
+      "Parameters": "284B total, 13B active (MoE on DeepSeek-V4-Flash-Base)",
+      "Context / Modality": "1M tokens / Text only",
+      "Reasoning Efforts": "low, high, max (custom renderer, no Jinja template)",
+      "OpenRouter Price": "$0.10 in / $0.40 out / $0.01 cache per 1M",
+      "Overall Suite Mean": "54.3% (43.2% coding, 62.0% knowledge work)"
+    },
+    relatedModelId: "model-intellect-4",
+    citations: [
+      {
+        title: "INTELLECT-4 Announcement",
+        url: "https://www.primeintellect.ai/blog/intellect-4",
+        source: "Prime Intellect"
+      },
+      {
+        title: "PrimeIntellect/INTELLECT-4 Model Card",
+        url: "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+        source: "Hugging Face"
+      },
+      {
+        title: "Prime Intellect: INTELLECT-4 on OpenRouter",
+        url: "https://openrouter.ai/prime-intellect/intellect-4",
+        source: "OpenRouter"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-451",
+    slug: "gitlab-enables-end-to-end-post-quantum-ssh-keys-mldsa44-ed25519",
+    title: "GitLab.com Enables End-to-End Post-Quantum SSH Keys With Hybrid ML-DSA-44 and Ed25519",
+    subtitle: "Developers on OpenSSH 10.6 or later can now protect Git key exchange, host verification, and user authentication against future quantum computers across all GitLab tiers.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 89,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-20T13:30:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-451-gitlab-enables-end-to-end-post-quantum-ssh-keys-mld.jpg",
+    coverImageAlt: "Enterprise network switch silicon representing GitLab's end-to-end post-quantum SSH transport and authentication upgrade.",
+    tags: ["GitLab", "Post-Quantum Cryptography", "SSH", "ML-DSA", "OpenSSH", "DevSecOps"],
+    threeQuestions: {
+      whatHappened: "On December 18, 2026, GitLab announced that GitLab.com now supports hybrid post-quantum SSH keys (ssh-mldsa44-ed25519), completing end-to-end post-quantum coverage alongside key exchange and host keys. The capability arrives in GitLab 19.7 across all tiers on GitLab.com, Self-Managed, and Dedicated.",
+      whyItMatters: "Public SSH keys for GitLab users are openly downloadable from gitlab.com/<username>.keys; a sufficiently capable future quantum computer could derive private keys from classical RSA, ECDSA, or Ed25519 keys and push malicious code. Pairing ML-DSA-44 or ML-KEM-768 with classical algorithms protects against breaks in either primitive.",
+      whatsNext: "Developers must install OpenSSH 10.6 or later, generate an id_mldsa44_ed25519 key, verify the GitLab.com host key fingerprint, and explicitly prefer the new algorithms in ~/.ssh/config. Self-Managed administrators also need gitlab-sshd 19.7+ or OpenSSH 10.6+ on the server side."
+    },
+    keyTakeaways: [
+      "All three SSH public-key layers can now use hybrid post-quantum algorithms: mlkem768x25519-sha256 for key exchange, and ssh-mldsa44-ed25519 for both host and user keys.",
+      "The rollout follows December 2026 U.S. National Security Agency guidance urging organizations to inventory SSH usage and migrate away from classical algorithms.",
+      "macOS's built-in OpenSSH (10.5) generates experimental ssh-mldsa44-ed25519@openssh.com keys that GitLab rejects, requiring Homebrew OpenSSH 10.6 or later."
+    ],
+    content: [
+      "Source: GitLab's December 18, 2026 engineering blog post \"GitLab.com now supports post-quantum SSH keys\" by Stan Hu.",
+      "SSH connections rely on public-key cryptography in three distinct places: session key exchange (protecting recorded traffic from future decryption), the server host key (verifying identity against impersonation), and the user's own SSH key (authenticating Git pushes and pulls). OpenSSH 10.0 and later already default to mlkem768x25519-sha256 for key exchange, which GitLab.com supports. Adding ssh-mldsa44-ed25519 for host and user keys closes the remaining two layers. Each public key measures roughly 1,800 characters—significantly longer than an Ed25519 key.",
+      "Within GitLab 19.7, ssh-mldsa44-ed25519 keys work for Git push and pull over SSH, commit signing, and SSH certificate authority keys for groups on GitLab.com Premium and Ultimate. Administrators on Self-Managed and Dedicated instances can allow or block the key type via SSH key restriction settings. GitLab's published SHA-256 fingerprint for the new host key is 512 SHA256:GPQejtZppT30ZIAkUg/zDhPJ8CDF7Zrn7bBE0EJO+co gitlab.com (MLDSA44-ED25519), which users should verify before appending it to ~/.ssh/known_hosts.",
+      "Several rollout frictions remain. OpenSSH does not automatically prefer post-quantum host or user keys over existing classical keys, so developers must add explicit HostKeyAlgorithms ^ssh-mldsa44-ed25519 and KexAlgorithms ^mlkem768x25519-sha256 directives above any Host * block in ~/.ssh/config. Some Linux distributions do not yet ship OpenSSH 10.6, macOS GUI apps calling /usr/bin/ssh directly bypass a Homebrew installation, and the new key type is unavailable in FIPS mode. GitLab does not announce a deprecation date for classical RSA, ECDSA, or Ed25519 keys."
+    ],
+    technicalSpecs: {
+      "Key Exchange": "mlkem768x25519-sha256 (default since OpenSSH 10.0)",
+      "Host & User Keys": "ssh-mldsa44-ed25519 (~1,800-char public key)",
+      "Client Requirement": "OpenSSH 10.6+ (rejects 10.5 experimental format)",
+      "Server Requirement": "GitLab 19.7+ (gitlab-sshd) or OpenSSH 10.6+",
+      "Limitations": "Unavailable in FIPS mode; requires ~/.ssh/config opt-in"
+    },
+    citations: [
+      {
+        title: "GitLab.com now supports post-quantum SSH keys",
+        url: "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+        source: "GitLab Blog"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-452",
+    slug: "nasa-quarc-first-us-airborne-ground-single-photon-quantum-link",
+    title: "NASA Completes First U.S. Airborne-to-Ground Single-Photon Quantum Link Using Pilatus PC-12 Aircraft",
+    subtitle: "The QUARC flight campaign at NASA Glenn maintained live rooftop telescope tracking to exchange individual photons with a flying plane, setting up future entanglement distribution tests.",
+    category: "science",
+    articleType: "discovery",
+    signalRating: 88,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-20T13:15:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-452-nasa-quarc-first-us-airborne-ground-single-photon-q.jpg",
+    coverImageAlt: "NASA Pilatus PC-12 research aircraft preparing for takeoff at NASA Glenn Research Center for the QUARC airborne quantum communications campaign.",
+    tags: ["NASA", "Quantum Communications", "QUARC", "NASA Glenn", "Single Photons", "Aerospace"],
+    threeQuestions: {
+      whatHappened: "On December 18, 2026, NASA announced that its Quantum Aerospace Communications (QUARC) team successfully transmitted individual particles of light between a flying NASA Pilatus PC-12 aircraft and a rooftop telescope ground station at NASA Glenn Research Center in Cleveland—a first for U.S. researchers.",
+      whyItMatters: "Fiber-optic quantum links suffer severe signal loss over long distances and cannot reach moving aircraft or spacecraft. Validating live line-of-sight single-photon links from an airborne platform creates a building block for bridging ground networks across difficult terrain and linking future aviation and space quantum assets.",
+      whatsNext: "The December flight campaign is the first of three planned phases under QUARC. Next, the team will attempt to distribute quantum entanglement between distant locations, followed by a third campaign testing entanglement swapping to join separate networks."
+    },
+    keyTakeaways: [
+      "Flight testing began in October 2026 and concluded in December 2026, using a PC-12 aircraft provided by NASA's Armstrong Flight Research Center.",
+      "A rooftop telescope at NASA Glenn's Aerospace Communications Facility tracked the aircraft in real time to hold the laser quantum link while ground and air teams adjusted systems dynamically.",
+      "NASA did not disclose quantitative link metrics such as photon loss, bit error rate, aircraft altitude, or slant range in the announcement."
+    ],
+    content: [
+      "Source: NASA's December 18, 2026 announcement \"NASA Takes Quantum Communications to Skies\" by Diana Fitzgerald (NASA Glenn Research Center / Aeronautics Research Mission Directorate).",
+      "The demonstration brought together multiple NASA centers under the Aeronautics Flight Accelerator and the Integrated Methods and Research project within NASA's Aeronautics Division. NASA Glenn led hardware development, flight-ready engineering, and rooftop ground-station operations at its Aerospace Communications Facility, while NASA's Ames Research Center in Silicon Valley contributed quantum computing and data analysis through its Quantum Applications and Information Laboratory.",
+      "\"The test worked beautifully, performing close to expectations and delivering valuable data,\" said Dr. John Lekki, lead engineer at NASA Glenn. \"We could not have asked for better results on the path toward nationwide quantum networks.\" Lekki noted that the team's goal under the Flight Accelerator model is to move rapidly from laboratory bench tests to repeated flights using the PC-12 as a scalable hybrid laser-and-quantum testbed.",
+      "NASA framed airborne links as complementary to terrestrial fiber networks rather than a replacement. Photons carry quantum information that enables secure links and future connections among distributed quantum sensors and computers, yet fiber attenuation degrades quantum signals quickly over distance. By pairing ground telescopes with moving aircraft, researchers hope to test atmospheric effects and line-of-sight tracking relevant to both continental aviation links and future spacecraft-to-ground relays.",
+      "Substantial engineering details remain undisclosed. NASA's public release does not report the photon rate, quantum bit error rate, atmospheric turbulence mitigation techniques, laser wavelength, flight altitude, horizontal distance, or specific target dates for Campaigns 2 and 3. Peer-reviewed technical results from the December campaign have not yet been published."
+    ],
+    technicalSpecs: {
+      "Program": "QUARC (Quantum Aerospace Communications)",
+      "Aircraft": "NASA Pilatus PC-12 (Armstrong Flight Research Center)",
+      "Ground Station": "Rooftop telescope, NASA Glenn Aerospace Communications Facility",
+      "Campaign 1 Window": "October – December 2026 (completed)",
+      "Planned Phases": "Campaign 2: entanglement distribution | Campaign 3: entanglement swapping",
+      "Undisclosed Metrics": "Photon rate, loss, QBER, altitude, range"
+    },
+    citations: [
+      {
+        title: "NASA Takes Quantum Communications to Skies",
+        url: "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+        source: "NASA"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
   }
 
 ];

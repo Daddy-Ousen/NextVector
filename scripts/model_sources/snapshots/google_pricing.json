@@ -1,24 +1,31 @@
 {
  "source": "https://ai.google.dev/gemini-api/docs/pricing",
- "fetchedAt": "2026-12-17T03:46:10Z",
- "count": 38,
+ "fetchedAt": "2026-12-20T15:12:39Z",
+ "count": 39,
  "data": [
   {
-   "title": "Gemini 4 Carbon",
+   "title": "Gemini Carbon",
    "ids": "gemini-4-carbon",
    "input": "$4.00",
    "output": "$20.00",
    "cache": "$0.20 Implicit caching only (explicit caching is not supported)."
   },
   {
-   "title": "Gemini 4 Neon",
+   "title": "Gemini Neon",
    "ids": "gemini-4-neon",
    "input": "$3.00",
    "output": "$15.00",
    "cache": "$0.15 Implicit caching only (explicit caching is not supported)."
   },
   {
-   "title": "Gemini 4 Hydrogen",
+   "title": "Gemini Helium",
+   "ids": "gemini-helium",
+   "input": "$1.50",
+   "output": "$7.50",
+   "cache": "$0.075 Implicit caching only (explicit caching is not supported)."
+  },
+  {
+   "title": "Gemini Hydrogen",
    "ids": "gemini-4-hydrogen",
    "input": "$1.50",
    "output": "$7.50",

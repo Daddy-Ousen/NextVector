@@ -10,7 +10,7 @@
     "model-seed-2-1-pro", "model-gemini-3-8-flash-cyber", "model-grok-4-heavy", "model-gemini-3-5-flash-cyber",
     "model-longcat-flash-thinking-2601", "model-longcat-flash-thinking", "model-deepseek-v3-2-speciale",
     "model-mai-thinking-1", "model-mai-code-1-flash", "model-mai-code-1-1-flash", "model-nova-2-pro",
-    "model-aleph-alpha-kolibri-1", "model-laguna-s-2-1"
+    "model-aleph-alpha-kolibri-1", "model-laguna-s-2-1", "model-qwen3-8-flash-next"
   ],
   "showdowns": [
     {"slug": "claude-vs-chatgpt", "name": "Claude vs ChatGPT (Fable 5.2 vs GPT-6.3 Astra)", "shortTitle": "Claude vs ChatGPT", "a": "model-claude-fable-5-2", "b": "model-gpt-6-3-astra"},
@@ -78,6 +78,7 @@
     {"id": "model-gpt-oss-120b", "name": "gpt-oss-120b", "dev": "OpenAI", "arena": "gpt-oss-120b", "or": "openai/gpt-oss-120b", "swe": "gpt-oss-120b", "params": "117B total, 5.1B active (MoE)", "paramsSrc": "https://openai.com/index/introducing-gpt-oss/", "aa": ["gpt-oss-120b", "gpt-oss-120b-low"]},
     {"id": "model-gpt-oss-20b", "name": "gpt-oss-20b", "dev": "OpenAI", "arena": "gpt-oss-20b", "or": "openai/gpt-oss-20b", "aliases": ["model-gpt-oss-20b-high"], "params": "21B total, 3.6B active (MoE)", "paramsSrc": "https://openai.com/index/introducing-gpt-oss/", "aa": ["gpt-oss-20b", "gpt-oss-20b-low"]},
 
+    {"id": "model-gemini-helium", "released": "2026-12-18", "name": "Gemini Helium", "dev": "Google DeepMind", "arena": "Gemini Helium (xHigh)", "or": "google/gemini-helium", "ctx": 1048576, "modalities": ["Text", "Audio", "Files", "Video", "Vision"], "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/", "price": {"in": 1.5, "out": 7.5, "cache": 0.075, "src": "google"}, "aa": ["gemini-helium", "gemini-helium-high", "gemini-helium-medium", "gemini-helium-low", "gemini-helium-minimal"]},
     {"id": "model-gemini-4-neon", "released": "2026-11-18", "name": "Gemini 4 Neon", "dev": "Google DeepMind", "arena": "Gemini 4 Neon (xHigh)", "or": "google/gemini-4-neon", "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/", "price": {"in": 3, "out": 15, "cache": 0.15, "src": "google"}, "aa": ["gemini-4-neon", "gemini-4-neon-high", "gemini-4-neon-medium", "gemini-4-neon-low"]},
     {"id": "model-gemini-4-carbon", "released": "2026-11-10", "name": "Gemini 4 Carbon", "dev": "Google DeepMind", "arena": "Gemini 4 Carbon (High)", "or": "google/gemini-4-carbon", "ctx": 1048576, "modalities": ["Text", "Audio", "Files", "Video", "Vision"], "price": {"in": 4, "out": 20, "cache": 0.2, "src": "google"}, "aa": ["gemini-4-carbon", "gemini-4-carbon-medium", "gemini-4-carbon-low"]},
     {"id": "model-gemini-4-hydrogen", "released": "2026-11-12", "name": "Gemini 4 Hydrogen", "dev": "Google DeepMind", "arena": "Gemini 4 Hydrogen (xHigh)", "or": "google/gemini-4-hydrogen", "ctx": 1048576, "modalities": ["Text", "Audio", "Files", "Video", "Vision"], "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/", "price": {"in": 1.5, "out": 7.5, "cache": 0.075, "src": "google"}, "aa": ["gemini-4-hydrogen", "gemini-4-hydrogen-high", "gemini-4-hydrogen-medium", "gemini-4-hydrogen-low"]},
@@ -121,6 +122,7 @@
     {"id": "model-muse-spark-1-2", "name": "Muse Spark 1.2", "dev": "Meta AI", "arena": "muse-spark-1.2 (xHigh)", "or": "meta/muse-spark-1.2", "aa": ["muse-spark-1-2"]},
     {"id": "model-muse-spark-1-1", "name": "Muse Spark 1.1", "dev": "Meta AI", "arena": "muse-spark-1.1", "or": "meta/muse-spark-1.1", "osw": "Muse Spark 1.1", "aa": ["muse-spark-1-1"]},
     {"id": "model-muse-spark", "name": "Muse Spark", "dev": "Meta AI", "arena": "muse-spark", "aa": ["muse-spark"]},
+    {"id": "model-muse-glimmer-1-5", "released": "2026-12-18", "name": "Muse Glimmer 1.5", "dev": "Meta AI", "or": "meta/muse-glimmer-1.5", "params": "29.6B dense", "paramsSrc": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B", "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B", "aa": ["muse-glimmer-1-5"]},
     {"id": "model-muse-glimmer-30b", "name": "Muse Glimmer 30B", "dev": "Meta AI", "arena": "muse-glimmer", "or": "meta/muse-glimmer-30b", "aa": ["muse-glimmer"]},
 
     {"id": "model-kimi-k3-1-pro", "name": "Kimi K3.1 Pro", "dev": "Moonshot AI", "arena": "Kimi K3.1 Pro (Max)", "or": "moonshotai/kimi-k3.1-pro", "aa": ["kimi-k3-1-pro"]},
@@ -139,7 +141,7 @@
     {"id": "model-glm-5v-turbo", "name": "GLM-5V-Turbo", "dev": "Zhipu AI", "arena": "glm-5v-turbo", "or": "z-ai/glm-5v-turbo", "aa": ["glm-5v-turbo"]},
     {"id": "model-glm-4-7", "name": "GLM-4.7", "dev": "Zhipu AI", "arena": "glm-4.7", "or": "z-ai/glm-4.7", "aa": ["glm-4-7", "glm-4-7-non-reasoning"]},
     {"id": "model-glm-4-6", "name": "GLM-4.6", "dev": "Zhipu AI", "arena": "glm-4.6", "or": "z-ai/glm-4.6", "swe": "GLM 4.6", "params": "355B total, 32B active (MoE)", "paramsSrc": "https://huggingface.co/zai-org/GLM-4.6", "aa": ["glm-4-6", "glm-4-6-reasoning"]},
-    {"id": "model-glm-4-5", "name": "GLM-4.5", "dev": "Zhipu AI", "arena": "glm-4.5", "or": "z-ai/glm-4.5", "swe": "GLM 4.5", "params": "355B total, 32B active (MoE)", "paramsSrc": "https://huggingface.co/zai-org/GLM-4.5", "aa": ["glm-4.5"]},
+    {"id": "model-glm-4-5", "name": "GLM-4.5", "dev": "Zhipu AI", "arena": "glm-4.5", "swe": "GLM 4.5", "params": "355B total, 32B active (MoE)", "paramsSrc": "https://huggingface.co/zai-org/GLM-4.5", "aa": ["glm-4.5"]},
 
     {"id": "model-deepseek-v4-1-flash-1214", "released": "2026-12-14", "name": "DeepSeek-V4.1-Flash-1214", "dev": "DeepSeek", "or": "deepseek/deepseek-v4.1-flash-1214", "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214", "aa": ["deepseek-v4-1-flash"]},
     {"id": "model-deepseek-v4-1-flash-1017", "name": "DeepSeek-V4.1-Flash-1017", "dev": "DeepSeek", "or": "deepseek/deepseek-v4.1-flash-1017", "aa": ["deepseek-v4-1-flash-1017", "deepseek-v4-1-flash-1017-high", "deepseek-v4-1-flash-1017-non-reasoning"]},
@@ -155,7 +157,6 @@
     {"id": "model-qwen4-max", "released": "2026-11-16", "name": "Qwen4 Max", "dev": "Alibaba Cloud", "or": "qwen/qwen4-max", "params": "2.4T backbone (+328B N-gram), 71B active (MoE)", "paramsSrc": "https://qwen.ai/blog?id=qwen4-max", "link": "https://qwen.ai/blog?id=qwen4-max", "aa": ["qwen4-max"]},
     {"id": "model-qwen4-35b-a3b", "released": "2026-12-04", "name": "Qwen4-35B-A3B", "dev": "Alibaba Cloud", "or": "qwen/qwen4-35b-a3b", "params": "35B total, 3B active (MoE)", "paramsSrc": "name", "aa": ["qwen4-35b-a3b", "qwen4-35b-a3b-high", "qwen4-35b-a3b-low", "qwen4-35b-a3b-non-reasoning"]},
     {"id": "model-qwen3-8-max", "name": "Qwen3.8 Max", "dev": "Alibaba Cloud", "arena": "qwen3.8-max", "or": "qwen/qwen3.8-max-0902", "aa": ["qwen3-8-max"]},
-    {"id": "model-qwen3-8-flash-next", "released": "2026-08-26", "name": "Qwen3.8-Flash-Next", "dev": "Alibaba Cloud", "or": "qwen/qwen3.8-flash-next", "aa": ["qwen3-8-flash-next"]},
     {"id": "model-qwen3-8-flash", "name": "Qwen3.8 Flash", "dev": "Alibaba Cloud", "or": "qwen/qwen3.8-flash"},
     {"id": "model-qwen3-8-27b", "name": "Qwen3.8-27B", "dev": "Alibaba Cloud", "arena": "qwen3.8-27b", "or": "qwen/qwen3.8-27b", "params": "27B (dense)", "paramsSrc": "name", "aa": ["qwen3-8-27b", "qwen3-8-27b-low", "qwen3-8-27b-medium", "qwen3-8-27b-non-reasoning"]},
     {"id": "model-qwen3-7-max", "name": "Qwen3.7 Max", "dev": "Alibaba Cloud", "arena": "qwen3.7-max-preview", "or": "qwen/qwen3.7-max", "aa": ["qwen3-7-max"]},
@@ -190,6 +191,8 @@
     {"id": "model-seed-2-0-pro", "name": "Seed 2.0 Pro", "dev": "ByteDance", "arena": "dola-seed-2.0-pro"},
     {"id": "model-seed-2-1-turbo", "name": "Seed 2.1 Turbo", "dev": "ByteDance", "or": "bytedance-seed/seed-2-1-turbo"},
     {"id": "model-seed-2-0-lite", "name": "Seed 2.0 Lite", "dev": "ByteDance", "or": "bytedance-seed/seed-2.0-lite"},
+    {"id": "model-mistral-5-flash", "released": "2026-12-17", "name": "Mistral 5 Flash", "dev": "Mistral AI", "or": "mistralai/mistral-5-flash", "params": "422B total, 24B active (MoE)", "paramsSrc": "https://mistral.ai/news/mistral-5/", "link": "https://mistral.ai/news/mistral-5/", "aa": ["mistral-5-0-flash"]},
+    {"id": "model-mistral-5-nano", "released": "2026-12-17", "name": "Mistral 5 Nano", "dev": "Mistral AI", "or": "mistralai/mistral-5-nano", "params": "95B total, 7B active (MoE)", "paramsSrc": "https://mistral.ai/news/mistral-5/", "link": "https://mistral.ai/news/mistral-5/", "aa": ["mistral-5-0-nano"]},
     {"id": "model-mistral-large-4", "name": "Mistral Large 4", "dev": "Mistral AI", "arena": "mistral-large-4", "or": "mistralai/mistral-large-4-0", "aa": ["mistral-large-4", "mistral-large-4-medium", "mistral-large-4-preview"]},
     {"id": "model-mistral-large-3", "name": "Mistral Large 3", "dev": "Mistral AI", "arena": "mistral-large-3", "or": "mistralai/mistral-large-2512", "aa": ["mistral-large-3"]},
     {"id": "model-ernie-5-5-flash", "released": "2026-11-10", "name": "ERNIE 5.5 Flash", "dev": "Baidu", "or": "baidu/ernie-5.5-flash-preview", "aa": ["ernie-5-5-flash"]},
@@ -212,6 +215,7 @@
     {"id": "model-lfm-2-5-24b-a2b", "name": "LFM2.5-24B-A2B", "dev": "Liquid AI", "or": "liquid/lfm-2.5-24b-a2b", "params": "24B total, 2.45B active (MoE)", "paramsSrc": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B"},
     {"id": "model-ripple-65b-preview", "released": "2026-11-04", "name": "Ripple-65B Preview", "dev": "Ricursive Intelligence", "or": "ricursiveai/ripple-65b-preview", "params": "65B", "paramsSrc": "name"},
     {"id": "model-beam-1-0-501b-a23b", "name": "Beam 1.0 (501B A23B)", "dev": "Reflection AI", "arena": "Beam 1.0 501B A23B", "or": "reflection/beam-1.0-501b-a23b", "params": "501B total, 23B active (MoE)", "paramsSrc": "https://openrouter.ai/reflection/beam-1.0-501b-a23b"},
+    {"id": "model-intellect-4", "released": "2026-12-19", "name": "INTELLECT-4", "dev": "Prime Intellect", "or": "prime-intellect/intellect-4", "params": "284B total, 13B active (MoE)", "paramsSrc": "https://huggingface.co/PrimeIntellect/INTELLECT-4", "link": "https://www.primeintellect.ai/blog/intellect-4"},
     {"id": "model-elorian-glimpse", "name": "Glimpse", "dev": "Elorian", "or": "elorian/glimpse"}
   ]
 }

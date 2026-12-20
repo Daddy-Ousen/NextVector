@@ -190,6 +190,17 @@ export const MOCK_RESEARCH_PAPERS: ResearchPaper[] = [
 
 export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
   {
+    id: 'time-2026-12-19-openai-bsd-rank-conjecture',
+    year: 2026,
+    month: 'Dec 19',
+    title: 'OpenAI Releases Birch and Swinnerton-Dyer Rank Conjecture Manuscript With 23,600 Lean Files',
+    category: 'Fundamental Science',
+    summary: 'Pull request #10 in openai/math adds family 386: four manuscripts covering weak BSD over Q, Tate–Shafarevich finiteness for abelian varieties over number fields, the elliptic Riemann hypothesis, and the positive-characteristic Tate conjecture, accompanied by 23,600 Lean source files.',
+    impactScore: 96,
+    keyShift: 'First public AI-produced manuscript and Lean formalization bundle claiming Wiles’s rank-equality formulation of the Birch and Swinnerton-Dyer Millennium Prize Problem; the leading coefficient remains open in general and independent Lean/Comparator verification is pending.',
+    articleSlug: 'openai-birch-swinnerton-dyer-rank-conjecture-lean-formalization'
+  },
+  {
     id: 'time-2026-12-16-states-sue-ai-labs',
     year: 2026,
     month: 'Dec 16',
@@ -1217,53 +1228,53 @@ export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
 export const MOCK_TIMELINE = MOCK_TIMELINE_EVENTS;
 
 export const MOCK_DAILY_BRIEFING = {
-  date: "Thursday, December 17, 2026",
-  summary: "Four U.S. states filed a federal injunction targeting nine frontier AI developers as Google settled with the FTC for $1 billion and DeepMind unveiled specialized cyber and full-duplex voice models. Meanwhile, an eight-year-old Linux kTLS privilege escalation flaw, an $8.5 billion Apple-Micron U.S. DRAM deal, and stark medical CT benchmark failures underscored real-world infrastructure and safety gaps.",
+  date: "Sunday, December 20, 2026",
+  summary: "OpenAI dropped a 23,600-file Lean formalization claiming the Birch and Swinnerton-Dyer rank conjecture while Anthropic moved to block LLM pretraining research on its next Opus model, sparking a rapid MITNC-1.0 license backlash. Meanwhile, four labs shipped major open and high-efficiency models—Google's Gemini Helium, Mistral and NVIDIA's Mistral 5 Flash and Nano, Meta's Apache 2.0 Muse Glimmer 1.5, and Prime Intellect's MIT-licensed INTELLECT-4—as GitLab rolled out post-quantum SSH and NASA completed its first U.S. airborne quantum link.",
   items: [
     {
       id: 'brief-1',
-      headline: "Four U.S. States Sue Nine AI Labs Seeking Court-Monitored Frontier Oversight",
-      category: "ai" as const,
+      headline: "OpenAI Publishes BSD Rank Conjecture Manuscript and 23,600 Lean Files",
+      category: "research" as const,
       urgency: "Critical Signal" as const,
-      summary: "New Mexico, Rhode Island, Kentucky, and New Hampshire AGs filed an expedited preliminary injunction in federal court against major U.S. and Chinese labs under ultrahazardous-activity law. The suit seeks independent monitors, strict liability, and a 10% safety compute mandate without financial fines.",
-      whyItMatters: "It marks the first multi-state attempt to force pre-release federal judicial verification for high-risk frontier AI training.",
-      articleSlug: "four-us-states-sue-major-ai-labs-ultrahazardous-ai-oversight"
+      summary: "Pull request #10 in openai/math adds four family-386 papers covering weak BSD over Q, Tate–Shafarevich finiteness, the elliptic Riemann hypothesis, and the positive-characteristic Tate conjecture. Independent mathematicians have not yet run Lean or Comparator to verify the formalization.",
+      whyItMatters: "If verified, the manuscripts would resolve Wiles's formulation of a Millennium Prize Problem, though the leading coefficient remains open in general.",
+      articleSlug: "openai-birch-swinnerton-dyer-rank-conjecture-lean-formalization"
     },
     {
       id: 'brief-2',
-      headline: "Google DeepMind Ships Gemini Titanium at 92.2% SEC-bench Pro for Vetted Defenders",
+      headline: "Google Launches Gemini Helium at $1.50/$7.50 With 55 AA v5.1 Score",
       category: "ai" as const,
-      urgency: "Critical Signal" as const,
-      summary: "Priced at $6/$30 per 1M tokens inside the vetted Fairwind Beacon tier, Titanium uncovered over 100 internet zero-days in a 48-hour researcher test and 140 unknown Chromium bugs. Mandiant, Wiz, and Google SecOps reported major gains in binary reconstruction and autonomous pentesting.",
-      whyItMatters: "Frontier cyber defense models are shifting into restricted, high-vetting enterprise tiers as automated vulnerability discovery outpaces manual triage.",
-      articleSlug: "google-deepmind-gemini-titanium-frontier-cyber-defense-model"
+      urgency: "High Impact" as const,
+      summary: "Gemini Helium succeeds Gemini Hydrogen at the same API price while cutting output tokens by over 40% at default thinking and climbing to 86.8% on GraphWalks (256K–1M). It enters Arena Text at #10 (1,503 rating) and scores 1,755 on Code Arena WebDev.",
+      whyItMatters: "Teams running parallel subagents and high-volume coding pipelines get higher accuracy, security scores, and up to 2x faster xhigh turns without higher per-token pricing.",
+      articleSlug: "google-deepmind-gemini-helium-high-volume-efficiency-model"
     },
     {
       id: 'brief-3',
-      headline: "Google Settles With FTC for Record $1B and Grants Schools AI-Free Search Controls",
-      category: "technology" as const,
-      urgency: "High Impact" as const,
-      summary: "Google will pay the largest COPPA civil penalty on record over default child AI exposure and reverse its November school ultimatum. K-12 admins globally and Family Link parents will soon be able to disable AI Overviews, AI Mode, and Lens while keeping Web Search.",
-      whyItMatters: "Educators and families gain explicit opt-out controls rather than facing an all-or-nothing choice between generative AI and core Search.",
-      articleSlug: "google-1-billion-ftc-coppa-settlement-schools-ai-search-opt-out"
+      headline: "Anthropic Blocks LLM Pretraining Research, Prompting MITNC-1.0 Backlash",
+      category: "ai" as const,
+      urgency: "Critical Signal" as const,
+      summary: "Starting with its next Opus model, Anthropic will visibly block LLM pretraining research at all model sizes and cap public R&D capability near Opus 5.5, while leaving internal research models uncapped. Within roughly 26 hours, developers rallied around the MIT + NO CLAUDE license (9,041 GitHub stars).",
+      whyItMatters: "The split highlights escalating friction between frontier-lab proliferation controls and open-source researchers who contribute public code and benchmarks.",
+      articleSlug: "anthropic-blocks-llm-pretraining-research-next-opus-mitnc-backlash"
     },
     {
       id: 'brief-4',
-      headline: "Dirty Wrap Flaw CVE-2026-145930 Exposes Eight Years of Linux Kernels to Root Takeover",
-      category: "technology" as const,
+      headline: "Open-Weight Wave: Mistral 5, Muse Glimmer 1.5, and INTELLECT-4",
+      category: "ai" as const,
       urgency: "High Impact" as const,
-      summary: "A cursor wrap bug in Linux's kTLS module since v4.20 lets unprivileged local users overwrite /bin/su in memory and escape default Ubuntu containers in under a second. Fixes landed in v7.4-rc6 and stable releases 6.1.195 through 7.3.9 on December 14.",
-      whyItMatters: "Default-config cloud VMs across Ubuntu, RHEL, Debian, SLES, and Amazon Linux require immediate kernel patching or tls/bonding module blocking.",
-      articleSlug: "linux-kernel-dirty-wrap-cve-2026-145930-ktls-root-escalation"
+      summary: "Mistral AI and NVIDIA launched Mistral 5 Flash (422B) and Nano (95B), Meta released Apache 2.0 Muse Glimmer 1.5 (29.6B dense multimodal), and Prime Intellect shipped MIT-licensed INTELLECT-4 (284B/13B active RLM). All four target lower deployment cost across 1M-token contexts.",
+      whyItMatters: "Open-weight builders now span single-GPU local coding, Hopper-class VPC inference, and persistent-kernel recursive agents under permissive or modified-MIT terms.",
+      articleSlug: "mistral-5-flash-and-nano-nemochonk-open-weight-models-nvidia"
     },
     {
       id: 'brief-5',
-      headline: "DeepMind Debuts Full-Duplex Peer Model Gemini Live Duplex 1 Alongside Live 1",
-      category: "ai" as const,
+      headline: "GitLab Ships Post-Quantum SSH; NASA Flies First U.S. Quantum Link",
+      category: "technology" as const,
       urgency: "Notable Shift" as const,
-      summary: "Topping Artificial Analysis's Speech-to-Speech Index (#1) and Full-Duplex-Bench v1.5 (88.4%), Duplex 1 watches video, listens, and speaks in parallel at $0.09–$0.105/min. Production model Live 1 reaches 88.0% on Tau-Bench 3.0 Voice across 70+ languages.",
-      whyItMatters: "Voice AI is moving beyond rigid turn-taking into continuous audio-visual collaboration with 95% implicit caching discounts.",
-      articleSlug: "google-deepmind-gemini-live-1-and-gemini-live-duplex-1"
+      summary: "GitLab.com enabled end-to-end hybrid ML-DSA-44 + Ed25519 SSH keys for GitLab 19.7 and OpenSSH 10.6+, answering December NSA migration guidance. Separately, NASA's QUARC team exchanged single photons between a flying Pilatus PC-12 and a rooftop telescope at Glenn Research Center.",
+      whyItMatters: "Both milestones move quantum-era cryptography and photon-based networking out of planning memos into live operational infrastructure.",
+      articleSlug: "gitlab-enables-end-to-end-post-quantum-ssh-keys-mldsa44-ed25519"
     }
   ]
 };
@@ -1271,32 +1282,32 @@ export const MOCK_DAILY_BRIEFING = {
 export const MOCK_LIVE_SIGNALS: LiveSignalItem[] = [
   {
     id: 'sig-1',
-    tag: "Four-State AI Suit",
-    text: "Four U.S. AGs sue nine AI labs seeking court monitors and a 10% safety compute floor.",
-    articleSlug: "four-us-states-sue-major-ai-labs-ultrahazardous-ai-oversight"
+    tag: "OpenAI Math",
+    text: "PR #10 posts BSD rank conjecture manuscript and 23,600 Lean files pending verification.",
+    articleSlug: "openai-birch-swinnerton-dyer-rank-conjecture-lean-formalization"
   },
   {
     id: 'sig-2',
-    tag: "Gemini Titanium",
-    text: "DeepMind debuts Fairwind Beacon cyber model hitting 92.2% on SEC-bench Pro at $6/$30.",
-    articleSlug: "google-deepmind-gemini-titanium-frontier-cyber-defense-model"
+    tag: "Gemini Helium",
+    text: "Google ships Gemini Helium at $1.50/$7.50, #10 Arena and 55 on AA Intelligence v5.1.",
+    articleSlug: "google-deepmind-gemini-helium-high-volume-efficiency-model"
   },
   {
     id: 'sig-3',
-    tag: "FTC vs Google",
-    text: "Google pays record $1B COPPA fine and lets schools opt out of Search AI features.",
-    articleSlug: "google-1-billion-ftc-coppa-settlement-schools-ai-search-opt-out"
+    tag: "Anthropic Policy",
+    text: "Next Opus blocks LLM pretraining research; MITNC-1.0 license hits 9,041 GitHub stars.",
+    articleSlug: "anthropic-blocks-llm-pretraining-research-next-opus-mitnc-backlash"
   },
   {
     id: 'sig-4',
-    tag: "Linux Dirty Wrap",
-    text: "CVE-2026-145930 lets local users root 2018–2026 Linux kernels via kTLS page-cache wrap.",
-    articleSlug: "linux-kernel-dirty-wrap-cve-2026-145930-ktls-root-escalation"
+    tag: "Open Weights",
+    text: "Mistral 5 (422B/95B), Muse Glimmer 1.5 (30B), and INTELLECT-4 (284B) all launch.",
+    articleSlug: "mistral-5-flash-and-nano-nemochonk-open-weight-models-nvidia"
   },
   {
     id: 'sig-5',
-    tag: "Apple & Micron",
-    text: "Apple signs $8.5B Virginia Micron deal for first U.S.-made 1-alpha LPDDR5X modem RAM.",
-    articleSlug: "apple-micron-8-5-billion-us-lpddr5x-memory-virginia-fab"
+    tag: "GitLab PQ SSH",
+    text: "GitLab.com enables hybrid ssh-mldsa44-ed25519 keys for OpenSSH 10.6+ users.",
+    articleSlug: "gitlab-enables-end-to-end-post-quantum-ssh-keys-mldsa44-ed25519"
   }
 ];

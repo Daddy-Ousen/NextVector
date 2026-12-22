@@ -1,3 +1,42 @@
+# Handoff — 2026-12-22 (Daily Intelligence Pipeline Run: art-453 to art-461)
+
+## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`cbffdcc`, `b07885f`) — 9 Articles, 2 Timeline Events & 4 Models Added (183 Models)
+**By:** Antigravity (Gemini 4 Neon) · **Date:** Tuesday, December 22, 2026 (03:01 UTC)  
+**Repo:** `d:\AntigravityProjects\News` (Branch: `main`, Content Commit: `cbffdcc`, Newsletter Commit: `b07885f`, **PUSHED** cleanly to `origin/main`)  
+**Catalog State:** 461 articles (`art-1` to `art-461`), **183 curated models** (Arena-ranked `134`, AA Intelligence `40`, AA Engineering `44`, OSWorld `24`, SWE-bench `42`, Pareto frontier `12` of `128` priced), **6 leaderboards**, **12 showdowns**, **96 timeline events**, Daily Briefing & Live Signals synced to `Tuesday, December 22, 2026`.
+
+### What Was Done
+1. **Live Intelligence Harvest & Official Newsroom Audit:** Ran `npm run harvest` (`pipeline_runs/harvest-2026-12-22.json`: HN 60, BBC 4, arXiv 30, OpenRouter 10 [10 untracked], HF 0; `openai`/`apple` HF timed out) and audited `blog.google/rss/`, `nvidianews.nvidia.com/releases.xml`, `openai.com/news/rss.xml`, `mistral.ai/news/rss`, `anthropic.com/news`, and `esa.int` (`blog.google/technology/ai/rss/` and NASA RSS timed out; DeepMind RSS returned invalid XML).
+2. **Primary-Source Extraction & Self-Audit:** Opened and read primary disclosures directly (`openai.com/index/voyager/`, `openai.com/index/gpt-ada-physics/`, and `openai.com/index/introducing-gpt-6-2-cyber/` via browser subagent + `developers.openai.com/api/docs/pricing.md`; `anthropic.com/claude-opus-5-6-and-sonnet-5-6`, `/news/updating-claudes-constitution`, `/news/piloting-a-speed-limit`; `subq.ai/subq-savant-1-5`; `kimi.ai/blog/kimi-k3-2-flash`; `research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/`; `pluto.security/blog/ai-ides-zero-click-rce/`; `cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds`; `frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/`). Automated numeric self-audit confirmed `missing=[]` across all 7 plain-fetch articles; both OpenAI articles were browser-verified on `https://openai.com`.
+3. **Model Watch (`+4` added -> 183 curated models; all snapshots refreshed to 2026-12-22):**
+   - Added: `model-claude-opus-5-6` (`anthropic/claude-opus-5.6`, `$4/$20/$0.20` cache, AA v5.1 `65/69` max), `model-claude-sonnet-5-6` (`anthropic/claude-sonnet-5.6`, `$2/$10/$0.10` cache, AA v5.1 `59/63` max), `model-gpt-6-2-cyber` (`openai/gpt-6.2-cyber`, `1.05M` ctx, `$40/$200/$2.00` short / `$80/$300/$4.00` >272K, Daybreak Red), and `model-subq-savant-1-5` (`subquadratic/subq-savant-1.5`, `4M` ctx, AA v5.1 `37/40`).
+   - **Monitored (not yet in `curated_models.json`):** `kimi-k3-2-flash` (covered in `art-457`; already listed in AA v5.1 at `43` Int / `47` Eng, pending OpenRouter/Arena/official price-page entry) and `gpt-ada` (covered in `art-453`; restricted Voyager rollout with undisclosed pricing).
+   - **Audit exclusions:** `~google/gemini-helium-latest` (alias router), `nex-agi/nex-ic` (EDA fine-tune), `google/lyria-4`, `juice/juice-1`, `deepseek/deepseek-v4.1-flash-1214:tee`, `google/gemini-nano-banana-3`.
+   - Refreshed all snapshots (`arena_text.json`: 437, `openrouter.json`: 488, `osworld_verified.json`: 144, `swebench_verified.json`: 180, `google_pricing.json`: 39, `artificial_analysis_full.json`: 827, `artificial_analysis.json`: 350).
+4. **Nine New Articles (`art-453`..`art-461`) + 2 Timeline Events + Briefing + Ticker:**
+   - `art-453` *(Hero, Featured, ai/breaking, 96, Timeline `time-2026-12-21-openai-voyager-gpt-ada`)* — `OpenAI Unveils Voyager Program and GPT-Ada With 5x RISC-V Chip Gains, 72% Kernel Savings, and Physics Preprints` (`openai-voyager-gpt-ada-chip-design-kernels-physics-preprints`)
+   - `art-454` *(Featured, ai/model-report, 95, Timeline `time-2026-12-21-claude-opus-5-6-sonnet-5-6`, `relatedModelId: "model-claude-opus-5-6"`)* — `Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 With 65 AA v5.1 Score and Strict Domain Safeguards` (`anthropic-launches-claude-opus-5-6-and-sonnet-5-6-safeguards`)
+   - `art-455` *(Featured, ai/model-report, 94, `relatedModelId: "model-gpt-6-2-cyber"`)* — `OpenAI Releases GPT-6.2 Cyber in Daybreak Red at $40/$200 With 82.7% ExploitBench Plus and 100% RemoteExploitBench` (`openai-gpt-6-2-cyber-daybreak-red-exploitbench-binary-scanning`)
+   - `art-456` *(ai/model-report, 91, `relatedModelId: "model-subq-savant-1-5"`)* — `Subquadratic Releases SubQ Savant 1.5 With 4M Context, 73.7% SWE-Atlas QnA, and $0.10/$0.50 List Pricing` (`subquadratic-subq-savant-1-5-4m-context-swe-atlas-qna`)
+   - `art-457` *(ai/model-report, 90)* — `Moonshot AI Launches Kimi K3.2 Flash With 1M Multimodal Context, 98% Cache Discount, and Ascend 950DT Support` (`moonshot-ai-kimi-k3-2-flash-1m-context-ascend-950dt-m890`)
+   - `art-458` *(technology/breaking, 93)* — `JFrog Uncovers 'LeaderboardCoup' Campaign Planting 9,100 Malicious Agent Skills on skills.sh` (`jfrog-leaderboardcoup-9100-malicious-agent-skills-skills-sh`)
+   - `art-459` *(technology/breaking, 92)* — `Zero-Click Folder-Open RCE CVE-2026-70094 Exposes Cursor, Google Antigravity, and Positron Weeks After VS Code Fix` (`pluto-security-cve-2026-70094-zero-click-rce-ai-ides`)
+   - `art-460` *(science/discovery, 89)* — `Cambridge Study Shows Human Brain Integrates Sensorless Robotic 'Third Thumb' Touch Signals Almost Instantly` (`cambridge-study-brain-adapts-robotic-third-thumb-touch-signals`)
+   - `art-461` *(ai/industry-watch, 88)* — `NVIDIA and SpaceXSI Join the Frontier Model Forum Alongside Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI` (`nvidia-and-spacexsi-join-frontier-model-forum-ai-safety`)
+5. **Stories Audited & Dropped / Held:**
+   - *Starship Flight 16 (Dec 21)*: `spacex.com/launches/starship-flight-16` is JS-only and `spacepolicyonline.com` timed out during SSL/read; excluded without direct primary confirmation.
+   - *Meta 82 TB pirated books / Anna's Archive (Tom's Hardware)*: Secondary report without primary court filing opened in-session.
+   - *CGD (Portugal) / Bangladeshi bank cyberattacks*: Sparse primary technical disclosures at fetch time.
+   - *BBC prediction-market bill & China AI chip export retaliation*: Deprioritized behind higher-signal primary disclosures.
+6. **Checks Passed:** `add_articles.py --check/write` -> `npm run images` (`Saved 0.0 MB`) -> `npm run build` (`2357` modules, `675` static HTML files, `sitemap.xml` `673` URLs, `rss.xml` `60` items, `ai-summary.json` `2026-12-22`) -> `npm run verify` (`ALL 8 RELEASE GATES PASSED`, 0 briefing warnings) -> `npm run lint` (`0` errors, `112` pre-existing warnings). Cover photos verified (`min_vs_cat >= 14`, `min_pairwise = 20`). Newsletter saved & pushed at `newsletters/2026-12-22-the-morning-vector.md` (`b07885f`).
+
+### Open Items & Gotchas
+- **Monitored Models:** Track `kimi-k3-2-flash` (AA v5.1 `43/47`) for OpenRouter listing / open weights and `gpt-ada` for public API pricing; also watch for `claude-opus-5-6`, `claude-sonnet-5-6`, and `model-intellect-4` to enter Arena/AA.
+- **AA v5.1 Re-Scoring Ongoing:** Mapped AA entries recovered from `37/41` (Dec 20) to `40/44` (Dec 22); older variants remain pending upstream re-scoring.
+- **Network / Fetch Timeouts:** `fetch_model_sources.py` timed out once on paginated AA (`timeout=90` per page); re-running succeeded cleanly (`827` full rows / `350` tracked). `python scripts/fetch_model_sources.py artificial_analysis` supports refreshing AA alone.
+
+---
+
 # Handoff — 2026-12-20 (Daily Intelligence Pipeline Run: art-445 to art-452)
 
 ## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`00fcaf0`, `650f14d`) — 8 Articles, 1 Timeline Event & 5 Models Added / 1 Delisted (179 Models)

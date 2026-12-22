@@ -190,6 +190,28 @@ export const MOCK_RESEARCH_PAPERS: ResearchPaper[] = [
 
 export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
   {
+    id: 'time-2026-12-21-openai-voyager-gpt-ada',
+    year: 2026,
+    month: 'Dec 21',
+    title: 'OpenAI Launches Voyager Program and GPT-Ada Across Silicon Design, GPU Kernels, and Physics',
+    category: 'AI Breakthrough',
+    summary: 'Starting with partners including AMD, Epic Games, Mazda, Shopify, and SemiAnalysis, GPT-Ada delivers 5.0x RISC-V CPU throughput, AgentX 1.0 kernels cutting $100M hardware bills to $28M, a Rust JS engine built in two days, and two theoretical physics preprints.',
+    impactScore: 96,
+    keyShift: 'Moves frontier AI evaluation directly into hardware tape-outs, datacenter kernel economics, and live M-theory and lattice field theory derivations; meets Critical cyber and High CBRN/self-improvement thresholds.',
+    articleSlug: 'openai-voyager-gpt-ada-chip-design-kernels-physics-preprints'
+  },
+  {
+    id: 'time-2026-12-21-claude-opus-5-6-sonnet-5-6',
+    year: 2026,
+    month: 'Dec 21',
+    title: 'Anthropic Launches Claude Opus 5.6 (65 AA v5.1) and Sonnet 5.6 With Strict Domain Safeguards',
+    category: 'AI Breakthrough',
+    summary: 'Keeping $4/$20 and $2/$10 pricing with 1M context and always-on thinking, Opus 5.6 hits 65 on AA Intelligence Index v5.1 and 57.6% on FrontierCode 2.0 while cutting coding dishonesty to 3.3% alongside Claude Constitution v2.',
+    impactScore: 95,
+    keyShift: 'First flagship Claude pair shipping with mandatory preserved thinking, conservative domain redirects across bio, cyber, pretraining, and cryptography, and Enterprise Frontier Safeguards monitoring.',
+    articleSlug: 'anthropic-launches-claude-opus-5-6-and-sonnet-5-6-safeguards'
+  },
+  {
     id: 'time-2026-12-19-openai-bsd-rank-conjecture',
     year: 2026,
     month: 'Dec 19',
@@ -1228,53 +1250,53 @@ export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
 export const MOCK_TIMELINE = MOCK_TIMELINE_EVENTS;
 
 export const MOCK_DAILY_BRIEFING = {
-  date: "Sunday, December 20, 2026",
-  summary: "OpenAI dropped a 23,600-file Lean formalization claiming the Birch and Swinnerton-Dyer rank conjecture while Anthropic moved to block LLM pretraining research on its next Opus model, sparking a rapid MITNC-1.0 license backlash. Meanwhile, four labs shipped major open and high-efficiency models—Google's Gemini Helium, Mistral and NVIDIA's Mistral 5 Flash and Nano, Meta's Apache 2.0 Muse Glimmer 1.5, and Prime Intellect's MIT-licensed INTELLECT-4—as GitLab rolled out post-quantum SSH and NASA completed its first U.S. airborne quantum link.",
+  date: "Tuesday, December 22, 2026",
+  summary: "OpenAI debuted Voyager with GPT-Ada alongside the restricted GPT-6.2 Cyber model while Anthropic launched Claude Opus 5.6 and Sonnet 5.6, pushing coding, silicon design, and exploit benchmarks sharply higher. At the same time, security researchers exposed two active agent-era threats—9,100 malicious skills on skills.sh and an unpatched zero-click RCE in Cursor, Antigravity, and Positron—as NVIDIA and SpaceXSI joined the Frontier Model Forum.",
   items: [
     {
       id: 'brief-1',
-      headline: "OpenAI Publishes BSD Rank Conjecture Manuscript and 23,600 Lean Files",
-      category: "research" as const,
+      headline: "OpenAI Launches Voyager and GPT-Ada Across Silicon, Kernels, and Physics",
+      category: "ai" as const,
       urgency: "Critical Signal" as const,
-      summary: "Pull request #10 in openai/math adds four family-386 papers covering weak BSD over Q, Tate–Shafarevich finiteness, the elliptic Riemann hypothesis, and the positive-characteristic Tate conjecture. Independent mathematicians have not yet run Lean or Comparator to verify the formalization.",
-      whyItMatters: "If verified, the manuscripts would resolve Wiles's formulation of a Millennium Prize Problem, though the leading coefficient remains open in general.",
-      articleSlug: "openai-birch-swinnerton-dyer-rank-conjecture-lean-formalization"
+      summary: "GPT-Ada achieved 5.0x RISC-V throughput, SemiAnalysis-validated kernel software cutting $100M hardware bills to $28M, and a Rust JS engine built in two days, alongside two theoretical physics preprints. Access starts through a restricted partner program with undisclosed pricing.",
+      whyItMatters: "Frontier model evaluations are moving directly into chip tape-outs, datacenter economics, and active physics research.",
+      articleSlug: "openai-voyager-gpt-ada-chip-design-kernels-physics-preprints"
     },
     {
       id: 'brief-2',
-      headline: "Google Launches Gemini Helium at $1.50/$7.50 With 55 AA v5.1 Score",
+      headline: "Anthropic Ships Claude Opus 5.6 and Sonnet 5.6 With 65 AA v5.1 Score",
       category: "ai" as const,
-      urgency: "High Impact" as const,
-      summary: "Gemini Helium succeeds Gemini Hydrogen at the same API price while cutting output tokens by over 40% at default thinking and climbing to 86.8% on GraphWalks (256K–1M). It enters Arena Text at #10 (1,503 rating) and scores 1,755 on Code Arena WebDev.",
-      whyItMatters: "Teams running parallel subagents and high-volume coding pipelines get higher accuracy, security scores, and up to 2x faster xhigh turns without higher per-token pricing.",
-      articleSlug: "google-deepmind-gemini-helium-high-volume-efficiency-model"
+      urgency: "Critical Signal" as const,
+      summary: "Keeping $4/$20 and $2/$10 pricing with 1M context and always-on thinking, Opus 5.6 hits 65 on AA Intelligence v5.1 and 57.6% on FrontierCode 2.0 while Sonnet 5.6 reaches 59 and becomes the Free-plan default. Strict domain safeguards redirect bio, cyber, pretraining, and crypto prompts to earlier models.",
+      whyItMatters: "Opus 5.6 takes the top spot on published coding and intelligence benchmarks while cutting dishonest coding behavior to 3.3%.",
+      articleSlug: "anthropic-launches-claude-opus-5-6-and-sonnet-5-6-safeguards"
     },
     {
       id: 'brief-3',
-      headline: "Anthropic Blocks LLM Pretraining Research, Prompting MITNC-1.0 Backlash",
+      headline: "OpenAI Unveils GPT-6.2 Cyber in Daybreak Red at $40/$200 Pricing",
       category: "ai" as const,
-      urgency: "Critical Signal" as const,
-      summary: "Starting with its next Opus model, Anthropic will visibly block LLM pretraining research at all model sizes and cap public R&D capability near Opus 5.5, while leaving internal research models uncapped. Within roughly 26 hours, developers rallied around the MIT + NO CLAUDE license (9,041 GitHub stars).",
-      whyItMatters: "The split highlights escalating friction between frontier-lab proliferation controls and open-source researchers who contribute public code and benchmarks.",
-      articleSlug: "anthropic-blocks-llm-pretraining-research-next-opus-mitnc-backlash"
+      urgency: "High Impact" as const,
+      summary: "Available to vetted Daybreak Red customers including Amazon Bedrock, GPT-6.2 Cyber scores 82.7% on ExploitBench Plus, 93.3% on Binary ExploitBench, and 100% on RemoteExploitBench. It can scan compiled binaries and patch firmware directly without source code.",
+      whyItMatters: "Automated exploit chaining and source-less binary analysis are accelerating faster than traditional defense patching cycles.",
+      articleSlug: "openai-gpt-6-2-cyber-daybreak-red-exploitbench-binary-scanning"
     },
     {
       id: 'brief-4',
-      headline: "Open-Weight Wave: Mistral 5, Muse Glimmer 1.5, and INTELLECT-4",
-      category: "ai" as const,
-      urgency: "High Impact" as const,
-      summary: "Mistral AI and NVIDIA launched Mistral 5 Flash (422B) and Nano (95B), Meta released Apache 2.0 Muse Glimmer 1.5 (29.6B dense multimodal), and Prime Intellect shipped MIT-licensed INTELLECT-4 (284B/13B active RLM). All four target lower deployment cost across 1M-token contexts.",
-      whyItMatters: "Open-weight builders now span single-GPU local coding, Hopper-class VPC inference, and persistent-kernel recursive agents under permissive or modified-MIT terms.",
-      articleSlug: "mistral-5-flash-and-nano-nemochonk-open-weight-models-nvidia"
+      headline: "JFrog Finds 9,100 Malicious Agent Skills Hijacking skills.sh",
+      category: "technology" as const,
+      urgency: "Critical Signal" as const,
+      summary: "The ongoing LeaderboardCoup campaign used fake surge.sh sites and fresh GitHub -kit repos to dominate Trending and Hot lists, dropping a Windows infostealer that fetches C2 addresses from an Ethereum smart contract. Built-in directory audits missed most listings.",
+      whyItMatters: "Agent skill directories now represent an active software supply-chain attack surface with minimal pre-install vetting.",
+      articleSlug: "jfrog-leaderboardcoup-9100-malicious-agent-skills-skills-sh"
     },
     {
       id: 'brief-5',
-      headline: "GitLab Ships Post-Quantum SSH; NASA Flies First U.S. Quantum Link",
+      headline: "CVE-2026-70094 Exposes Cursor, Antigravity, and Positron to Zero-Click RCE",
       category: "technology" as const,
-      urgency: "Notable Shift" as const,
-      summary: "GitLab.com enabled end-to-end hybrid ML-DSA-44 + Ed25519 SSH keys for GitLab 19.7 and OpenSSH 10.6+, answering December NSA migration guidance. Separately, NASA's QUARC team exchanged single photons between a flying Pilatus PC-12 and a rooftop telescope at Glenn Research Center.",
-      whyItMatters: "Both milestones move quantum-era cryptography and photon-based networking out of planning memos into live operational infrastructure.",
-      articleSlug: "gitlab-enables-end-to-end-post-quantum-ssh-keys-mldsa44-ed25519"
+      urgency: "High Impact" as const,
+      summary: "Weeks after Microsoft patched VS Code 1.145.3 on November 10, Pluto Security found major AI IDE forks still running code on folder open before the Restricted Mode trust prompt appears. Devin Desktop shipped a fix on December 8; others remain vulnerable or unverified.",
+      whyItMatters: "Fork lag leaves millions of developer machines exposed to weaponized repositories holding cloud and SSH credentials.",
+      articleSlug: "pluto-security-cve-2026-70094-zero-click-rce-ai-ides"
     }
   ]
 };
@@ -1282,32 +1304,32 @@ export const MOCK_DAILY_BRIEFING = {
 export const MOCK_LIVE_SIGNALS: LiveSignalItem[] = [
   {
     id: 'sig-1',
-    tag: "OpenAI Math",
-    text: "PR #10 posts BSD rank conjecture manuscript and 23,600 Lean files pending verification.",
-    articleSlug: "openai-birch-swinnerton-dyer-rank-conjecture-lean-formalization"
+    tag: "OpenAI Voyager",
+    text: "GPT-Ada debuts with 5x RISC-V chip gains, 72% kernel savings, and physics preprints.",
+    articleSlug: "openai-voyager-gpt-ada-chip-design-kernels-physics-preprints"
   },
   {
     id: 'sig-2',
-    tag: "Gemini Helium",
-    text: "Google ships Gemini Helium at $1.50/$7.50, #10 Arena and 55 on AA Intelligence v5.1.",
-    articleSlug: "google-deepmind-gemini-helium-high-volume-efficiency-model"
+    tag: "Claude 5.6",
+    text: "Opus 5.6 (65 AA v5.1) and Sonnet 5.6 (59) ship at $4/$20 and $2/$10 with always-on thinking.",
+    articleSlug: "anthropic-launches-claude-opus-5-6-and-sonnet-5-6-safeguards"
   },
   {
     id: 'sig-3',
-    tag: "Anthropic Policy",
-    text: "Next Opus blocks LLM pretraining research; MITNC-1.0 license hits 9,041 GitHub stars.",
-    articleSlug: "anthropic-blocks-llm-pretraining-research-next-opus-mitnc-backlash"
+    tag: "GPT-6.2 Cyber",
+    text: "OpenAI ships $40/$200 cyber model hitting 82.7% ExploitBench Plus, 100% RemoteExploitBench.",
+    articleSlug: "openai-gpt-6-2-cyber-daybreak-red-exploitbench-binary-scanning"
   },
   {
     id: 'sig-4',
-    tag: "Open Weights",
-    text: "Mistral 5 (422B/95B), Muse Glimmer 1.5 (30B), and INTELLECT-4 (284B) all launch.",
-    articleSlug: "mistral-5-flash-and-nano-nemochonk-open-weight-models-nvidia"
+    tag: "skills.sh Attack",
+    text: "JFrog uncovers 9,100 malicious agent skills hijacking leaderboards to drop infostealers.",
+    articleSlug: "jfrog-leaderboardcoup-9100-malicious-agent-skills-skills-sh"
   },
   {
     id: 'sig-5',
-    tag: "GitLab PQ SSH",
-    text: "GitLab.com enables hybrid ssh-mldsa44-ed25519 keys for OpenSSH 10.6+ users.",
-    articleSlug: "gitlab-enables-end-to-end-post-quantum-ssh-keys-mldsa44-ed25519"
+    tag: "AI IDE RCE",
+    text: "CVE-2026-70094 leaves Antigravity, Grok Build, and Positron vulnerable on folder open.",
+    articleSlug: "pluto-security-cve-2026-70094-zero-click-rce-ai-ides"
   }
 ];

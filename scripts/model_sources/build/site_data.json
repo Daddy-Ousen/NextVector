@@ -1,7 +1,141 @@
 {
- "asOf": "2026-12-20",
+ "asOf": "2026-12-22",
  "arenaTotal": 437,
  "models": [
+  {
+   "id": "model-claude-opus-5-6",
+   "name": "Claude Opus 5.6",
+   "developer": "Anthropic",
+   "releaseDate": "December 2026",
+   "releaseDateSource": "Lab announcement",
+   "modelType": "Multimodal Foundation",
+   "modalities": [
+    "Text",
+    "Files",
+    "Vision"
+   ],
+   "contextWindow": "1M tokens",
+   "contextTokens": 1000000,
+   "parameters": "Not disclosed",
+   "pricing": {
+    "inputPer1M": 4,
+    "outputPer1M": 20,
+    "cachedInputPer1M": 0.2,
+    "source": "Anthropic API pricing"
+   },
+   "openSourceStatus": "Proprietary API",
+   "license": "Proprietary",
+   "hardwareRequirements": "Hosted API",
+   "aaIntelligence": 65,
+   "aaVariant": "Claude Opus 5.6 (Max, Default Fallback)",
+   "aaEngineering": 69,
+   "benchmarks": [
+    {
+     "benchmarkName": "AA Intelligence Index",
+     "score": 65,
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Opus 5.6 (Max, Default Fallback) · checked 2026-12-22",
+     "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-6"
+    },
+    {
+     "benchmarkName": "AA Engineering Index",
+     "score": 69,
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Opus 5.6 (Max, Default Fallback) · checked 2026-12-22",
+     "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-6"
+    }
+   ],
+   "keyImprovements": [],
+   "knownLimitations": [],
+   "realWorldApplications": [],
+   "architectureNotes": "",
+   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "summary": "Proprietary model from Anthropic, listed December 2026. $4.00 input / $20.00 output per 1M tokens. 1M tokens context.",
+   "sources": [
+    {
+     "label": "Official page",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "label": "Anthropic API pricing",
+     "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+     "label": "OpenRouter listing",
+     "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+    },
+    {
+     "label": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
+    }
+   ],
+   "dataAsOf": "2026-12-22"
+  },
+  {
+   "id": "model-claude-sonnet-5-6",
+   "name": "Claude Sonnet 5.6",
+   "developer": "Anthropic",
+   "releaseDate": "December 2026",
+   "releaseDateSource": "Lab announcement",
+   "modelType": "Multimodal Foundation",
+   "modalities": [
+    "Text",
+    "Files",
+    "Vision"
+   ],
+   "contextWindow": "1M tokens",
+   "contextTokens": 1000000,
+   "parameters": "Not disclosed",
+   "pricing": {
+    "inputPer1M": 2,
+    "outputPer1M": 10,
+    "cachedInputPer1M": 0.1,
+    "source": "Anthropic API pricing"
+   },
+   "openSourceStatus": "Proprietary API",
+   "license": "Proprietary",
+   "hardwareRequirements": "Hosted API",
+   "aaIntelligence": 59,
+   "aaVariant": "Claude Sonnet 5.6 (Max, Default Fallback)",
+   "aaEngineering": 63,
+   "benchmarks": [
+    {
+     "benchmarkName": "AA Intelligence Index",
+     "score": 59,
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Sonnet 5.6 (Max, Default Fallback) · checked 2026-12-22",
+     "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+    },
+    {
+     "benchmarkName": "AA Engineering Index",
+     "score": 63,
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Sonnet 5.6 (Max, Default Fallback) · checked 2026-12-22",
+     "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+    }
+   ],
+   "keyImprovements": [],
+   "knownLimitations": [],
+   "realWorldApplications": [],
+   "architectureNotes": "",
+   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "summary": "Proprietary model from Anthropic, listed December 2026. $2.00 input / $10.00 output per 1M tokens. 1M tokens context.",
+   "sources": [
+    {
+     "label": "Official page",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "label": "Anthropic API pricing",
+     "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+     "label": "OpenRouter listing",
+     "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+    },
+    {
+     "label": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+    }
+   ],
+   "dataAsOf": "2026-12-22"
+  },
   {
    "id": "model-claude-fable-5-2",
    "name": "Claude Fable 5.2",
@@ -44,13 +178,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 62,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Fable 5.2 (Max, Default Fallback) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Fable 5.2 (Max, Default Fallback) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 68,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Fable 5.2 (Max, Default Fallback) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Fable 5.2 (Max, Default Fallback) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2"
     }
    ],
@@ -78,7 +212,7 @@
      "url": "https://artificialanalysis.ai/models/claude-fable-5-2"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-mythos-5-2",
@@ -126,7 +260,7 @@
      "url": "https://openrouter.ai/anthropic/claude-mythos-5.2"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-fable-5-1",
@@ -189,7 +323,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-fable-5",
@@ -262,7 +396,7 @@
      "url": "https://os-world.github.io/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-mythos-5-1",
@@ -310,7 +444,7 @@
      "url": "https://openrouter.ai/anthropic/claude-mythos-5.1"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-opus-5-5",
@@ -354,13 +488,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 55,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 61,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Opus 5.5 (Max, Default Fallback) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5"
     }
    ],
@@ -392,7 +526,7 @@
      "url": "https://artificialanalysis.ai/models/claude-opus-5-5"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-opus-5",
@@ -461,7 +595,7 @@
      "url": "https://os-world.github.io/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-opus-4-8",
@@ -524,7 +658,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-opus-4-7",
@@ -587,7 +721,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-opus-4-6",
@@ -660,7 +794,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-opus-4-5",
@@ -729,7 +863,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-opus-4-1",
@@ -788,7 +922,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-opus-4",
@@ -855,7 +989,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-sonnet-5-5",
@@ -899,13 +1033,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 52,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 55,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Sonnet 5.5 (Max, Default Fallback) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
     }
    ],
@@ -937,7 +1071,7 @@
      "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-sonnet-5",
@@ -1000,7 +1134,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-sonnet-4-6",
@@ -1073,7 +1207,7 @@
      "url": "https://os-world.github.io/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-sonnet-4-5",
@@ -1152,7 +1286,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-haiku-5-5",
@@ -1197,13 +1331,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 34,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 39,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Claude Haiku 5.5 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5"
     }
    ],
@@ -1231,7 +1365,7 @@
      "url": "https://artificialanalysis.ai/models/claude-haiku-5-5"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-claude-haiku-4-5",
@@ -1304,7 +1438,54 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
+  },
+  {
+   "id": "model-gpt-6-2-cyber",
+   "name": "GPT-6.2 Cyber",
+   "developer": "OpenAI",
+   "releaseDate": "December 2026",
+   "releaseDateSource": "Lab announcement",
+   "modelType": "Multimodal Foundation",
+   "modalities": [
+    "Text"
+   ],
+   "contextWindow": "1.05M tokens",
+   "contextTokens": 1050000,
+   "parameters": "Not disclosed",
+   "pricing": {
+    "inputPer1M": 40,
+    "outputPer1M": 200,
+    "cachedInputPer1M": 2,
+    "source": "OpenAI API pricing",
+    "note": "Prompts over 272K tokens: $80 / $300 ($4 cache); Trusted Access: Daybreak"
+   },
+   "openSourceStatus": "Proprietary API",
+   "license": "Proprietary",
+   "hardwareRequirements": "Daybreak Red / restricted access",
+   "benchmarks": [],
+   "keyImprovements": [],
+   "knownLimitations": [],
+   "realWorldApplications": [],
+   "architectureNotes": "",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "access": "Daybreak Red / restricted access",
+   "summary": "Proprietary model from OpenAI, listed December 2026. $40.00 input / $200.00 output per 1M tokens. 1.05M tokens context. Daybreak Red / restricted access.",
+   "sources": [
+    {
+     "label": "Official page",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+    },
+    {
+     "label": "OpenAI API pricing",
+     "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+     "label": "OpenRouter listing",
+     "url": "https://openrouter.ai/openai/gpt-6.2-cyber"
+    }
+   ],
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-6-3-astra",
@@ -1350,13 +1531,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 61,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.3 Astra (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.3 Astra (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 65,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.3 Astra (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.3 Astra (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra"
     }
    ],
@@ -1388,7 +1569,7 @@
      "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-6-2-astra",
@@ -1430,7 +1611,7 @@
     {
      "benchmarkName": "AA Engineering Index",
      "score": 62,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.2 Astra (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.2 Astra (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra"
     }
    ],
@@ -1454,7 +1635,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-6-2-sol",
@@ -1498,13 +1679,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 54,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 57,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.2 Sol (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol"
     }
    ],
@@ -1532,7 +1713,7 @@
      "url": "https://artificialanalysis.ai/models/gpt-6-2-sol"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-6-1-sol",
@@ -1574,7 +1755,7 @@
     {
      "benchmarkName": "AA Engineering Index",
      "score": 54,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.1 Sol (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.1 Sol (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol"
     }
    ],
@@ -1598,7 +1779,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-6-1-terra",
@@ -1642,13 +1823,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 47,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.1 Terra (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.1 Terra (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 49,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.1 Terra (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6.1 Terra (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra"
     }
    ],
@@ -1672,7 +1853,7 @@
      "url": "https://artificialanalysis.ai/models/gpt-6-1-terra"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-6-astra",
@@ -1731,7 +1912,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-6-sol",
@@ -1790,7 +1971,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-6-luna",
@@ -1834,13 +2015,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 24,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6 Luna (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6 Luna (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-luna"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 29,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6 Luna (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GPT-6 Luna (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-luna"
     }
    ],
@@ -1868,7 +2049,7 @@
      "url": "https://artificialanalysis.ai/models/gpt-6-luna"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-6-sol",
@@ -1927,7 +2108,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-6-terra",
@@ -1986,7 +2167,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-6-luna",
@@ -2045,7 +2226,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-5",
@@ -2104,7 +2285,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-5-pro",
@@ -2142,7 +2323,7 @@
      "url": "https://openrouter.ai/openai/gpt-5.5-pro"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-5-instant",
@@ -2194,7 +2375,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-4",
@@ -2253,7 +2434,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-4-mini",
@@ -2312,7 +2493,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-3-codex",
@@ -2351,7 +2532,7 @@
      "url": "https://openrouter.ai/openai/gpt-5.3-codex"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-3-chat",
@@ -2403,7 +2584,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-2-chat",
@@ -2462,7 +2643,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-2",
@@ -2531,7 +2712,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-2-pro",
@@ -2569,7 +2750,7 @@
      "url": "https://openrouter.ai/openai/gpt-5.2-pro"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-2-codex",
@@ -2618,7 +2799,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-1",
@@ -2687,7 +2868,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-1-codex",
@@ -2736,7 +2917,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5",
@@ -2805,7 +2986,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-5-mini",
@@ -2874,7 +3055,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-o3",
@@ -2946,7 +3127,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-o4-mini",
@@ -3008,7 +3189,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-oss-120b",
@@ -3024,9 +3205,8 @@
    "contextTokens": 131072,
    "parameters": "117B total, 5.1B active (MoE)",
    "pricing": {
-    "inputPer1M": 0.037,
-    "outputPer1M": 0.17,
-    "cachedInputPer1M": 0.0185,
+    "inputPer1M": 0.09,
+    "outputPer1M": 0.36,
     "source": "OpenRouter list price"
    },
    "openSourceStatus": "Open Weights",
@@ -3056,7 +3236,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://openai.com/index/introducing-gpt-oss/",
-   "summary": "Open Weights model from OpenAI, listed August 2025. Arena text score 1366 (#214 of 437 entries). $0.04 input / $0.17 output per 1M tokens. 128K tokens context.",
+   "summary": "Open Weights model from OpenAI, listed August 2025. Arena text score 1366 (#214 of 437 entries). $0.09 input / $0.36 output per 1M tokens. 128K tokens context.",
    "sources": [
     {
      "label": "Official page",
@@ -3079,7 +3259,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gpt-oss-20b",
@@ -3140,7 +3320,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-helium",
@@ -3186,13 +3366,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 55,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini Helium (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini Helium (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gemini-helium"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 59,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini Helium (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini Helium (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gemini-helium"
     }
    ],
@@ -3224,7 +3404,7 @@
      "url": "https://artificialanalysis.ai/models/gemini-helium"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-4-neon",
@@ -3270,13 +3450,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 59,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 63,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Neon (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon"
     }
    ],
@@ -3308,7 +3488,7 @@
      "url": "https://artificialanalysis.ai/models/gemini-4-neon"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-4-carbon",
@@ -3354,13 +3534,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 55,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Carbon (High) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Carbon (High) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 60,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Carbon (High) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Carbon (High) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon"
     }
    ],
@@ -3388,7 +3568,7 @@
      "url": "https://artificialanalysis.ai/models/gemini-4-carbon"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-4-hydrogen",
@@ -3434,13 +3614,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 50,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 55,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Gemini 4 Hydrogen (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
     }
    ],
@@ -3472,7 +3652,7 @@
      "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-4-live",
@@ -3512,7 +3692,7 @@
      "url": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-titanium",
@@ -3555,7 +3735,7 @@
      "url": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-live-1",
@@ -3600,7 +3780,7 @@
      "url": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-live-duplex-1",
@@ -3645,7 +3825,7 @@
      "url": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-4-argon",
@@ -3706,7 +3886,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-omni-1-2-flash",
@@ -3748,7 +3928,7 @@
      "url": "https://openrouter.ai/google/gemini-omni-1.2-flash"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-8-flash",
@@ -3814,7 +3994,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-8-live",
@@ -3853,7 +4033,7 @@
      "url": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-8-live-extended-thinking",
@@ -3892,7 +4072,7 @@
      "url": "https://ai.google.dev/gemini-api/docs/pricing"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-7-flash",
@@ -3953,7 +4133,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-6-flash",
@@ -4019,7 +4199,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-5-flash",
@@ -4080,7 +4260,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-5-flash-lite",
@@ -4145,7 +4325,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-1-pro",
@@ -4211,7 +4391,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-1-flash-lite",
@@ -4276,7 +4456,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-pro",
@@ -4338,7 +4518,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-3-flash",
@@ -4413,7 +4593,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemini-2-5-pro",
@@ -4481,7 +4661,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemma-4-31b",
@@ -4543,7 +4723,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-gemma-4-26b-a4b",
@@ -4561,9 +4741,9 @@
    "contextTokens": 262144,
    "parameters": "26B total, 4B active (MoE)",
    "pricing": {
-    "inputPer1M": 0.0563,
-    "outputPer1M": 0.1688,
-    "cachedInputPer1M": 0.0281,
+    "inputPer1M": 0.0638,
+    "outputPer1M": 0.1913,
+    "cachedInputPer1M": 0.0319,
     "source": "OpenRouter list price"
    },
    "openSourceStatus": "Open Weights",
@@ -4587,7 +4767,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://aistudio.google.com/app/prompts/new_chat?model=gemma-4-26b-a4b-it",
-   "summary": "Open Weights model from Google DeepMind, listed April 2026. Arena text score 1435 (#104 of 437 entries). $0.06 input / $0.17 output per 1M tokens. 256K tokens context.",
+   "summary": "Open Weights model from Google DeepMind, listed April 2026. Arena text score 1435 (#104 of 437 entries). $0.06 input / $0.19 output per 1M tokens. 256K tokens context.",
    "sources": [
     {
      "label": "Official page",
@@ -4606,7 +4786,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-4-7",
@@ -4650,13 +4830,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 34,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/grok-4-7"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 39,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Grok 4.7 (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/grok-4-7"
     }
    ],
@@ -4684,7 +4864,7 @@
      "url": "https://artificialanalysis.ai/models/grok-4-7"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-4-6",
@@ -4743,7 +4923,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-4-5",
@@ -4802,7 +4982,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-4-3",
@@ -4861,7 +5041,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-4-20",
@@ -4920,7 +5100,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-4-1",
@@ -4972,7 +5152,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-4",
@@ -5024,7 +5204,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-4-fast",
@@ -5071,7 +5251,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-3",
@@ -5123,7 +5303,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-grok-3-mini",
@@ -5175,7 +5355,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-ember-1-1",
@@ -5210,13 +5390,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 37,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Ember 1.1 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Ember 1.1 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 42,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Ember 1.1 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Ember 1.1 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1"
     }
    ],
@@ -5236,7 +5416,7 @@
      "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-ember",
@@ -5280,7 +5460,7 @@
     {
      "benchmarkName": "AA Engineering Index",
      "score": 38,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Ember (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Ember (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/muse-ember"
     }
    ],
@@ -5300,7 +5480,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-spark-open",
@@ -5349,7 +5529,7 @@
      "url": "https://research.meta.ai/blog/muse-spark-open"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-wonder",
@@ -5395,13 +5575,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 46,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Wonder Full (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Wonder Full (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder-full"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 51,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Wonder Full (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Wonder Full (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder-full"
     }
    ],
@@ -5425,7 +5605,7 @@
      "url": "https://artificialanalysis.ai/models/muse-wonder-full"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-spark-1-3",
@@ -5485,7 +5665,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-spark-1-2",
@@ -5545,7 +5725,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-spark-1-1",
@@ -5615,7 +5795,7 @@
      "url": "https://os-world.github.io/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-spark",
@@ -5667,7 +5847,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-glimmer-1-5",
@@ -5700,13 +5880,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 31,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Glimmer 1.5 (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Glimmer 1.5 (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 36,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Glimmer 1.5 (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Glimmer 1.5 (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
     }
    ],
@@ -5730,7 +5910,7 @@
      "url": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-muse-glimmer-30b",
@@ -5773,13 +5953,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 6,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Glimmer (High) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Glimmer (High) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/muse-glimmer"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 15,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Glimmer (High) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Muse Glimmer (High) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/muse-glimmer"
     }
    ],
@@ -5811,7 +5991,7 @@
      "url": "https://artificialanalysis.ai/models/muse-glimmer"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-kimi-k3-1-pro",
@@ -5829,9 +6009,9 @@
    "contextTokens": 1048576,
    "parameters": "Not listed in our sources",
    "pricing": {
-    "inputPer1M": 0.207,
-    "outputPer1M": 8.1,
-    "cachedInputPer1M": 0.155,
+    "inputPer1M": 0.2298,
+    "outputPer1M": 8.991,
+    "cachedInputPer1M": 0.1721,
     "source": "OpenRouter list price"
    },
    "openSourceStatus": "Open Weights",
@@ -5843,7 +6023,7 @@
    "arenaCI": 6,
    "arenaVariant": "Kimi K3.1 Pro (Max)",
    "aaIntelligence": 43,
-   "aaVariant": "Kimi K3.1 Pro",
+   "aaVariant": "Kimi K3.1 Pro (Max)",
    "aaEngineering": 47,
    "benchmarks": [
     {
@@ -5855,13 +6035,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 43,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Kimi K3.1 Pro · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Kimi K3.1 Pro (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 47,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Kimi K3.1 Pro · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Kimi K3.1 Pro (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
     }
    ],
@@ -5870,7 +6050,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-   "summary": "Open Weights model from Moonshot AI, listed October 2026. Arena text score 1461 (#51 of 437 entries). $0.21 input / $8.10 output per 1M tokens. 1M tokens context.",
+   "summary": "Open Weights model from Moonshot AI, listed October 2026. Arena text score 1461 (#51 of 437 entries). $0.23 input / $8.99 output per 1M tokens. 1M tokens context.",
    "sources": [
     {
      "label": "OpenRouter listing",
@@ -5889,7 +6069,7 @@
      "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-kimi-k3",
@@ -5952,7 +6132,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-kimi-k2-7-code",
@@ -5994,7 +6174,7 @@
      "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-kimi-k2-6",
@@ -6066,7 +6246,7 @@
      "url": "https://os-world.github.io/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-kimi-k2-5",
@@ -6083,9 +6263,9 @@
    "contextTokens": 262144,
    "parameters": "Not listed in our sources",
    "pricing": {
-    "inputPer1M": 0.5,
-    "outputPer1M": 2.5,
-    "cachedInputPer1M": 0.15,
+    "inputPer1M": 0.6,
+    "outputPer1M": 3.0,
+    "cachedInputPer1M": 0.1,
     "source": "OpenRouter list price"
    },
    "openSourceStatus": "Open Weights",
@@ -6121,7 +6301,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://www.kimi.com/blog/kimi-k2-5.html",
-   "summary": "Open Weights model from Moonshot AI, listed January 2026. Arena text score 1445 (#80 of 437 entries). $0.50 input / $2.50 output per 1M tokens. 256K tokens context.",
+   "summary": "Open Weights model from Moonshot AI, listed January 2026. Arena text score 1445 (#80 of 437 entries). $0.60 input / $3.00 output per 1M tokens. 256K tokens context.",
    "sources": [
     {
      "label": "Official page",
@@ -6148,7 +6328,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-kimi-k2-thinking",
@@ -6210,7 +6390,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-5-4",
@@ -6243,13 +6423,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 37,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.4 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.4 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 43,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.4 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.4 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4"
     }
    ],
@@ -6273,7 +6453,7 @@
      "url": "https://artificialanalysis.ai/models/glm-5-4"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-5-3",
@@ -6289,9 +6469,9 @@
    "contextTokens": 1048576,
    "parameters": "Not listed in our sources",
    "pricing": {
-    "inputPer1M": 0.0697,
-    "outputPer1M": 1.4,
-    "cachedInputPer1M": 0.0689,
+    "inputPer1M": 0.0774,
+    "outputPer1M": 1.554,
+    "cachedInputPer1M": 0.0765,
     "source": "OpenRouter list price"
    },
    "openSourceStatus": "Open Weights",
@@ -6313,7 +6493,7 @@
     {
      "benchmarkName": "AA Engineering Index",
      "score": 34,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.3 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.3 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3"
     }
    ],
@@ -6322,7 +6502,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://z.ai/blog/glm-5.3",
-   "summary": "Open Weights model from Zhipu AI, listed August 2026. Arena text score 1476 (#30 of 437 entries). $0.07 input / $1.40 output per 1M tokens. 1M tokens context.",
+   "summary": "Open Weights model from Zhipu AI, listed August 2026. Arena text score 1476 (#30 of 437 entries). $0.08 input / $1.55 output per 1M tokens. 1M tokens context.",
    "sources": [
     {
      "label": "Official page",
@@ -6341,7 +6521,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-5-3-flash",
@@ -6359,9 +6539,9 @@
    "contextTokens": 1048576,
    "parameters": "Not listed in our sources",
    "pricing": {
-    "inputPer1M": 0.042,
-    "outputPer1M": 0.184,
-    "cachedInputPer1M": 0.041,
+    "inputPer1M": 0.11,
+    "outputPer1M": 0.6,
+    "cachedInputPer1M": 0.02,
     "source": "OpenRouter list price"
    },
    "openSourceStatus": "Open Weights",
@@ -6385,13 +6565,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 26,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3-flash"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 32,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: GLM-5.3-Flash (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3-flash"
     }
    ],
@@ -6400,7 +6580,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://z.ai/blog/glm-5.3",
-   "summary": "Open Weights model from Zhipu AI, listed August 2026. Arena text score 1469 (#41 of 437 entries). $0.04 input / $0.18 output per 1M tokens. 1M tokens context.",
+   "summary": "Open Weights model from Zhipu AI, listed August 2026. Arena text score 1469 (#41 of 437 entries). $0.11 input / $0.60 output per 1M tokens. 1M tokens context.",
    "sources": [
     {
      "label": "Official page",
@@ -6423,7 +6603,7 @@
      "url": "https://artificialanalysis.ai/models/glm-5-3-flash"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-5-2",
@@ -6480,7 +6660,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-5-1",
@@ -6537,7 +6717,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-5",
@@ -6604,7 +6784,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-5v-turbo",
@@ -6663,7 +6843,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-4-7",
@@ -6720,7 +6900,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-4-6",
@@ -6791,7 +6971,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-glm-4-5",
@@ -6857,7 +7037,7 @@
      "url": "https://huggingface.co/zai-org/GLM-4.5"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v4-1-flash-1214",
@@ -6875,8 +7055,8 @@
    "parameters": "Not listed in our sources",
    "pricing": {
     "inputPer1M": 0.034,
-    "outputPer1M": 0.6,
-    "cachedInputPer1M": 0.0165,
+    "outputPer1M": 0.46,
+    "cachedInputPer1M": 0.009,
     "source": "OpenRouter list price"
    },
    "openSourceStatus": "Open Weights",
@@ -6889,13 +7069,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 38,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 41,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: DeepSeek V4.1 Flash 1214 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     }
    ],
@@ -6904,7 +7084,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "summary": "Open Weights model from DeepSeek, listed December 2026. $0.03 input / $0.60 output per 1M tokens. 1M tokens context.",
+   "summary": "Open Weights model from DeepSeek, listed December 2026. $0.03 input / $0.46 output per 1M tokens. 1M tokens context.",
    "sources": [
     {
      "label": "Official page",
@@ -6919,7 +7099,7 @@
      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v4-1-flash-1017",
@@ -6951,13 +7131,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 31,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 35,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: DeepSeek V4.1 Flash 1017 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
     }
    ],
@@ -6981,7 +7161,7 @@
      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v4-1-flash",
@@ -6998,9 +7178,9 @@
    "contextTokens": 1048576,
    "parameters": "Not listed in our sources",
    "pricing": {
-    "inputPer1M": 0.05,
-    "outputPer1M": 0.48,
-    "cachedInputPer1M": 0.018,
+    "inputPer1M": 0.13,
+    "outputPer1M": 0.59,
+    "cachedInputPer1M": 0.002,
     "source": "OpenRouter list price"
    },
    "openSourceStatus": "Open Weights",
@@ -7024,7 +7204,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://www.deepseek.com/en/news/deepseek-v4-1-flash/",
-   "summary": "Open Weights model from DeepSeek, listed September 2026. Arena text score 1475 (#35 of 437 entries). $0.05 input / $0.48 output per 1M tokens. 1M tokens context.",
+   "summary": "Open Weights model from DeepSeek, listed September 2026. Arena text score 1475 (#35 of 437 entries). $0.13 input / $0.59 output per 1M tokens. 1M tokens context.",
    "sources": [
     {
      "label": "Official page",
@@ -7043,7 +7223,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v4-pro-0813",
@@ -7059,9 +7239,9 @@
    "contextTokens": 1048576,
    "parameters": "Not listed in our sources",
    "pricing": {
-    "inputPer1M": 0.66,
-    "outputPer1M": 1.98,
-    "cachedInputPer1M": 0.022,
+    "inputPer1M": 1.32,
+    "outputPer1M": 3.96,
+    "cachedInputPer1M": 0.044,
     "source": "OpenRouter list price"
    },
    "openSourceStatus": "Open Weights",
@@ -7085,7 +7265,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://api-docs.deepseek.com/updates/#date-2026-08-13",
-   "summary": "Open Weights model from DeepSeek, listed August 2026. Arena text score 1445 (#78 of 437 entries). $0.66 input / $1.98 output per 1M tokens. 1M tokens context.",
+   "summary": "Open Weights model from DeepSeek, listed August 2026. Arena text score 1445 (#78 of 437 entries). $1.32 input / $3.96 output per 1M tokens. 1M tokens context.",
    "sources": [
     {
      "label": "Official page",
@@ -7104,7 +7284,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v4-pro",
@@ -7120,7 +7300,7 @@
    "contextTokens": 1048576,
    "parameters": "Not listed in our sources",
    "pricing": {
-    "inputPer1M": 0.8812,
+    "inputPer1M": 0.8882,
     "outputPer1M": 1.5082,
     "cachedInputPer1M": 0.2,
     "source": "OpenRouter list price"
@@ -7146,7 +7326,7 @@
    "realWorldApplications": [],
    "architectureNotes": "",
    "link": "https://api-docs.deepseek.com/news/news260424",
-   "summary": "Open Weights model from DeepSeek, listed April 2026. Arena text score 1452 (#60 of 437 entries). $0.88 input / $1.51 output per 1M tokens. 1M tokens context.",
+   "summary": "Open Weights model from DeepSeek, listed April 2026. Arena text score 1452 (#60 of 437 entries). $0.89 input / $1.51 output per 1M tokens. 1M tokens context.",
    "sources": [
     {
      "label": "Official page",
@@ -7165,7 +7345,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v4-flash-vision-exp",
@@ -7207,7 +7387,7 @@
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v4-flash-0731",
@@ -7248,7 +7428,7 @@
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v4-flash",
@@ -7309,7 +7489,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v3-2",
@@ -7380,7 +7560,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-deepseek-v3-2-exp",
@@ -7440,7 +7620,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen4-max",
@@ -7473,13 +7653,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 39,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Qwen4 Max · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Qwen4 Max · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/qwen4-max"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 46,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Qwen4 Max · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Qwen4 Max · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/qwen4-max"
     }
    ],
@@ -7503,7 +7683,7 @@
      "url": "https://artificialanalysis.ai/models/qwen4-max"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen4-35b-a3b",
@@ -7535,13 +7715,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 24,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Qwen4 35B A3B (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Qwen4 35B A3B (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 31,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Qwen4 35B A3B (Xhigh) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Qwen4 35B A3B (Xhigh) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
     }
    ],
@@ -7565,7 +7745,7 @@
      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-8-max",
@@ -7624,7 +7804,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-8-flash",
@@ -7663,7 +7843,7 @@
      "url": "https://openrouter.ai/qwen/qwen3.8-flash"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-8-27b",
@@ -7722,7 +7902,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-7-max",
@@ -7779,7 +7959,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-7-plus",
@@ -7847,7 +8027,7 @@
      "url": "https://os-world.github.io/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-6-plus",
@@ -7905,7 +8085,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-6-27b",
@@ -7948,7 +8128,7 @@
      "url": "https://huggingface.co/Qwen/Qwen3.6-27B"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-6-35b-a3b",
@@ -7991,7 +8171,7 @@
      "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-5-397b-a17b",
@@ -8050,7 +8230,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-5-122b-a10b",
@@ -8108,7 +8288,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-5-35b-a3b",
@@ -8167,7 +8347,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-5-27b",
@@ -8225,7 +8405,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-qwen3-235b-a22b-thinking-2507",
@@ -8277,7 +8457,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mimo-v2-6-pro",
@@ -8322,13 +8502,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 27,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: MiMo-V2.6-Pro · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: MiMo-V2.6-Pro · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-pro"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 31,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: MiMo-V2.6-Pro · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: MiMo-V2.6-Pro · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-pro"
     }
    ],
@@ -8360,7 +8540,7 @@
      "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mimo-v2-6-flash",
@@ -8420,7 +8600,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mimo-v2-5-pro",
@@ -8472,7 +8652,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mimo-v2-5",
@@ -8524,7 +8704,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mimo-v2-pro",
@@ -8576,7 +8756,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mimo-v2-omni",
@@ -8628,7 +8808,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mimo-v2-flash",
@@ -8675,7 +8855,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-minimax-m4",
@@ -8719,13 +8899,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 43,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: MiniMax-M4 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: MiniMax-M4 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 46,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: MiniMax-M4 (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: MiniMax-M4 (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4"
     }
    ],
@@ -8749,7 +8929,7 @@
      "url": "https://artificialanalysis.ai/models/minimax-m4"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-minimax-m3",
@@ -8822,7 +9002,7 @@
      "url": "https://os-world.github.io/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-minimax-m2-7",
@@ -8882,7 +9062,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-minimax-m2-5",
@@ -8953,7 +9133,7 @@
      "url": "https://www.swebench.com/"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-minimax-m2-1",
@@ -9005,7 +9185,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-minimax-m2",
@@ -9071,7 +9251,7 @@
      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-hy4",
@@ -9103,13 +9283,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 32,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Tencent Hy4 · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Tencent Hy4 · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/tencent-hy4"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 38,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Tencent Hy4 · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Tencent Hy4 · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/tencent-hy4"
     }
    ],
@@ -9141,7 +9321,7 @@
      "url": "https://huggingface.co/tencent/Hy4-base"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-hy4-flash",
@@ -9187,7 +9367,7 @@
      "url": "https://huggingface.co/tencent/Hy4-flash"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-hy3",
@@ -9239,7 +9419,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-seed-2-0-pro",
@@ -9291,7 +9471,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-seed-2-1-turbo",
@@ -9329,7 +9509,7 @@
      "url": "https://openrouter.ai/bytedance-seed/seed-2-1-turbo"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-seed-2-0-lite",
@@ -9367,7 +9547,7 @@
      "url": "https://openrouter.ai/bytedance-seed/seed-2.0-lite"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mistral-5-flash",
@@ -9399,13 +9579,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 37,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral 5 Flash (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral 5 Flash (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/mistral-5-0-flash"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 40,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral 5 Flash (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral 5 Flash (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/mistral-5-0-flash"
     }
    ],
@@ -9433,7 +9613,7 @@
      "url": "https://artificialanalysis.ai/models/mistral-5-0-flash"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mistral-5-nano",
@@ -9465,13 +9645,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 33,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral 5 Nano (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral 5 Nano (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/mistral-5-0-nano"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 38,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral 5 Nano (Max) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral 5 Nano (Max) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/mistral-5-0-nano"
     }
    ],
@@ -9499,7 +9679,7 @@
      "url": "https://artificialanalysis.ai/models/mistral-5-0-nano"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mistral-large-4",
@@ -9542,13 +9722,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 24,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral Large 4 (High) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral Large 4 (High) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/mistral-large-4"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 31,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral Large 4 (High) · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Mistral Large 4 (High) · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/mistral-large-4"
     }
    ],
@@ -9580,7 +9760,7 @@
      "url": "https://artificialanalysis.ai/models/mistral-large-4"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-mistral-large-3",
@@ -9643,7 +9823,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-ernie-5-5-flash",
@@ -9674,13 +9854,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 29,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: ERNIE 5.5 Flash Preview · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: ERNIE 5.5 Flash Preview · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/ernie-5-5-flash"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 33,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: ERNIE 5.5 Flash Preview · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: ERNIE 5.5 Flash Preview · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/ernie-5-5-flash"
     }
    ],
@@ -9704,7 +9884,7 @@
      "url": "https://artificialanalysis.ai/models/ernie-5-5-flash"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-ernie-5-1",
@@ -9756,7 +9936,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-ernie-5-0",
@@ -9808,7 +9988,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-amazon-ergo",
@@ -9839,13 +10019,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 35,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Amazon Ergo · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Amazon Ergo · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/amazon-ergo"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 39,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Amazon Ergo · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Amazon Ergo · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/amazon-ergo"
     }
    ],
@@ -9869,7 +10049,7 @@
      "url": "https://artificialanalysis.ai/models/amazon-ergo"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-sakana-namazu",
@@ -9908,7 +10088,7 @@
      "url": "https://openrouter.ai/sakana/sakana-namazu"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-inkling-2-small",
@@ -9951,13 +10131,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 28,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Inkling 2 Small · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Inkling 2 Small · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/inkling-2-small"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 36,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Inkling 2 Small · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Inkling 2 Small · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/inkling-2-small"
     }
    ],
@@ -9985,7 +10165,7 @@
      "url": "https://artificialanalysis.ai/models/inkling-2-small"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-inkling-2-mini",
@@ -10028,13 +10208,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 19,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Inkling 2 Mini · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Inkling 2 Mini · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/inkling-2-mini"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 26,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Inkling 2 Mini · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Inkling 2 Mini · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/inkling-2-mini"
     }
    ],
@@ -10062,7 +10242,7 @@
      "url": "https://artificialanalysis.ai/models/inkling-2-mini"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-inkling",
@@ -10125,7 +10305,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-inkling-small",
@@ -10188,7 +10368,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-step-5",
@@ -10221,13 +10401,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 36,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Step 5 · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Step 5 · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/step-5"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 43,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Step 5 · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Step 5 · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/step-5"
     }
    ],
@@ -10251,7 +10431,7 @@
      "url": "https://artificialanalysis.ai/models/step-5"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-step-5-preview",
@@ -10303,7 +10483,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-step-3-5-flash",
@@ -10355,7 +10535,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-nemotron-3-ultra-550b-a55b",
@@ -10412,7 +10592,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-solar-pro-4",
@@ -10469,7 +10649,7 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-solar-mini-4-5",
@@ -10500,13 +10680,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 23,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Solar Mini 4.5 · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Solar Mini 4.5 · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/solar-mini-4-5"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 29,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Solar Mini 4.5 · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Solar Mini 4.5 · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/solar-mini-4-5"
     }
    ],
@@ -10526,7 +10706,7 @@
      "url": "https://artificialanalysis.ai/models/solar-mini-4-5"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-ling-3-2-flash",
@@ -10558,13 +10738,13 @@
     {
      "benchmarkName": "AA Intelligence Index",
      "score": 29,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Ling 3.2 Flash · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Ling 3.2 Flash · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/ling-3-2-flash"
     },
     {
      "benchmarkName": "AA Engineering Index",
      "score": 34,
-     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Ling 3.2 Flash · checked 2026-12-20",
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: Ling 3.2 Flash · checked 2026-12-22",
      "sourceUrl": "https://artificialanalysis.ai/models/ling-3-2-flash"
     }
    ],
@@ -10588,7 +10768,7 @@
      "url": "https://artificialanalysis.ai/models/ling-3-2-flash"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-lfm-3-1-7b",
@@ -10629,7 +10809,7 @@
      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-lfm-2-5-24b-a2b",
@@ -10670,7 +10850,7 @@
      "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-ripple-65b-preview",
@@ -10711,7 +10891,7 @@
      "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-beam-1-0-501b-a23b",
@@ -10768,7 +10948,70 @@
      "url": "https://arena.ai/leaderboard/text"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
+  },
+  {
+   "id": "model-subq-savant-1-5",
+   "name": "SubQ Savant 1.5",
+   "developer": "Subquadratic",
+   "releaseDate": "December 2026",
+   "releaseDateSource": "Lab announcement",
+   "modelType": "Multimodal Foundation",
+   "modalities": [
+    "Text",
+    "Files",
+    "Vision"
+   ],
+   "contextWindow": "4.19M tokens",
+   "contextTokens": 4194304,
+   "parameters": "Not disclosed",
+   "pricing": {
+    "inputPer1M": 0.05,
+    "outputPer1M": 0.25,
+    "cachedInputPer1M": 0.005,
+    "source": "OpenRouter list price"
+   },
+   "openSourceStatus": "Proprietary API",
+   "license": "Proprietary",
+   "hardwareRequirements": "Hosted API",
+   "aaIntelligence": 37,
+   "aaVariant": "SubQ Savant 1.5",
+   "aaEngineering": 40,
+   "benchmarks": [
+    {
+     "benchmarkName": "AA Intelligence Index",
+     "score": 37,
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: SubQ Savant 1.5 · checked 2026-12-22",
+     "sourceUrl": "https://artificialanalysis.ai/models/subq-savant-1-5"
+    },
+    {
+     "benchmarkName": "AA Engineering Index",
+     "score": 40,
+     "vsPreviousGen": "Artificial Analysis v5.1 · best setting: SubQ Savant 1.5 · checked 2026-12-22",
+     "sourceUrl": "https://artificialanalysis.ai/models/subq-savant-1-5"
+    }
+   ],
+   "keyImprovements": [],
+   "knownLimitations": [],
+   "realWorldApplications": [],
+   "architectureNotes": "",
+   "link": "https://subq.ai/subq-savant-1-5",
+   "summary": "Proprietary model from Subquadratic, listed December 2026. $0.05 input / $0.25 output per 1M tokens. 4.19M tokens context.",
+   "sources": [
+    {
+     "label": "Official page",
+     "url": "https://subq.ai/subq-savant-1-5"
+    },
+    {
+     "label": "OpenRouter listing",
+     "url": "https://openrouter.ai/subquadratic/subq-savant-1.5"
+    },
+    {
+     "label": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/subq-savant-1-5"
+    }
+   ],
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-intellect-4",
@@ -10813,7 +11056,7 @@
      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   },
   {
    "id": "model-elorian-glimpse",
@@ -10852,7 +11095,7 @@
      "url": "https://openrouter.ai/elorian/glimpse"
     }
    ],
-   "dataAsOf": "2026-12-20"
+   "dataAsOf": "2026-12-22"
   }
  ],
  "boards": {
@@ -12693,7 +12936,7 @@
     "score": 1476,
     "date": "Dec 2026",
     "modelId": "model-glm-5-3",
-    "costPerRun": "$0.40 / 1M blended"
+    "costPerRun": "$0.45 / 1M blended"
    },
    {
     "rank": 8,
@@ -12702,7 +12945,7 @@
     "score": 1475,
     "date": "Dec 2026",
     "modelId": "model-deepseek-v4-1-flash",
-    "costPerRun": "$0.16 / 1M blended"
+    "costPerRun": "$0.24 / 1M blended"
    },
    {
     "rank": 9,
@@ -12711,19 +12954,28 @@
     "score": 1469,
     "date": "Dec 2026",
     "modelId": "model-glm-5-3-flash",
-    "costPerRun": "$0.08 / 1M blended"
+    "costPerRun": "$0.23 / 1M blended"
    },
    {
     "rank": 10,
-    "modelName": "gpt-oss-120b",
-    "developer": "OpenAI",
-    "score": 1366,
+    "modelName": "Muse Ember",
+    "developer": "Meta AI",
+    "score": 1466,
     "date": "Dec 2026",
-    "modelId": "model-gpt-oss-120b",
-    "costPerRun": "$0.07 / 1M blended"
+    "modelId": "model-muse-ember",
+    "costPerRun": "$0.20 / 1M blended"
    },
    {
     "rank": 11,
+    "modelName": "Gemma 4 26B-A4B",
+    "developer": "Google DeepMind",
+    "score": 1435,
+    "date": "Dec 2026",
+    "modelId": "model-gemma-4-26b-a4b",
+    "costPerRun": "$0.10 / 1M blended"
+   },
+   {
+    "rank": 12,
     "modelName": "Inkling 2 Mini",
     "developer": "Thinking Machines Lab",
     "score": 1347,
@@ -12735,6 +12987,15 @@
   "aa": [
    {
     "rank": 1,
+    "modelName": "Claude Opus 5.6",
+    "developer": "Anthropic",
+    "score": 65,
+    "date": "Dec 2026",
+    "modelId": "model-claude-opus-5-6",
+    "note": "Engineering 69"
+   },
+   {
+    "rank": 2,
     "modelName": "Claude Fable 5.2",
     "developer": "Anthropic",
     "score": 62,
@@ -12743,7 +13004,7 @@
     "note": "Engineering 68"
    },
    {
-    "rank": 2,
+    "rank": 3,
     "modelName": "GPT-6.3 Astra",
     "developer": "OpenAI",
     "score": 61,
@@ -12752,7 +13013,16 @@
     "note": "Engineering 65"
    },
    {
-    "rank": 3,
+    "rank": 4,
+    "modelName": "Claude Sonnet 5.6",
+    "developer": "Anthropic",
+    "score": 59,
+    "date": "Dec 2026",
+    "modelId": "model-claude-sonnet-5-6",
+    "note": "Engineering 63"
+   },
+   {
+    "rank": 5,
     "modelName": "Gemini 4 Neon",
     "developer": "Google DeepMind",
     "score": 59,
@@ -12761,7 +13031,7 @@
     "note": "Engineering 63"
    },
    {
-    "rank": 4,
+    "rank": 6,
     "modelName": "Claude Opus 5.5",
     "developer": "Anthropic",
     "score": 55,
@@ -12770,7 +13040,7 @@
     "note": "Engineering 61"
    },
    {
-    "rank": 5,
+    "rank": 7,
     "modelName": "Gemini Helium",
     "developer": "Google DeepMind",
     "score": 55,
@@ -12779,7 +13049,7 @@
     "note": "Engineering 59"
    },
    {
-    "rank": 6,
+    "rank": 8,
     "modelName": "Gemini 4 Carbon",
     "developer": "Google DeepMind",
     "score": 55,
@@ -12788,7 +13058,7 @@
     "note": "Engineering 60"
    },
    {
-    "rank": 7,
+    "rank": 9,
     "modelName": "GPT-6.2 Sol",
     "developer": "OpenAI",
     "score": 54,
@@ -12797,7 +13067,7 @@
     "note": "Engineering 57"
    },
    {
-    "rank": 8,
+    "rank": 10,
     "modelName": "Claude Sonnet 5.5",
     "developer": "Anthropic",
     "score": 52,
@@ -12806,7 +13076,7 @@
     "note": "Engineering 55"
    },
    {
-    "rank": 9,
+    "rank": 11,
     "modelName": "Gemini 4 Hydrogen",
     "developer": "Google DeepMind",
     "score": 50,
@@ -12815,7 +13085,7 @@
     "note": "Engineering 55"
    },
    {
-    "rank": 10,
+    "rank": 12,
     "modelName": "GPT-6.1 Terra",
     "developer": "OpenAI",
     "score": 47,
@@ -12824,7 +13094,7 @@
     "note": "Engineering 49"
    },
    {
-    "rank": 11,
+    "rank": 13,
     "modelName": "Muse Wonder",
     "developer": "Meta AI",
     "score": 46,
@@ -12833,7 +13103,7 @@
     "note": "Engineering 51"
    },
    {
-    "rank": 12,
+    "rank": 14,
     "modelName": "Kimi K3.1 Pro",
     "developer": "Moonshot AI",
     "score": 43,
@@ -12842,7 +13112,7 @@
     "note": "Engineering 47"
    },
    {
-    "rank": 13,
+    "rank": 15,
     "modelName": "MiniMax M4",
     "developer": "MiniMax",
     "score": 43,
@@ -12851,7 +13121,7 @@
     "note": "Engineering 46"
    },
    {
-    "rank": 14,
+    "rank": 16,
     "modelName": "Qwen4 Max",
     "developer": "Alibaba Cloud",
     "score": 39,
@@ -12860,7 +13130,7 @@
     "note": "Engineering 46"
    },
    {
-    "rank": 15,
+    "rank": 17,
     "modelName": "DeepSeek-V4.1-Flash-1214",
     "developer": "DeepSeek",
     "score": 38,
@@ -12869,7 +13139,7 @@
     "note": "Engineering 41"
    },
    {
-    "rank": 16,
+    "rank": 18,
     "modelName": "Muse Ember 1.1",
     "developer": "Meta AI",
     "score": 37,
@@ -12878,7 +13148,7 @@
     "note": "Engineering 42"
    },
    {
-    "rank": 17,
+    "rank": 19,
     "modelName": "GLM-5.4",
     "developer": "Zhipu AI",
     "score": 37,
@@ -12887,7 +13157,7 @@
     "note": "Engineering 43"
    },
    {
-    "rank": 18,
+    "rank": 20,
     "modelName": "Mistral 5 Flash",
     "developer": "Mistral AI",
     "score": 37,
@@ -12896,7 +13166,16 @@
     "note": "Engineering 40"
    },
    {
-    "rank": 19,
+    "rank": 21,
+    "modelName": "SubQ Savant 1.5",
+    "developer": "Subquadratic",
+    "score": 37,
+    "date": "Dec 2026",
+    "modelId": "model-subq-savant-1-5",
+    "note": "Engineering 40"
+   },
+   {
+    "rank": 22,
     "modelName": "Step 5",
     "developer": "StepFun",
     "score": 36,
@@ -12905,7 +13184,7 @@
     "note": "Engineering 43"
    },
    {
-    "rank": 20,
+    "rank": 23,
     "modelName": "Amazon Ergo",
     "developer": "Amazon",
     "score": 35,
@@ -12914,7 +13193,7 @@
     "note": "Engineering 39"
    },
    {
-    "rank": 21,
+    "rank": 24,
     "modelName": "Claude Haiku 5.5",
     "developer": "Anthropic",
     "score": 34,
@@ -12923,7 +13202,7 @@
     "note": "Engineering 39"
    },
    {
-    "rank": 22,
+    "rank": 25,
     "modelName": "Grok 4.7",
     "developer": "xAI",
     "score": 34,
@@ -12932,7 +13211,7 @@
     "note": "Engineering 39"
    },
    {
-    "rank": 23,
+    "rank": 26,
     "modelName": "Mistral 5 Nano",
     "developer": "Mistral AI",
     "score": 33,
@@ -12941,7 +13220,7 @@
     "note": "Engineering 38"
    },
    {
-    "rank": 24,
+    "rank": 27,
     "modelName": "Hy4",
     "developer": "Tencent Hunyuan",
     "score": 32,
@@ -12950,7 +13229,7 @@
     "note": "Engineering 38"
    },
    {
-    "rank": 25,
+    "rank": 28,
     "modelName": "Muse Glimmer 1.5",
     "developer": "Meta AI",
     "score": 31,
@@ -12959,7 +13238,7 @@
     "note": "Engineering 36"
    },
    {
-    "rank": 26,
+    "rank": 29,
     "modelName": "DeepSeek-V4.1-Flash-1017",
     "developer": "DeepSeek",
     "score": 31,
@@ -12968,7 +13247,7 @@
     "note": "Engineering 35"
    },
    {
-    "rank": 27,
+    "rank": 30,
     "modelName": "ERNIE 5.5 Flash",
     "developer": "Baidu",
     "score": 29,
@@ -12977,7 +13256,7 @@
     "note": "Engineering 33"
    },
    {
-    "rank": 28,
+    "rank": 31,
     "modelName": "Ling 3.2 Flash",
     "developer": "InclusionAI",
     "score": 29,
@@ -12986,7 +13265,7 @@
     "note": "Engineering 34"
    },
    {
-    "rank": 29,
+    "rank": 32,
     "modelName": "Inkling 2 Small",
     "developer": "Thinking Machines Lab",
     "score": 28,
@@ -12995,7 +13274,7 @@
     "note": "Engineering 36"
    },
    {
-    "rank": 30,
+    "rank": 33,
     "modelName": "MiMo-V2.6-Pro",
     "developer": "Xiaomi AI",
     "score": 27,
@@ -13004,7 +13283,7 @@
     "note": "Engineering 31"
    },
    {
-    "rank": 31,
+    "rank": 34,
     "modelName": "GLM-5.3-Flash",
     "developer": "Zhipu AI",
     "score": 26,
@@ -13013,7 +13292,7 @@
     "note": "Engineering 32"
    },
    {
-    "rank": 32,
+    "rank": 35,
     "modelName": "GPT-6 Luna",
     "developer": "OpenAI",
     "score": 24,
@@ -13022,7 +13301,7 @@
     "note": "Engineering 29"
    },
    {
-    "rank": 33,
+    "rank": 36,
     "modelName": "Qwen4-35B-A3B",
     "developer": "Alibaba Cloud",
     "score": 24,
@@ -13031,7 +13310,7 @@
     "note": "Engineering 31"
    },
    {
-    "rank": 34,
+    "rank": 37,
     "modelName": "Mistral Large 4",
     "developer": "Mistral AI",
     "score": 24,
@@ -13040,7 +13319,7 @@
     "note": "Engineering 31"
    },
    {
-    "rank": 35,
+    "rank": 38,
     "modelName": "Solar Mini 4.5",
     "developer": "Upstage",
     "score": 23,
@@ -13049,7 +13328,7 @@
     "note": "Engineering 29"
    },
    {
-    "rank": 36,
+    "rank": 39,
     "modelName": "Inkling 2 Mini",
     "developer": "Thinking Machines Lab",
     "score": 19,
@@ -13058,7 +13337,7 @@
     "note": "Engineering 26"
    },
    {
-    "rank": 37,
+    "rank": 40,
     "modelName": "Muse Glimmer 30B",
     "developer": "Meta AI",
     "score": 6,
@@ -13070,6 +13349,15 @@
   "aaEngineering": [
    {
     "rank": 1,
+    "modelName": "Claude Opus 5.6",
+    "developer": "Anthropic",
+    "score": 69,
+    "date": "Dec 2026",
+    "modelId": "model-claude-opus-5-6",
+    "note": "Intelligence 65"
+   },
+   {
+    "rank": 2,
     "modelName": "Claude Fable 5.2",
     "developer": "Anthropic",
     "score": 68,
@@ -13078,7 +13366,7 @@
     "note": "Intelligence 62"
    },
    {
-    "rank": 2,
+    "rank": 3,
     "modelName": "GPT-6.3 Astra",
     "developer": "OpenAI",
     "score": 65,
@@ -13087,7 +13375,16 @@
     "note": "Intelligence 61"
    },
    {
-    "rank": 3,
+    "rank": 4,
+    "modelName": "Claude Sonnet 5.6",
+    "developer": "Anthropic",
+    "score": 63,
+    "date": "Dec 2026",
+    "modelId": "model-claude-sonnet-5-6",
+    "note": "Intelligence 59"
+   },
+   {
+    "rank": 5,
     "modelName": "Gemini 4 Neon",
     "developer": "Google DeepMind",
     "score": 63,
@@ -13096,7 +13393,7 @@
     "note": "Intelligence 59"
    },
    {
-    "rank": 4,
+    "rank": 6,
     "modelName": "GPT-6.2 Astra",
     "developer": "OpenAI",
     "score": 62,
@@ -13104,7 +13401,7 @@
     "modelId": "model-gpt-6-2-astra"
    },
    {
-    "rank": 5,
+    "rank": 7,
     "modelName": "Claude Opus 5.5",
     "developer": "Anthropic",
     "score": 61,
@@ -13113,7 +13410,7 @@
     "note": "Intelligence 55"
    },
    {
-    "rank": 6,
+    "rank": 8,
     "modelName": "Gemini 4 Carbon",
     "developer": "Google DeepMind",
     "score": 60,
@@ -13122,7 +13419,7 @@
     "note": "Intelligence 55"
    },
    {
-    "rank": 7,
+    "rank": 9,
     "modelName": "Gemini Helium",
     "developer": "Google DeepMind",
     "score": 59,
@@ -13131,7 +13428,7 @@
     "note": "Intelligence 55"
    },
    {
-    "rank": 8,
+    "rank": 10,
     "modelName": "GPT-6.2 Sol",
     "developer": "OpenAI",
     "score": 57,
@@ -13140,7 +13437,7 @@
     "note": "Intelligence 54"
    },
    {
-    "rank": 9,
+    "rank": 11,
     "modelName": "Claude Sonnet 5.5",
     "developer": "Anthropic",
     "score": 55,
@@ -13149,7 +13446,7 @@
     "note": "Intelligence 52"
    },
    {
-    "rank": 10,
+    "rank": 12,
     "modelName": "Gemini 4 Hydrogen",
     "developer": "Google DeepMind",
     "score": 55,
@@ -13158,7 +13455,7 @@
     "note": "Intelligence 50"
    },
    {
-    "rank": 11,
+    "rank": 13,
     "modelName": "GPT-6.1 Sol",
     "developer": "OpenAI",
     "score": 54,
@@ -13166,7 +13463,7 @@
     "modelId": "model-gpt-6-1-sol"
    },
    {
-    "rank": 12,
+    "rank": 14,
     "modelName": "Muse Wonder",
     "developer": "Meta AI",
     "score": 51,
@@ -13175,7 +13472,7 @@
     "note": "Intelligence 46"
    },
    {
-    "rank": 13,
+    "rank": 15,
     "modelName": "GPT-6.1 Terra",
     "developer": "OpenAI",
     "score": 49,
@@ -13184,7 +13481,7 @@
     "note": "Intelligence 47"
    },
    {
-    "rank": 14,
+    "rank": 16,
     "modelName": "Kimi K3.1 Pro",
     "developer": "Moonshot AI",
     "score": 47,
@@ -13193,7 +13490,7 @@
     "note": "Intelligence 43"
    },
    {
-    "rank": 15,
+    "rank": 17,
     "modelName": "Qwen4 Max",
     "developer": "Alibaba Cloud",
     "score": 46,
@@ -13202,7 +13499,7 @@
     "note": "Intelligence 39"
    },
    {
-    "rank": 16,
+    "rank": 18,
     "modelName": "MiniMax M4",
     "developer": "MiniMax",
     "score": 46,
@@ -13211,7 +13508,7 @@
     "note": "Intelligence 43"
    },
    {
-    "rank": 17,
+    "rank": 19,
     "modelName": "GLM-5.4",
     "developer": "Zhipu AI",
     "score": 43,
@@ -13220,7 +13517,7 @@
     "note": "Intelligence 37"
    },
    {
-    "rank": 18,
+    "rank": 20,
     "modelName": "Step 5",
     "developer": "StepFun",
     "score": 43,
@@ -13229,7 +13526,7 @@
     "note": "Intelligence 36"
    },
    {
-    "rank": 19,
+    "rank": 21,
     "modelName": "Muse Ember 1.1",
     "developer": "Meta AI",
     "score": 42,
@@ -13238,7 +13535,7 @@
     "note": "Intelligence 37"
    },
    {
-    "rank": 20,
+    "rank": 22,
     "modelName": "DeepSeek-V4.1-Flash-1214",
     "developer": "DeepSeek",
     "score": 41,
@@ -13247,7 +13544,7 @@
     "note": "Intelligence 38"
    },
    {
-    "rank": 21,
+    "rank": 23,
     "modelName": "Mistral 5 Flash",
     "developer": "Mistral AI",
     "score": 40,
@@ -13256,7 +13553,16 @@
     "note": "Intelligence 37"
    },
    {
-    "rank": 22,
+    "rank": 24,
+    "modelName": "SubQ Savant 1.5",
+    "developer": "Subquadratic",
+    "score": 40,
+    "date": "Dec 2026",
+    "modelId": "model-subq-savant-1-5",
+    "note": "Intelligence 37"
+   },
+   {
+    "rank": 25,
     "modelName": "Claude Haiku 5.5",
     "developer": "Anthropic",
     "score": 39,
@@ -13265,7 +13571,7 @@
     "note": "Intelligence 34"
    },
    {
-    "rank": 23,
+    "rank": 26,
     "modelName": "Grok 4.7",
     "developer": "xAI",
     "score": 39,
@@ -13274,7 +13580,7 @@
     "note": "Intelligence 34"
    },
    {
-    "rank": 24,
+    "rank": 27,
     "modelName": "Amazon Ergo",
     "developer": "Amazon",
     "score": 39,
@@ -13283,7 +13589,7 @@
     "note": "Intelligence 35"
    },
    {
-    "rank": 25,
+    "rank": 28,
     "modelName": "Muse Ember",
     "developer": "Meta AI",
     "score": 38,
@@ -13291,7 +13597,7 @@
     "modelId": "model-muse-ember"
    },
    {
-    "rank": 26,
+    "rank": 29,
     "modelName": "Hy4",
     "developer": "Tencent Hunyuan",
     "score": 38,
@@ -13300,7 +13606,7 @@
     "note": "Intelligence 32"
    },
    {
-    "rank": 27,
+    "rank": 30,
     "modelName": "Mistral 5 Nano",
     "developer": "Mistral AI",
     "score": 38,
@@ -13309,7 +13615,7 @@
     "note": "Intelligence 33"
    },
    {
-    "rank": 28,
+    "rank": 31,
     "modelName": "Muse Glimmer 1.5",
     "developer": "Meta AI",
     "score": 36,
@@ -13318,7 +13624,7 @@
     "note": "Intelligence 31"
    },
    {
-    "rank": 29,
+    "rank": 32,
     "modelName": "Inkling 2 Small",
     "developer": "Thinking Machines Lab",
     "score": 36,
@@ -13327,7 +13633,7 @@
     "note": "Intelligence 28"
    },
    {
-    "rank": 30,
+    "rank": 33,
     "modelName": "DeepSeek-V4.1-Flash-1017",
     "developer": "DeepSeek",
     "score": 35,
@@ -13336,7 +13642,7 @@
     "note": "Intelligence 31"
    },
    {
-    "rank": 31,
+    "rank": 34,
     "modelName": "GLM-5.3",
     "developer": "Zhipu AI",
     "score": 34,
@@ -13344,7 +13650,7 @@
     "modelId": "model-glm-5-3"
    },
    {
-    "rank": 32,
+    "rank": 35,
     "modelName": "Ling 3.2 Flash",
     "developer": "InclusionAI",
     "score": 34,
@@ -13353,7 +13659,7 @@
     "note": "Intelligence 29"
    },
    {
-    "rank": 33,
+    "rank": 36,
     "modelName": "ERNIE 5.5 Flash",
     "developer": "Baidu",
     "score": 33,
@@ -13362,7 +13668,7 @@
     "note": "Intelligence 29"
    },
    {
-    "rank": 34,
+    "rank": 37,
     "modelName": "GLM-5.3-Flash",
     "developer": "Zhipu AI",
     "score": 32,
@@ -13371,7 +13677,7 @@
     "note": "Intelligence 26"
    },
    {
-    "rank": 35,
+    "rank": 38,
     "modelName": "Qwen4-35B-A3B",
     "developer": "Alibaba Cloud",
     "score": 31,
@@ -13380,7 +13686,7 @@
     "note": "Intelligence 24"
    },
    {
-    "rank": 36,
+    "rank": 39,
     "modelName": "MiMo-V2.6-Pro",
     "developer": "Xiaomi AI",
     "score": 31,
@@ -13389,7 +13695,7 @@
     "note": "Intelligence 27"
    },
    {
-    "rank": 37,
+    "rank": 40,
     "modelName": "Mistral Large 4",
     "developer": "Mistral AI",
     "score": 31,
@@ -13398,7 +13704,7 @@
     "note": "Intelligence 24"
    },
    {
-    "rank": 38,
+    "rank": 41,
     "modelName": "GPT-6 Luna",
     "developer": "OpenAI",
     "score": 29,
@@ -13407,7 +13713,7 @@
     "note": "Intelligence 24"
    },
    {
-    "rank": 39,
+    "rank": 42,
     "modelName": "Solar Mini 4.5",
     "developer": "Upstage",
     "score": 29,
@@ -13416,7 +13722,7 @@
     "note": "Intelligence 23"
    },
    {
-    "rank": 40,
+    "rank": 43,
     "modelName": "Inkling 2 Mini",
     "developer": "Thinking Machines Lab",
     "score": 26,
@@ -13425,7 +13731,7 @@
     "note": "Intelligence 19"
    },
    {
-    "rank": 41,
+    "rank": 44,
     "modelName": "Muse Glimmer 30B",
     "developer": "Meta AI",
     "score": 15,
@@ -14213,7 +14519,7 @@
     "score": 1476,
     "date": "Dec 2026",
     "modelId": "model-glm-5-3",
-    "costPerRun": "$0.40 / 1M blended",
+    "costPerRun": "$0.45 / 1M blended",
     "note": "on frontier"
    },
    {
@@ -14232,7 +14538,7 @@
     "score": 1475,
     "date": "Dec 2026",
     "modelId": "model-deepseek-v4-1-flash",
-    "costPerRun": "$0.16 / 1M blended",
+    "costPerRun": "$0.24 / 1M blended",
     "note": "on frontier"
    },
    {
@@ -14287,7 +14593,7 @@
     "score": 1469,
     "date": "Dec 2026",
     "modelId": "model-glm-5-3-flash",
-    "costPerRun": "$0.08 / 1M blended",
+    "costPerRun": "$0.23 / 1M blended",
     "note": "on frontier"
    },
    {
@@ -14324,7 +14630,8 @@
     "score": 1466,
     "date": "Dec 2026",
     "modelId": "model-muse-ember",
-    "costPerRun": "$0.20 / 1M blended"
+    "costPerRun": "$0.20 / 1M blended",
+    "note": "on frontier"
    },
    {
     "rank": 39,
@@ -14369,7 +14676,7 @@
     "score": 1461,
     "date": "Dec 2026",
     "modelId": "model-kimi-k3-1-pro",
-    "costPerRun": "$2.18 / 1M blended"
+    "costPerRun": "$2.42 / 1M blended"
    },
    {
     "rank": 44,
@@ -14517,30 +14824,30 @@
    },
    {
     "rank": 60,
-    "modelName": "DeepSeek-V4-Pro-0813",
-    "developer": "DeepSeek",
-    "score": 1445,
-    "date": "Dec 2026",
-    "modelId": "model-deepseek-v4-pro-0813",
-    "costPerRun": "$0.99 / 1M blended"
-   },
-   {
-    "rank": 61,
     "modelName": "Kimi K2.5",
     "developer": "Moonshot AI",
     "score": 1445,
     "date": "Dec 2026",
     "modelId": "model-kimi-k2-5",
-    "costPerRun": "$1.00 / 1M blended"
+    "costPerRun": "$1.20 / 1M blended"
    },
    {
-    "rank": 62,
+    "rank": 61,
     "modelName": "Grok 4.20",
     "developer": "xAI",
     "score": 1445,
     "date": "Dec 2026",
     "modelId": "model-grok-4-20",
     "costPerRun": "$1.56 / 1M blended"
+   },
+   {
+    "rank": 62,
+    "modelName": "DeepSeek-V4-Pro-0813",
+    "developer": "DeepSeek",
+    "score": 1445,
+    "date": "Dec 2026",
+    "modelId": "model-deepseek-v4-pro-0813",
+    "costPerRun": "$1.98 / 1M blended"
    },
    {
     "rank": 63,
@@ -14675,7 +14982,8 @@
     "score": 1435,
     "date": "Dec 2026",
     "modelId": "model-gemma-4-26b-a4b",
-    "costPerRun": "$0.08 / 1M blended"
+    "costPerRun": "$0.10 / 1M blended",
+    "note": "on frontier"
    },
    {
     "rank": 78,
@@ -15089,8 +15397,7 @@
     "score": 1366,
     "date": "Dec 2026",
     "modelId": "model-gpt-oss-120b",
-    "costPerRun": "$0.07 / 1M blended",
-    "note": "on frontier"
+    "costPerRun": "$0.16 / 1M blended"
    },
    {
     "rank": 124,
@@ -15158,28 +15465,12 @@
    "frontier": false
   },
   {
-   "modelId": "model-gpt-oss-120b",
-   "modelName": "gpt-oss-120b",
-   "developer": "OpenAI",
-   "price": 0.0703,
-   "score": 1366,
-   "frontier": true
-  },
-  {
-   "modelId": "model-glm-5-3-flash",
-   "modelName": "GLM-5.3-Flash",
-   "developer": "Zhipu AI",
-   "price": 0.0775,
-   "score": 1469,
-   "frontier": true
-  },
-  {
    "modelId": "model-gemma-4-26b-a4b",
    "modelName": "Gemma 4 26B-A4B",
    "developer": "Google DeepMind",
-   "price": 0.0844,
+   "price": 0.0957,
    "score": 1435,
-   "frontier": false
+   "frontier": true
   },
   {
    "modelId": "model-deepseek-v4-flash",
@@ -15198,12 +15489,12 @@
    "frontier": false
   },
   {
-   "modelId": "model-deepseek-v4-1-flash",
-   "modelName": "DeepSeek-V4.1-Flash",
-   "developer": "DeepSeek",
+   "modelId": "model-gpt-oss-120b",
+   "modelName": "gpt-oss-120b",
+   "developer": "OpenAI",
    "price": 0.1575,
-   "score": 1475,
-   "frontier": true
+   "score": 1366,
+   "frontier": false
   },
   {
    "modelId": "model-mimo-v2-5",
@@ -15227,7 +15518,7 @@
    "developer": "Meta AI",
    "price": 0.2,
    "score": 1466,
-   "frontier": false
+   "frontier": true
   },
   {
    "modelId": "model-claude-haiku-5-5",
@@ -15254,6 +15545,14 @@
    "frontier": false
   },
   {
+   "modelId": "model-glm-5-3-flash",
+   "modelName": "GLM-5.3-Flash",
+   "developer": "Zhipu AI",
+   "price": 0.2325,
+   "score": 1469,
+   "frontier": true
+  },
+  {
    "modelId": "model-qwen3-5-35b-a3b",
    "modelName": "Qwen3.5-35B-A3B",
    "developer": "Alibaba Cloud",
@@ -15268,6 +15567,14 @@
    "price": 0.2375,
    "score": 1402,
    "frontier": false
+  },
+  {
+   "modelId": "model-deepseek-v4-1-flash",
+   "modelName": "DeepSeek-V4.1-Flash",
+   "developer": "DeepSeek",
+   "price": 0.245,
+   "score": 1475,
+   "frontier": true
   },
   {
    "modelId": "model-gemma-4-31b",
@@ -15305,7 +15612,7 @@
    "modelId": "model-glm-5-3",
    "modelName": "GLM-5.3",
    "developer": "Zhipu AI",
-   "price": 0.4023,
+   "price": 0.4466,
    "score": 1476,
    "frontier": true
   },
@@ -15518,22 +15825,6 @@
    "frontier": false
   },
   {
-   "modelId": "model-deepseek-v4-pro-0813",
-   "modelName": "DeepSeek-V4-Pro-0813",
-   "developer": "DeepSeek",
-   "price": 0.99,
-   "score": 1445,
-   "frontier": false
-  },
-  {
-   "modelId": "model-kimi-k2-5",
-   "modelName": "Kimi K2.5",
-   "developer": "Moonshot AI",
-   "price": 1.0,
-   "score": 1445,
-   "frontier": false
-  },
-  {
    "modelId": "model-glm-4-5",
    "modelName": "GLM-4.5",
    "developer": "Zhipu AI",
@@ -15553,7 +15844,7 @@
    "modelId": "model-deepseek-v4-pro",
    "modelName": "DeepSeek-V4-Pro",
    "developer": "DeepSeek",
-   "price": 1.0379,
+   "price": 1.0432,
    "score": 1452,
    "frontier": false
   },
@@ -15595,6 +15886,14 @@
    "developer": "Google DeepMind",
    "price": 1.125,
    "score": 1466,
+   "frontier": false
+  },
+  {
+   "modelId": "model-kimi-k2-5",
+   "modelName": "Kimi K2.5",
+   "developer": "Moonshot AI",
+   "price": 1.2,
+   "score": 1445,
    "frontier": false
   },
   {
@@ -15718,6 +16017,14 @@
    "frontier": false
   },
   {
+   "modelId": "model-deepseek-v4-pro-0813",
+   "modelName": "DeepSeek-V4-Pro-0813",
+   "developer": "DeepSeek",
+   "price": 1.98,
+   "score": 1445,
+   "frontier": false
+  },
+  {
    "modelId": "model-muse-spark-1-3",
    "modelName": "Muse Spark 1.3",
    "developer": "Meta AI",
@@ -15766,19 +16073,19 @@
    "frontier": false
   },
   {
-   "modelId": "model-kimi-k3-1-pro",
-   "modelName": "Kimi K3.1 Pro",
-   "developer": "Moonshot AI",
-   "price": 2.1803,
-   "score": 1461,
-   "frontier": false
-  },
-  {
    "modelId": "model-qwen3-7-max",
    "modelName": "Qwen3.7 Max",
    "developer": "Alibaba Cloud",
    "price": 2.2125,
    "score": 1475,
+   "frontier": false
+  },
+  {
+   "modelId": "model-kimi-k3-1-pro",
+   "modelName": "Kimi K3.1 Pro",
+   "developer": "Moonshot AI",
+   "price": 2.4201,
+   "score": 1461,
    "frontier": false
   },
   {
@@ -16167,7 +16474,7 @@
   }
  ],
  "aa": {
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-22",
   "indexVersion": 5.1,
   "url": "https://artificialanalysis.ai/"
  },
@@ -16180,7 +16487,7 @@
    "modelIdA": "model-claude-fable-5-2",
    "modelIdB": "model-gpt-6-3-astra",
    "seoTitle": "Claude Fable 5.2 vs GPT-6.3 Astra: Arena Score, Price & Context | NextVector",
-   "seoDescription": "Claude Fable 5.2 vs GPT-6.3 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "Claude Fable 5.2 vs GPT-6.3 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "On the arena.ai text leaderboard, Claude Fable 5.2 scores 1481 (±7, #24) and GPT-6.3 Astra scores 1545 (±11, #1). GPT-6.3 Astra leads by 64 points, outside the margin of error. Claude Fable 5.2: $8.00 input / $40.00 output per 1M tokens. GPT-6.3 Astra: $8.00 / $40.00. Blended at 3 input : 1 output, they cost the same. Context windows are about the same: Claude Fable 5.2 1M tokens, GPT-6.3 Astra 1.05M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Fable 5.2 scores 62 vs 61. On AA Engineering Index, Claude Fable 5.2 scores 68 vs 65.",
    "verdictA": {
     "title": "Where Claude Fable 5.2 leads (by the data):",
@@ -16226,7 +16533,7 @@
    "modelIdA": "model-claude-opus-5-5",
    "modelIdB": "model-gpt-6-2-sol",
    "seoTitle": "Claude Opus 5.5 vs GPT-6.2 Sol: Arena Score, Price & Context | NextVector",
-   "seoDescription": "Claude Opus 5.5 vs GPT-6.2 Sol side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "Claude Opus 5.5 vs GPT-6.2 Sol side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1511 (±5, #5) and GPT-6.2 Sol scores 1413 (±6, #154). Claude Opus 5.5 leads by 98 points, outside the margin of error. Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. GPT-6.2 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, GPT-6.2 Sol costs 50% less ($4.00 vs $8.00 per 1M tokens). Context windows are about the same: Claude Opus 5.5 1M tokens, GPT-6.2 Sol 1.05M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Opus 5.5 scores 55 vs 54. On AA Engineering Index, Claude Opus 5.5 scores 61 vs 57.",
    "verdictA": {
     "title": "Where Claude Opus 5.5 leads (by the data):",
@@ -16273,7 +16580,7 @@
    "modelIdA": "model-gemini-4-carbon",
    "modelIdB": "model-gpt-6-3-astra",
    "seoTitle": "Gemini 4 Carbon vs GPT-6.3 Astra: Arena Score, Price & Context | NextVector",
-   "seoDescription": "Gemini 4 Carbon vs GPT-6.3 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "Gemini 4 Carbon vs GPT-6.3 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "On the arena.ai text leaderboard, Gemini 4 Carbon scores 1537 (±7, #2) and GPT-6.3 Astra scores 1545 (±11, #1). The 8-point gap is inside the margin of error, so treat them as tied on this board. Gemini 4 Carbon: $4.00 input / $20.00 output per 1M tokens. GPT-6.3 Astra: $8.00 / $40.00. Blended at 3 input : 1 output, Gemini 4 Carbon costs 50% less ($8.00 vs $16.00 per 1M tokens). Context windows are about the same: Gemini 4 Carbon 1M tokens, GPT-6.3 Astra 1.05M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, GPT-6.3 Astra scores 61 vs 55. On AA Engineering Index, GPT-6.3 Astra scores 65 vs 60.",
    "verdictA": {
     "title": "Where Gemini 4 Carbon leads (by the data):",
@@ -16319,7 +16626,7 @@
    "modelIdA": "model-claude-fable-5-2",
    "modelIdB": "model-gemini-4-neon",
    "seoTitle": "Claude Fable 5.2 vs Gemini 4 Neon: Arena Score, Price & Context | NextVector",
-   "seoDescription": "Claude Fable 5.2 vs Gemini 4 Neon side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "Claude Fable 5.2 vs Gemini 4 Neon side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "On the arena.ai text leaderboard, Claude Fable 5.2 scores 1481 (±7, #24) and Gemini 4 Neon scores 1524 (±6, #4). Gemini 4 Neon leads by 43 points, outside the margin of error. Claude Fable 5.2: $8.00 input / $40.00 output per 1M tokens. Gemini 4 Neon: $3.00 / $15.00. Blended at 3 input : 1 output, Gemini 4 Neon costs 62% less ($6.00 vs $16.00 per 1M tokens). Context windows are about the same: Claude Fable 5.2 1M tokens, Gemini 4 Neon 1M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Fable 5.2 scores 62 vs 59. On AA Engineering Index, Claude Fable 5.2 scores 68 vs 63.",
    "verdictA": {
     "title": "Where Claude Fable 5.2 leads (by the data):",
@@ -16366,7 +16673,7 @@
    "modelIdA": "model-grok-4-7",
    "modelIdB": "model-gpt-6-3-astra",
    "seoTitle": "Grok 4.7 vs GPT-6.3 Astra: Arena Score, Price & Context | NextVector",
-   "seoDescription": "Grok 4.7 vs GPT-6.3 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "Grok 4.7 vs GPT-6.3 Astra side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "On the arena.ai text leaderboard, Grok 4.7 scores 1399 (±5, #178) and GPT-6.3 Astra scores 1545 (±11, #1). GPT-6.3 Astra leads by 146 points, outside the margin of error. Grok 4.7: $2.00 input / $6.00 output per 1M tokens. GPT-6.3 Astra: $8.00 / $40.00. Blended at 3 input : 1 output, Grok 4.7 costs 81% less ($3.00 vs $16.00 per 1M tokens). GPT-6.3 Astra accepts 1.05M tokens; Grok 4.7 accepts 500K tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, GPT-6.3 Astra scores 61 vs 34. On AA Engineering Index, GPT-6.3 Astra scores 65 vs 39.",
    "verdictA": {
     "title": "Where Grok 4.7 leads (by the data):",
@@ -16414,7 +16721,7 @@
    "modelIdA": "model-grok-4-7",
    "modelIdB": "model-claude-opus-5-5",
    "seoTitle": "Grok 4.7 vs Claude Opus 5.5: Arena Score, Price & Context | NextVector",
-   "seoDescription": "Grok 4.7 vs Claude Opus 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "Grok 4.7 vs Claude Opus 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "On the arena.ai text leaderboard, Grok 4.7 scores 1399 (±5, #178) and Claude Opus 5.5 scores 1511 (±5, #5). Claude Opus 5.5 leads by 112 points, outside the margin of error. Grok 4.7: $2.00 input / $6.00 output per 1M tokens. Claude Opus 5.5: $4.00 / $20.00. Blended at 3 input : 1 output, Grok 4.7 costs 62% less ($3.00 vs $8.00 per 1M tokens). Claude Opus 5.5 accepts 1M tokens; Grok 4.7 accepts 500K tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Opus 5.5 scores 55 vs 34. On AA Engineering Index, Claude Opus 5.5 scores 61 vs 39.",
    "verdictA": {
     "title": "Where Grok 4.7 leads (by the data):",
@@ -16462,12 +16769,12 @@
    "modelIdA": "model-deepseek-v4-1-flash-1214",
    "modelIdB": "model-gpt-6-2-sol",
    "seoTitle": "DeepSeek-V4.1-Flash-1214 vs GPT-6.2 Sol: Arena Score, Price & Context | NextVector",
-   "seoDescription": "DeepSeek-V4.1-Flash-1214 vs GPT-6.2 Sol side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
-   "executiveVerdict": "DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena. DeepSeek-V4.1-Flash-1214: $0.034 input / $0.60 output per 1M tokens. GPT-6.2 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 96% less ($0.18 vs $4.00 per 1M tokens). Context windows are about the same: DeepSeek-V4.1-Flash-1214 1M tokens, GPT-6.2 Sol 1.05M tokens. DeepSeek-V4.1-Flash-1214 has open weights (Open weights (see Hugging Face)) and can be self-hosted; GPT-6.2 Sol is available only as a hosted API. On AA Intelligence Index, GPT-6.2 Sol scores 54 vs 38. On AA Engineering Index, GPT-6.2 Sol scores 57 vs 41.",
+   "seoDescription": "DeepSeek-V4.1-Flash-1214 vs GPT-6.2 Sol side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
+   "executiveVerdict": "DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena. DeepSeek-V4.1-Flash-1214: $0.034 input / $0.46 output per 1M tokens. GPT-6.2 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 96% less ($0.14 vs $4.00 per 1M tokens). Context windows are about the same: DeepSeek-V4.1-Flash-1214 1M tokens, GPT-6.2 Sol 1.05M tokens. DeepSeek-V4.1-Flash-1214 has open weights (Open weights (see Hugging Face)) and can be self-hosted; GPT-6.2 Sol is available only as a hosted API. On AA Intelligence Index, GPT-6.2 Sol scores 54 vs 38. On AA Engineering Index, GPT-6.2 Sol scores 57 vs 41.",
    "verdictA": {
     "title": "Where DeepSeek-V4.1-Flash-1214 leads (by the data):",
     "points": [
-     "96% lower blended list price ($0.18 vs $4.00 per 1M tokens).",
+     "96% lower blended list price ($0.14 vs $4.00 per 1M tokens).",
      "Open weights (Open weights (see Hugging Face)): can be self-hosted."
     ]
    },
@@ -16485,7 +16792,7 @@
     },
     {
      "question": "Which is cheaper: DeepSeek-V4.1-Flash-1214 or GPT-6.2 Sol?",
-     "answer": "DeepSeek-V4.1-Flash-1214: $0.034 input / $0.60 output per 1M tokens. GPT-6.2 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 96% less ($0.18 vs $4.00 per 1M tokens)."
+     "answer": "DeepSeek-V4.1-Flash-1214: $0.034 input / $0.46 output per 1M tokens. GPT-6.2 Sol: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 96% less ($0.14 vs $4.00 per 1M tokens)."
     },
     {
      "question": "Which has the larger context window?",
@@ -16509,12 +16816,12 @@
    "modelIdA": "model-deepseek-v4-1-flash-1214",
    "modelIdB": "model-claude-sonnet-5-5",
    "seoTitle": "DeepSeek-V4.1-Flash-1214 vs Claude Sonnet 5.5: Arena Score, Price & Context | NextVector",
-   "seoDescription": "DeepSeek-V4.1-Flash-1214 vs Claude Sonnet 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
-   "executiveVerdict": "DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena. DeepSeek-V4.1-Flash-1214: $0.034 input / $0.60 output per 1M tokens. Claude Sonnet 5.5: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 96% less ($0.18 vs $4.00 per 1M tokens). Context windows are about the same: DeepSeek-V4.1-Flash-1214 1M tokens, Claude Sonnet 5.5 1M tokens. DeepSeek-V4.1-Flash-1214 has open weights (Open weights (see Hugging Face)) and can be self-hosted; Claude Sonnet 5.5 is available only as a hosted API. On AA Intelligence Index, Claude Sonnet 5.5 scores 52 vs 38. On AA Engineering Index, Claude Sonnet 5.5 scores 55 vs 41.",
+   "seoDescription": "DeepSeek-V4.1-Flash-1214 vs Claude Sonnet 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
+   "executiveVerdict": "DeepSeek-V4.1-Flash-1214 has no arena.ai text score yet, so we cannot compare them on Arena. DeepSeek-V4.1-Flash-1214: $0.034 input / $0.46 output per 1M tokens. Claude Sonnet 5.5: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 96% less ($0.14 vs $4.00 per 1M tokens). Context windows are about the same: DeepSeek-V4.1-Flash-1214 1M tokens, Claude Sonnet 5.5 1M tokens. DeepSeek-V4.1-Flash-1214 has open weights (Open weights (see Hugging Face)) and can be self-hosted; Claude Sonnet 5.5 is available only as a hosted API. On AA Intelligence Index, Claude Sonnet 5.5 scores 52 vs 38. On AA Engineering Index, Claude Sonnet 5.5 scores 55 vs 41.",
    "verdictA": {
     "title": "Where DeepSeek-V4.1-Flash-1214 leads (by the data):",
     "points": [
-     "96% lower blended list price ($0.18 vs $4.00 per 1M tokens).",
+     "96% lower blended list price ($0.14 vs $4.00 per 1M tokens).",
      "Open weights (Open weights (see Hugging Face)): can be self-hosted."
     ]
    },
@@ -16532,7 +16839,7 @@
     },
     {
      "question": "Which is cheaper: DeepSeek-V4.1-Flash-1214 or Claude Sonnet 5.5?",
-     "answer": "DeepSeek-V4.1-Flash-1214: $0.034 input / $0.60 output per 1M tokens. Claude Sonnet 5.5: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 96% less ($0.18 vs $4.00 per 1M tokens)."
+     "answer": "DeepSeek-V4.1-Flash-1214: $0.034 input / $0.46 output per 1M tokens. Claude Sonnet 5.5: $2.00 / $10.00. Blended at 3 input : 1 output, DeepSeek-V4.1-Flash-1214 costs 96% less ($0.14 vs $4.00 per 1M tokens)."
     },
     {
      "question": "Which has the larger context window?",
@@ -16556,7 +16863,7 @@
    "modelIdA": "model-claude-opus-5-5",
    "modelIdB": "model-claude-sonnet-5-5",
    "seoTitle": "Claude Opus 5.5 vs Claude Sonnet 5.5: Arena Score, Price & Context | NextVector",
-   "seoDescription": "Claude Opus 5.5 vs Claude Sonnet 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "Claude Opus 5.5 vs Claude Sonnet 5.5 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "On the arena.ai text leaderboard, Claude Opus 5.5 scores 1511 (±5, #5) and Claude Sonnet 5.5 scores 1470 (±5, #39). Claude Opus 5.5 leads by 41 points, outside the margin of error. Claude Opus 5.5: $4.00 input / $20.00 output per 1M tokens. Claude Sonnet 5.5: $2.00 / $10.00. Blended at 3 input : 1 output, Claude Sonnet 5.5 costs 50% less ($4.00 vs $8.00 per 1M tokens). Both accept 1M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Claude Opus 5.5 scores 55 vs 52. On AA Engineering Index, Claude Opus 5.5 scores 61 vs 55.",
    "verdictA": {
     "title": "Where Claude Opus 5.5 leads (by the data):",
@@ -16603,7 +16910,7 @@
    "modelIdA": "model-mistral-large-4",
    "modelIdB": "model-qwen4-max",
    "seoTitle": "Mistral Large 4 vs Qwen4 Max: Arena Score, Price & Context | NextVector",
-   "seoDescription": "Mistral Large 4 vs Qwen4 Max side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "Mistral Large 4 vs Qwen4 Max side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "Qwen4 Max has no arena.ai text score yet, so we cannot compare them on Arena. Mistral Large 4: $0.70 input / $2.10 output per 1M tokens. Qwen4 Max: $1.425 / $4.275. Blended at 3 input : 1 output, Mistral Large 4 costs 51% less ($1.05 vs $2.14 per 1M tokens). Context windows are about the same: Mistral Large 4 1M tokens, Qwen4 Max 1M tokens. Mistral Large 4 has open weights (Modified MIT) and can be self-hosted; Qwen4 Max is available only as a hosted API. On AA Intelligence Index, Qwen4 Max scores 39 vs 24. On AA Engineering Index, Qwen4 Max scores 46 vs 31.",
    "verdictA": {
     "title": "Where Mistral Large 4 leads (by the data):",
@@ -16650,7 +16957,7 @@
    "modelIdA": "model-gemini-4-neon",
    "modelIdB": "model-gemini-4-carbon",
    "seoTitle": "Gemini 4 Neon vs Gemini 4 Carbon: Arena Score, Price & Context | NextVector",
-   "seoDescription": "Gemini 4 Neon vs Gemini 4 Carbon side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "Gemini 4 Neon vs Gemini 4 Carbon side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "On the arena.ai text leaderboard, Gemini 4 Neon scores 1524 (±6, #4) and Gemini 4 Carbon scores 1537 (±7, #2). The 13-point gap is inside the margin of error, so treat them as tied on this board. Gemini 4 Neon: $3.00 input / $15.00 output per 1M tokens. Gemini 4 Carbon: $4.00 / $20.00. Blended at 3 input : 1 output, Gemini 4 Neon costs 25% less ($6.00 vs $8.00 per 1M tokens). Both accept 1M tokens. Both are proprietary and available only as hosted APIs. On AA Intelligence Index, Gemini 4 Neon scores 59 vs 55. On AA Engineering Index, Gemini 4 Neon scores 63 vs 60.",
    "verdictA": {
     "title": "Where Gemini 4 Neon leads (by the data):",
@@ -16697,7 +17004,7 @@
    "modelIdA": "model-minimax-m4",
    "modelIdB": "model-glm-5-4",
    "seoTitle": "MiniMax M4 vs GLM-5.4: Arena Score, Price & Context | NextVector",
-   "seoDescription": "MiniMax M4 vs GLM-5.4 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-20.",
+   "seoDescription": "MiniMax M4 vs GLM-5.4 side by side: arena.ai text score, list price per 1M tokens, context window and licence, with sources. Data checked 2026-12-22.",
    "executiveVerdict": "GLM-5.4 has no arena.ai text score yet, so we cannot compare them on Arena. MiniMax M4: $0.80 input / $3.10 output per 1M tokens. GLM-5.4: $1.40 / $4.40. Blended at 3 input : 1 output, MiniMax M4 costs 36% less ($1.38 vs $2.15 per 1M tokens). Both accept 1M tokens. GLM-5.4 has open weights (Open weights (see Hugging Face)) and can be self-hosted; MiniMax M4 is available only as a hosted API. On AA Intelligence Index, MiniMax M4 scores 43 vs 37. On AA Engineering Index, MiniMax M4 scores 46 vs 43.",
    "verdictA": {
     "title": "Where MiniMax M4 leads (by the data):",
@@ -16762,11 +17069,11 @@
    "id": "budget",
    "title": "Best Arena score under $0.20 blended",
    "rule": "Highest Arena score with a blended list price under $0.20 per 1M tokens.",
-   "modelId": "model-deepseek-v4-1-flash",
-   "modelName": "DeepSeek-V4.1-Flash",
-   "developer": "DeepSeek",
-   "metric": "Arena 1475 at $0.16 blended",
-   "price": "$0.05 / $0.48 per 1M tokens"
+   "modelId": "model-gemma-4-26b-a4b",
+   "modelName": "Gemma 4 26B-A4B",
+   "developer": "Google DeepMind",
+   "metric": "Arena 1435 at $0.10 blended",
+   "price": "$0.064 / $0.191 per 1M tokens"
   },
   {
    "id": "open",
@@ -16802,21 +17109,21 @@
    "id": "aa-intelligence",
    "title": "Highest Artificial Analysis Intelligence Index",
    "rule": "Highest Artificial Analysis Intelligence Index among generally released models we track (best setting per model).",
-   "modelId": "model-claude-fable-5-2",
-   "modelName": "Claude Fable 5.2",
+   "modelId": "model-claude-opus-5-6",
+   "modelName": "Claude Opus 5.6",
    "developer": "Anthropic",
-   "metric": "AA Intelligence Index 62",
-   "price": "$8.00 / $40.00 per 1M tokens"
+   "metric": "AA Intelligence Index 65",
+   "price": "$4.00 / $20.00 per 1M tokens"
   },
   {
    "id": "aa-engineering",
    "title": "Engineering & coding (AA Engineering Index)",
    "rule": "Highest AA Engineering Index among generally released models we track (best setting per model).",
-   "modelId": "model-claude-fable-5-2",
-   "modelName": "Claude Fable 5.2",
+   "modelId": "model-claude-opus-5-6",
+   "modelName": "Claude Opus 5.6",
    "developer": "Anthropic",
-   "metric": "AA Engineering Index 68",
-   "price": "$8.00 / $40.00 per 1M tokens"
+   "metric": "AA Engineering Index 69",
+   "price": "$4.00 / $20.00 per 1M tokens"
   },
   {
    "id": "long-context",

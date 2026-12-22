@@ -5,13 +5,94 @@
     <link>https://nextvector.rhasan.online</link>
     <description>Real-time AI news, sourced model benchmarks and prices, arena.ai rankings, model showdowns, and high-signal research.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:45:00 +0000</lastBuildDate>
     <atom:link href="https://nextvector.rhasan.online/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://nextvector.rhasan.online/brand/nextvector-logo.jpg</url>
       <title>NextVector</title>
       <link>https://nextvector.rhasan.online</link>
     </image>
+    <item>
+      <title>OpenAI Unveils Voyager Program and GPT-Ada With 5x RISC-V Chip Gains, 72% Kernel Savings, and Physics Preprints</title>
+      <link>https://nextvector.rhasan.online/article/openai-voyager-gpt-ada-chip-design-kernels-physics-preprints</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-voyager-gpt-ada-chip-design-kernels-physics-preprints</guid>
+      <description>The restricted research program debuts with AMD, Epic Games, Mazda, Shopify, and physicists applying GPT-Ada across silicon design, GPU kernels, robotics, and M-theory.</description>
+      <category>AI</category>
+      <pubDate>Tue, 22 Dec 2026 02:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 With 65 AA v5.1 Score and Strict Domain Safeguards</title>
+      <link>https://nextvector.rhasan.online/article/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-safeguards</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-safeguards</guid>
+      <description>Both 1M-context models keep Opus 5.5 and Sonnet 5.5 pricing ($4/$20 and $2/$10) while lifting FrontierCode 2.0 to 57.6% and 52.1% and enforcing always-on thinking.</description>
+      <category>AI</category>
+      <pubDate>Tue, 22 Dec 2026 02:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>OpenAI Releases GPT-6.2 Cyber in Daybreak Red at $40/$200 With 82.7% ExploitBench Plus and 100% RemoteExploitBench</title>
+      <link>https://nextvector.rhasan.online/article/openai-gpt-6-2-cyber-daybreak-red-exploitbench-binary-scanning</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-gpt-6-2-cyber-daybreak-red-exploitbench-binary-scanning</guid>
+      <description>Built for authorized binary analysis, firmware patching, and exploit red-teaming, the restricted model doubles GPT-6 Cyber&#x27;s pricing and outperforms Gemini Titanium on Chrome renderer RCE.</description>
+      <category>AI</category>
+      <pubDate>Tue, 22 Dec 2026 02:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Subquadratic Releases SubQ Savant 1.5 With 4M Context, 73.7% SWE-Atlas QnA, and $0.10/$0.50 List Pricing</title>
+      <link>https://nextvector.rhasan.online/article/subquadratic-subq-savant-1-5-4m-context-swe-atlas-qna</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/subquadratic-subq-savant-1-5-4m-context-swe-atlas-qna</guid>
+      <description>After serving 100 trillion tokens in 19 days, the flat-rate 4M-token reasoning model scores 51.3 on the Artificial Analysis Coding Agent Index with no long-context surcharge.</description>
+      <category>AI</category>
+      <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Moonshot AI Launches Kimi K3.2 Flash With 1M Multimodal Context, 98% Cache Discount, and Ascend 950DT Support</title>
+      <link>https://nextvector.rhasan.online/article/moonshot-ai-kimi-k3-2-flash-1m-context-ascend-950dt-m890</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/moonshot-ai-kimi-k3-2-flash-1m-context-ascend-950dt-m890</guid>
+      <description>The company&#x27;s first smaller efficiency-focused model rolls out across Kimi apps today at upcoming API rates of $0.30/$1.20 ($0.006 cached) per million tokens, with open weights to follow.</description>
+      <category>AI</category>
+      <pubDate>Tue, 22 Dec 2026 01:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>JFrog Uncovers &#x27;LeaderboardCoup&#x27; Campaign Planting 9,100 Malicious Agent Skills on skills.sh</title>
+      <link>https://nextvector.rhasan.online/article/jfrog-leaderboardcoup-9100-malicious-agent-skills-skills-sh</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/jfrog-leaderboardcoup-9100-malicious-agent-skills-skills-sh</guid>
+      <description>Artificially inflated surge.sh packages and a fresh wave of GitHub -kit repos hijacked the directory&#x27;s Trending and Hot lists to drop a Windows infostealer using an Ethereum smart contract for C2.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Zero-Click Folder-Open RCE CVE-2026-70094 Exposes Cursor, Google Antigravity, and Positron Weeks After VS Code Fix</title>
+      <link>https://nextvector.rhasan.online/article/pluto-security-cve-2026-70094-zero-click-rce-ai-ides</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/pluto-security-cve-2026-70094-zero-click-rce-ai-ides</guid>
+      <description>Microsoft patched the Restricted Mode bypass in VS Code 1.145.3 on November 10, yet Pluto Security found major AI IDE forks still running attacker code before showing the trust prompt.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Tue, 22 Dec 2026 01:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Cambridge Study Shows Human Brain Integrates Sensorless Robotic &#x27;Third Thumb&#x27; Touch Signals Almost Instantly</title>
+      <link>https://nextvector.rhasan.online/article/cambridge-study-brain-adapts-robotic-third-thumb-touch-signals</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/cambridge-study-brain-adapts-robotic-third-thumb-touch-signals</guid>
+      <description>In a Nature Communications study of over 100 beginners, participants discriminated squishiness and texture through a 3D-printed extra thumb with zero touch sensors, and fMRI showed cortical integration after seven days.</description>
+      <category>SCIENCE</category>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>NVIDIA and SpaceXSI Join the Frontier Model Forum Alongside Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI</title>
+      <link>https://nextvector.rhasan.online/article/nvidia-and-spacexsi-join-frontier-model-forum-ai-safety</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nvidia-and-spacexsi-join-frontier-model-forum-ai-safety</guid>
+      <description>Expanding membership to eight firms brings hardware and full-stack agent-runtime safety expertise into the nonprofit body&#x27;s CBRN and cyber risk-sharing workstreams.</description>
+      <category>AI</category>
+      <pubDate>Tue, 22 Dec 2026 00:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
     <item>
       <title>OpenAI Publishes Manuscript and 23,600-File Lean Formalization for Birch and Swinnerton-Dyer Rank Conjecture</title>
       <link>https://nextvector.rhasan.online/article/openai-birch-swinnerton-dyer-rank-conjecture-lean-formalization</link>
@@ -469,87 +550,6 @@
       <description>Following C and Verilog support, Aristotle now proves absence of undefined behavior inside Rust unsafe blocks and verifies Solana DeFi protocols.</description>
       <category>RESEARCH</category>
       <pubDate>Mon, 16 Nov 2026 23:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>SpaceX Catches Orbital Starship Upper Stage With Launch Tower Arms for the First Time</title>
-      <link>https://nextvector.rhasan.online/article/spacex-starship-flight-15-first-upper-stage-catch</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/spacex-starship-flight-15-first-upper-stage-catch</guid>
-      <description>After 14 orbits and deploying 26 Starlink V3 satellites over a 22.5-hour test flight, Ship descended into Starbase’s mechanical catch arms on November 14 while the booster aborted to a Gulf hover.</description>
-      <category>SCIENCE</category>
-      <pubDate>Mon, 16 Nov 2026 03:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Alibaba Launches Qwen4-Max With 2.4T MoE Backbone, 1M Context, and Native Video Input</title>
-      <link>https://nextvector.rhasan.online/article/alibaba-qwen4-max-2-4t-moe-1m-context-launch</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/alibaba-qwen4-max-2-4t-moe-1m-context-launch</guid>
-      <description>Listed on OpenRouter at $1.50/$4.50 per million tokens with an Artificial Analysis Intelligence Index of 42.9, Alibaba’s flagship adds Gated DeltaNet compression and Gated Residual routing.</description>
-      <category>AI</category>
-      <pubDate>Mon, 16 Nov 2026 03:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Judge Refuses to Dismiss DRAM Supply Conspiracy Suit Against Samsung, SK Hynix, and Micron</title>
-      <link>https://nextvector.rhasan.online/article/judge-denies-dismissal-samsung-sk-hynix-micron-dram-suit</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/judge-denies-dismissal-samsung-sk-hynix-micron-dram-suit</guid>
-      <description>Judge Noël Wise ruled consumer and business plaintiffs plausibly alleged cartel coordination behind cutting DDR5 wafer capacity in favor of AI HBM despite a 697% 18-month price surge.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Mon, 16 Nov 2026 03:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Italy Fines Meta €805M Over Unconsented Facebook Access to 20 Million Users’ Photos</title>
-      <link>https://nextvector.rhasan.online/article/italy-fines-meta-805m-facebook-photo-gallery-access</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/italy-fines-meta-805m-facebook-photo-gallery-access</guid>
-      <description>Italy’s privacy regulator ordered Meta to disable its Android gallery post-suggestion feature by default within 60 days after finding broad app permissions hid automated photo inspection.</description>
-      <category>AI</category>
-      <pubDate>Mon, 16 Nov 2026 02:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>OpenAI and UCSB Physicist Detail GPT-6 Astra’s Role in Lattice Standard Model Candidate Proof</title>
-      <link>https://nextvector.rhasan.online/article/openai-ucsb-gpt-6-astra-lattice-standard-model-proof</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-ucsb-gpt-6-astra-lattice-standard-model-proof</guid>
-      <description>Writing on November 15, Nathaniel Craig describes how GPT-6 Astra turned a multi-grid fermion refinement idea into a candidate nonperturbative lattice measure backed by Lean verification reports.</description>
-      <category>RESEARCH</category>
-      <pubDate>Mon, 16 Nov 2026 02:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>One-Click Universal XSS in uBlock Origin Exposed Extension Filter Engine via GPT-5.6 Sol</title>
-      <link>https://nextvector.rhasan.online/article/ublock-origin-one-click-uxss-element-picker-gpt-5-6-sol</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/ublock-origin-one-click-uxss-element-picker-gpt-5-6-sol</guid>
-      <description>Malicious pages could leak Firefox’s random extension UUID, hijack the embedded element-picker UI inside a zero-opacity frame, and inject arbitrary cross-site JavaScript filters.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Mon, 16 Nov 2026 02:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>FAA Halts All U.S. Departing Flights After L3Harris Telecom Update Crash</title>
-      <link>https://nextvector.rhasan.online/article/faa-nationwide-ground-stop-l3harris-telecom-outage</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/faa-nationwide-ground-stop-l3harris-telecom-outage</guid>
-      <description>An emergency ground stop at 20:54 UTC stranded an estimated 300,000 to 400,000 passengers after a software update triggered a crash across the network linking more than 4,400 aviation facilities.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Sat, 14 Nov 2026 00:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Claude Helps Logicians Unlock 663 Theorems Inside Kurt Gödel’s Shorthand Notebooks</title>
-      <link>https://nextvector.rhasan.online/article/ai-deciphers-kurt-godel-shorthand-notebooks-coq-theorems</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/ai-deciphers-kurt-godel-shorthand-notebooks-coq-theorems</guid>
-      <description>Helsinki University’s Jan von Plato fed 1,009 pages of obsolete Gabelsberger shorthand transcriptions to Anthropic’s AI, verifying roughly 400 results in the Coq proof assistant.</description>
-      <category>SCIENCE</category>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>OpenAI Disbands Stand-Alone Robotics Team as General Model GPT-6 Astra Controls Robots Directly</title>
-      <link>https://nextvector.rhasan.online/article/openai-disbands-robotics-team-gpt-6-astra-embodied-ai</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-disbands-robotics-team-gpt-6-astra-embodied-ai</guid>
-      <description>Researchers moved under CRO Mark Chen and President Greg Brockman after an Nvidia simulation study showed Astra hitting 74.8% manipulation success versus 51.0% for specialist robot models.</description>
-      <category>AI</category>
-      <pubDate>Fri, 13 Nov 2026 23:30:00 +0000</pubDate>
       <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
     </item>
   </channel>

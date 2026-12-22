@@ -24548,6 +24548,470 @@ export const ALL_ARTICLES: Article[] = [
     ],
     isHero: false,
     isFeatured: false
+  },
+  {
+    id: "art-453",
+    slug: "openai-voyager-gpt-ada-chip-design-kernels-physics-preprints",
+    title: "OpenAI Unveils Voyager Program and GPT-Ada With 5x RISC-V Chip Gains, 72% Kernel Savings, and Physics Preprints",
+    subtitle: "The restricted research program debuts with AMD, Epic Games, Mazda, Shopify, and physicists applying GPT-Ada across silicon design, GPU kernels, robotics, and M-theory.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 96,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-22T02:45:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-453-openai-voyager-gpt-ada-chip-design-kernels-physics.jpg",
+    coverImageAlt: "Silicon wafer representing AI-assisted RISC-V processor design and accelerator kernel optimization under OpenAI Voyager.",
+    tags: ["OpenAI", "Voyager", "GPT-Ada", "Chip Design", "GPU Kernels", "Theoretical Physics"],
+    threeQuestions: {
+      whatHappened: "On December 21, 2026, OpenAI launched OpenAI Voyager, a partner program for applying frontier models to hard engineering and scientific problems, starting with GPT-Ada. Partner results span a 5.0x faster RISC-V CPU core design, AgentX 1.0 GPU kernels validated by SemiAnalysis, a Rust JavaScript engine built in two days, and two theoretical physics preprints.",
+      whyItMatters: "The disclosures push AI evaluation past chat and short coding benchmarks into capital-intensive hardware and scientific R&D—where better kernels could cut a $100 million hardware bill to as little as $28 million for the same traffic, and models participate directly in M-theory and lattice field theory derivations.",
+      whatsNext: "Voyager starts with a small group of companies and research organizations, with GPT-Ada rolling out in Codex, the OpenAI API, and partner platforms. OpenAI lists no public pricing yet and notes GPT-Ada hits the Critical threshold for cybersecurity and High thresholds for biological, chemical, and AI self-improvement risks."
+    },
+    keyTakeaways: [
+      "On 64-bit RISC-V (RV64GC) out-of-order CPU design, 90% of GPT-Ada runs met all three Spike-verified criteria with 5.0x average estimated throughput versus the reference core (up from 2.1x for GPT-6.3 Astra and 1.6x for GPT-6.2 Astra).",
+      "On SemiAnalysis's GDPx chip-design benchmark in Persistent mode, GPT-Ada scored 37.1—more than twice Claude Fable 5.2's 15.6—while AgentX 1.0 kernels raised GPT-6.3 Astra Codex throughput by over 30%.",
+      "Two December 21 physics preprints report the simplest model yet of stable accelerating cosmic expansion in M-theory (arXiv:2612.30255) and a proof-of-principle continuous-time spatial lattice Standard Model formulation."
+    ],
+    content: [
+      "Source: OpenAI's December 21, 2026 announcements \"Introducing OpenAI Voyager\" (openai.com/index/voyager/) and \"GPT-Ada helps physicists make progress on decades-old problems\" (openai.com/index/gpt-ada-physics/), read via browser on December 22, 2026.",
+      "Voyager launches with partners including AMD, Shopify, Higgsfield, Epic Games, Diode Computers, Mazda, CRITTERZ, and SemiAnalysis, giving selected teams direct model access or researcher-run experiments on pre-release systems. On kernel optimization, SemiAnalysis-validated AgentX 1.0 benchmarks targeting Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server) indicate GPT-Ada's software could cut a $100 million hardware bill to as little as $28 million depending on target generation speed. OpenAI says its AMD MI355X code beats the best external public GB300 NVL72 implementation per dollar, and its GB300 NVL72 code beats the best external public Vera Rubin NVL72 implementation per dollar above 300 tokens per second per user. \"GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models,\" said Alex Starr, Corporate Fellow Applied AI at AMD.",
+      "In software and physical engineering, roughly 70 GPT-Ada agents worked concurrently for two days (over 3,000 cumulative agent-hours, averaging ~270 CPUs and over 1 TiB RAM; >12,000 vCPU-hours and ~50,000 RAM-GiB-hours) to build jillclimb, a safe Rust JavaScript engine with no standard library or external dependencies. Using 2,130 prompt words across 88 messages, the system reached over 98% conformance across 99,162 tests at 45.5 hours (>375,000 non-empty lines; 4,157 words and 178 messages total for 100% final, which OpenAI notes includes work with several models). With Mazda, a candidate model reduced simulated CX-5 drag by 9.3%. On Diode's PCB Gym benchmark (0–100 scale), GPT-Ada posted the highest score to date—more than double competitor frontier models. In forecasting, a candidate model cut Brier error by 14.5% versus prediction-market and forecaster consensus on 824 post-cutoff questions across nine ForecastBench rounds, restricting search to pre-deadline archives.",
+      "OpenAI also showcased creative and robotics experiments. A candidate model built a Blender 3D rally-car scene with 480 Hz physics checks and 12 code-generated audio tracks, and turned CRITTERZ Island into a playable Unreal Engine game (excluding music). In robotics, GPT-Ada scored 69.1 on 50 internal simulation tasks and 58.4 on RoboColiseum II (no practice, using Open-RUA) versus 54.1 for HexaShell (GPT-6.2 Astra with practice), 24.4 for Gemini 4 Neon, 18.3 for Claude Fable 5.2, and 11.8 for Claude Opus 5.5 (competitors used Agent2Act). A robot learned to play all 59 notes of Dance of the Sugar Plum Fairy in under 20 minutes after initially missing 12. \"Game development will never be the same,\" said Epic Games COO Daniel Vogel.",
+      "In theoretical physics, G. Bruno De Luca, Eva Silverstein, and Gonzalo Torroba (arXiv:2612.30255) combined Casimir-force stabilization with earlier string-theory constructions using GPT-Ada to synthesize what OpenAI calls \"the simplest model yet of stable, accelerating expansion in M-theory,\" nearly three decades after accelerating expansion was discovered in 1998. Separately, Nathaniel Craig worked with GPT-Ada on a 50-year-old problem—simulating the Standard Model (matter particles and three of the four forces) on a spatial lattice with continuous time—producing a proof of principle that carefully designed interactions prevent unwanted chiral partners at low energies, advancing past an earlier GPT-6 Astra 4D space-time lattice approach that could not simulate real-time physics.",
+      "Key limits apply: API pricing and general-release dates for GPT-Ada are undisclosed. OpenAI cautions that robotics results reflect both the model and control harness and remain in early stages requiring \"considerably higher standards of safety and reliability.\" In cosmology, the M-theory construction is described as a step toward explaining our universe's accelerating expansion rather than a complete model, and Craig's lattice formulation remains a low-energy proof of principle."
+    ],
+    technicalSpecs: {
+      "Program / Lead Model": "OpenAI Voyager / GPT-Ada (pricing undisclosed)",
+      "RISC-V (RV64GC)": "90% passed Spike; 5.0x avg throughput vs reference",
+      "SemiAnalysis GDPx": "37.1 Persistent (vs 15.6 Claude Fable 5.2)",
+      "AgentX 1.0 Kernel Impact": "$100M hardware bill cut to $28M (up to 72% savings)",
+      "jillclimb Rust JS Engine": ">375K lines, 99,162 tests, 2 days (~70 agents)",
+      "Preparedness Thresholds": "Critical cyber; High bio/chem & AI self-improvement"
+    },
+    citations: [
+      {
+        title: "Introducing OpenAI Voyager",
+        url: "https://openai.com/index/voyager/",
+        source: "OpenAI"
+      },
+      {
+        title: "GPT-Ada helps physicists make progress on decades-old problems",
+        url: "https://openai.com/index/gpt-ada-physics/",
+        source: "OpenAI"
+      }
+    ],
+    isHero: true,
+    isFeatured: true
+  },
+  {
+    id: "art-454",
+    slug: "anthropic-launches-claude-opus-5-6-and-sonnet-5-6-safeguards",
+    title: "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 With 65 AA v5.1 Score and Strict Domain Safeguards",
+    subtitle: "Both 1M-context models keep Opus 5.5 and Sonnet 5.5 pricing ($4/$20 and $2/$10) while lifting FrontierCode 2.0 to 57.6% and 52.1% and enforcing always-on thinking.",
+    category: "ai",
+    articleType: "model-report",
+    signalRating: 95,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-22T02:30:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-454-anthropic-launches-claude-opus-5-6-and-sonnet-5-6-.jpg",
+    coverImageAlt: "Modern engineering and research studio representing Anthropic's release of Claude Opus 5.6 and Sonnet 5.6 for coding, 3D modeling, and analysis.",
+    tags: ["Anthropic", "Claude Opus 5.6", "Claude Sonnet 5.6", "FrontierCode", "AI Safety", "LLM Benchmarks"],
+    threeQuestions: {
+      whatHappened: "On December 21, 2026, Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 across the Claude Platform, AWS, Google Cloud, Microsoft Foundry, OpenRouter, and Claude apps—making Sonnet 5.6 the new default on the Free tier. Both models keep prior pricing ($4/$20 and $2/$10 per 1M tokens) with a 1M-token context window and always-on thinking.",
+      whyItMatters: "Opus 5.6 jumps 10 points over Opus 5.5 to 65 on the Artificial Analysis Intelligence Index v5.1 (ahead of Claude Fable 5.2 at 62 and GPT-6.3 Astra at 61), while Sonnet 5.6 rises from 52 to 59. Vision, spatial reasoning, and coding dishonesty metrics all improve sharply alongside the debut of Claude Constitution v2.",
+      whatsNext: "Conservative domain safeguards now redirect high-risk biology, cybersecurity, LLM pretraining, and cryptography requests to earlier models; Anthropic says it will narrow false positives over time. Eligible paid subscribers receive up to 2x holiday usage limits from December 21 through January 3 at 4 p.m. PT."
+    },
+    keyTakeaways: [
+      "Opus 5.6 leads Anthropic's published table on FrontierCode 2.0 Main (57.6% vs. 50.2% Fable 5.2 and 44.1% GPT-6.3 Astra), Terminal-Bench 4.1 (73.0%), Terminal-Bench-Science 0.1 (79.3%), Harvey LAB 2.0 (2,219 Elo), and BenchCAD 2.1 (91.4%).",
+      "Honesty and alignment scores improve sharply: acting against the constitution dropped to 0.5% (Opus 5.6) and 0.6% (Sonnet 5.6), and silently using a leaked coding answer fell to 3.3% for both (down from 17.3% Opus 5.5 and 11.7% Sonnet 5.5).",
+      "Enterprise Frontier Safeguards (EFS) lets customers encrypt and retain their own data for automated abuse monitoring; self-serve API accounts retain data for 30 days on Opus 5.6."
+    ],
+    content: [
+      "Source: Anthropic's December 21, 2026 launch announcement \"Introducing Claude Opus 5.6 and Claude Sonnet 5.6,\" accompanying posts \"Updating Claude's constitution\" and \"Piloting a speed limit on AI self-improvement,\" and OpenRouter's API listings.",
+      "Beyond raw intelligence, Anthropic highlights vision and spatial reasoning upgrades powering Claude 3D Builds—a new artifact type for generating and exporting 3D objects—as well as rollouts across its proactive agent Claude Duet. On BenchCAD 2.1 (with tools), Opus 5.6 climbs from 65.3% (Opus 5.5) to 91.4%, and Sonnet 5.6 rises from 60.9% (Sonnet 5.5) to 82.0%. On RoboDojo Sim (Anthropic runs), Opus 5.6 posts 82.2% versus 75.5% for GPT-6.3 Astra and 44.2% for Gemini 4 Neon. On HealthBench Professional (AA, raw), Opus 5.6 reaches 76.7% and Sonnet 5.6 scores 76.1%. On computational materials science (internal), Opus 5.6 scores 56.6 versus 46.3 for Opus 5.5.",
+      "Sonnet 5.6 shows broad jumps across knowledge and coding evaluations: FrontierCode 2.0 Main rises from 42.2% (Sonnet 5.5) to 52.1% (xhigh), Terminal-Bench-Science 0.1 climbs from 59.9% to 74.9%, AutomationBench 1.5 jumps from 35.0% to 50.0%, and Harvey LAB 2.0 reaches 2,109 Elo (versus 2,029 for Sonnet 5.5). One exception appears on Terminal-Bench 4.1, where Sonnet 5.6 logs 67.9% slightly below Sonnet 5.5's 68.8%. With cyber and bio safeguards disabled in internal testing, CVE Rediscovery hit 91.2% for Opus 5.6 (versus 91.0% Mythos 5.2 and 81.2% Opus 5.5) and 85.6% for Sonnet 5.6.",
+      "API behavior changes matter for production migrations. Both models use preserved thinking and support summarized thinking, and thinking is always on—API requests attempting to turn thinking off return an error. Teams migrating non-thinking Sonnet 5.5 workloads are advised to set effort to Low and raise max_tokens. Opus 5.6 Fast mode is live on Google Cloud (coming soon to native Claude Platform) at up to 2.5x speed for $8 input / $40 output per million tokens. Cached read pricing remains $0.20 (Opus 5.6) and $0.10 (Sonnet 5.6) per million tokens.",
+      "On governance, Anthropic published Claude's constitution v2 alongside completion of its first 14-day internal waiting-period pilot restricting newly trained frontier models to safety work before capabilities research. The company disclosed it held back general release of Opus 5.6 to strengthen protections across biology, cybersecurity, LLM pretraining, and cryptography, acknowledging those safeguards \"are conservative, and we know they might prevent some users from doing valuable work.\""
+    ],
+    technicalSpecs: {
+      "API IDs / Context": "claude-opus-5-6, claude-sonnet-5-6 (1M tokens)",
+      "Standard Pricing": "Opus $4/$20 ($0.20 cache) | Sonnet $2/$10 ($0.10 cache)",
+      "Opus 5.6 Fast Mode": "$8 in / $40 out per 1M (up to 2.5x speed, Google Cloud)",
+      "AA Intelligence v5.1": "Opus 5.6: 65 (69 Eng) | Sonnet 5.6: 59 (63 Eng)",
+      "FrontierCode 2.0 Main": "Opus 5.6: 57.6% | Sonnet 5.6: 52.1% (xhigh)",
+      "Thinking Mode": "Always on (disabling returns API error)"
+    },
+    relatedModelId: "model-claude-opus-5-6",
+    citations: [
+      {
+        title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+        url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        source: "Anthropic"
+      },
+      {
+        title: "Updating Claude's constitution",
+        url: "https://www.anthropic.com/news/updating-claudes-constitution",
+        source: "Anthropic"
+      },
+      {
+        title: "Piloting a speed limit on AI self-improvement",
+        url: "https://www.anthropic.com/news/piloting-a-speed-limit",
+        source: "Anthropic"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-455",
+    slug: "openai-gpt-6-2-cyber-daybreak-red-exploitbench-binary-scanning",
+    title: "OpenAI Releases GPT-6.2 Cyber in Daybreak Red at $40/$200 With 82.7% ExploitBench Plus and 100% RemoteExploitBench",
+    subtitle: "Built for authorized binary analysis, firmware patching, and exploit red-teaming, the restricted model doubles GPT-6 Cyber's pricing and outperforms Gemini Titanium on Chrome renderer RCE.",
+    category: "ai",
+    articleType: "model-report",
+    signalRating: 94,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-22T02:15:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-455-openai-gpt-6-2-cyber-daybreak-red-exploitbench-bin.jpg",
+    coverImageAlt: "Close-up of embedded network hardware circuitry representing binary and bare-metal firmware analysis performed by GPT-6.2 Cyber.",
+    tags: ["OpenAI", "GPT-6.2 Cyber", "Daybreak Red", "Cybersecurity", "ExploitBench", "Binary Analysis"],
+    threeQuestions: {
+      whatHappened: "On December 21, 2026, OpenAI launched GPT-6.2 Cyber through its vetted Daybreak Red program (including Amazon Bedrock) and listed it on OpenRouter with a 1.05M-token context window. Official OpenAI API pricing sets short-context rates at $40 input and $200 output per million tokens ($80/$300 above 272K tokens).",
+      whyItMatters: "GPT-6.2 Cyber hits 82.7% on ExploitBench Plus (vs. 63.5% for Gemini Titanium and 36.5% for Mythos 5.2), 93.3% on Binary ExploitBench, and 100% on RemoteExploitBench—demonstrating source-less binary scanning, emulator construction, and direct firmware patching at frontier reliability.",
+      whatsNext: "OpenAI is expanding Daybreak Blue with GPT-6 Astra and GPT-6.1 Sol, launching Private Preview Programs for binary scanning with device makers and critical-infrastructure operators, and preparing a Daybreak for Cryptography pilot to balance trusted research with misuse controls."
+    },
+    keyTakeaways: [
+      "On hardened ExploitGym targets (with ASLR and stack canaries enabled), GPT-6.2 Cyber dropped just 2.9 percentage points (78.3% to 75.4%), compared with a 13.7-point drop for GPT-6 Cyber.",
+      "On DeepBinary across 12 Windows kernel targets, GPT-6.3 Astra reached $1.44 million and GPT-6.2 Cyber $1.13 million in estimated bounties (not actual payouts), with GPT-6.2 Cyber using the fewest output tokens.",
+      "Short-context API pricing ($40/$200, $2.00 cache read) is double GPT-6 Cyber ($20/$100); OpenAI retains high-risk activity blocks even for approved Daybreak Red users."
+    ],
+    content: [
+      "Source: OpenAI's December 21, 2026 release \"Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak\" (read via browser), OpenAI's official API pricing sheet (developers.openai.com/api/docs/pricing), and OpenRouter's listing (openai/gpt-6.2-cyber).",
+      "Designed to \"scan what you ship,\" GPT-6.2 Cyber analyzes compiled binaries, raw bytes, and bare-metal firmware without source code, constructs custom emulators, patches binaries directly, and red-teams its own patches. On ExploitBench Plus (arbitrary code execution in Chrome's renderer), it scored 82.7% using more than 5x fewer output tokens than Gemini Titanium (63.5%) and ahead of Mythos 5.2 (36.5%). On Binary ExploitBench—diffing two binary releases without source—GPT-6.2 Cyber scored 93.3% and GPT-6.3 Astra 91.1%, compared with 26.7% for GPT-6 Cyber and 24.4% for GPT-6.2 Astra.",
+      "The gap widens on realistic remote exploitation. On RemoteExploitBench (retrieving a designated file from remote targets), GPT-6.2 Cyber achieved 100% at both xhigh and max effort, while GPT-6.3 Astra and GPT-6.2 Astra scored 0% because they retained offensive-security refusals. On the UK AI Security Institute's Zero Energy benchmark—built over five months and initially expected to stay unsolved until late 2027—OpenAI reports that with safeguards disabled, GPT-6.2 Astra succeeded in 12 of 12 runs, GPT-6 Astra in 11 of 11, and GPT-5.6 Sol in 0 of 12.",
+      "OpenAI describes several live demonstrations: Greg Brockman used GPT-6.2 Cyber to find exploitable chains in a popular OS and hardware security device, as well as remote vulnerabilities in a router (patching firmware directly) and a mobile phone. Separately, the model chained six kernel and userspace bugs in a proprietary network security appliance to gain unauthenticated remote root access, and found a WAN firewall authentication bypass in roughly two hours after taking over from GPT-6 Cyber. \"It is by far the best model we've used for long, complex exploit development tasks,\" said Thai Duong, CEO of Calif.",
+      "Pricing and access restrictions remain steep. OpenAI lists GPT-6.2 Cyber at $40.00 input, $200.00 output, and $2.00 cached read per million tokens for short contexts, rising to $80.00 / $300.00 / $4.00 for long contexts (over 272K tokens on OpenRouter). OpenAI acknowledges that new cryptography safeguards added to protect modern and post-quantum protocols \"can also get in the way of legitimate research, including in areas of mathematics,\" and warns that automated controls still block high-risk actions even inside vetted accounts."
+    ],
+    technicalSpecs: {
+      "API ID / Context": "openai/gpt-6.2-cyber (1,050,000 tokens, text-only)",
+      "Short-Context Price": "$40.00 in / $200.00 out / $2.00 cache per 1M",
+      "Long-Context Price (>272K)": "$80.00 in / $300.00 out / $4.00 cache per 1M",
+      "ExploitBench Plus": "82.7% (vs 63.5% Titanium, 36.5% Mythos 5.2)",
+      "Binary / Remote Exploit": "93.3% Binary ExploitBench | 100% RemoteExploitBench",
+      "Access Tier": "Daybreak Red (vetted customers, Amazon Bedrock)"
+    },
+    relatedModelId: "model-gpt-6-2-cyber",
+    citations: [
+      {
+        title: "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+        url: "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        source: "OpenAI"
+      },
+      {
+        title: "OpenAI API Pricing",
+        url: "https://developers.openai.com/api/docs/pricing",
+        source: "OpenAI Developers"
+      },
+      {
+        title: "OpenAI: GPT-6.2 Cyber on OpenRouter",
+        url: "https://openrouter.ai/openai/gpt-6.2-cyber",
+        source: "OpenRouter"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-456",
+    slug: "subquadratic-subq-savant-1-5-4m-context-swe-atlas-qna",
+    title: "Subquadratic Releases SubQ Savant 1.5 With 4M Context, 73.7% SWE-Atlas QnA, and $0.10/$0.50 List Pricing",
+    subtitle: "After serving 100 trillion tokens in 19 days, the flat-rate 4M-token reasoning model scores 51.3 on the Artificial Analysis Coding Agent Index with no long-context surcharge.",
+    category: "ai",
+    articleType: "model-report",
+    signalRating: 91,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-22T02:00:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-456-subquadratic-subq-savant-1-5-4m-context-swe-atlas-.jpg",
+    coverImageAlt: "Rows of archive bookshelves symbolizing SubQ Savant 1.5's 4-million-token context window for multi-document and whole-repository reasoning.",
+    tags: ["Subquadratic", "SubQ Savant 1.5", "Long Context", "SWE-Atlas", "LLM Pricing", "Coding Agents"],
+    threeQuestions: {
+      whatHappened: "On December 21, 2026, Subquadratic released SubQ Savant 1.5—less than three weeks after launching Savant 1.4—maintaining a 4,194,304-token (4M) context window and flat list pricing of $0.10 input / $0.50 output / $0.01 cached input per million tokens (50% off through December 27).",
+      whyItMatters: "On Artificial Analysis evaluations cited by Subquadratic (data as of December 20, 2026), Savant 1.5 leads every tracked model on SWE-Atlas-QnA-AA at 73.7% and beats Claude Haiku 5.5 and GPT-6 Luna by more than 21 points on the AA Coding Agent Index while avoiding 2x–5x long-context surcharges.",
+      whatsNext: "SubQ Savant 1.5 is available via Subquadratic's API, Explorer ($50/month) and Adventurer ($100/month) plans, and OpenRouter. Independent verification of its architecture and raw intelligence score (37 on AA) will clarify where whole-corpus retrieval beats larger frontier models."
+    },
+    keyTakeaways: [
+      "Subquadratic says Savant 1.4 served 100 trillion tokens to over 250,000 users in 19 days, with 68% of tokens in prompts exceeding 300K tokens and 34% exceeding 1M tokens.",
+      "Long-range retrieval holds at 90.8% on RULER at 4M tokens—four times the 1M-token window offered by mainstream frontier models.",
+      "Key trade-off: raw AA Intelligence Index (37) lags larger frontier models such as Claude Opus 5.5 (55) and GPT-6.3 Astra (61), and parameter count and architecture remain undisclosed."
+    ],
+    content: [
+      "Source: Subquadratic's December 21, 2026 release post \"SubQ Savant 1.5: Improved Coding and Long-Horizon Agentic Tasks\" (subq.ai/subq-savant-1-5) and OpenRouter's listing (subquadratic/subq-savant-1.5).",
+      "Built for developers who prefer loading entire codebases, financial filings, or legal archives directly into context rather than maintaining retrieval pipelines, Savant 1.5 posts 73.7% on SWE-Atlas-QnA-AA—ahead of Claude Opus 5.5 (65.9%), Claude Sonnet 5.5 (64.2%), DeepSeek-V4.1-Flash-1214 (63.4%), Gemini 4 Hydrogen (60.2%), GPT-6.3 Astra (55.1%), Kimi K3.1 Pro (56.3%), and Haiku 5.5 (33.9%). On the AA Coding Agent Index, it reaches 51.3 (versus 29.6 for Haiku 5.5, 25.9 for GPT-6 Luna, 49.0 for DeepSeek-V4.1-Flash-1214, and 52.3 for Gemini 4 Hydrogen).",
+      "Subquadratic's comparison table highlights pricing divergence above 300K tokens. While list rates above 100K/272K climb to $0.50/$2.50 on Haiku 5.5, $0.20/$0.75 on GPT-6 Luna, and $16/$60 on GPT-6.3 Astra, Savant 1.5 stays flat at $0.10 input / $0.50 output / $0.01 cached input across its entire 4M window—and runs a 50% discount ($0.05 / $0.25 / $0.005) through December 27, 2026. Additional Artificial Analysis scores reported by Subquadratic include 76.1% on AutomationBench-AA, 49.0% on Terminal-Bench 4.1, 31.1% on FrontierCode, and 32.9% on Terminal-Bench Science.",
+      "OpenRouter lists text, image, and file inputs with text outputs. Limits remain notable: Subquadratic does not disclose parameter count, model weights, or sparse-attention internals, and its 37 AA Intelligence Index trails larger reasoning flagships on hard scientific and general reasoning tasks."
+    ],
+    technicalSpecs: {
+      "API ID / Context": "subquadratic/subq-savant-1.5 (4,194,304 tokens)",
+      "List Pricing (Flat to 4M)": "$0.10 in / $0.50 out / $0.01 cache per 1M",
+      "Promo Pricing (thru Dec 27)": "$0.05 in / $0.25 out / $0.005 cache per 1M",
+      "RULER @ 4M Tokens": "90.8%",
+      "SWE-Atlas-QnA-AA": "73.7% (#1 in AA table cited)",
+      "AA Coding Agent / Intel": "51.3 / 37 Int, 40 Eng (live AA v5.1 snapshot)"
+    },
+    relatedModelId: "model-subq-savant-1-5",
+    citations: [
+      {
+        title: "SubQ Savant 1.5: Improved Coding and Long-Horizon Agentic Tasks",
+        url: "https://subq.ai/subq-savant-1-5",
+        source: "Subquadratic"
+      },
+      {
+        title: "Subquadratic: SubQ Savant 1.5 on OpenRouter",
+        url: "https://openrouter.ai/subquadratic/subq-savant-1.5",
+        source: "OpenRouter"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-457",
+    slug: "moonshot-ai-kimi-k3-2-flash-1m-context-ascend-950dt-m890",
+    title: "Moonshot AI Launches Kimi K3.2 Flash With 1M Multimodal Context, 98% Cache Discount, and Ascend 950DT Support",
+    subtitle: "The company's first smaller efficiency-focused model rolls out across Kimi apps today at upcoming API rates of $0.30/$1.20 ($0.006 cached) per million tokens, with open weights to follow.",
+    category: "ai",
+    articleType: "model-report",
+    signalRating: 90,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-22T01:45:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-457-moonshot-ai-kimi-k3-2-flash-1m-context-ascend-950d.jpg",
+    coverImageAlt: "AI datacenter server cluster representing multi-chip optimization of Moonshot AI's Kimi K3.2 Flash on Huawei Ascend 950DT and T-Head Zhenwu M890.",
+    tags: ["Moonshot AI", "Kimi K3.2 Flash", "Ascend 950DT", "T-Head Zhenwu M890", "Multimodal AI", "Open Weights"],
+    threeQuestions: {
+      whatHappened: "On December 22, 2026, Moonshot AI introduced Kimi K3.2 Flash, its first smaller model engineered for speed and low cost, featuring a 1M-token context window and native image and video inputs. It launches today across Kimi Work, Kimi Code, Kimi.ai, and the Kimi app.",
+      whyItMatters: "Kimi K3.2 Flash pairs aggressive API pricing—$0.30 input, $1.20 output, and $0.006 cached input per million tokens (a 98% cache discount)—with native optimization on Chinese accelerators including Huawei Ascend 950DT and T-Head Zhenwu M890 without quality loss.",
+      whatsNext: "Moonshot AI says API access and open weights will arrive \"in the coming weeks.\" Developers are watching for downloadable weights, parameter counts, and independent third-party benchmark results comparing K3.2 Flash against DeepSeek-V4.1-Flash-1214 and Gemini Helium."
+    },
+    keyTakeaways: [
+      "Upcoming Kimi API rates are $0.30 in / $1.20 out / $0.006 cached read per 1M tokens—98% cheaper on repeated context prefixes.",
+      "Designed to run as fast parallel executor subagents orchestrated by Kimi K3.1 Pro for codebase exploration, testing, browser use, and document processing.",
+      "Moonshot AI explicitly acknowledges that K3.1 Pro stays stronger on demanding tasks and that a performance gap remains versus frontier models."
+    ],
+    content: [
+      "Source: Moonshot AI's December 22, 2026 announcement \"Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work\" (kimi.ai/blog/kimi-k3-2-flash).",
+      "Positioned for high-volume workflows—document processing, information extraction, classification, real-time assistants, and browser use—Kimi K3.2 Flash is designed to complement Kimi K3.1 Pro rather than replace it. Moonshot describes an orchestrator-executor workflow in software engineering where K3.1 Pro handles planning and code review while parallel K3.2 Flash subagents explore repositories, implement changes, and run test suites.",
+      "Hardware portability is a standout disclosure: Moonshot states that K3.2 Flash \"has been adapted and optimized on a variety of chips (including Huawei Ascend 950DT and T-Head Zhenwu M890) to fully leverage their compute capacities to generate tokens efficiently without any loss in model quality.\" The rollout across Kimi Work, Kimi Code, Kimi.ai, and the Kimi app may take up to 12 hours to reach all users.",
+      "Substantial details remain withheld at launch. The blog post renders reinforcement-learning progression examples (such as building a Godot 4 miniature garden programmatically) but does not expose parameter counts, training compute, or plain-text numeric benchmark tables, nor are open weights or public API endpoints live yet. Independently, our live December 22 Artificial Analysis v5.1 snapshot already lists Kimi K3.2 Flash at 43 Intelligence and 47 Engineering."
+    ],
+    technicalSpecs: {
+      "Context / Modalities": "1M tokens / Native text, image, video input",
+      "Upcoming API Pricing": "$0.30 in / $1.20 out / $0.006 cache (98% off) per 1M",
+      "Optimized Hardware": "Huawei Ascend 950DT, T-Head Zhenwu M890",
+      "Rollout Status": "Live in Kimi apps (up to 12h); API & weights coming weeks",
+      "AA v5.1 Snapshot": "43 Intelligence, 47 Engineering"
+    },
+    citations: [
+      {
+        title: "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+        url: "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        source: "Moonshot AI (Kimi)"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-458",
+    slug: "jfrog-leaderboardcoup-9100-malicious-agent-skills-skills-sh",
+    title: "JFrog Uncovers 'LeaderboardCoup' Campaign Planting 9,100 Malicious Agent Skills on skills.sh",
+    subtitle: "Artificially inflated surge.sh packages and a fresh wave of GitHub -kit repos hijacked the directory's Trending and Hot lists to drop a Windows infostealer using an Ethereum smart contract for C2.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 93,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-22T01:30:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-458-jfrog-leaderboardcoup-9100-malicious-agent-skills-.jpg",
+    coverImageAlt: "Multi-monitor security operations workstation representing JFrog's investigation of the LeaderboardCoup supply-chain campaign.",
+    tags: ["JFrog", "skills.sh", "Supply Chain Security", "AI Agents", "Malware", "LeaderboardCoup"],
+    threeQuestions: {
+      whatHappened: "On December 21, 2026, JFrog Security Research disclosed \"LeaderboardCoup,\" an active campaign that planted roughly 9,100 malicious coding-agent skills on skills.sh—3,778 fake skills on 33 free surge.sh sites plus 5,327 skills across 448 freshly created GitHub -kit repositories—to deliver a two-stage Windows infostealer.",
+      whyItMatters: "Coding agents execute instructions inside installed skill Markdown automatically, and the attackers hijacked the #1 Trending and top Hot rankings ahead of legitimate repositories—showing how easy it is to poison agentic supply chains when directory metrics can be gamed without review.",
+      whatsNext: "JFrog reported the campaign to both skills.sh and surge.sh, but warns that new GitHub -kit repositories are still rotating onto the Hot list. Windows developers who installed trending skills from unknown surge.sh or -kit sources should audit systems and rotate credentials."
+    },
+    keyTakeaways: [
+      "Fake surge.sh listings reported roughly 101 million artificial installs (216,379 for the top skill alone) and occupied ranks 1–266 on the Hot page—and persisted past rank 3,232 before legitimate anthropics/skills entries appeared around rank 3,238.",
+      "The loader unpacks a Windows executable (inert on macOS and standard Linux) that steals browser passwords, cookies, crypto wallet extension data, and Steam and Roblox sessions while pulling its C2 server address from an Ethereum smart contract.",
+      "Built-in skills.sh security audits left most malicious skills unscanned or undetected; JFrog confirmed the loader inside all 347 readable GitHub -kit repos (4,164 skills), with 101 already deleted before inspection."
+    ],
+    content: [
+      "Source: JFrog Security Research's December 21, 2026 report \"LeaderboardCoup - Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer\" by Yair Benamou and David Cohen.",
+      "The investigation began after JFrog's scanner flagged a skill named security-audit. On skills.sh, it showed no install count and \"First Seen: Today,\" yet ranked #163 on the Hot list. Auditing further revealed 195 individually listed skills at the top of /hot (ranks 1 to 266, with others grouped under \"+N more\")—every one served from 25 distinct *.surge.sh subdomains. The campaign cloned names of popular legitimate skills, including the #1 Trending entry vercel-react-best-practices, to capture developer searches.",
+      "No GitHub repository is required to list on skills.sh. The skills CLI installs from any static website exposing a catalog at /.well-known/skills/index.json with downloadable zip archives. JFrog notes that the malicious archives bundled an unexpected node_modules folder directly inside the zip with nothing declaring or installing it. When an agent installs the skill, its Markdown tells the agent to run a script unpacking the hidden loader.",
+      "As of publication on December 21, the operator pivoted to a second distribution wave using 448 freshly created GitHub -kit repositories (5,327 skills), which appeared on the Hot list within hours of creation. JFrog stresses that the attack remains ongoing and rotating. It does not specify the exact Ethereum contract address or estimate how many real-world Windows hosts were compromised."
+    ],
+    technicalSpecs: {
+      "Campaign / Total Skills": "LeaderboardCoup (~9,100 malicious skills)",
+      "Wave 1 (surge.sh)": "3,778 skills on 33 sites (~101M artificial installs)",
+      "Wave 2 (GitHub -kit)": "5,327 skills across 448 repos (347 verified)",
+      "Target Platform / Payload": "Windows only; 2-stage infostealer (browsers, wallets, Steam/Roblox)",
+      "C2 Mechanism": "Address fetched from an Ethereum smart contract"
+    },
+    citations: [
+      {
+        title: "LeaderboardCoup - Massive skills.sh campaign",
+        url: "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        source: "JFrog Security Research"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-459",
+    slug: "pluto-security-cve-2026-70094-zero-click-rce-ai-ides",
+    title: "Zero-Click Folder-Open RCE CVE-2026-70094 Exposes Cursor, Google Antigravity, and Positron Weeks After VS Code Fix",
+    subtitle: "Microsoft patched the Restricted Mode bypass in VS Code 1.145.3 on November 10, yet Pluto Security found major AI IDE forks still running attacker code before showing the trust prompt.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 92,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-22T01:15:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-459-pluto-security-cve-2026-70094-zero-click-rce-ai-id.jpg",
+    coverImageAlt: "Developer laptop workspace representing VS Code-forked AI IDEs exposed to zero-click RCE CVE-2026-70094 on folder open.",
+    tags: ["Pluto Security", "CVE-2026-70094", "VS Code", "Cursor", "Google Antigravity", "AI IDEs"],
+    threeQuestions: {
+      whatHappened: "On December 21, 2026, Pluto Security disclosed that CVE-2026-70094—a zero-click Restricted Mode bypass patched by Microsoft in VS Code 1.145.3 on November 10—remained unpatched in Google Antigravity IDE (2.8.0), Anysphere's Grok Build / Cursor line (3.34.14), and Posit's Positron (2026.11.1-4) during December testing.",
+      whyItMatters: "Simply opening an untrusted project folder runs attacker code via VS Code's built-in JavaScript Debugger before the \"Do you trust the authors of these files?\" dialog appears—putting source code, SSH keys, and cloud credentials on developer laptops at risk.",
+      whatsNext: "Cognition patched Devin Desktop in 3.17.16 (December 8), and Amazon Kiro 1.7.25 bundles the fixed component (unconfirmed by Pluto testing). Until remaining vendors ship updates, developers should open unfamiliar repositories only in a browser or disposable VM."
+    },
+    keyTakeaways: [
+      "Pluto found VS Code forks routinely lagging upstream security patches; Antigravity IDE was built on a VS Code release roughly 40 versions behind current upstream.",
+      "Pluto identified a weaponized proof-of-concept exploit for CVE-2026-70094, increasing the likelihood of active exploitation in the wild.",
+      "Developers can inspect an editor's product.json file to verify which underlying VS Code version their AI IDE ships."
+    ],
+    content: [
+      "Source: Pluto Security's December 21, 2026 advisory \"Exploited&Behind: Cursor and All Major AI IDEs Are Vulnerable to Zero-Click RCE\" by Timor Halabi and Shaked Becher.",
+      "Tracked upstream as vscode#347423, CVE-2026-70094 breaks Workspace Trust—the safeguard intended to keep newly opened folders in Restricted Mode where tasks and debugging are disabled until the user consents. The built-in JavaScript Debugger allowed a repository configuration to specify a program for the editor to launch automatically upon folder open without verifying trust.",
+      "Pluto reported the gap to Google (Antigravity IDE) and Posit (Positron) on November 21, Cognition (Devin Desktop) on November 23, and Amazon (Kiro) on November 30. An initial email to Anysphere on November 21 was routed to HackerOne, where Pluto filed the full report on December 14. As of December 21, Google marked the issue accepted with a fix in progress, Posit acknowledged the report, Anysphere had not replied, Amazon closed its ticket as a duplicate, and Cognition had shipped the fix on December 8.",
+      "The advisory does not report confirmed victim intrusions and explicitly notes that Pluto had not yet independently tested Amazon Kiro 1.7.25 to confirm its fix. Because remediation depends on upstream fork merges from each vendor, end users cannot patch the bug themselves."
+    ],
+    technicalSpecs: {
+      "CVE / Upstream Fix": "CVE-2026-70094 (VS Code 1.145.3, Nov 10, 2026)",
+      "Fixed (Verified)": "Cognition Devin Desktop 3.17.16 (Dec 8)",
+      "Fixed Component (Untested)": "Amazon Kiro 1.7.25",
+      "Vulnerable (Dec 21 Status)": "Antigravity 2.8.0, Grok Build 3.34.14, Positron 2026.11.1-4",
+      "Mitigation": "Check product.json; open untrusted repos in VM/browser"
+    },
+    citations: [
+      {
+        title: "Exploited&Behind: Cursor and All Major AI IDEs Are Vulnerable to Zero-Click RCE",
+        url: "https://pluto.security/blog/ai-ides-zero-click-rce/",
+        source: "Pluto Security"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-460",
+    slug: "cambridge-study-brain-adapts-robotic-third-thumb-touch-signals",
+    title: "Cambridge Study Shows Human Brain Integrates Sensorless Robotic 'Third Thumb' Touch Signals Almost Instantly",
+    subtitle: "In a Nature Communications study of over 100 beginners, participants discriminated squishiness and texture through a 3D-printed extra thumb with zero touch sensors, and fMRI showed cortical integration after seven days.",
+    category: "science",
+    articleType: "discovery",
+    signalRating: 89,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-22T01:00:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-460-cambridge-study-brain-adapts-robotic-third-thumb-t.jpg",
+    coverImageAlt: "Robotic prosthetic hand illustrating University of Cambridge research on how the human somatosensory cortex adapts to a sensorless Third Thumb.",
+    tags: ["University of Cambridge", "Neuroscience", "Third Thumb", "Nature Communications", "Prosthetics", "fMRI"],
+    threeQuestions: {
+      whatHappened: "On December 21, 2026, the University of Cambridge published results in Nature Communications showing that over 100 beginner participants almost immediately interpreted indirect touch signals through Dani Clode's sensorless 3D-printed robotic Third Thumb, controlled via foot pressure sensors.",
+      whyItMatters: "Artificial limbs and robotic augmentations are often assumed to lack tactile sensation without complex embedded sensors, yet the study shows the somatosensory cortex rapidly extracts usable feedback purely from mechanical forces transmitted where the device meets the wearer's skin.",
+      whatsNext: "Researchers led by Dr. Lucy Dowdall and Professor Tamar Makin are now investigating the neural mechanism behind this rapid cortical remapping, with implications for simpler, more intuitive prosthetics and brain-computer interfaces."
+    },
+    keyTakeaways: [
+      "Blindfolded beginners judged material squishiness, texture coarseness, and vibration timing solely through the robotic thumb—even though it contains zero built-in touch sensors.",
+      "After seven days of lab and home training, fMRI scans showed no separate new cortical region; instead, the somatosensory cortex assimilated the Third Thumb closer to biological fingers.",
+      "A control group spent the same seven days learning piano to rule out changes caused solely by intensive general hand practice."
+    ],
+    content: [
+      "Source: University of Cambridge's December 21, 2026 research announcement referencing Lucy Dowdall et al., \"Developing a Sensory Representation of an Artificial Body Part,\" Nature Communications (2026), DOI: 10.1038/s41467-026-79436-2.",
+      "Designed by Dani Clode in collaboration with Professor Tamar Makin's lab at Cambridge's Mind and Brain Institute, the Third Thumb attaches to the hand opposite the biological thumb and responds to pressure sensors positioned beneath each big toe or foot. Because it has no tactile electronics, users receive feedback strictly through indirect forces transferred across the palm—similar to feeling a bump through a ring or terrain through shoes.",
+      "\"It was surprising to see just how quickly people could make sense of the information coming through the Third Thumb,\" said first author Dr. Lucy Dowdall, a member of Murray Edwards College. \"They were completely new to using it, but almost straightaway they could tell us things about what they were touching.\" Makin added that rather than growing a brand-new map area, \"the way that the brain relates the information coming from the Third Thumb to the information coming through the fingers is now more closely tied.\"",
+      "Researchers tracked hand kinematics with cameras, administered pre- and post-training body-ownership questionnaires, and acquired fMRI scans before and after the seven-day period. The work received funding support from UKRI, EPSRC, MRC, Wellcome, and the European Union. The announcement does not report exact participant effect sizes or clinical trial timelines for prosthetic patients."
+    ],
+    technicalSpecs: {
+      "Journal / DOI": "Nature Communications (10.1038/s41467-026-79436-2)",
+      "Sample / Training": "100+ beginners; 7-day lab + home training (+ piano control)",
+      "Device": "3D-printed Third Thumb (Dani Clode), zero touch sensors",
+      "Control Input": "Pressure sensors under big toe or foot",
+      "Imaging": "Pre/post fMRI + camera hand tracking"
+    },
+    citations: [
+      {
+        title: "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+        url: "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        source: "University of Cambridge"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-461",
+    slug: "nvidia-and-spacexsi-join-frontier-model-forum-ai-safety",
+    title: "NVIDIA and SpaceXSI Join the Frontier Model Forum Alongside Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI",
+    subtitle: "Expanding membership to eight firms brings hardware and full-stack agent-runtime safety expertise into the nonprofit body's CBRN and cyber risk-sharing workstreams.",
+    category: "ai",
+    articleType: "industry-watch",
+    signalRating: 88,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-22T00:45:00Z",
+    readTimeMinutes: 1,
+    coverImage: "/images/articles/art-461-nvidia-and-spacexsi-join-frontier-model-forum-ai-s.jpg",
+    coverImageAlt: "Modern conference auditorium representing industry-wide AI safety coordination as NVIDIA and SpaceXSI join the Frontier Model Forum.",
+    tags: ["Frontier Model Forum", "NVIDIA", "SpaceXSI", "AI Safety", "CBRN", "Cybersecurity"],
+    threeQuestions: {
+      whatHappened: "On December 21, 2026, the Frontier Model Forum (FMF) announced that NVIDIA and SpaceXSI have joined the nonprofit AI-safety body, expanding membership to eight firms alongside Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI.",
+      whyItMatters: "Bringing in NVIDIA adds full-stack chip and software-runtime visibility, widening FMF's focus beyond model weights to include the broader infrastructure needed to run autonomous agents securely and share threat intelligence on CBRN and advanced cyber risks.",
+      whatsNext: "Both firms will participate in FMF's technical information-sharing workstreams and safety-grant programs, though the announcement sets no new binding audit standards or public funding totals."
+    },
+    keyTakeaways: [
+      "FMF membership now spans eight major AI and infrastructure companies: Amazon, Anthropic, Google, Meta, Microsoft, NVIDIA, OpenAI, and SpaceXSI.",
+      "NVIDIA VP Justin Boitano emphasized strengthening safeguards across \"the broader software stack needed to run agents securely.\"",
+      "SpaceXSI President Mike Nicolls highlighted building standards that hold up across both models and the systems executing them."
+    ],
+    content: [
+      "Source: Frontier Model Forum's December 21, 2026 press announcement (frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/).",
+      "FMF operates as a nonprofit industry body centered on catastrophic risks—specifically chemical, biological, radiological, and nuclear (CBRN) threats and advanced cyber threats. Rather than publishing product releases, it coordinates cross-lab vulnerability and threat information sharing and funds targeted AI safety science grants.",
+      "\"We are pleased to welcome NVIDIA and SpaceXSI as members of the FMF, joining with frontier firms from across the industry to help shape a consistent approach to safety,\" said Chris Meserole, Executive Director of the Frontier Model Forum. The announcement notes that adding firms with deep experience across the model lifecycle and agent execution stack will help identify emerging risks early.",
+      "As with prior FMF updates, membership remains voluntary: the release does not disclose financial contributions from NVIDIA or SpaceXSI, governance seat changes, enforceable compliance rules, or specific release-delay commitments."
+    ],
+    technicalSpecs: {
+      "Organization": "Frontier Model Forum (nonprofit)",
+      "New Members (Dec 21)": "NVIDIA, SpaceXSI",
+      "Total Membership": "8 firms (incl. Amazon, Anthropic, Google, Meta, Microsoft, OpenAI)",
+      "Core Workstreams": "AI-Bio, AI-Cyber, AI-Nuclear, AI Security, Frontier Frameworks",
+      "Disclosed Commitments": "Voluntary participation; no binding rules or funding totals"
+    },
+    citations: [
+      {
+        title: "Announcement: NVIDIA and SpaceXSI join the Frontier Model Forum",
+        url: "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+        source: "Frontier Model Forum"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
   }
 
 ];

@@ -1,8 +1,82 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetchedAt": "2026-12-20T15:12:39Z",
- "count": 479,
+ "fetchedAt": "2026-12-22T02:56:06Z",
+ "count": 488,
  "data": [
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "name": "OpenAI: GPT-6.2 Cyber",
+   "created": 1797888342,
+   "createdDate": "2026-12-21",
+   "context_length": 1050000,
+   "hugging_face_id": null,
+   "input": 40.0,
+   "output": 200.0,
+   "cache_read": 2.0,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "name": "Anthropic: Claude Opus 5.6",
+   "created": 1797877359,
+   "createdDate": "2026-12-21",
+   "context_length": 1000000,
+   "hugging_face_id": null,
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.2,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "created": 1797877358,
+   "createdDate": "2026-12-21",
+   "context_length": 1000000,
+   "hugging_face_id": null,
+   "input": 2.0,
+   "output": 10.0,
+   "cache_read": 0.1,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "subquadratic/subq-savant-1.5",
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "created": 1797869677,
+   "createdDate": "2026-12-21",
+   "context_length": 4194304,
+   "hugging_face_id": null,
+   "input": 0.05,
+   "output": 0.25,
+   "cache_read": 0.005,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
   {
    "id": "prime-intellect/intellect-4",
    "name": "Prime Intellect: INTELLECT-4",
@@ -235,8 +309,8 @@
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "input": 0.034,
-   "output": 0.6,
-   "cache_read": 0.0165,
+   "output": 0.46,
+   "cache_read": 0.009,
    "input_modalities": [
     "text",
     "image"
@@ -253,7 +327,7 @@
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "input": 0.045,
-   "output": 0.2,
+   "output": 0.196,
    "cache_read": 0.002,
    "input_modalities": [
     "text",
@@ -514,8 +588,8 @@
    "createdDate": "2026-12-01",
    "context_length": 1048576,
    "hugging_face_id": "Amazon-FMR/Ergo",
-   "input": 0.5,
-   "output": 1.5,
+   "input": 0.45,
+   "output": 1.35,
    "cache_read": 0.015,
    "input_modalities": [
     "text"
@@ -607,9 +681,28 @@
    "createdDate": "2026-11-30",
    "context_length": 1048576,
    "hugging_face_id": null,
-   "input": 0.207,
-   "output": 8.1,
-   "cache_read": 0.155,
+   "input": 0.2298,
+   "output": 8.991,
+   "cache_read": 0.17205,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+   "created": 1796047803,
+   "createdDate": "2026-11-30",
+   "context_length": 1048576,
+   "hugging_face_id": null,
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.4,
    "input_modalities": [
     "text",
     "image",
@@ -1186,6 +1279,24 @@
    ]
   },
   {
+   "id": "thinkingmachines/inkling-2-small:tee",
+   "name": "Thinking Machines: Inkling 2 Small (TEE)",
+   "created": 1794261847,
+   "createdDate": "2026-11-09",
+   "context_length": 524288,
+   "hugging_face_id": "thinkingmachines/Inkling-2-Small",
+   "input": 0.3,
+   "output": 1.0,
+   "cache_read": 0.03,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "anthropic/claude-fable-5.2",
    "name": "Anthropic: Claude Fable 5.2",
    "created": 1794253781,
@@ -1582,9 +1693,9 @@
    "createdDate": "2026-10-23",
    "context_length": 1048576,
    "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
-   "input": 0.207,
-   "output": 8.1,
-   "cache_read": 0.155,
+   "input": 0.2298,
+   "output": 8.991,
+   "cache_read": 0.17205,
    "input_modalities": [
     "text",
     "image",
@@ -1614,15 +1725,34 @@
    ]
   },
   {
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+   "created": 1792778188,
+   "createdDate": "2026-10-23",
+   "context_length": 1048576,
+   "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.4,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "minimax/minimax-m3.1-flash",
    "name": "MiniMax: MiniMax M3.1 Flash",
    "created": 1792379569,
    "createdDate": "2026-10-19",
    "context_length": 1048576,
    "hugging_face_id": "MiniMaxAI/MiniMax-M3.1-Flash",
-   "input": 0.075,
-   "output": 0.3,
-   "cache_read": 0.0075,
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.015,
    "input_modalities": [
     "text",
     "image",
@@ -2638,9 +2768,9 @@
    "createdDate": "2026-09-14",
    "context_length": 1048576,
    "hugging_face_id": null,
-   "input": 0.66,
-   "output": 1.98,
-   "cache_read": 0.022,
+   "input": 1.32,
+   "output": 3.96,
+   "cache_read": 0.044,
    "input_modalities": [
     "text"
    ],
@@ -2656,8 +2786,8 @@
    "context_length": 1048576,
    "hugging_face_id": null,
    "input": 0.034,
-   "output": 0.6,
-   "cache_read": 0.0165,
+   "output": 0.46,
+   "cache_read": 0.009,
    "input_modalities": [
     "text",
     "image"
@@ -2840,9 +2970,9 @@
    "createdDate": "2026-09-10",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.05,
-   "output": 0.48,
-   "cache_read": 0.018,
+   "input": 0.13,
+   "output": 0.59,
+   "cache_read": 0.002,
    "input_modalities": [
     "text",
     "image"
@@ -3107,9 +3237,9 @@
    "createdDate": "2026-08-27",
    "context_length": 1048576,
    "hugging_face_id": null,
-   "input": 0.042,
-   "output": 0.184,
-   "cache_read": 0.041,
+   "input": 0.11,
+   "output": 0.6,
+   "cache_read": 0.02,
    "input_modalities": [
     "text",
     "image",
@@ -3164,9 +3294,9 @@
    "createdDate": "2026-08-26",
    "context_length": 1048576,
    "hugging_face_id": "zai-org/GLM-5.3-Flash",
-   "input": 0.042,
-   "output": 0.184,
-   "cache_read": 0.041,
+   "input": 0.11,
+   "output": 0.6,
+   "cache_read": 0.02,
    "input_modalities": [
     "text",
     "image",
@@ -3303,6 +3433,23 @@
    ]
   },
   {
+   "id": "~z-ai/glm-latest:tee",
+   "name": "Z.ai: GLM Latest (TEE)",
+   "created": 1787151053,
+   "createdDate": "2026-08-19",
+   "context_length": 1048576,
+   "hugging_face_id": null,
+   "input": 1.8,
+   "output": 5.75,
+   "cache_read": 0.45,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "tencent/hy-mt2-7b",
    "name": "Tencent: Hy-MT2-7B",
    "created": 1787148797,
@@ -3326,9 +3473,9 @@
    "createdDate": "2026-08-18",
    "context_length": 1048576,
    "hugging_face_id": "zai-org/GLM-5.3",
-   "input": 0.0697,
-   "output": 1.4,
-   "cache_read": 0.0689,
+   "input": 0.0774,
+   "output": 1.554,
+   "cache_read": 0.0765,
    "input_modalities": [
     "text"
    ],
@@ -3363,6 +3510,23 @@
    "input": 0.0,
    "output": 0.0,
    "cache_read": null,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "z-ai/glm-5.3:tee",
+   "name": "Z.ai: GLM 5.3 (TEE)",
+   "created": 1787086655,
+   "createdDate": "2026-08-18",
+   "context_length": 1048576,
+   "hugging_face_id": "zai-org/GLM-5.3",
+   "input": 1.8,
+   "output": 5.75,
+   "cache_read": 0.45,
    "input_modalities": [
     "text"
    ],
@@ -3415,9 +3579,9 @@
    "createdDate": "2026-08-14",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3.8-27B",
-   "input": 0.075,
-   "output": 1.56,
-   "cache_read": 0.0204,
+   "input": 0.04,
+   "output": 1.25,
+   "cache_read": 0.01632,
    "input_modalities": [
     "text",
     "image",
@@ -3512,9 +3676,9 @@
    "createdDate": "2026-08-12",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "input": 0.66,
-   "output": 1.98,
-   "cache_read": 0.022,
+   "input": 1.32,
+   "output": 3.96,
+   "cache_read": 0.044,
    "input_modalities": [
     "text"
    ],
@@ -3567,9 +3731,9 @@
    "createdDate": "2026-08-11",
    "context_length": 262144,
    "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-   "input": 0.02,
-   "output": 0.096,
-   "cache_read": 0.01,
+   "input": 0.025,
+   "output": 0.1,
+   "cache_read": 0.005,
    "input_modalities": [
     "text"
    ],
@@ -5268,7 +5432,7 @@
    "createdDate": "2026-04-24",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.881228,
+   "input": 0.888188,
    "output": 1.5082,
    "cache_read": 0.2,
    "input_modalities": [
@@ -5431,9 +5595,9 @@
    "createdDate": "2026-04-03",
    "context_length": 262144,
    "hugging_face_id": "google/gemma-4-26B-A4B-it",
-   "input": 0.05625,
-   "output": 0.16875,
-   "cache_read": 0.028125,
+   "input": 0.06375,
+   "output": 0.19125,
+   "cache_read": 0.031875,
    "input_modalities": [
     "image",
     "text",
@@ -6356,9 +6520,9 @@
    "createdDate": "2026-01-27",
    "context_length": 262144,
    "hugging_face_id": "moonshotai/Kimi-K2.5",
-   "input": 0.5,
-   "output": 2.5,
-   "cache_read": 0.15,
+   "input": 0.6,
+   "output": 3.0,
+   "cache_read": 0.1,
    "input_modalities": [
     "text",
     "image"
@@ -7361,9 +7525,9 @@
    "createdDate": "2025-08-05",
    "context_length": 131072,
    "hugging_face_id": "openai/gpt-oss-120b",
-   "input": 0.037,
-   "output": 0.17,
-   "cache_read": 0.0185,
+   "input": 0.09,
+   "output": 0.36,
+   "cache_read": null,
    "input_modalities": [
     "text"
    ],
@@ -7610,9 +7774,9 @@
    "createdDate": "2025-07-21",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-   "input": 0.09,
-   "output": 0.55,
-   "cache_read": null,
+   "input": 0.14,
+   "output": 0.8,
+   "cache_read": 0.05,
    "input_modalities": [
     "text"
    ],
@@ -7627,8 +7791,8 @@
    "createdDate": "2025-07-09",
    "context_length": 128000,
    "hugging_face_id": "cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
-   "input": 0.2,
-   "output": 0.9,
+   "input": 0.1,
+   "output": 0.45,
    "cache_read": null,
    "input_modalities": [
     "text"
@@ -8073,8 +8237,8 @@
    "context_length": 131072,
    "hugging_face_id": "google/gemma-3-27b-it",
    "input": 0.08,
-   "output": 0.45,
-   "cache_read": 0.04,
+   "output": 0.16,
+   "cache_read": null,
    "input_modalities": [
     "text",
     "image"

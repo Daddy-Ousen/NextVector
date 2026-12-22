@@ -1,9 +1,9 @@
 {
  "source": "https://artificialanalysis.ai/api/v2/language/models/free",
- "fetchedAt": "2026-12-20T15:12:39Z",
+ "fetchedAt": "2026-12-22T02:58:27Z",
  "indexVersion": 5.1,
  "note": "Only rows used by curated_models.json. Data: Artificial Analysis, https://artificialanalysis.ai",
- "count": 340,
+ "count": 350,
  "data": [
   {
    "id": "0097ebf5-124f-42f6-9463-33b00e711f03",
@@ -414,6 +414,18 @@
    "agentic": null
   },
   {
+   "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+   "slug": "claude-sonnet-5-6-low",
+   "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 46,
+   "engineering": 51,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "16c5b637-8bce-4252-81f2-1b87a36a4e4c",
    "slug": "o3",
    "name": "o3",
@@ -506,6 +518,18 @@
    "releaseDate": "2025-07-28",
    "intelligence": null,
    "engineering": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+   "slug": "claude-opus-5-6-medium",
+   "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 59,
+   "engineering": 64,
    "coding": null,
    "agentic": null
   },
@@ -894,6 +918,18 @@
    "agentic": null
   },
   {
+   "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+   "slug": "claude-sonnet-5-6",
+   "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 59,
+   "engineering": 63,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "34fc646a-0174-470e-9e62-d8df452210b3",
    "slug": "mistral-large-4-preview",
    "name": "Mistral Large 4 Preview",
@@ -1182,6 +1218,18 @@
    "agentic": null
   },
   {
+   "id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
+   "slug": "claude-sonnet-5-6-xhigh",
+   "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 57,
+   "engineering": 61,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "48e50f00-1fd1-4acc-b337-61078aa341e6",
    "slug": "gpt-5",
    "name": "GPT-5 (High)",
@@ -1278,6 +1326,18 @@
    "agentic": null
   },
   {
+   "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
+   "slug": "claude-sonnet-5-6-high",
+   "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 54,
+   "engineering": 59,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "5016ea75-7b0e-4737-a7e6-1062c6d90fd4",
    "slug": "gemini-3-5-flash-medium",
    "name": "Gemini 3.5 Flash (Medium)",
@@ -1370,6 +1430,18 @@
    "releaseDate": "2026-02-05",
    "intelligence": null,
    "engineering": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
+   "slug": "claude-opus-5-6-xhigh",
+   "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 62,
+   "engineering": 67,
    "coding": null,
    "agentic": null
   },
@@ -1604,7 +1676,7 @@
   {
    "id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
    "slug": "kimi-k3-1-pro",
-   "name": "Kimi K3.1 Pro",
+   "name": "Kimi K3.1 Pro (Max)",
    "creator": "Kimi",
    "creatorSlug": null,
    "releaseDate": "2026-10-23",
@@ -1814,6 +1886,18 @@
    "releaseDate": "2026-09-10",
    "intelligence": null,
    "engineering": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "73d020ae-d00f-4285-b185-d163d464b33c",
+   "slug": "subq-savant-1-5",
+   "name": "SubQ Savant 1.5",
+   "creator": "Subquadratic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 37,
+   "engineering": 40,
    "coding": null,
    "agentic": null
   },
@@ -2286,6 +2370,18 @@
    "agentic": null
   },
   {
+   "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
+   "slug": "claude-opus-5-6-high",
+   "name": "Claude Opus 5.6 (High, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 61,
+   "engineering": 66,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
    "slug": "gemini-4-carbon",
    "name": "Gemini 4 Carbon (High)",
@@ -2442,18 +2538,6 @@
    "agentic": null
   },
   {
-   "id": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
-   "slug": "qwen3-8-flash-next",
-   "name": "Qwen3.8-Flash-Next",
-   "creator": "Alibaba",
-   "creatorSlug": null,
-   "releaseDate": "2026-08-26",
-   "intelligence": null,
-   "engineering": null,
-   "coding": null,
-   "agentic": null
-  },
-  {
    "id": "9b166bf3-42db-4f63-8338-1c4a1244ffe8",
    "slug": "claude-fable-5-1-xhigh",
    "name": "Claude Fable 5.1 (Xhigh, Default Fallback)",
@@ -2526,6 +2610,18 @@
    "agentic": null
   },
   {
+   "id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+   "slug": "claude-opus-5-6",
+   "name": "Claude Opus 5.6 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 65,
+   "engineering": 69,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "a2e51d62-ea4e-4f15-8be0-be9dc1fb489d",
    "slug": "gpt-6-1-sol-medium",
    "name": "GPT-6.1 Sol (Medium)",
@@ -2546,6 +2642,18 @@
    "releaseDate": "2026-09-03",
    "intelligence": null,
    "engineering": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "a4420f12-6102-455f-a699-d3fd4487be86",
+   "slug": "claude-opus-5-6-low",
+   "name": "Claude Opus 5.6 (Low, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 59,
+   "engineering": 64,
    "coding": null,
    "agentic": null
   },
@@ -2870,6 +2978,18 @@
    "releaseDate": "2026-01-27",
    "intelligence": null,
    "engineering": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+   "slug": "claude-sonnet-5-6-medium",
+   "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+   "creator": "Anthropic",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 49,
+   "engineering": 54,
    "coding": null,
    "agentic": null
   },

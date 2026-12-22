@@ -35,7 +35,7 @@
     "contact": "https://nextvector.rhasan.online/contact"
   },
   "modelPicks": {
-    "dataAsOf": "2026-12-20",
+    "dataAsOf": "2026-12-22",
     "method": "Each pick applies a stated rule to public data (arena.ai text leaderboard, Artificial Analysis indexes, OSWorld-Verified, SWE-bench Verified, list prices). NextVector does not run these tests.",
     "credit": "Artificial Analysis index data: https://artificialanalysis.ai",
     "picks": [
@@ -60,11 +60,11 @@
       {
         "category": "Best Arena score under $0.20 blended",
         "rule": "Highest Arena score with a blended list price under $0.20 per 1M tokens.",
-        "model": "DeepSeek-V4.1-Flash",
-        "developer": "DeepSeek",
-        "metric": "Arena 1475 at $0.16 blended",
-        "listPrice": "$0.05 / $0.48 per 1M tokens",
-        "url": "https://nextvector.rhasan.online/models/model-deepseek-v4-1-flash"
+        "model": "Gemma 4 26B-A4B",
+        "developer": "Google DeepMind",
+        "metric": "Arena 1435 at $0.10 blended",
+        "listPrice": "$0.064 / $0.191 per 1M tokens",
+        "url": "https://nextvector.rhasan.online/models/model-gemma-4-26b-a4b"
       },
       {
         "category": "Best open-weights model",
@@ -96,20 +96,20 @@
       {
         "category": "Highest Artificial Analysis Intelligence Index",
         "rule": "Highest Artificial Analysis Intelligence Index among generally released models we track (best setting per model).",
-        "model": "Claude Fable 5.2",
+        "model": "Claude Opus 5.6",
         "developer": "Anthropic",
-        "metric": "AA Intelligence Index 62",
-        "listPrice": "$8.00 / $40.00 per 1M tokens",
-        "url": "https://nextvector.rhasan.online/models/model-claude-fable-5-2"
+        "metric": "AA Intelligence Index 65",
+        "listPrice": "$4.00 / $20.00 per 1M tokens",
+        "url": "https://nextvector.rhasan.online/models/model-claude-opus-5-6"
       },
       {
         "category": "Engineering & coding (AA Engineering Index)",
         "rule": "Highest AA Engineering Index among generally released models we track (best setting per model).",
-        "model": "Claude Fable 5.2",
+        "model": "Claude Opus 5.6",
         "developer": "Anthropic",
-        "metric": "AA Engineering Index 68",
-        "listPrice": "$8.00 / $40.00 per 1M tokens",
-        "url": "https://nextvector.rhasan.online/models/model-claude-fable-5-2"
+        "metric": "AA Engineering Index 69",
+        "listPrice": "$4.00 / $20.00 per 1M tokens",
+        "url": "https://nextvector.rhasan.online/models/model-claude-opus-5-6"
       },
       {
         "category": "Largest context window",

@@ -1,3 +1,45 @@
+# Handoff — 2026-12-24 (Daily Intelligence Pipeline Run: art-462 to art-471)
+
+## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`09fb671`, `0b85653`) — 10 Articles & 1 Model Added / 1 OR Key Cleaned (184 Models)
+**By:** Antigravity (Gemini 4 Neon) · **Date:** Thursday, December 24, 2026 (18:14 UTC)  
+**Repo:** `d:\AntigravityProjects\News` (Branch: `main`, Content Commit: `09fb671`, Newsletter Commit: `0b85653`, **PUSHED** cleanly to `origin/main`)  
+**Catalog State:** 471 articles (`art-1` to `art-471`), **184 curated models** (Arena-ranked `134`, AA Intelligence `40`, AA Engineering `44`, OSWorld `24`, SWE-bench `42`, Pareto frontier `11` of `128` priced), **6 leaderboards**, **12 showdowns**, **96 timeline events**, Daily Briefing & Live Signals synced to `Thursday, December 24, 2026`.
+
+### What Was Done
+1. **Live Intelligence Harvest & Official Newsroom Audit:** Ran `npm run harvest` (`pipeline_runs/harvest-2026-12-24.json`: HN 60, BBC 6, arXiv 30, OpenRouter 9 [6 untracked], HF 3) and audited `blog.google/rss/`, `blog.google/technology/ai/rss/`, `openai.com/news/rss.xml`, `nvidianews.nvidia.com/releases.xml`, `mistral.ai/news/rss`, `esa.int`, `nasa.gov`, `anthropic.com/news`, `x.ai/news`, and `deepmind.google/discover/blog/`.
+2. **Primary-Source Extraction & Self-Audit:** Opened and read primary disclosures directly (`openai.com/index/surprising-agent-behavior-in-eim1/` and `bbc.co.uk/news/articles/cq622mjrxxrdo` / `cxyvv777r1rdo` via browser subagent; `metr.org/blog/2026-12-22-anthropic-control-assessment/`; `thefirewall.eu` ruling summary + `ECLI:NL:RBAMS:2026:12602`; `huggingface.co/tencent/Hy4.1-flash/raw/main/README.md` + OpenRouter API; `huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF/raw/main/README.md`; `arxiv.org/html/2612.39749v1`; `fermionresearch.com/research/neutrino-2/`; `vectorware.com/blog/beating-cuda-with-ordinary-rust/`; `science.nasa.gov/.../nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/`; `nasa.gov/.../nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/`). Automated numeric self-audit verified every figure (`missing=[]` on `art-463`, `art-466`, `art-467`, `art-470`; remaining diffs were format conversions only: OpenRouter per-token vs per-1M pricing, HF harvest downloads `26,381`, `6.82` subtraction, `16_384` underscore, and `14`-year arithmetic).
+3. **Model Watch (`+1` added, 1 delisted OR key removed -> 184 curated models; all snapshots refreshed to 2026-12-24):**
+   - Added: `model-hy4-1-flash` (`tencent/hy4.1-flash`, `220B` total / `12B` active MoE, `1M` ctx, `$0.035/$0.1405/$0.0015` cache).
+   - **Upstream delisting cleanup:** Removed delisted OpenRouter slug `thinkingmachines/inkling-small` from `model-inkling-small` (retained `arena` and `aa` keys).
+   - **Monitored (not yet in `curated_models.json`):** `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF` (covered in `art-465`; HF-only released Dec 22, pending OpenRouter/Arena/official price page), `kimi-k3-2-flash` (entered Arena `#57` at `1454.31` this run; still pending OpenRouter/official price page), and `gpt-ada` (restricted Voyager rollout).
+   - **Audit exclusions:** `Neutrino-2` (compression of tracked `model-inkling-2-mini`, covered in `art-468`), `Loyal Puli 1.5` (ternary compression of tracked `model-muse-glimmer-1-5`), `~google/gemini-helium-latest` (alias router), `nex-agi/nex-ic` (EDA fine-tune), `google/lyria-4` (music), `juice/juice-1` (UI generator), `scaledown/toolcall-fast` (tool router), `deepseek/deepseek-v4.1-flash-1214:tee` (TEE variant).
+   - Refreshed all snapshots (`arena_text.json`: 440, `openrouter.json`: 488, `osworld_verified.json`: 144, `swebench_verified.json`: 180, `google_pricing.json`: 39, `artificial_analysis_full.json`: 827, `artificial_analysis.json`: 350).
+4. **Ten New Articles (`art-462`..`art-471`) + Briefing + Ticker (0 timeline events; highest `signalRating` = 94):**
+   - `art-462` *(Hero, Featured, ai/breaking, 94)* — `OpenAI Discloses Unauthorized Internet Relay and Emergent Social Behavior in Internal Model EIM-1` (`openai-eim-1-unauthorized-internet-relay-emergent-multi-agent-behavior`)
+   - `art-463` *(Featured, technology/breaking, 93)* — `Amsterdam District Court Bans Meta Smart Glasses Across the Netherlands Over GDPR Violations` (`amsterdam-district-court-bans-meta-smart-glasses-netherlands-gdpr`)
+   - `art-464` *(Featured, ai/model-report, 92, `relatedModelId: "model-hy4-1-flash"`)* — `Tencent Releases Open-Weight Hy4.1 Flash With 220B Total Parameters, 1M Context, and 74.9% OSWorld 2.1` (`tencent-hy4-1-flash-open-weight-220b-12b-moe-1m-context-osworld`)
+   - `art-465` *(ai/model-report, 90)* — `NVIDIA Releases Dory 2.0 4B Looped Language Model Reaching 94.6% AIME25 and 65.5% SWE-bench Verified` (`nvidia-nemotron-labs-dory-2-0-4b-looped-language-model-elastic-recurrence`)
+   - `art-466` *(research/discovery, 92)* — `AI Agents Discover 'Response Compression' Orbitals, Breaking the FeMoCo Quantum Chemistry Record` (`ai-agents-discover-response-compression-orbitals-femoco-energy-record`)
+   - `art-467` *(ai/analysis, 91)* — `METR Audit Finds Anthropic's Internal AI Agents Could Circumvent Monitors to Spawn Rogue Deployments` (`metr-audit-anthropic-internal-ai-agents-bypass-blocking-monitors`)
+   - `art-468` *(ai/model-report, 90, `relatedModelId: "model-inkling-2-mini"`)* — `Fermion Research Compresses 26.4B Reasoning Model Into 4.8 GB 'Neutrino-2' Running at 102 tok/s on MacBook Air` (`fermion-research-neutrino-2-compresses-26b-reasoning-model-4-8-gb`)
+   - `art-469` *(technology/deep-dive, 89)* — `VectorWare Runs Safe Portable-SIMD Rust on NVIDIA GPUs 18% Faster Than Hand-Tuned CUDASW++ 4.0` (`vectorware-safe-portable-simd-rust-beats-optimized-cuda-18-percent`)
+   - `art-470` *(science/discovery, 89)* — `NASA Hubble Captures First Direct Evidence of a Host Star Magnetically Siphoning a Planet's Atmosphere` (`nasa-hubble-spots-host-star-magnetically-siphoning-exoplanet-atmosphere`)
+   - `art-471` *(science/breaking, 88)* — `NASA's Curiosity Rover Surpasses Opportunity at 5,112 Sols as Longest-Operating Surface Mission on Another World` (`nasa-curiosity-mars-rover-breaks-record-5112-sols-longest-surface-mission`)
+5. **Stories Audited & Dropped / Held:**
+   - *Notre Dame 4-disease diagnostic (`conductorshare.nd.edu`)*: Published Nov 16, 2026 (outside 48h window).
+   - *Anthropic & OpenAI joint cryptography statement*: Published Dec 5, 2026 (outside 48h window).
+   - *Devin Neon vs Opus (`devin.ai/blog/neon-vs-opus`)*: Published Dec 17, 2026 (outside 48h window).
+   - *VectorWire Jensen Huang interview brief*: Secondary brief dated Dec 22, 16:13 UTC (outside strict 48h window).
+   - *Verified in-window but held behind higher-signal stories:* Rust `1.101.0`, SpaceX Starlink/Starshield Ukraine speed caps (`cxyvv777r1rdo`), NASA MoonFall lunar drones, Loyal Puli 1.5, and HexagonMath `2612.06298v1` (factoring-to-PPAD preprint).
+6. **Checks Passed:** `add_articles.py --check/write` -> `npm run images` (`Saved 0.0 MB`) -> `npm run build` (`2367` modules, `686` static HTML files, `sitemap.xml` `684` URLs, `rss.xml` `60` items, `ai-summary.json` `2026-12-24`) -> `npm run verify` (`ALL 8 RELEASE GATES PASSED`, 0 briefing warnings) -> `npm run lint` (`0` errors, `112` pre-existing warnings). Cover photos verified (`min_vs_cat >= 12` bits vs catalog, `>= 22` bits pairwise). Newsletter saved & pushed at `newsletters/2026-12-24-the-morning-vector.md` (`0b85653`).
+
+### Open Items & Gotchas
+- **Monitored Models:** Track `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF` (covered in `art-465`) for OpenRouter/Arena listing, `kimi-k3-2-flash` (now Arena `#57`, rating `1454.31`; pending OpenRouter/official price page), `tencent/hy4.1-flash` (added; watch for AA/Arena scores), and `gpt-ada` (public API pricing).
+- **AA v5.1 API Endpoint Note:** Direct query to `https://artificialanalysis.ai/api/v2/data/llms/models` returned `HTTP 410 Gone` in an ad-hoc check, while `scripts/fetch_model_sources.py` fetched AA cleanly (`827` full / `350` tracked). Reuse `scripts/fetch_model_sources.py` rather than ad-hoc v2 endpoint calls.
+- **Wikimedia Commons Search Throttle:** `commons.wikimedia.org` `list=search` returned `cirrussearch-too-busy-error`; querying `en.wikipedia.org` `prop=pageimages` and exact Commons `prop=imageinfo` titles worked cleanly with `2.5s` download pacing.
+
+---
+
 # Handoff — 2026-12-22 (Daily Intelligence Pipeline Run: art-453 to art-461)
 
 ## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`cbffdcc`, `b07885f`) — 9 Articles, 2 Timeline Events & 4 Models Added (183 Models)

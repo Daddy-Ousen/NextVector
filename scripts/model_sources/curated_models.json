@@ -189,6 +189,7 @@
     {"id": "model-minimax-m2", "name": "MiniMax M2", "dev": "MiniMax", "arena": "minimax-m2", "swe": "MiniMax M2", "params": "230B total, 10B active (MoE)", "paramsSrc": "https://huggingface.co/MiniMaxAI/MiniMax-M2", "aa": ["minimax-m2"]},
 
     {"id": "model-hy4", "released": "2026-11-06", "name": "Hy4", "dev": "Tencent Hunyuan", "or": "tencent/hy4", "aliases": ["model-hy4-preview"], "params": "770B total, 49B active (MoE)", "paramsSrc": "https://huggingface.co/tencent/Hy4-base", "link": "https://hy.tencent.ai/research/hy4", "aa": ["tencent-hy4"]},
+    {"id": "model-hy4-1-flash", "released": "2026-12-22", "name": "Hy4.1 Flash", "dev": "Tencent Hunyuan", "or": "tencent/hy4.1-flash", "params": "220B total, 12B active (MoE)", "paramsSrc": "https://huggingface.co/tencent/Hy4.1-flash", "link": "https://huggingface.co/tencent/Hy4.1-flash"},
     {"id": "model-hy4-flash", "released": "2026-11-16", "name": "Hy4 Flash", "dev": "Tencent Hunyuan", "or": "tencent/hy4-flash", "params": "220B total, 12B active (MoE)", "paramsSrc": "https://huggingface.co/tencent/Hy4-flash", "link": "https://tencent.ai/blog/hy4-flash"},
     {"id": "model-hy3", "name": "Hy3", "dev": "Tencent Hunyuan", "arena": "hy3", "aa": ["hy3", "hy3-non-reasoning"]},
     {"id": "model-seed-2-0-pro", "name": "Seed 2.0 Pro", "dev": "ByteDance", "arena": "dola-seed-2.0-pro"},
@@ -206,7 +207,7 @@
     {"id": "model-inkling-2-small", "released": "2026-11-05", "name": "Inkling 2 Small", "dev": "Thinking Machines Lab", "arena": "Inkling 2 Small", "or": "thinkingmachines/inkling-2-small", "aa": ["inkling-2-small"]},
     {"id": "model-inkling-2-mini", "released": "2026-11-20", "name": "Inkling 2 Mini", "dev": "Thinking Machines Lab", "arena": "Inkling 2 Mini", "or": "thinkingmachines/inkling-2-mini", "aa": ["inkling-2-mini"]},
     {"id": "model-inkling", "name": "Inkling", "dev": "Thinking Machines Lab", "arena": "inkling", "or": "thinkingmachines/inkling", "aa": ["inkling"]},
-    {"id": "model-inkling-small", "name": "Inkling Small", "dev": "Thinking Machines Lab", "arena": "Inkling Small", "or": "thinkingmachines/inkling-small", "aa": ["inkling-small"]},
+    {"id": "model-inkling-small", "name": "Inkling Small", "dev": "Thinking Machines Lab", "arena": "Inkling Small", "aa": ["inkling-small"]},
     {"id": "model-step-5", "released": "2026-11-30", "name": "Step 5", "dev": "StepFun", "or": "stepfun/step-5", "aa": ["step-5"]},
     {"id": "model-step-5-preview", "name": "Step 5 Preview", "dev": "StepFun", "arena": "Step 5 Preview", "aa": ["step-5-preview"]},
     {"id": "model-step-3-5-flash", "name": "Step-3.5-Flash", "dev": "StepFun", "arena": "step-3.5-flash", "aa": ["step-3-5-flash"]},

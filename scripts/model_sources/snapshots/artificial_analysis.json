@@ -1,6 +1,6 @@
 {
  "source": "https://artificialanalysis.ai/api/v2/language/models/free",
- "fetchedAt": "2026-12-22T02:58:27Z",
+ "fetchedAt": "2026-12-24T18:09:36Z",
  "indexVersion": 5.1,
  "note": "Only rows used by curated_models.json. Data: Artificial Analysis, https://artificialanalysis.ai",
  "count": 350,
@@ -49,7 +49,7 @@
    "creatorSlug": null,
    "releaseDate": "2026-12-03",
    "intelligence": 43,
-   "engineering": 46,
+   "engineering": 47,
    "coding": null,
    "agentic": null
   },
@@ -444,7 +444,7 @@
    "creator": "StepFun",
    "creatorSlug": null,
    "releaseDate": "2026-11-30",
-   "intelligence": 36,
+   "intelligence": 37,
    "engineering": 43,
    "coding": null,
    "agentic": null
@@ -744,7 +744,7 @@
    "creator": "SpaceXAI",
    "creatorSlug": null,
    "releaseDate": "2026-09-21",
-   "intelligence": 33,
+   "intelligence": 34,
    "engineering": 39,
    "coding": null,
    "agentic": null
@@ -925,7 +925,7 @@
    "creatorSlug": null,
    "releaseDate": "2026-12-21",
    "intelligence": 59,
-   "engineering": 63,
+   "engineering": 64,
    "coding": null,
    "agentic": null
   },
@@ -996,7 +996,7 @@
    "creator": "Meta",
    "creatorSlug": null,
    "releaseDate": "2026-10-12",
-   "intelligence": 36,
+   "intelligence": 37,
    "engineering": 42,
    "coding": null,
    "agentic": null
@@ -1080,8 +1080,8 @@
    "creator": "OpenAI",
    "creatorSlug": null,
    "releaseDate": "2026-12-11",
-   "intelligence": null,
-   "engineering": null,
+   "intelligence": 61,
+   "engineering": 63,
    "coding": null,
    "agentic": null
   },
@@ -1368,7 +1368,7 @@
    "creator": "Mistral",
    "creatorSlug": null,
    "releaseDate": "2026-12-17",
-   "intelligence": 33,
+   "intelligence": 34,
    "engineering": 38,
    "coding": null,
    "agentic": null
@@ -1513,7 +1513,7 @@
    "creatorSlug": null,
    "releaseDate": "2026-11-09",
    "intelligence": 62,
-   "engineering": 68,
+   "engineering": 69,
    "coding": null,
    "agentic": null
   },
@@ -1896,7 +1896,7 @@
    "creator": "Subquadratic",
    "creatorSlug": null,
    "releaseDate": "2026-12-21",
-   "intelligence": 37,
+   "intelligence": 38,
    "engineering": 40,
    "coding": null,
    "agentic": null
@@ -1944,7 +1944,7 @@
    "creator": "InclusionAI",
    "creatorSlug": null,
    "releaseDate": "2026-12-05",
-   "intelligence": 29,
+   "intelligence": 30,
    "engineering": 34,
    "coding": null,
    "agentic": null
@@ -2077,7 +2077,7 @@
    "creatorSlug": null,
    "releaseDate": "2026-11-18",
    "intelligence": 59,
-   "engineering": 63,
+   "engineering": 64,
    "coding": null,
    "agentic": null
   },
@@ -2148,8 +2148,8 @@
    "creator": "DeepSeek",
    "creatorSlug": null,
    "releaseDate": "2026-12-14",
-   "intelligence": 38,
-   "engineering": 41,
+   "intelligence": 40,
+   "engineering": 42,
    "coding": null,
    "agentic": null
   },
@@ -2617,7 +2617,7 @@
    "creatorSlug": null,
    "releaseDate": "2026-12-21",
    "intelligence": 65,
-   "engineering": 69,
+   "engineering": 70,
    "coding": null,
    "agentic": null
   },
@@ -2821,7 +2821,7 @@
    "creatorSlug": null,
    "releaseDate": "2026-10-26",
    "intelligence": 47,
-   "engineering": 49,
+   "engineering": 50,
    "coding": null,
    "agentic": null
   },
@@ -3612,8 +3612,8 @@
    "creator": "Google",
    "creatorSlug": null,
    "releaseDate": "2026-11-12",
-   "intelligence": 50,
-   "engineering": 55,
+   "intelligence": 51,
+   "engineering": 56,
    "coding": null,
    "agentic": null
   },
@@ -3829,7 +3829,7 @@
    "creatorSlug": null,
    "releaseDate": "2026-12-18",
    "intelligence": 55,
-   "engineering": 59,
+   "engineering": 60,
    "coding": null,
    "agentic": null
   },
@@ -3960,7 +3960,7 @@
    "creator": "MiniMax",
    "creatorSlug": null,
    "releaseDate": "2026-12-03",
-   "intelligence": 37,
+   "intelligence": 38,
    "engineering": 40,
    "coding": null,
    "agentic": null

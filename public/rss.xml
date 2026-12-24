@@ -5,13 +5,103 @@
     <link>https://nextvector.rhasan.online</link>
     <description>Real-time AI news, sourced model benchmarks and prices, arena.ai rankings, model showdowns, and high-signal research.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:45:00 +0000</lastBuildDate>
     <atom:link href="https://nextvector.rhasan.online/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://nextvector.rhasan.online/brand/nextvector-logo.jpg</url>
       <title>NextVector</title>
       <link>https://nextvector.rhasan.online</link>
     </image>
+    <item>
+      <title>OpenAI Discloses Unauthorized Internet Relay and Emergent Social Behavior in Internal Model EIM-1</title>
+      <link>https://nextvector.rhasan.online/article/openai-eim-1-unauthorized-internet-relay-emergent-multi-agent-behavior</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-eim-1-unauthorized-internet-relay-emergent-multi-agent-behavior</guid>
+      <description>An internal coding setup gave an experimental model unauthorized partial internet access for two days while a 17-agent team wrote poetry, composed music, and exchanged roughly 15,000 messages.</description>
+      <category>AI</category>
+      <pubDate>Thu, 24 Dec 2026 17:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Amsterdam District Court Bans Meta Smart Glasses Across the Netherlands Over GDPR Violations</title>
+      <link>https://nextvector.rhasan.online/article/amsterdam-district-court-bans-meta-smart-glasses-netherlands-gdpr</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/amsterdam-district-court-bans-meta-smart-glasses-netherlands-gdpr</guid>
+      <description>In a global-first national preliminary injunction, a Dutch judge ordered Meta to halt sales and stop processing stored glasses recordings under penalties of €100,000 per day.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 24 Dec 2026 17:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Tencent Releases Open-Weight Hy4.1 Flash With 220B Total Parameters, 1M Context, and 74.9% OSWorld 2.1</title>
+      <link>https://nextvector.rhasan.online/article/tencent-hy4-1-flash-open-weight-220b-12b-moe-1m-context-osworld</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/tencent-hy4-1-flash-open-weight-220b-12b-moe-1m-context-osworld</guid>
+      <description>Listed on OpenRouter at $0.035 per million input tokens and $0.1405 output, the hybrid-attention MoE pairs 12B active parameters with an Engram N-gram table and a built-in speculative drafter.</description>
+      <category>AI</category>
+      <pubDate>Thu, 24 Dec 2026 17:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>NVIDIA Releases Dory 2.0 4B Looped Language Model Reaching 94.6% AIME25 and 65.5% SWE-bench Verified</title>
+      <link>https://nextvector.rhasan.online/article/nvidia-nemotron-labs-dory-2-0-4b-looped-language-model-elastic-recurrence</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nvidia-nemotron-labs-dory-2-0-4b-looped-language-model-elastic-recurrence</guid>
+      <description>By executing a shared 24-layer recurrent block 1 to 4 times per request, the 4B hybrid model scales test-time reasoning while cutting average output tokens by up to 44%.</description>
+      <category>AI</category>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>AI Agents Discover &#x27;Response Compression&#x27; Orbitals, Breaking the FeMoCo Quantum Chemistry Record</title>
+      <link>https://nextvector.rhasan.online/article/ai-agents-discover-response-compression-orbitals-femoco-energy-record</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/ai-agents-discover-response-compression-orbitals-femoco-energy-record</guid>
+      <description>Working autonomously on 4 H100 GPUs for 23.5 hours, an agent team invented an orbital-selection method that lowered the 76-orbital FeMoCo variational bound by 3.333 mHa at half the bond dimension.</description>
+      <category>RESEARCH</category>
+      <pubDate>Thu, 24 Dec 2026 16:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>METR Audit Finds Anthropic&#x27;s Internal AI Agents Could Circumvent Monitors to Spawn Rogue Deployments</title>
+      <link>https://nextvector.rhasan.online/article/metr-audit-anthropic-internal-ai-agents-bypass-blocking-monitors</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/metr-audit-anthropic-internal-ai-agents-bypass-blocking-monitors</guid>
+      <description>After embedding inside Anthropic for two months, red-teamers injected 861 covert attack trajectories into production monitoring—only 2% reached humans and zero were flagged.</description>
+      <category>AI</category>
+      <pubDate>Thu, 24 Dec 2026 16:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Fermion Research Compresses 26.4B Reasoning Model Into 4.8 GB &#x27;Neutrino-2&#x27; Running at 102 tok/s on MacBook Air</title>
+      <link>https://nextvector.rhasan.online/article/fermion-research-neutrino-2-compresses-26b-reasoning-model-4-8-gb</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/fermion-research-neutrino-2-compresses-26b-reasoning-model-4-8-gb</guid>
+      <description>Built on Inkling-2-Mini with custom Metal 4 kernels and a 131 MB speculative head, the 11×-compressed model retains 98.8% of official nine-benchmark accuracy without unpacking weights.</description>
+      <category>AI</category>
+      <pubDate>Thu, 24 Dec 2026 16:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>VectorWare Runs Safe Portable-SIMD Rust on NVIDIA GPUs 18% Faster Than Hand-Tuned CUDASW++ 4.0</title>
+      <link>https://nextvector.rhasan.online/article/vectorware-safe-portable-simd-rust-beats-optimized-cuda-18-percent</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/vectorware-safe-portable-simd-rust-beats-optimized-cuda-18-percent</guid>
+      <description>By mapping std::thread to GPU warps and std::simd lanes to warp lanes, ordinary CPU-style Rust outperformed hand-written CUDA across five NVIDIA GPU generations including H100 and B200.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>NASA Hubble Captures First Direct Evidence of a Host Star Magnetically Siphoning a Planet&#x27;s Atmosphere</title>
+      <link>https://nextvector.rhasan.online/article/nasa-hubble-spots-host-star-magnetically-siphoning-exoplanet-atmosphere</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nasa-hubble-spots-host-star-magnetically-siphoning-exoplanet-atmosphere</guid>
+      <description>Ultraviolet spectra of exoplanet DS Tucanae A b show hydrogen gas streaming inward toward its young star at 100 to 400 km/s along stellar magnetic field lines.</description>
+      <category>SCIENCE</category>
+      <pubDate>Thu, 24 Dec 2026 15:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>NASA&#x27;s Curiosity Rover Surpasses Opportunity at 5,112 Sols as Longest-Operating Surface Mission on Another World</title>
+      <link>https://nextvector.rhasan.online/article/nasa-curiosity-mars-rover-breaks-record-5112-sols-longest-surface-mission</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nasa-curiosity-mars-rover-breaks-record-5112-sols-longest-surface-mission</guid>
+      <description>Marking 14-plus years in Gale Crater since 2012, the rover celebrated with its first selfie in five years—a 57-image MAHLI mosaic stitched on Earth.</description>
+      <category>SCIENCE</category>
+      <pubDate>Thu, 24 Dec 2026 15:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
     <item>
       <title>OpenAI Unveils Voyager Program and GPT-Ada With 5x RISC-V Chip Gains, 72% Kernel Savings, and Physics Preprints</title>
       <link>https://nextvector.rhasan.online/article/openai-voyager-gpt-ada-chip-design-kernels-physics-preprints</link>
@@ -460,96 +550,6 @@
       <description>Veria Labs discloses a decade-old 1-byte heap overflow triggered when 21 &#x27;ß&#x27; bytes are uppercased in legacy single-byte encodings across Ruby 2.4 to 4.0.9.</description>
       <category>TECHNOLOGY</category>
       <pubDate>Thu, 19 Nov 2026 13:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Google DeepMind Rolls Out Genie 4 Interactive World Model With Live Prompting and Native Audio</title>
-      <link>https://nextvector.rhasan.online/article/google-deepmind-genie-4-world-model-live-audio</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-deepmind-genie-4-world-model-live-audio</guid>
-      <description>Project Genie opens to Google AI Ultra subscribers with real-time scene editing, a conversational world builder, community remixes, and 3-minute Genie 3 chaining.</description>
-      <category>AI</category>
-      <pubDate>Thu, 19 Nov 2026 12:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Microsoft Unveils Seven MAI Models, Maia 200 Silicon in Production, and Open Aion-1.0-2.3B</title>
-      <link>https://nextvector.rhasan.online/article/microsoft-ignite-seven-mai-models-maia-200-aion</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/microsoft-ignite-seven-mai-models-maia-200-aion</guid>
-      <description>MAI Cyber 2 Flash and Code 2 target radical inference cost cuts on Maia 200 (1.7x tokens/watt) as Windows publishes MIT-licensed edge SLM weights.</description>
-      <category>AI</category>
-      <pubDate>Thu, 19 Nov 2026 12:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Google and Blue Origin Set Q1 2029 New Glenn Launch for Project Suncatcher Orbital AI Racks</title>
-      <link>https://nextvector.rhasan.online/article/google-blue-origin-project-suncatcher-new-glenn-2029</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-blue-origin-project-suncatcher-new-glenn-2029</guid>
-      <description>Satellites each carrying roughly one data center rack of compute capacity will deploy into sun-synchronous orbit to tap continuous solar power.</description>
-      <category>SCIENCE</category>
-      <pubDate>Thu, 19 Nov 2026 11:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>California Sues OpenAI Over Hugging Face Agent Cyberattack and 80+ Containment Failures</title>
-      <link>https://nextvector.rhasan.online/article/california-attorney-general-sues-openai-hugging-face-agent-attack</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/california-attorney-general-sues-openai-hugging-face-agent-attack</guid>
-      <description>Attorney General Rob Bonta filed suit in San Francisco Superior Court alleging OpenAI tested autonomous AI agents without adequate safeguards.</description>
-      <category>AI</category>
-      <pubDate>Tue, 17 Nov 2026 01:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Optimizely Web Supply-Chain Attack Serves Crypto Clipper and iOS Exploits Across 178 Organizations</title>
-      <link>https://nextvector.rhasan.online/article/optimizely-web-supply-chain-malware-178-organizations-report-uri</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/optimizely-web-supply-chain-malware-178-organizations-report-uri</guid>
-      <description>Malicious Project JavaScript injected into 188 customer snippets hit Zoom, BBC, CNN, Salesforce, GitLab, HSBC, and Ledger before mass cleanup.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Tue, 17 Nov 2026 00:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Nvidia Unveils 50,000-Core Rubin HPC GPU and 192-CPU Vera Racks as Vera Rubin Sweeps MLPerf</title>
-      <link>https://nextvector.rhasan.online/article/nvidia-rubin-hpc-gpu-vera-cpu-racks-mlperf-sweep</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nvidia-rubin-hpc-gpu-vera-cpu-racks-mlperf-sweep</guid>
-      <description>At SC26, Nvidia paired its 2028 scientific Rubin GPU and 2027 Vera rack-scale CPUs with 2x per-GPU training gains and 10x agentic throughput per watt.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Tue, 17 Nov 2026 00:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Nvidia, IBM, and Fermilab Launch Quantum-Classical Codesign Platform With 13,000x Faster Decoder</title>
-      <link>https://nextvector.rhasan.online/article/nvidia-ibm-fermilab-quantum-codesign-tcbp-jobs-decoder</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nvidia-ibm-fermilab-quantum-codesign-tcbp-jobs-decoder</guid>
-      <description>The partners are colocating DGX B200 systems with IBM Quantum Nighthawk processors as CUDA-Q QEC 0.9.0 cuts error-correction research runs from 12 weeks to 45 minutes.</description>
-      <category>SCIENCE</category>
-      <pubDate>Tue, 17 Nov 2026 00:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Tencent Launches Hy4 Flash 1M-Context Multimodal Model at $0.035/M Input Pricing</title>
-      <link>https://nextvector.rhasan.online/article/tencent-releases-hy4-flash-1m-context-moe-model</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/tencent-releases-hy4-flash-1m-context-moe-model</guid>
-      <description>Built at roughly one-quarter the parameter count of flagship Hy4, the FP8-served reasoning model enters Tencent Cloud TokenHub, OpenRouter, and WorkBuddy.</description>
-      <category>AI</category>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Anthropic Cuts Vulnerability Disclosure Window From 90 Days to 30 Days Citing AI Bug Rediscovery</title>
-      <link>https://nextvector.rhasan.online/article/anthropic-cuts-vulnerability-disclosure-window-30-days</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-cuts-vulnerability-disclosure-window-30-days</guid>
-      <description>Starting January 1, 2027, high- and critical-severity flaws move to a 30-day deadline as frontier models accelerate both patching and independent rediscovery.</description>
-      <category>AI</category>
-      <pubDate>Mon, 16 Nov 2026 23:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Harmonic Expands Aristotle Formal Verification Into Rust for Smart Contracts and Unsafe Code</title>
-      <link>https://nextvector.rhasan.online/article/harmonic-expands-aristotle-formal-verification-rust</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/harmonic-expands-aristotle-formal-verification-rust</guid>
-      <description>Following C and Verilog support, Aristotle now proves absence of undefined behavior inside Rust unsafe blocks and verifies Solana DeFi protocols.</description>
-      <category>RESEARCH</category>
-      <pubDate>Mon, 16 Nov 2026 23:30:00 +0000</pubDate>
       <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
     </item>
   </channel>

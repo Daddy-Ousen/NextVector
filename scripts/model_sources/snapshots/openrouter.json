@@ -1,8 +1,27 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "fetchedAt": "2026-12-24T18:09:36Z",
- "count": 488,
+ "fetchedAt": "2026-12-29T05:24:15Z",
+ "count": 491,
  "data": [
+  {
+   "id": "moonshotai/kimi-k3.2-flash",
+   "name": "MoonshotAI: Kimi K3.2 Flash",
+   "created": 1798207066,
+   "createdDate": "2026-12-25",
+   "context_length": 1048576,
+   "hugging_face_id": null,
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.006,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
   {
    "id": "tencent/hy4.1-flash",
    "name": "Tencent: Hy4.1 flash",
@@ -13,6 +32,24 @@
    "input": 0.035,
    "output": 0.1405,
    "cache_read": 0.0015,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "tencent/hy4.1-flash:tee",
+   "name": "Tencent: Hy4.1 flash (TEE)",
+   "created": 1798084902,
+   "createdDate": "2026-12-24",
+   "context_length": 1048576,
+   "hugging_face_id": "tencent/Hy4.1-flash",
+   "input": 0.6,
+   "output": 2.4,
+   "cache_read": 0.06,
    "input_modalities": [
     "text",
     "image"
@@ -187,6 +224,25 @@
    ]
   },
   {
+   "id": "meta/muse-glimmer-1.5:tee",
+   "name": "Meta: Muse Glimmer 1.5 (TEE)",
+   "created": 1797630757,
+   "createdDate": "2026-12-18",
+   "context_length": 1048576,
+   "hugging_face_id": "meta-models/Muse-Glimmer-1.5-30B",
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.039,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "~google/gemini-helium-latest",
    "name": "Google: Gemini Helium Latest",
    "created": 1797612338,
@@ -341,6 +397,23 @@
    ]
   },
   {
+   "id": "scaledown/toolcall-fast",
+   "name": "ScaleDown: Toolcall Fast",
+   "created": 1797356898,
+   "createdDate": "2026-12-15",
+   "context_length": 100000,
+   "hugging_face_id": null,
+   "input": 0.04,
+   "output": 0.0,
+   "cache_read": null,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "created": 1797250980,
@@ -365,9 +438,9 @@
    "createdDate": "2026-12-14",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "input": 0.025,
-   "output": 0.15,
-   "cache_read": 0.001,
+   "input": 0.038,
+   "output": 0.135,
+   "cache_read": 0.002,
    "input_modalities": [
     "text",
     "image"
@@ -646,8 +719,8 @@
    "createdDate": "2026-12-01",
    "context_length": 1048576,
    "hugging_face_id": "Amazon-FMR/Ergo",
-   "input": 0.485,
-   "output": 1.466,
+   "input": 0.5,
+   "output": 1.337,
    "cache_read": 0.015,
    "input_modalities": [
     "text"
@@ -663,9 +736,9 @@
    "createdDate": "2026-12-01",
    "context_length": 1048576,
    "hugging_face_id": "Amazon-FMR/Ergo",
-   "input": 0.85,
-   "output": 2.65,
-   "cache_read": 0.028475,
+   "input": 1.6,
+   "output": 5.05,
+   "cache_read": 0.0544,
    "input_modalities": [
     "text"
    ],
@@ -758,9 +831,9 @@
    "createdDate": "2026-11-30",
    "context_length": 1048576,
    "hugging_face_id": null,
-   "input": 4.0,
-   "output": 20.0,
-   "cache_read": 0.4,
+   "input": 2.7,
+   "output": 13.5,
+   "cache_read": 0.27,
    "input_modalities": [
     "text",
     "image",
@@ -1807,9 +1880,9 @@
    "createdDate": "2026-10-23",
    "context_length": 1048576,
    "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
-   "input": 4.0,
-   "output": 20.0,
-   "cache_read": 0.4,
+   "input": 2.7,
+   "output": 13.5,
+   "cache_read": 0.27,
    "input_modalities": [
     "text",
     "image",
@@ -1826,9 +1899,9 @@
    "createdDate": "2026-10-19",
    "context_length": 1048576,
    "hugging_face_id": "MiniMaxAI/MiniMax-M3.1-Flash",
-   "input": 0.075,
-   "output": 0.3,
-   "cache_read": 0.0075,
+   "input": 0.15,
+   "output": 0.6,
+   "cache_read": 0.015,
    "input_modalities": [
     "text",
     "image",
@@ -1845,9 +1918,9 @@
    "createdDate": "2026-10-17",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "input": 0.098,
-   "output": 0.294,
-   "cache_read": 0.0029,
+   "input": 0.04,
+   "output": 0.3,
+   "cache_read": 0.0111,
    "input_modalities": [
     "text",
     "image"
@@ -1881,9 +1954,9 @@
    "createdDate": "2026-10-17",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "input": 0.21,
-   "output": 1.1,
-   "cache_read": 0.0021,
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.006,
    "input_modalities": [
     "text",
     "image"
@@ -2242,9 +2315,9 @@
    "createdDate": "2026-10-02",
    "context_length": 1048576,
    "hugging_face_id": "inclusionAI/Ling-3.1-flash",
-   "input": 0.075,
-   "output": 0.225,
-   "cache_read": 0.015,
+   "input": 0.4,
+   "output": 1.2,
+   "cache_read": 0.08,
    "input_modalities": [
     "text"
    ],
@@ -2844,9 +2917,9 @@
    "createdDate": "2026-09-14",
    "context_length": 1048576,
    "hugging_face_id": null,
-   "input": 0.66,
-   "output": 1.98,
-   "cache_read": 0.022,
+   "input": 1.32,
+   "output": 3.96,
+   "cache_read": 0.044,
    "input_modalities": [
     "text"
    ],
@@ -3046,9 +3119,9 @@
    "createdDate": "2026-09-10",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "input": 0.13,
-   "output": 0.59,
-   "cache_read": 0.002,
+   "input": 0.05,
+   "output": 0.24,
+   "cache_read": 0.018,
    "input_modalities": [
     "text",
     "image"
@@ -3549,9 +3622,9 @@
    "createdDate": "2026-08-18",
    "context_length": 1048576,
    "hugging_face_id": "zai-org/GLM-5.3",
-   "input": 0.0774,
-   "output": 1.554,
-   "cache_read": 0.0765,
+   "input": 0.45,
+   "output": 2.0,
+   "cache_read": 0.0,
    "input_modalities": [
     "text"
    ],
@@ -3752,9 +3825,9 @@
    "createdDate": "2026-08-12",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "input": 0.66,
-   "output": 1.98,
-   "cache_read": 0.022,
+   "input": 1.32,
+   "output": 3.96,
+   "cache_read": 0.044,
    "input_modalities": [
     "text"
    ],
@@ -3807,9 +3880,9 @@
    "createdDate": "2026-08-11",
    "context_length": 262144,
    "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-   "input": 0.025,
-   "output": 0.1,
-   "cache_read": 0.005,
+   "input": 0.05,
+   "output": 0.16,
+   "cache_read": 0.01,
    "input_modalities": [
     "text"
    ],
@@ -4185,25 +4258,6 @@
    "input": 2.28,
    "output": 11.4,
    "cache_read": 0.228,
-   "input_modalities": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "moonshotai/kimi-k3:tee",
-   "name": "MoonshotAI: Kimi K3 (TEE)",
-   "created": 1784215858,
-   "createdDate": "2026-07-16",
-   "context_length": 1048576,
-   "hugging_face_id": "moonshotai/Kimi-K3",
-   "input": 2.3,
-   "output": 12.0,
-   "cache_read": 0.17411,
    "input_modalities": [
     "text",
     "image",
@@ -5236,25 +5290,6 @@
    ]
   },
   {
-   "id": "~moonshotai/kimi-latest:tee",
-   "name": "MoonshotAI: Kimi Latest (TEE)",
-   "created": 1777318428,
-   "createdDate": "2026-04-27",
-   "context_length": 1048576,
-   "hugging_face_id": null,
-   "input": 2.3,
-   "output": 12.0,
-   "cache_read": 0.17411,
-   "input_modalities": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "~google/gemini-flash-latest",
    "name": "Google: Gemini Flash Latest",
    "created": 1777318398,
@@ -5303,7 +5338,7 @@
    "hugging_face_id": null,
    "input": 0.3,
    "output": 1.8,
-   "cache_read": null,
+   "cache_read": 0.03,
    "input_modalities": [
     "text",
     "image",
@@ -5322,7 +5357,7 @@
    "hugging_face_id": null,
    "input": 0.1875,
    "output": 1.125,
-   "cache_read": null,
+   "cache_read": 0.01875,
    "input_modalities": [
     "text",
     "image",
@@ -5472,8 +5507,8 @@
    "createdDate": "2026-04-24",
    "context_length": 1048576,
    "hugging_face_id": "deepseek-ai/DeepSeek-V4-Pro",
-   "input": 0.87894,
-   "output": 1.5146,
+   "input": 0.89,
+   "output": 1.5069,
    "cache_read": 0.2,
    "input_modalities": [
     "text"
@@ -5601,9 +5636,9 @@
    "createdDate": "2026-04-07",
    "context_length": 204800,
    "hugging_face_id": "zai-org/GLM-5.1",
-   "input": 0.966,
-   "output": 3.036,
-   "cache_read": 0.1794,
+   "input": 1.95,
+   "output": 6.2,
+   "cache_read": 0.312,
    "input_modalities": [
     "text"
    ],
@@ -5618,9 +5653,9 @@
    "createdDate": "2026-04-07",
    "context_length": 202752,
    "hugging_face_id": "zai-org/GLM-5.1",
-   "input": 1.25,
-   "output": 4.0,
-   "cache_read": 0.2,
+   "input": 1.95,
+   "output": 6.2,
+   "cache_read": 0.312,
    "input_modalities": [
     "text"
    ],
@@ -5635,9 +5670,9 @@
    "createdDate": "2026-04-03",
    "context_length": 262144,
    "hugging_face_id": "google/gemma-4-26B-A4B-it",
-   "input": 0.075,
-   "output": 0.225,
-   "cache_read": 0.0375,
+   "input": 0.06375,
+   "output": 0.19125,
+   "cache_read": 0.031875,
    "input_modalities": [
     "image",
     "text",
@@ -5692,9 +5727,9 @@
    "createdDate": "2026-04-02",
    "context_length": 262144,
    "hugging_face_id": "google/gemma-4-31B-it",
-   "input": 0.2,
-   "output": 0.4,
-   "cache_read": null,
+   "input": 0.08,
+   "output": 0.133,
+   "cache_read": 0.04,
    "input_modalities": [
     "image",
     "text",
@@ -5730,9 +5765,9 @@
    "createdDate": "2026-04-02",
    "context_length": 262144,
    "hugging_face_id": "google/gemma-4-31B-it",
-   "input": 0.096,
-   "output": 0.296,
-   "cache_read": 0.05664,
+   "input": 0.095,
+   "output": 0.29,
+   "cache_read": 0.05605,
    "input_modalities": [
     "image",
     "text",
@@ -5751,7 +5786,7 @@
    "hugging_face_id": null,
    "input": 0.325,
    "output": 1.95,
-   "cache_read": null,
+   "cache_read": 0.0325,
    "input_modalities": [
     "text",
     "image",
@@ -6136,27 +6171,6 @@
    ]
   },
   {
-   "id": "google/gemini-3.1-flash-lite-preview",
-   "name": "Google: Gemini 3.1 Flash Lite Preview",
-   "created": 1772512673,
-   "createdDate": "2026-03-03",
-   "context_length": 1048576,
-   "hugging_face_id": null,
-   "input": 0.25,
-   "output": 1.5,
-   "cache_read": 0.025,
-   "input_modalities": [
-    "text",
-    "image",
-    "video",
-    "file",
-    "audio"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "bytedance-seed/seed-2.0-mini",
    "name": "ByteDance Seed: Seed-2.0-Mini",
    "created": 1772131107,
@@ -6172,25 +6186,6 @@
     "video"
    ],
    "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "google/gemini-3.1-flash-image-preview",
-   "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-   "created": 1772119558,
-   "createdDate": "2026-02-26",
-   "context_length": 65536,
-   "hugging_face_id": null,
-   "input": 0.5,
-   "output": 3.0,
-   "cache_read": null,
-   "input_modalities": [
-    "image",
-    "text"
-   ],
-   "output_modalities": [
-    "image",
     "text"
    ]
   },
@@ -6452,9 +6447,9 @@
    "createdDate": "2026-02-16",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3.5-397B-A17B",
-   "input": 0.45,
-   "output": 3.0,
-   "cache_read": 0.22,
+   "input": 0.5,
+   "output": 3.6,
+   "cache_read": 0.3,
    "input_modalities": [
     "text",
     "image",
@@ -6546,6 +6541,23 @@
    "input": 0.12,
    "output": 0.8,
    "cache_read": 0.07,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "qwen/qwen3-coder-next:tee",
+   "name": "Qwen: Qwen3 Coder Next (TEE)",
+   "created": 1770164101,
+   "createdDate": "2026-02-04",
+   "context_length": 262144,
+   "hugging_face_id": "Qwen/Qwen3-Coder-Next",
+   "input": 0.11,
+   "output": 0.8,
+   "cache_read": 0.0495,
    "input_modalities": [
     "text"
    ],
@@ -6970,7 +6982,7 @@
    "hugging_face_id": "mistralai/Mistral-Large-3-675B-Instruct-2512",
    "input": 0.5,
    "output": 1.5,
-   "cache_read": 0.05,
+   "cache_read": null,
    "input_modalities": [
     "text",
     "image",
@@ -7017,6 +7029,23 @@
    ]
   },
   {
+   "id": "deepseek/deepseek-v3.2:tee",
+   "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+   "created": 1764594642,
+   "createdDate": "2025-12-01",
+   "context_length": 163840,
+   "hugging_face_id": "deepseek-ai/DeepSeek-V3.2",
+   "input": 1.42,
+   "output": 4.7,
+   "cache_read": 0.2982,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "anthropic/claude-opus-4.5",
    "name": "Anthropic: Claude Opus 4.5",
    "created": 1764010580,
@@ -7051,25 +7080,6 @@
     "text"
    ],
    "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "google/gemini-3-pro-image-preview",
-   "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-   "created": 1763653797,
-   "createdDate": "2025-11-20",
-   "context_length": 65536,
-   "hugging_face_id": null,
-   "input": 2.0,
-   "output": 12.0,
-   "cache_read": 0.2,
-   "input_modalities": [
-    "image",
-    "text"
-   ],
-   "output_modalities": [
-    "image",
     "text"
    ]
   },
@@ -7286,6 +7296,24 @@
    "input": 0.15,
    "output": 0.6,
    "cache_read": null,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+   "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+   "created": 1759794476,
+   "createdDate": "2025-10-06",
+   "context_length": 262144,
+   "hugging_face_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+   "input": 0.17,
+   "output": 0.65,
+   "cache_read": 0.085,
    "input_modalities": [
     "text",
     "image"
@@ -7559,6 +7587,23 @@
    ]
   },
   {
+   "id": "openai/gpt-oss-120b:tee",
+   "name": "OpenAI: gpt-oss-120b (TEE)",
+   "created": 1754414231,
+   "createdDate": "2025-08-05",
+   "context_length": 131072,
+   "hugging_face_id": "openai/gpt-oss-120b",
+   "input": 0.12,
+   "output": 0.5,
+   "cache_read": 0.042,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "openai/gpt-oss-20b",
    "name": "OpenAI: gpt-oss-20b",
    "created": 1754414229,
@@ -7612,25 +7657,6 @@
    ]
   },
   {
-   "id": "anthropic/claude-opus-4.1:batch",
-   "name": "Anthropic: Claude Opus 4.1 (batch)",
-   "created": 1754411591,
-   "createdDate": "2025-08-05",
-   "context_length": 200000,
-   "hugging_face_id": null,
-   "input": 7.5,
-   "output": 37.5,
-   "cache_read": 0.75,
-   "input_modalities": [
-    "image",
-    "text",
-    "file"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "mistralai/codestral-2508",
    "name": "Mistral: Codestral 2508",
    "created": 1754079630,
@@ -7673,8 +7699,8 @@
    "createdDate": "2025-07-31",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-   "input": 0.15,
-   "output": 0.6,
+   "input": 0.07,
+   "output": 0.28,
    "cache_read": null,
    "input_modalities": [
     "text"
@@ -7690,9 +7716,26 @@
    "createdDate": "2025-07-29",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
-   "input": 0.1,
+   "input": 0.09,
    "output": 0.3,
-   "cache_read": 0.1,
+   "cache_read": null,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+   "created": 1753806965,
+   "createdDate": "2025-07-29",
+   "context_length": 262144,
+   "hugging_face_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "input": 0.1,
+   "output": 0.32,
+   "cache_read": 0.05,
    "input_modalities": [
     "text"
    ],
@@ -7780,9 +7823,9 @@
    "createdDate": "2025-07-21",
    "context_length": 262144,
    "hugging_face_id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-   "input": 0.14,
-   "output": 0.8,
-   "cache_read": 0.05,
+   "input": 0.09,
+   "output": 0.55,
+   "cache_read": null,
    "input_modalities": [
     "text"
    ],
@@ -7888,26 +7931,6 @@
    "input_modalities": [
     "image",
     "text"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "google/gemini-2.5-pro-preview",
-   "name": "Google: Gemini 2.5 Pro Preview 06-05",
-   "created": 1749137257,
-   "createdDate": "2025-06-05",
-   "context_length": 1048576,
-   "hugging_face_id": null,
-   "input": 1.25,
-   "output": 10.0,
-   "cache_read": 0.125,
-   "input_modalities": [
-    "file",
-    "image",
-    "text",
-    "audio"
    ],
    "output_modalities": [
     "text"
@@ -8243,8 +8266,8 @@
    "context_length": 131072,
    "hugging_face_id": "google/gemma-3-27b-it",
    "input": 0.08,
-   "output": 0.16,
-   "cache_read": null,
+   "output": 0.45,
+   "cache_read": 0.04,
    "input_modalities": [
     "text",
     "image"
@@ -8732,6 +8755,23 @@
    "input": 0.029,
    "output": 0.03,
    "cache_read": null,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "mistralai/mistral-nemo:tee",
+   "name": "Mistral: Mistral Nemo (TEE)",
+   "created": 1721347200,
+   "createdDate": "2024-07-19",
+   "context_length": 131072,
+   "hugging_face_id": "mistralai/Mistral-Nemo-Instruct-2407",
+   "input": 0.03,
+   "output": 0.03,
+   "cache_read": 0.015,
    "input_modalities": [
     "text"
    ],

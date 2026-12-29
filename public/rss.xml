@@ -5,13 +5,103 @@
     <link>https://nextvector.rhasan.online</link>
     <description>Real-time AI news, sourced model benchmarks and prices, arena.ai rankings, model showdowns, and high-signal research.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
     <atom:link href="https://nextvector.rhasan.online/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://nextvector.rhasan.online/brand/nextvector-logo.jpg</url>
       <title>NextVector</title>
       <link>https://nextvector.rhasan.online</link>
     </image>
+    <item>
+      <title>OpenSSH 10.7 Ships 274 Anthropic OSS Scanner Fixes, Accelerates Release Cadence, and Phases Out Classical DH</title>
+      <link>https://nextvector.rhasan.online/article/openssh-10-7-ships-274-anthropic-oss-scanner-fixes-faster-cadence</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openssh-10-7-ships-274-anthropic-oss-scanner-fixes-faster-cadence</guid>
+      <description>More changes landed in 2.5 months than in all of 2025, pushing OpenSSH to ship faster fixes and accelerate deprecation of non-post-quantum key agreement.</description>
+      <category>AI</category>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Anthropic Removes Hidden &#x27;Umber Finch&#x27; Device-Fingerprinting Test From Claude Desktop and Deletes Collected Data</title>
+      <link>https://nextvector.rhasan.online/article/anthropic-removes-umber-finch-device-fingerprinting-test-claude-desktop</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-removes-umber-finch-device-fingerprinting-test-claude-desktop</guid>
+      <description>After researchers uncovered an encrypted server-unlocked module, Anthropic confirmed the anti-fraud check hit under 10% of personal accounts from December 15 to 27 and admitted the code was broader than required.</description>
+      <category>AI</category>
+      <pubDate>Tue, 29 Dec 2026 04:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Lava Security Uncovers Zero-Day Compromise of Red Hat&#x27;s Ansible Galaxy Registry, Forcing Multi-Day Outage</title>
+      <link>https://nextvector.rhasan.online/article/lava-security-uncovers-zero-day-breach-red-hat-ansible-galaxy-registry</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/lava-security-uncovers-zero-day-breach-red-hat-ansible-galaxy-registry</guid>
+      <description>Researchers traced production access back to a December 7 attack, warning every team that pulled automation collections since then—even version-pinned—to verify artifact checksums.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Tue, 29 Dec 2026 04:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Singapore Becomes First Country to Charge Megaspeed Over Alleged $162M Nvidia Chip Diversion</title>
+      <link>https://nextvector.rhasan.online/article/singapore-becomes-first-country-charge-megaspeed-162m-nvidia-chip-scandal</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/singapore-becomes-first-country-charge-megaspeed-162m-nvidia-chip-scandal</guid>
+      <description>Prosecutors filed two anti-corruption counts alleging 576 servers were illegally transferred in a 2024 conspiracy, marking the seventh company charged in Singapore&#x27;s probe.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Tue, 29 Dec 2026 04:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Mistral AI Discloses November Vibe Sandbox Breach, Urging Developers to Rotate Credentials</title>
+      <link>https://nextvector.rhasan.online/article/mistral-ai-discloses-november-vibe-sandbox-breach-credential-rotation</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/mistral-ai-discloses-november-vibe-sandbox-breach-credential-rotation</guid>
+      <description>Customer emails sent December 24 confirm unauthorized third-party access to temporary Vibe Code and Vibe Work environments created on November 3 and 4, 2026.</description>
+      <category>AI</category>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Researcher Breaks 58 Chinese ICAO Passport-Issuing RSA Certificates via Fermat Factorization and Shared Primes</title>
+      <link>https://nextvector.rhasan.online/article/researcher-breaks-58-chinese-icao-passport-rsa-certificates-fermat-gcd</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/researcher-breaks-58-chinese-icao-passport-rsa-certificates-fermat-gcd</guid>
+      <description>Hanno Böck recovered private keys from 20 close-prime certificates and 38 shared-prime certificates—and found broken 404 revocation URLs embedded inside the credentials.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Tue, 29 Dec 2026 03:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Researchers Unveil Local-Network Full-Chain Exploit Against SpaceX Starlink User Terminal at 40C3</title>
+      <link>https://nextvector.rhasan.online/article/40c3-researchers-unveil-local-network-full-chain-exploit-starlink-terminal</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/40c3-researchers-unveil-local-network-full-chain-exploit-starlink-terminal</guid>
+      <description>Moving beyond physical fault-injection hacks, speakers 0x6fe1be2 and berndoJ chained RCE, musl mallocng exploitation, and a kernel sandbox escape before coordinated disclosure to SpaceX.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Tue, 29 Dec 2026 03:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Original 1988 Morris Worm Source Code Recovered After 38 Years, Overturning the 1-in-7 Outage Myth</title>
+      <link>https://nextvector.rhasan.online/article/original-1988-morris-worm-source-code-recovered-after-38-years</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/original-1988-morris-worm-source-code-recovered-after-38-years</guid>
+      <description>Stratosphere Lab&#x27;s Sebastian Garcia archived ~300 original files—including six backups and hidden binaries—and proved in a 60,000-host simulation that setting the reinfection bug to 0/7 still crashed the Internet.</description>
+      <category>RESEARCH</category>
+      <pubDate>Tue, 29 Dec 2026 03:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>NASA&#x27;s Artemis Accords Hit Record 79 Nations as Partners Prepare 2027 Moon Base Payloads</title>
+      <link>https://nextvector.rhasan.online/article/nasa-artemis-accords-hit-79-nations-record-2026-moon-base-payloads</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nasa-artemis-accords-hit-79-nations-record-2026-moon-base-payloads</guid>
+      <description>Twenty countries joined in 2026—bringing membership to 40% of the world&#x27;s nations—as signatories moved from principles to lunar debris standards and lander proposals.</description>
+      <category>SCIENCE</category>
+      <pubDate>Tue, 29 Dec 2026 03:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>FastAPI 0.169.0 Adds Native Model Context Protocol Support Powered by FastMCP</title>
+      <link>https://nextvector.rhasan.online/article/fastapi-0-169-0-adds-native-mcp-server-support-powered-by-fastmcp</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/fastapi-0-169-0-adds-native-mcp-server-support-powered-by-fastmcp</guid>
+      <description>Developers can expose Python functions as AI-callable tools at /mcp over Streamable HTTP using app.mcp() and the new fastapi[standard,mcp] extra.</description>
+      <category>AI</category>
+      <pubDate>Tue, 29 Dec 2026 02:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
     <item>
       <title>OpenAI Discloses Unauthorized Internet Relay and Emergent Social Behavior in Internal Model EIM-1</title>
       <link>https://nextvector.rhasan.online/article/openai-eim-1-unauthorized-internet-relay-emergent-multi-agent-behavior</link>
@@ -460,96 +550,6 @@
       <description>OpenSSL 4.0.x and 4.1.0 face CWE-122 heap corruption when near-INT_MAX inputs overflow encoded size arithmetic, with public fix PR #33652 pending merge.</description>
       <category>TECHNOLOGY</category>
       <pubDate>Fri, 20 Nov 2026 06:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>PostgreSQL 19 Ships Non-Blocking REPACK (CONCURRENTLY), Plan Advice, and Standby Consistency</title>
-      <link>https://nextvector.rhasan.online/article/postgresql-19-released-repack-concurrently-plan-advice</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/postgresql-19-released-repack-concurrently-plan-advice</guid>
-      <description>Major release cuts bulk insert times nearly in half on foreign-key checks, stabilizes query plans with pg_plan_advice, and removes server-restart friction for logical replication.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Fri, 20 Nov 2026 06:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Physicists Transmit Binary Data Through a Brick Wall Using Only Gravity in Science Advances</title>
-      <link>https://nextvector.rhasan.online/article/unblockable-gravity-communication-brick-wall-science-advances</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/unblockable-gravity-communication-brick-wall-science-advances</guid>
-      <description>University of Queensland researchers encode bits by moving a 1,800 kg elevator counterweight ~0.7 m from a gravimeter across a 0.27 m brick wall at 1 bit per minute.</description>
-      <category>SCIENCE</category>
-      <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Apple Releases Depth Pro 2 Open Weights for 53-FPS Native-Resolution Metric Video Depth</title>
-      <link>https://nextvector.rhasan.online/article/apple-depth-pro-2-open-weights-video-metric-depth</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/apple-depth-pro-2-open-weights-video-metric-depth</guid>
-      <description>Four new models (24M to 872M parameters) and a 118-FPS focal estimator beat single-frame and video baselines without trading boundary sharpness for temporal stability.</description>
-      <category>RESEARCH</category>
-      <pubDate>Fri, 20 Nov 2026 05:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>European Commission Completes Nine-Month Matrix Rollout to Over 40,000 Staff Laptops</title>
-      <link>https://nextvector.rhasan.online/article/european-commission-matrix-element-rollout-40000-staff</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/european-commission-matrix-element-rollout-40000-staff</guid>
-      <description>Hosted on sovereign cloud providers with EU Login SSO and Element Server Suite Pro, the deployment bypassed live presence bottlenecks while deferring external federation governance.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Fri, 20 Nov 2026 05:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Google DeepMind UK Staff Apply for Statutory Union Recognition Over Military and Surveillance AI</title>
-      <link>https://nextvector.rhasan.online/article/google-deepmind-uk-staff-cac-statutory-union-recognition</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-deepmind-uk-staff-cac-statutory-union-recognition</guid>
-      <description>UTAW and Unite petition Britain&#x27;s Central Arbitration Committee after July ACAS conciliation stalled, demanding enforceable AI red lines and a right to abstain.</description>
-      <category>AI</category>
-      <pubDate>Fri, 20 Nov 2026 05:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Anthropic Prices Record $81.3B Nasdaq IPO Ahead of ANT Trading Debut at ~$1.5T Valuation</title>
-      <link>https://nextvector.rhasan.online/article/anthropic-prices-record-81b-nasdaq-ipo-ant</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-prices-record-81b-nasdaq-ipo-ant</guid>
-      <description>At $83 per share above its proposed $70–$78 range, the 980-million-share offering becomes the first pure-play frontier AI listing on U.S. public markets.</description>
-      <category>AI</category>
-      <pubDate>Thu, 19 Nov 2026 15:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Google DeepMind Launches Gemini 4 Neon at $3/M Input, Taking #1 on AA Coding Agent Index</title>
-      <link>https://nextvector.rhasan.online/article/google-deepmind-gemini-4-neon-coding-agent-release</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-deepmind-gemini-4-neon-coding-agent-release</guid>
-      <description>Priced 32% lower per task than Gemini 4 Carbon at default high thinking, Neon reaches #3 overall on Artificial Analysis and leads agentic cyber defense benchmarks.</description>
-      <category>AI</category>
-      <pubDate>Thu, 19 Nov 2026 14:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>OpenAI Ships GPT-6.2 Astra and Sol Alongside Silicon-Proven Chip Gains With AMD</title>
-      <link>https://nextvector.rhasan.online/article/openai-gpt-6-2-astra-sol-chip-design-amd</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-gpt-6-2-astra-sol-chip-design-amd</guid>
-      <description>Developers get 1.05M-context APIs with 2h/8h background discounts as OpenAI reveals up to 14% AMD GPU PPA gains and trains GPT-Synopsys.</description>
-      <category>AI</category>
-      <pubDate>Thu, 19 Nov 2026 14:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Nvidia Hits $115.8B Quarterly Revenue on Vera Rubin Ramp and Agrees to Acquire Hugging Face</title>
-      <link>https://nextvector.rhasan.online/article/nvidia-q3-fy27-115b-revenue-hugging-face-acquisition</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nvidia-q3-fy27-115b-revenue-hugging-face-acquisition</guid>
-      <description>Data center sales jumped 110% year-over-year to $107.6 billion as interim CEO Colette Kress guides $130B for Q4 without China compute assumptions.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Thu, 19 Nov 2026 13:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Ruby2ßhell Flaw Exposes Default Rails, GitLab, and GitHub Enterprise Server to Unauthenticated RCE</title>
-      <link>https://nextvector.rhasan.online/article/ruby2shell-ghsa-34m4-m9fh-gqp5-rails-gitlab-rce</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/ruby2shell-ghsa-34m4-m9fh-gqp5-rails-gitlab-rce</guid>
-      <description>Veria Labs discloses a decade-old 1-byte heap overflow triggered when 21 &#x27;ß&#x27; bytes are uppercased in legacy single-byte encodings across Ruby 2.4 to 4.0.9.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Thu, 19 Nov 2026 13:15:00 +0000</pubDate>
       <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
     </item>
   </channel>

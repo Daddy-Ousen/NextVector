@@ -25554,6 +25554,520 @@ export const ALL_ARTICLES: Article[] = [
     ],
     isHero: false,
     isFeatured: false
+  },
+  {
+    id: "art-472",
+    slug: "openssh-10-7-ships-274-anthropic-oss-scanner-fixes-faster-cadence",
+    title: "OpenSSH 10.7 Ships 274 Anthropic OSS Scanner Fixes, Accelerates Release Cadence, and Phases Out Classical DH",
+    subtitle: "More changes landed in 2.5 months than in all of 2025, pushing OpenSSH to ship faster fixes and accelerate deprecation of non-post-quantum key agreement.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 94,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T05:00:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-472-openssh-10-7-ships-274-anthropic-oss-scanner-fixes.jpg",
+    coverImageAlt: "Rows of enterprise server racks in a data center corridor, representing the millions of SSH endpoints affected by OpenSSH 10.7.",
+    tags: ["OpenSSH", "Anthropic", "OSS Scanner", "Post-Quantum Cryptography", "Vulnerability Disclosure", "Open Source Security"],
+    threeQuestions: {
+      whatHappened: "On December 28, 2026, the OpenSSH project released OpenSSH 10.7 / 10.7p1, landing more commits in 2.5 months than in all of 2025—including 274 unique ANT-2026-* references linked to Anthropic's OSS scanner—while announcing a faster release cadence and upcoming deprecations of classical Diffie-Hellman and SSH compression.",
+      whyItMatters: "OpenSSH maintainers confirmed that multiple bugs discovered by AI tools were subsequently rediscovered independently by other researchers, proving adversaries can find the same flaws at machine speed and forcing core internet infrastructure projects off slow batched release cycles.",
+      whatsNext: "Operators should upgrade immediately for the three highlighted security fixes (client use-after-free in ssh -O proxy, Kerberos ticket substitution, and optional LDNS downgrading) and prepare for the next release disabling finite-field DH in clients and <384-bit ECDH in servers by default."
+    },
+    keyTakeaways: [
+      "Due to a packaging oversight, portable OpenSSH 10.7 identifies itself as '10.7p2' rather than '10.7p1'; identical tarballs exist under both names and git tags V_10_7_P1 and V_10_7_P2 point to the same commit.",
+      "The next OpenSSH release will disable finite-field Diffie-Hellman in the ssh client and elliptic curve DH for prime fields under 384 bits in sshd by default.",
+      "Future releases will begin disabling SSH protocol compression by default due to cryptographic vulnerabilities that cannot be reliably fixed inside the protocol.",
+      "Hardening updates cap ssh-agent identities at 2048, block procfs access in sftp-server by default on Linux, and cap authorized_keys lines at 256 KiB."
+    ],
+    content: [
+      "Source: Official OpenSSH 10.7 / 10.7p1 release notes published December 28, 2026, at openssh.org/releasenotes.html.",
+      "Explaining the shift away from traditional release batching, the OpenSSH team wrote: 'We have seen a number of cases where a security bug identified by AI tools is subsequently independently discovered by a different researcher. This suggests that adversaries who do not report bugs to OSS projects are likely to be able to discover these bugs too.' While acknowledging that many raw AI-generated reports lack security impact under realistic threat models, maintainers thanked contributors who pair AI scanning with human triage, test cases, and proposed patches.",
+      "OpenSSH flagged three primary security fixes as carrying the highest practical weight. First, ANT-2026-RUCPB143 patches a remotely exploitable client-side use-after-free when session multiplexing is enabled in the non-default '-O proxy' mode against a trusted-but-hostile server (reported by Christopher Liebchen, Mohammed Alquraini of HUMAIN, Özgün Kültekin of Wakefield, Ashutosh Karanam, SounLabs, and Anthropic). Second, ANT-2026-3F6XE4XU fixes a Kerberos 5 ticket-substitution MITM vulnerability in sshd by checking krb5_kuserok and initializing forwarded credential caches with the principal returned by the KDC rather than the requested principal on both MIT Kerberos and Heimdal (Adrian Martinez and Anthropic). Third, ANT-2026-2R2XS44P downgrades optional portable LDNS DNSSEC integration to experimental (--with-experimental-ldns) after misconfigurations let malicious resolvers or on-path attackers forge VerifyHostKeyDNS trust (Skye Soss and Anthropic).",
+      "Additional notable security hardening addresses legacy compatibility and parser edge cases. sshd now enforces MIT Kerberos KDC verification against the host keytab during KerberosAuthentication (ANT-2026-5T79MXLL) and removes the SSH_BUG_SIGTYPE workaround that allowed older banners to authenticate with RSA/SHA-1 despite PubkeyAcceptedAlgorithms disallowing it (ANT-2026-H3ABLIMM). Cryptographic constant-time protections add a compiler barrier in smult_curve25519_ref.c and drop -ftrapv when compiling imported crypto code on portable builds.",
+      "Administrators running custom automation should audit potentially incompatible defaults before rolling out 10.7. Existing ControlPath multiplexing sockets will not match because %C and %j token calculations changed. Command-line hostnames and usernames can no longer contain glob metacharacters ('*', '?', '[', ']'), multi-component ProxyJump strings reject shell metacharacters, and failure to execute KnownHostsCommand is now fatal. On Linux, sftp-server refuses to open procfs entries by default unless '-O allow-procfs' is set, and ssh-agent blocks forwarded clients from adding FIDO keys or removing PKCS#11 providers unless explicitly opted in.",
+      "Beyond security patches, OpenSSH framed 10.7 as an 'initial response to the growing uncertainty about classical cryptography, especially Finite Field cryptography and Elliptic Curve cryptography in 256-bit prime fields.' The project also began deprecating scp's remote-to-remote '-R' flag (emitting a warning before eventual removal) and signaled future removal of platforms lacking file-descriptor passing and requiring root for PTY allocation, including SCO OpenServer 5 and QNX 6.",
+      "OpenSSH stressed important context on the sheer commit count: aside from the three highlighted vulnerabilities, most security bugs addressed in 10.7 carry limited impact, require rare configurations, or are difficult to reach in practice. Exact dates for the next post-quantum default changes and SSH compression removal have not yet been set."
+    ],
+    technicalSpecs: {
+      "Release / Date": "OpenSSH 10.7 / 10.7p1 (10.7p2 tag alias), Dec 28, 2026",
+      "AI-Assisted Findings": "274 unique ANT-2026-* references in release notes",
+      "New Hardening Caps": "2,048 ssh-agent keys; 256 KiB authorized_keys; 64 KiB usernames; depth 64 scp",
+      "Top 3 Fixes": "ANT-2026-RUCPB143 (UAF), ANT-2026-3F6XE4XU (Kerberos), ANT-2026-2R2XS44P (LDNS)",
+      "Next Deprecations": "Client finite-field DH, server ECDH <384-bit, SSH compression, scp -R"
+    },
+    citations: [
+      {
+        title: "OpenSSH Release Notes (10.7 / 10.7p1)",
+        url: "https://www.openssh.org/releasenotes.html",
+        source: "OpenSSH"
+      }
+    ],
+    isHero: true,
+    isFeatured: true
+  },
+  {
+    id: "art-473",
+    slug: "anthropic-removes-umber-finch-device-fingerprinting-test-claude-desktop",
+    title: "Anthropic Removes Hidden 'Umber Finch' Device-Fingerprinting Test From Claude Desktop and Deletes Collected Data",
+    subtitle: "After researchers uncovered an encrypted server-unlocked module, Anthropic confirmed the anti-fraud check hit under 10% of personal accounts from December 15 to 27 and admitted the code was broader than required.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 93,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T04:45:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-473-anthropic-removes-umber-finch-device-fingerprintin.jpg",
+    coverImageAlt: "Close-up of a Trusted Platform Module (TPM) security chip mounted on a laptop motherboard, reflecting the hashed hardware identifiers collected during Anthropic's Umber Finch test.",
+    tags: ["Anthropic", "Claude Desktop", "Umber Finch", "Privacy", "Telemetry", "Device Fingerprinting"],
+    threeQuestions: {
+      whatHappened: "On December 29, 2026, Anthropic published a Help Center notice confirming it ended a December 15–27 fraud-prevention test inside Claude Desktop—internally called 'Umber Finch'—that reached fewer than 10% of Free, Pro, Max, and Ultra accounts, removed the code in version 20.3155.2, and began deleting collected data.",
+      whyItMatters: "Anthropic acknowledged the shipped module was 'broader than the test required, and could have allowed for access to data that we did not collect,' sparking intense developer backlash and highlighting how server-unlocked binary modules evade user visibility even in trusted desktop AI apps.",
+      whatsNext: "Users on stable Claude Desktop should confirm version 20.3155.2 (latest 20.9373.0+, staggered 19.39161.8+); Linux apt users must manually upgrade, and upcoming iOS and Android updates will strip related mobile test code."
+    },
+    keyTakeaways: [
+      "The test never ran on Team, Enterprise, API accounts, Claude Code in the terminal, third-party installs, or Claude for Government—though personal plans on work machines could be included.",
+      "Collected fields included locally hashed machine IDs, hardware serials, TPM public keys, CPU/RAM/GPU/disk models, OS/disk encryption/antivirus status, VPN/proxy state, region, and management status.",
+      "Anthropic stated the test did not read chats, documents, or typed text and could not control users' computers.",
+      "Seeing an umber-finch.json file on disk only indicates Claude Desktop requested permission from Anthropic's servers, not that telemetry was collected."
+    ],
+    content: [
+      "Source: Anthropic's Claude Help Center advisory 'Removing a fraud prevention test from Claude', published December 29, 2026 (support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), and the open-source local audit tool README at github.com/LayoutXML/Umber-Finch-check.",
+      "Anthropic said the test responded to a recent spike in account abuse, including coordinated campaigns creating fake accounts in bulk and reselling them to banned users or people in unsupported regions. In its notice, the company wrote: 'While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.'",
+      "The incident came to public attention after independent researchers including LiteLoaderCC discovered an encrypted module named Umber Finch inside Claude Desktop that Anthropic's servers could unlock after sign-in. According to the Umber-Finch-check documentation aggregating installer analyses from SteamDB, ZeroTB, XenoSpectrum, and AI Game Dev, the module shipped between December 15 and 28 across four version series: 19.28495.x, 19.39161.0 through 19.39161.7, 19.56994.x, and 20.3155.0 through 20.3155.1.",
+      "Local audit traces clarify how the activation flow operated on affected macOS, Windows, and Linux machines. The app checked a remote switch (flag 4002574122 stored in fcache), wrote umber-finch.json just before contacting the server, logged '[umber-finch] worker forked' only after receiving a decryption key, wrote umber-finch-2.json during Apple attestation on macOS, and saved umber-finch-3.json only after the server accepted a report. On the one identifier not hashed locally—a public key generated by Claude Desktop itself—Anthropic says it hashed the key before storage.",
+      "Scope disclosures extended beyond desktop installers. In the FAQ, Anthropic acknowledged that its iOS and Android apps also shipped code tied to a similar test. Both mobile checks are now turned off, no longer collecting data, and slated for removal in upcoming App Store and Google Play updates, with collected mobile data likewise being deleted.",
+      "Desktop users running managed enterprise installs or Linux packages need to update explicitly: Linux apt installations require 'sudo apt update && sudo apt upgrade', while organizations managing rollouts should push 20.3155.2 (stable), 20.9373.0+ (latest), or 19.39161.8+ (staggered).",
+      "Limits remain in Anthropic's public disclosure. The company did not enumerate the exact broader capabilities contained inside the encrypted binary module beyond confirming they exceeded what the test collected, did not publish an external audit confirming deletion, and noted data is deleted 'except in limited circumstances where we're legally required to keep it, in accordance with our Privacy Policy.'"
+    ],
+    technicalSpecs: {
+      "Test Window & Reach": "Dec 15–27, 2026; <10% of Free/Pro/Max/Ultra accounts",
+      "Excluded Plans": "Team, Enterprise, API, Claude Code CLI, Gov, 3rd-party",
+      "Fixed Desktop Versions": "20.3155.2 (stable), 20.9373.0+ (latest), 19.39161.8+ (staggered)",
+      "Affected Series": "19.28495.x, 19.39161.0–.7, 19.56994.x, 20.3155.0–.1",
+      "Remote Flag / Traces": "Flag 4002574122; umber-finch{,-2,-3}.json"
+    },
+    citations: [
+      {
+        title: "Removing a fraud prevention test from Claude",
+        url: "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        source: "Anthropic Help Center"
+      },
+      {
+        title: "umber-finch-check: Local audit script for Claude Desktop device check",
+        url: "https://github.com/LayoutXML/Umber-Finch-check",
+        source: "GitHub (LayoutXML)"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-474",
+    slug: "lava-security-uncovers-zero-day-breach-red-hat-ansible-galaxy-registry",
+    title: "Lava Security Uncovers Zero-Day Compromise of Red Hat's Ansible Galaxy Registry, Forcing Multi-Day Outage",
+    subtitle: "Researchers traced production access back to a December 7 attack, warning every team that pulled automation collections since then—even version-pinned—to verify artifact checksums.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 93,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T04:30:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-474-lava-security-uncovers-zero-day-breach-red-hat-ans.jpg",
+    coverImageAlt: "Dense enterprise network patch panel and structured server cabling, illustrating the privileged data center automation controlled by Ansible Galaxy collections.",
+    tags: ["Ansible Galaxy", "Red Hat", "Supply Chain Security", "Zero-Day", "Lava Security", "DevOps"],
+    threeQuestions: {
+      whatHappened: "On December 28, 2026, Lava Security disclosed that on December 26 it caught an attacker exploiting a critical zero-day vulnerability to compromise Red Hat's Ansible Galaxy production infrastructure during a December 7 intrusion, forcing Galaxy offline while Red Hat investigates.",
+      whyItMatters: "Ansible Galaxy distributes thousands of collections with hundreds of millions of downloads that execute with top-tier administrative privileges across bare-metal servers, switches, GPU clusters, Kubernetes, and cloud identity systems—meaning a tampered collection enables sweeping downstream compromise.",
+      whatsNext: "Organizations that pulled collections since December 7—directly or via CI/CD, mirrors, or proxies—should preserve logs and cached archives, verify SHA-256 checksums or manifest signatures against trusted pre-incident copies, and rotate automation credentials if unexplained mismatches appear."
+    },
+    keyTakeaways: [
+      "The Ansible Community team publicly confirmed a security incident on December 28 and stated Galaxy will remain offline throughout the investigation.",
+      "Lava cautioned that version pinning alone cannot guarantee code pulled from a compromised registry matches the originally reviewed release.",
+      "Researchers noted the speed of the attacker's activity raises the possibility that AI tools were used during the compromise.",
+      "Lava is withholding technical exploit details while coordinating disclosure with Red Hat Product Security."
+    ],
+    content: [
+      "Source: Lava Research Team advisory 'Lava Research Team Uncovers Major Breach of Ansible's Official Registry', published December 28, 2026, by Shaul Rachmani and Michael Katchinskiy at lava.security/blog/ansible-galaxy-compromise.",
+      "According to Lava's timeline, the attacker compromised Ansible Galaxy's production infrastructure on December 7, 2026, via an unpatched zero-day flaw. Lava discovered the breach on December 26 and reported it to Red Hat Product Security the same day; Red Hat acknowledged the report, began investigating, and took Galaxy offline, where it has remained. On December 28, the Ansible Community team issued public confirmation of the incident.",
+      "Because Ansible automates core infrastructure operations—including bare-metal provisioning, OS and firmware updates, switch and firewall configurations, storage arrays, AI GPU cluster drivers, hypervisors, and cloud IAM—a malicious update pushed through a trusted collection inherits sweeping privileges across thousands of machines from a single playbook run.",
+      "Lava specifically warned teams against assuming immutable dependency pins kept them safe: 'Even organizations that pin their collection versions should review their exposure. Version pinning alone cannot guarantee that the code downloaded from a compromised registry matches the release originally reviewed and approved.' Instead, defenders must audit the exact archive or installed files retained at build time rather than running a fresh download for comparison.",
+      "Recommended verification steps include inventorying all collections downloaded since December 7 across CI/CD pipelines, internal artifact stores, and third-party mirrors; comparing saved archive SHA-256 digests against approval records; verifying collection manifests with trusted signing keys; and treating unexplained discrepancies as potential tampering requiring credential rotation.",
+      "Critical unknowns remain under embargo during Red Hat's coordinated investigation: Lava has not disclosed the zero-day mechanism, Red Hat has not confirmed whether any specific public collections were modified after December 7, and no restoration date for Ansible Galaxy has been announced."
+    ],
+    technicalSpecs: {
+      "Compromise Date": "December 7, 2026 (discovered & reported Dec 26)",
+      "Public Confirmation": "December 28, 2026 (Ansible Community / Red Hat)",
+      "Status": "Ansible Galaxy offline pending investigation",
+      "Primary Risk": "Tampered collections across privileged infra & GPU fleets",
+      "Key Defense": "Verify saved SHA-256 digests & manifest signatures vs trusted copies"
+    },
+    citations: [
+      {
+        title: "Lava Research Team Uncovers Major Breach of Ansible's Official Registry",
+        url: "https://lava.security/blog/ansible-galaxy-compromise",
+        source: "Lava Security"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-475",
+    slug: "singapore-becomes-first-country-charge-megaspeed-162m-nvidia-chip-scandal",
+    title: "Singapore Becomes First Country to Charge Megaspeed Over Alleged $162M Nvidia Chip Diversion",
+    subtitle: "Prosecutors filed two anti-corruption counts alleging 576 servers were illegally transferred in a 2024 conspiracy, marking the seventh company charged in Singapore's probe.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 92,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T04:15:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-475-singapore-becomes-first-country-charge-megaspeed-1.jpg",
+    coverImageAlt: "Singapore's Marina Bay financial skyline at dusk, representing the jurisdiction where prosecutors filed the world's first criminal charges against Megaspeed.",
+    tags: ["Nvidia", "Megaspeed", "Singapore", "Export Controls", "Semiconductors", "Chips"],
+    threeQuestions: {
+      whatHappened: "On December 28, 2026, Singapore prosecutors filed two charges under an anti-corruption law against Megaspeed—once Southeast Asia's largest buyer of Nvidia chips—alleging it conspired with Aperia International in 2024 to illegally transfer 576 servers worth roughly $162 million (£126 million) to Superphi.",
+      whyItMatters: "Singapore becomes the first nation globally to criminally charge Megaspeed amid U.S. export-control scrutiny over chip smuggling into China, raising legal and compliance exposure for Southeast Asian cloud brokers and AI server resellers.",
+      whatsNext: "The court granted an eight-week adjournment on Monday so Megaspeed's legal team can review the charges. If convicted, the firm faces up to S$1 million (£602,000; $770,000) in fines, or twice the value of criminal proceeds if higher."
+    },
+    keyTakeaways: [
+      "Megaspeed is the seventh company charged—alongside five individuals—in Singapore's Nvidia-chip investigation ongoing since early 2025.",
+      "Superphi, the alleged recipient firm registered in Singapore, was charged separately in November; Aperia International faces U.S. allegations of diverting chips to China.",
+      "Megaspeed's lawyer Sreenivasan Narayanan told reporters outside court that 'no charges were attached to a summons that was served to them.'",
+      "Nvidia stated it 'has found no evidence that Megaspeed has been involved' in chip diversion, though CEO Jensen Huang said he believes chips are being smuggled into China."
+    ],
+    content: [
+      "Source: BBC News report 'Singapore becomes first country to charge Megaspeed in Nvidia chip scandal', published December 28, 2026, by Katie Silver and Osmond Chia (bbc.co.uk/news/articles/c6wyy9080x2mo).",
+      "The two counts brought on Monday relate to laws governing the movement of criminal proceeds out of Singapore's jurisdiction. Prosecutors had notified Megaspeed on December 23 of their intent to serve charges before agreeing in court to an eight-week adjournment so defense counsel could examine the case after citing a 'short period of time' to respond.",
+      "In a statement quoted by the BBC, Singapore police emphasized the scale of the cross-border inquiry: 'The cases relating to these companies are complex and transnational, involving multiple individuals and companies across several jurisdictions.'",
+      "Prosecutors center the 2024 allegation on 576 servers containing Nvidia chips valued around $162 million (£126 million), purportedly moved by Megaspeed and Singapore-headquartered Aperia International to Superphi. Under Singapore law, a convicted company faces a maximum fine of 1 million Singapore dollars (£602,000; $770,000)—or double the value of the criminal proceeds if higher, which could dramatically raise financial exposure given the alleged server valuation.",
+      "The case also intersects with intense U.S. national-security attention. Former Megaspeed CEO Alice Huang—whom the BBC notes is unrelated to Nvidia CEO Jensen Huang—departed the company in 2025 and has been suspected by U.S. officials of being a Chinese spy, an allegation Beijing has denied. The BBC also reported that an affair between Jensen Huang and Alice Huang became public in October 2026.",
+      "Important limits apply at this stage of proceedings: the charges remain unproven allegations pending court hearings after the eight-week adjournment, Megaspeed has not entered a plea, and U.S. prosecutors running a parallel export-control investigation have not announced parallel indictments against Megaspeed."
+    ],
+    technicalSpecs: {
+      "Defendant & Charges": "Megaspeed (2 charges under anti-corruption law)",
+      "Alleged Transfer": "576 Nvidia chip servers (~$162M / £126M) in 2024",
+      "Co-Named Firms": "Aperia International (alleged conspirator), Superphi (charged Nov)",
+      "Broader Probe": "7th company & 5 individuals charged since early 2025",
+      "Max Corporate Fine": "S$1M ($770K / £602K) or 2× value of criminal proceeds"
+    },
+    citations: [
+      {
+        title: "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        url: "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+        source: "BBC News"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-476",
+    slug: "mistral-ai-discloses-november-vibe-sandbox-breach-credential-rotation",
+    title: "Mistral AI Discloses November Vibe Sandbox Breach, Urging Developers to Rotate Credentials",
+    subtitle: "Customer emails sent December 24 confirm unauthorized third-party access to temporary Vibe Code and Vibe Work environments created on November 3 and 4, 2026.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 90,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T04:00:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-476-mistral-ai-discloses-november-vibe-sandbox-breach.jpg",
+    coverImageAlt: "Modern glass corporate towers in Paris's La Défense district, representing the European headquarters ecosystem around Paris-based Mistral AI.",
+    tags: ["Mistral AI", "Vibe Code", "Vibe Work", "Data Breach", "Sandbox Security", "Credentials"],
+    threeQuestions: {
+      whatHappened: "In customer emails beginning December 24, 2026—reported December 28 by BleepingComputer—Mistral AI disclosed an unauthorized third-party breach of a limited number of temporary Vibe sandboxes created on November 3 and 4, 2026, for Vibe Code and Vibe Work.",
+      whyItMatters: "Coding-agent sandboxes routinely hold live GitHub repositories, API keys, uploaded files, and full prompt histories, turning even brief ephemeral-container breaches into downstream supply-chain credential risks. It is Mistral's second disclosed breach in 2026.",
+      whatsNext: "Mistral urged affected customers to revoke or rotate any secrets or credentials stored in temporary Vibe environments and audit accounts for suspicious activity, while noting information shared after November 4 is unaffected."
+    },
+    keyTakeaways: [
+      "Only Vibe sandboxes active during the November 3–4 attack window could be accessed; environments created before or after were unaffected.",
+      "Mistral stated it contained the intrusion within hours, revoked stolen credentials, and decommissioned all affected sandbox environments.",
+      "Potentially exposed contents include GitHub repositories, uploaded files, and Vibe session history.",
+      "BleepingComputer noted this follows Mistral's earlier May 2026 breach tied to the Mini Shai-Hulud campaign claimed by TeamPCP."
+    ],
+    content: [
+      "Source: BleepingComputer report 'Mistral AI discloses breach, asks users to rotate credentials', published December 28, 2026, by Sergiu Gatlan, citing Mistral customer notification emails shared publicly online.",
+      "In the email sent to affected users starting December 24, Mistral wrote: 'Our investigation has just confirmed unauthorized access by an unidentified third party to a limited number of Vibe sandboxes created on 3 and 4 November 2026. Only sandboxes that were active during the attack could be reached; those created before or after were not.'",
+      "Mistral emphasized uncertainty around exact exfiltrated files, warning: 'We cannot confirm precisely which data was present in each sandbox or what was actually copied. Depending on your usage, tasks and configurations, this may include your source code (GitHub repositories), files uploaded to Vibe, the content and history of your Vibe sessions, including the information they contain.'",
+      "Downplaying systemic exposure, Mistral called the compromised sandboxes 'a very minor part of our infrastructure' and stated that 'The unauthorized third-party access was contained within hours: stolen credentials were revoked and all affected sandbox environments decommissioned.' The company added that an independent investigation was conducted with relevant authorities and measures were taken to harden the platform.",
+      "The disclosure lands at a high-profile moment for the Paris-based lab, founded in April 2023 and valued at $24 billion in late 2026 according to BleepingComputer. Earlier in 2026, Mistral disclosed a May breach connected to the Mini Shai-Hulud software supply-chain campaign claimed by threat group TeamPCP.",
+      "Key facts remain unpublished: Mistral has not issued a public advisory page on mistral.ai, has not disclosed the number of impacted customers, has not identified the entry vector, and has not attributed the November intrusion to any threat actor."
+    ],
+    technicalSpecs: {
+      "Affected Products": "Vibe Code & Vibe Work temporary sandboxes",
+      "Incident Window": "November 3–4, 2026 (contained within hours)",
+      "Notification Date": "Emails started Dec 24, 2026 (reported Dec 28)",
+      "Potential Exposure": "GitHub repos, uploaded files, Vibe session history, secrets",
+      "2026 Context": "2nd disclosed Mistral breach (after May TeamPCP incident)"
+    },
+    citations: [
+      {
+        title: "Mistral AI discloses breach, asks users to rotate credentials",
+        url: "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        source: "BleepingComputer"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-477",
+    slug: "researcher-breaks-58-chinese-icao-passport-rsa-certificates-fermat-gcd",
+    title: "Researcher Breaks 58 Chinese ICAO Passport-Issuing RSA Certificates via Fermat Factorization and Shared Primes",
+    subtitle: "Hanno Böck recovered private keys from 20 close-prime certificates and 38 shared-prime certificates—and found broken 404 revocation URLs embedded inside the credentials.",
+    category: "technology",
+    articleType: "deep-dive",
+    signalRating: 91,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T03:45:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-477-researcher-breaks-58-chinese-icao-passport-rsa-cer.jpg",
+    coverImageAlt: "Exterior of the International Civil Aviation Organization (ICAO) World Headquarters in Montreal, which publishes the global passport certificate lists audited in the disclosure.",
+    tags: ["Cryptography", "RSA", "ICAO", "Passports", "badkeys", "PKI"],
+    threeQuestions: {
+      whatHappened: "On December 28, 2026, security researcher Hanno Böck disclosed that he trivially recovered the private keys of 58 Chinese passport-issuing RSA certificates from ICAO's public key list—20 via Fermat factorization and 38 via shared prime factors detected with fastgcd—after ICAO revoked them on December 18.",
+      whyItMatters: "Broken Document Signer RSA keys undermine the cryptographic chain verifying electronic passport chip authenticity, while embedded CRL URLs pointing to 404 endpoints illustrate how fragile revocation plumbing can be inside global identity PKI.",
+      whatsNext: "Böck declined ICAO's request to withhold publication, added the recovered prime factors to the open-source badkeys scanner, and published the affected certificates and private keys so border-verification vendors can audit their trust stores."
+    },
+    keyTakeaways: [
+      "20 Chinese passport-issuing certificates fell to Fermat's factorization algorithm because their two RSA primes were generated too close together.",
+      "38 certificates shared prime factors across distinct RSA keys, allowing instant recovery via greatest common divisor (GCD) calculation.",
+      "Embedded X.509 CRL URLs pointed to CHN_CHN.crl (returning HTTP 404) instead of the live CHN.crl endpoints on pkddownload1/2.icao.int.",
+      "Böck also flagged a North Korean Country Signing Certificate Authority (CSCA) 4096-bit RSA key affected by the 2017 Infineon ROCA flaw, though 4096-bit ROCA keys are not easily factored."
+    ],
+    content: [
+      "Source: Cryptographic disclosure post 'Insecure RSA Keys in China's Passport-issuing certificates' by Hanno Böck, published December 28, 2026, at blog.hboeck.de.",
+      "Modern biometric passports store cryptographically signed data on embedded chips, verified worldwide using certificate lists distributed by the International Civil Aviation Organization (ICAO). Auditing China's published passport-issuing certificates, Böck uncovered two classic key-generation failures that both allow trivial recovery of RSA private keys from public keys alone.",
+      "The first group—20 certificates—used RSA moduli whose prime factors lay close enough to break using Fermat's factorization algorithm, which searches outward from the integer square root of the modulus. Böck noted he discovered a similar flaw in 2022 inside printers relying on Rambus's Safezone library, though he could not determine whether China's passport infrastructure used that same library or an unrelated buggy implementation.",
+      "The second group—38 certificates—shared prime factors with other distinct RSA keys, allowing recovery via greatest common divisor (GCD) using Nadia Heninger's fastgcd tool. Such collisions commonly stem from weak early-boot entropy in older Linux kernels, though Böck also recalled the 2013 discovery of shared primes in Taiwan's BSI Common Criteria-certified chipcards. Unlike Taiwan's keys, China's weak primes did not exhibit repeating byte patterns.",
+      "Böck reported both findings to ICAO and China's CNCERT on October 24 and October 26, 2026. On December 18, ICAO responded that the affected certificates had been added to a Certificate Revocation List (CRL) and asked Böck to consider withholding public disclosure—a request he declined.",
+      "While verifying that revocation, Böck discovered a third defect inside the X.509 metadata: the embedded CRL URLs referenced https://pkddownload1.icao.int/CRLs/CHN_CHN.crl and pkddownload2.icao.int/CRLs/CHN_CHN.crl, both returning HTTP 404. The valid URLs use CHN.crl instead. Separately, Böck noted that a North Korean Country Signing Certificate Authority (CSCA) uses a 4096-bit RSA key carrying the 2017 Infineon ROCA vulnerability (previously spotted by others), noting that BSI also Common Criteria-certified those chips.",
+      "Remaining unknowns include which hardware or software product generated China's 58 flawed RSA keys, how many active passports were signed under those certificates before revocation, and whether border-inspection systems rely on broken embedded CRL URLs rather than ICAO's bundled eMRTD PKI Objects downloads."
+    ],
+    technicalSpecs: {
+      "Fermat-Vulnerable Keys": "20 Chinese passport-issuing RSA certificates",
+      "Shared-Prime (GCD) Keys": "38 Chinese passport-issuing RSA certificates",
+      "Disclosure Timeline": "Reported Oct 24 & 26; CRL added Dec 18; published Dec 28, 2026",
+      "Broken CRL URL": "CHN_CHN.crl (404) vs live CHN.crl on pkddownload1/2.icao.int",
+      "Tooling Updated": "badkeys open-source weak-key scanner"
+    },
+    citations: [
+      {
+        title: "Insecure RSA Keys in China's Passport-issuing certificates",
+        url: "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+        source: "Hanno Böck"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-478",
+    slug: "40c3-researchers-unveil-local-network-full-chain-exploit-starlink-terminal",
+    title: "Researchers Unveil Local-Network Full-Chain Exploit Against SpaceX Starlink User Terminal at 40C3",
+    subtitle: "Moving beyond physical fault-injection hacks, speakers 0x6fe1be2 and berndoJ chained RCE, musl mallocng exploitation, and a kernel sandbox escape before coordinated disclosure to SpaceX.",
+    category: "technology",
+    articleType: "deep-dive",
+    signalRating: 89,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T03:30:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-478-40c3-researchers-unveil-local-network-full-chain-e.jpg",
+    coverImageAlt: "Large parabolic satellite communications antenna at the Raisting earth station, illustrating satellite ground-terminal security demonstrated at 40C3.",
+    tags: ["Starlink", "SpaceX", "40C3", "Kernel Exploitation", "musl", "Satellite Security"],
+    threeQuestions: {
+      whatHappened: "At the 40th Chaos Communication Congress (40C3) on December 27, 2026, security researchers 0x6fe1be2 and berndoJ presented 'A SpaceX Odyssey', demonstrating a full-chain exploit against the Starlink User Terminal ('Dish') requiring only local-network access rather than physical disassembly.",
+      whyItMatters: "SpaceX relies on hardware-backed mTLS credentials inside each Dish to gate access to internal Starlink services; gaining root execution over LAN removes the physical-access barrier that protected terminals in consumer and active-conflict deployments.",
+      whatsNext: "The researchers disclosed the chain to SpaceX prior to the talk and presented the mitigations deployed to harden the platform. Operators should ensure terminals remain updated, while researchers await full slides and video on media.ccc.de."
+    },
+    keyTakeaways: [
+      "Previous public Starlink Dish compromises required invasive physical access to the terminal's hardware.",
+      "The new chain spans firmware acquisition/analysis, remote code execution (RCE), novel exploitation techniques for musl's mallocng allocator, and a kernel exploit escaping the application sandbox.",
+      "SpaceX deploys mTLS with hardware-backed client credentials on the User Terminal to prevent unauthorized devices from accessing internal constellation services.",
+      "The talk took place December 27, 2026 (19:55–20:35 CET) as an official recorded 40C3 session."
+    ],
+    content: [
+      "Source: Official 40th Chaos Communication Congress (40C3) session listing for 'A SpaceX Odyssey: Hacking the Starlink User Terminal' (December 27, 2026, speakers 0x6fe1be2 and berndoJ, events.ccc.de).",
+      "Because Starlink serves remote areas and active military conflicts alike, the User Terminal acts as SpaceX's primary perimeter defending internal satellite infrastructure from nation-state disruption or hijacking. By locking down the Dish and enforcing mTLS backed by hardware client credentials, SpaceX restricts access to internal services strictly to authenticated terminals.",
+      "Earlier security research defeated terminal protections through invasive physical attacks requiring hands-on board access. By contrast, 0x6fe1be2 and berndoJ demonstrated a software-only path reachable from the terminal's local network—drastically lowering the physical footprint required to obtain control of the device.",
+      "The session outline traces four technical stages: acquiring and reverse-engineering the terminal firmware; locating and triggering a remote code execution vulnerability; developing new heap-exploitation primitives against musl libc's hardened mallocng memory allocator; and chaining into a Linux kernel exploit to break out of the application sandbox.",
+      "In keeping with coordinated vulnerability disclosure, the talk concludes by walking through the disclosure timeline with SpaceX and the platform mitigations deployed to remediate the vulnerabilities and harden Starlink against comparable exploit chains.",
+      "Limitations: the published 40C3 program summary does not list CVE identifiers, affected hardware revisions, vulnerable firmware versions, or patch release dates; those technical specifics remain pending publication of the official recording on media.ccc.de."
+    ],
+    technicalSpecs: {
+      "Venue & Date": "40C3 (Dec 27, 2026, 19:55–20:35 CET)",
+      "Speakers": "0x6fe1be2 and berndoJ",
+      "Target & Boundary": "Starlink User Terminal ('Dish') / hardware-backed mTLS",
+      "Attack Vector": "Local network only (no physical hardware modification)",
+      "Exploit Stages": "Firmware analysis → RCE → musl mallocng → kernel sandbox escape"
+    },
+    citations: [
+      {
+        title: "A SpaceX Odyssey: Hacking the Starlink User Terminal (40C3)",
+        url: "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+        source: "Chaos Computer Club (40C3)"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-479",
+    slug: "original-1988-morris-worm-source-code-recovered-after-38-years",
+    title: "Original 1988 Morris Worm Source Code Recovered After 38 Years, Overturning the 1-in-7 Outage Myth",
+    subtitle: "Stratosphere Lab's Sebastian Garcia archived ~300 original files—including six backups and hidden binaries—and proved in a 60,000-host simulation that setting the reinfection bug to 0/7 still crashed the Internet.",
+    category: "research",
+    articleType: "discovery",
+    signalRating: 88,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T03:15:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-479-original-1988-morris-worm-source-code-recovered-af.jpg",
+    coverImageAlt: "Exterior of the Computer History Museum in Mountain View, California, illustrating the 38-year-old computing archive recovery of the 1988 Morris Worm.",
+    tags: ["Morris Worm", "Cybersecurity History", "40C3", "Internet Archive", "Malware Analysis", "Simulation"],
+    threeQuestions: {
+      whatHappened: "On December 28, 2026 (following a 40C3 presentation), Stratosphere Lab researcher Sebastian Garcia published the recovered original source code of the 1988 Morris Worm on the Internet Archive—roughly 300 files including six development tar backups—ending 38 years of reliance on a single incomplete Purdue decompilation.",
+      whyItMatters: "Simulating the 1988 Internet across 60,000 hosts using the authentic code, Garcia overturned cybersecurity's most famous origin story: even with the notorious 1-in-7 reinfection check fixed to 0/7, hosts still collapsed because dying worms spent ~23 minutes attacking before exiting.",
+      whatsNext: "With the full archive public on archive.org, historians and security researchers can audit the authentic Makefile, hidden Sun-3/VAX binaries, and stylometry questions surrounding the optimized crypt() routine in don.c."
+    },
+    keyTakeaways: [
+      "Six recovered tar backups trace the worm's evolution from October 15 to November 2, 1988, including fhack.c (Oct 7)—the first buffer overflow exploited in the wild.",
+      "Three Berkeley gcore memory dumps captured at 20:51 on Nov 2 hid XOR-obfuscated sun3.o and vax.o binaries keyed by the first 10 bytes of the XOR function's compiled machine code.",
+      "Stylometry across 1,318 control statements points to one author everywhere except don.o/don.c (a >10% faster crypt() using 'if (x)' spacing instead of 'if(x)').",
+      "The worm's ~23-minute death latency (~15.5 min loop wait + ~4,900 crypt() calls on a 271-account host) meant arriving reinfections outpaced dying copies."
+    ],
+    content: [
+      "Source: Stratosphere Lab research post 'Hunting for the Worm. The recovery of the Morris Worm's original source code, after 38 years' by Sebastian Garcia (eldraco), published December 28, 2026, and presented at 40C3.",
+      "For nearly four decades, textbooks and courses relied exclusively on one decompilation hosted on Purdue University's CERIAS FTP server, which intentionally censored crypt() and truncated networking and sendmail code. Garcia's two-year archival search uncovered approximately 300 original files containing binaries, Berkeley decompilations, correspondence, and six encrypted Unix crypt tar backups created by Robert Morris.",
+      "Those backups survived in readable form because Cornell's Dean Krafft broke the Unix crypt encryption in November 1988 using the Crypt Breakers' Workbench, exploiting known-plaintext guessing that C source files open with '#include' (matching the first 8 encrypted bytes: 2a ba ac af aa e1 b5 cc). At his January 1990 trial, Morris told Krafft the password was simply 'simple'.",
+      "Among the previously unseen artifacts sits fhack.c (dated October 7, 1988), containing the first buffer overflow exploited in the wild: a 536-byte payload overflowing fingerd's 512-byte buffer via a 400-byte NOP sled, 28 bytes of VAX execve('/bin/sh') shellcode, and a 24-byte forged VAX call frame. The package also includes Makefile, don.oo, mkwds.c, and zs.c—files never seen outside the original 1988 investigation.",
+      "Analyzing three gcore process dumps captured at Berkeley at 20:51 on November 2, 1988, Garcia uncovered two large obfuscated blocks inside running worms: complete sun3.o and vax.o object binaries encrypted via XOR with the first 10 bytes of the compiled XOR function itself, yielding six recovered binaries previously hidden for 38 years.",
+      "Testing the enduring rumor of a second programmer, Garcia measured code style across all 1,318 control statements and found high consistency except in don.c/don.o—a crypt() implementation over 10% faster than standard that uses 'if (x)' spacing rather than Morris's 'if(x)'. An encrypted don.cr appeared on November 17 after a Sun-4 don.o briefly appeared on October 14, leaving the second-coder hypothesis inconclusive.",
+      "To verify the classic outage explanation, Garcia simulated a 60,000-host 1988 Internet calibrated to historical spread. Setting the 1/7 reinfection bypass to 0/7—so every worm checked for prior infection—still crashed the network. Because a worm marked 'to die' kept attacking while finishing its 15.5-minute main loop wait and ~4,900 crypt() calls (roughly 2 minutes on a VAX 8600 or 7 minutes on a VAX-11/780 or Sun-3, totaling ~23 minutes), incoming copies saturated hosts before old ones exited.",
+      "Limits noted by the researcher include the unresolved origin of don.c and the anonymity of the institution that preserved the 1988 backup package for 38 years."
+    ],
+    technicalSpecs: {
+      "Recovered Archive": "~300 original files, 6 tar backups (Oct 15–Nov 2, 1988)",
+      "First Wild Overflow": "fhack.c: 536-byte fingerd request, 512-byte buffer, 400-byte NOP sled",
+      "Hidden Payloads": "sun3.o & vax.o XOR-keyed by 10 compiled function bytes (6 binaries)",
+      "Simulation Scale": "60,000 hosts; 0/7 ratio still collapses network",
+      "Exit Latency": "~23 min (~15.5 min loop wait + ~4,900 crypt() calls)"
+    },
+    citations: [
+      {
+        title: "Hunting for the Worm: Recovering the Morris Worm's Original Source Code",
+        url: "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+        source: "Stratosphere Lab"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-480",
+    slug: "nasa-artemis-accords-hit-79-nations-record-2026-moon-base-payloads",
+    title: "NASA's Artemis Accords Hit Record 79 Nations as Partners Prepare 2027 Moon Base Payloads",
+    subtitle: "Twenty countries joined in 2026—bringing membership to 40% of the world's nations—as signatories moved from principles to lunar debris standards and lander proposals.",
+    category: "science",
+    articleType: "industry-watch",
+    signalRating: 87,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T03:00:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-480-nasa-artemis-accords-hit-79-nations-record-2026-mo.jpg",
+    coverImageAlt: "Representatives of more than 40 Artemis Accords nations meeting during the 77th International Astronautical Congress in Antalya, Türkiye, on October 6, 2026.",
+    tags: ["NASA", "Artemis Accords", "Moon Base", "Space Policy", "Kazakhstan", "Lunar Exploration"],
+    threeQuestions: {
+      whatHappened: "On December 28, 2026, NASA reported that a record 20 countries signed the Artemis Accords during 2026—capped by Kazakhstan in December—bringing total membership to 79 nations, or 40% of the world's countries and roughly two-thirds of Outer Space Treaty parties.",
+      whyItMatters: "The accords are transitioning from diplomatic signatures to operational lunar governance, giving signatories payload slots on NASA lunar landers starting in 2027, shared CubeSat launches, and coordinated lunar orbital-debris guidelines.",
+      whatsNext: "Adopted debris-mitigation recommendations from October's Antalya principals meeting will be submitted to the UN Committee on the Peaceful Uses of Outer Space, while partner payload proposals for NASA's 2027 lunar landers advance."
+    },
+    keyTakeaways: [
+      "Four signatory CubeSats—from Argentina, Germany, the Kingdom of Saudi Arabia, and the Republic of Korea—launched aboard Artemis II in April 2026.",
+      "NASA unveiled its Moon Base architecture in March 2026 at its Ignition event and opened scientific and tech-demo payload proposals to all accords partners.",
+      "In May 2026, 30 countries held the first South American Artemis Accords workshop in Lima, Peru, running lunar noninterference and debris-mitigation tabletop exercises.",
+      "More than 40 ministers and space agency leaders met October 6 at the 77th International Astronautical Congress in Antalya, Türkiye."
+    ],
+    content: [
+      "Source: NASA Office of International and Interagency Relations release 'NASA, Artemis Accords Partners Build Momentum for Lunar Exploration' by Elizabeth Shaw, published December 28, 2026.",
+      "Established in 2020 by the United States—led by NASA and the U.S. Department of State—alongside seven founding nations, the Artemis Accords codify 10 practical principles covering transparency, interoperability, scientific data sharing, and debris mitigation for lunar and Martian operations.",
+      "NASA Deputy Administrator Matt Anderson framed 2026 as an operational inflection point: 'The Artemis Accords are moving from principles into practice at exactly the moment we need them most. We are moving with urgency to return Americans to the lunar surface, build the Base, and never give up the Moon again.'",
+      "Technical coordination accelerated across three 2026 milestones. Following the March Ignition announcement inviting partner payloads on NASA lunar landers starting in 2027, April saw four partner CubeSats ride aboard Artemis II. Between July 28 and September 8, NASA hosted a two-part virtual open-science workshop focused on reproducibility and cross-agency data interoperability, alongside specialized training on microgravity biology, plant growth, and flight hardware.",
+      "On the policy front, October's fifth Artemis Accords Principals Meeting in Antalya, Türkiye, adopted concrete recommendations for mitigating debris both in lunar orbit and on the lunar surface. NASA posted those recommendations online and plans to transmit them to the United Nations Committee on the Peaceful Uses of Outer Space.",
+      "Limits remain clear: the Artemis Accords are non-binding political commitments rather than a ratified international treaty, participation varies widely by spacefaring budget, and NASA has not yet released the final selection manifest for partner payloads scheduled on 2027 lunar landers."
+    ],
+    technicalSpecs: {
+      "Total Signatories": "79 nations (40% globally; ~2/3 of 1967 Outer Space Treaty)",
+      "2026 Additions": "Record 20 new nations (Kazakhstan signed Dec 2026)",
+      "Artemis II CubeSats": "Argentina, Germany, Saudi Arabia, Republic of Korea (Apr 2026)",
+      "Key 2026 Meetings": "Lima workshop (30 nations, May); Antalya IAC (40+ leaders, Oct 6)",
+      "Payload Target": "Partner lander payloads starting 2027"
+    },
+    citations: [
+      {
+        title: "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        url: "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        source: "NASA"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-481",
+    slug: "fastapi-0-169-0-adds-native-mcp-server-support-powered-by-fastmcp",
+    title: "FastAPI 0.169.0 Adds Native Model Context Protocol Support Powered by FastMCP",
+    subtitle: "Developers can expose Python functions as AI-callable tools at /mcp over Streamable HTTP using app.mcp() and the new fastapi[standard,mcp] extra.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 88,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-29T02:45:00Z",
+    readTimeMinutes: 2,
+    coverImage: "/images/articles/art-481-fastapi-0-169-0-adds-native-mcp-server-support-pow.jpg",
+    coverImageAlt: "Open collaborative software engineering workspace inside Station F, reflecting the Python API developer ecosystem adopting native FastAPI MCP tooling.",
+    tags: ["FastAPI", "MCP", "FastMCP", "Python", "AI Agents", "Developer Tools"],
+    threeQuestions: {
+      whatHappened: "On December 27, 2026, FastAPI 0.169.0 shipped native Model Context Protocol (MCP) server support powered by FastMCP (PR #17036 by creator @tiangolo), followed on December 28 by 0.170.0 (automatic HEAD support) and 0.170.1 (205 Reset Content Content-Length fix).",
+      whyItMatters: "Integrating MCP directly into one of Python's most widely deployed web frameworks eliminates separate glue servers, letting existing backend APIs expose typed, docstring-documented tools directly to clients like Claude and Codex/ChatGPT.",
+      whatsNext: "Teams installing fastapi[standard,mcp] can mount MCP endpoints immediately at /mcp using Streamable HTTP, though production multi-tenant auth and rate-limiting policies must still be layered by developers."
+    },
+    keyTakeaways: [
+      "FastAPI's new optional dependency installs via uv add \"fastapi[standard,mcp]\".",
+      "Calling mcp = app.mcp() creates a FastMCP server mounted at /mcp communicating over Streamable HTTP.",
+      "Decorating functions with @mcp.tool automatically translates Python type annotations and docstrings into MCP tool schemas.",
+      "FastAPI also distributes an official coding-agent skill via uvx library-skills tailored to the installed FastAPI version."
+    ],
+    content: [
+      "Source: FastAPI 0.169.0 GitHub release notes (December 27, 2026, PR #17036) and the official FastAPI MCP documentation at fastapi.tiangolo.com/tutorial/mcp/.",
+      "With built-in FastMCP integration, adding an MCP endpoint to a FastAPI service requires only two additions beyond installing the 'mcp' extra: calling 'mcp = app.mcp()' on the FastAPI instance and decorating target Python functions with '@mcp.tool'. FastMCP derives tool descriptions and argument schemas directly from each function's docstring and type hints, avoiding duplicated JSON schema definitions.",
+      "During local development via 'uv run fastapi dev', MCP clients connect to 'http://127.0.0.1:8000/mcp' using Streamable HTTP—replacing older custom wrapper deployments and matching the tooling workflows of assistants such as Codex/ChatGPT and Claude. Developers can also inspect exposed tools directly with the FastMCP CLI.",
+      "FastAPI paired the release stream with an official agent skill ('uvx library-skills') intended to help coding agents generate idiomatic patterns aligned with the exact installed library version. Rapid follow-up releases shipped the next day: 0.170.0 added automatic HEAD support, and 0.170.1 fixed Content-Length handling on 205 Reset Content responses.",
+      "Because the initial tutorial demonstrates minimal unauthenticated local tool serving, teams exposing production business endpoints over /mcp must still configure authentication, input validation, authorization scopes, and rate limits suited to autonomous callers."
+    ],
+    technicalSpecs: {
+      "Release / Date": "FastAPI 0.169.0 (Dec 27, 2026; PR #17036 by @tiangolo)",
+      "Follow-Ups": "0.170.0 (auto HEAD) & 0.170.1 (205 fix), Dec 28, 2026",
+      "Install Extra": "uv add \"fastapi[standard,mcp]\"",
+      "Transport & Path": "Streamable HTTP at /mcp (powered by FastMCP)",
+      "Agent Skill": "uvx library-skills"
+    },
+    citations: [
+      {
+        title: "FastAPI 0.169.0 Release Notes",
+        url: "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+        source: "GitHub (FastAPI)"
+      },
+      {
+        title: "MCP - Model Context Protocol (FastAPI Tutorial)",
+        url: "https://fastapi.tiangolo.com/tutorial/mcp/",
+        source: "FastAPI Documentation"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
   }
 
 ];

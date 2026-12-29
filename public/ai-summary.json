@@ -35,7 +35,7 @@
     "contact": "https://nextvector.rhasan.online/contact"
   },
   "modelPicks": {
-    "dataAsOf": "2026-12-24",
+    "dataAsOf": "2026-12-29",
     "method": "Each pick applies a stated rule to public data (arena.ai text leaderboard, Artificial Analysis indexes, OSWorld-Verified, SWE-bench Verified, list prices). NextVector does not run these tests.",
     "credit": "Artificial Analysis index data: https://artificialanalysis.ai",
     "picks": [
@@ -44,7 +44,7 @@
         "rule": "Highest arena.ai text score among generally released models we track.",
         "model": "GPT-6.3 Astra",
         "developer": "OpenAI",
-        "metric": "Arena 1548 (±10, #1)",
+        "metric": "Arena 1547 (±10, #1)",
         "listPrice": "$8.00 / $40.00 per 1M tokens",
         "url": "https://nextvector.rhasan.online/models/model-gpt-6-3-astra"
       },
@@ -60,11 +60,11 @@
       {
         "category": "Best Arena score under $0.20 blended",
         "rule": "Highest Arena score with a blended list price under $0.20 per 1M tokens.",
-        "model": "GLM-5.3-Flash",
-        "developer": "Zhipu AI",
-        "metric": "Arena 1470 at $0.12 blended",
-        "listPrice": "$0.075 / $0.25 per 1M tokens",
-        "url": "https://nextvector.rhasan.online/models/model-glm-5-3-flash"
+        "model": "DeepSeek-V4.1-Flash",
+        "developer": "DeepSeek",
+        "metric": "Arena 1475 at $0.10 blended",
+        "listPrice": "$0.05 / $0.24 per 1M tokens",
+        "url": "https://nextvector.rhasan.online/models/model-deepseek-v4-1-flash"
       },
       {
         "category": "Best open-weights model",

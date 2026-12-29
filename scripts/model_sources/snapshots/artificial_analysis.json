@@ -1,9 +1,9 @@
 {
  "source": "https://artificialanalysis.ai/api/v2/language/models/free",
- "fetchedAt": "2026-12-24T18:09:36Z",
+ "fetchedAt": "2026-12-29T05:25:02Z",
  "indexVersion": 5.1,
  "note": "Only rows used by curated_models.json. Data: Artificial Analysis, https://artificialanalysis.ai",
- "count": 350,
+ "count": 355,
  "data": [
   {
    "id": "0097ebf5-124f-42f6-9463-33b00e711f03",
@@ -74,6 +74,18 @@
    "releaseDate": "2026-02-24",
    "intelligence": null,
    "engineering": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "02b01c84-c06e-4906-b3c7-648445538cad",
+   "slug": "kimi-k3-2-flash-low",
+   "name": "Kimi K3.2 Flash (Low)",
+   "creator": "Kimi",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 28,
+   "engineering": 29,
    "coding": null,
    "agentic": null
   },
@@ -650,6 +662,18 @@
    "releaseDate": "2026-04-01",
    "intelligence": null,
    "engineering": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "24b0b301-21de-4a84-804a-00634d169703",
+   "slug": "deepseek-v4-1-flash-non-reasoning",
+   "name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+   "creator": "DeepSeek",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-14",
+   "intelligence": 25,
+   "engineering": 28,
    "coding": null,
    "agentic": null
   },
@@ -1878,18 +1902,6 @@
    "agentic": null
   },
   {
-   "id": "73c96f99-0de3-4668-a4bd-b106a0fe18f2",
-   "slug": "deepseek-v4-1-flash-non-reasoning",
-   "name": "DeepSeek V4.1 Flash (Non-reasoning)",
-   "creator": "DeepSeek",
-   "creatorSlug": null,
-   "releaseDate": "2026-09-10",
-   "intelligence": null,
-   "engineering": null,
-   "coding": null,
-   "agentic": null
-  },
-  {
    "id": "73d020ae-d00f-4285-b185-d163d464b33c",
    "slug": "subq-savant-1-5",
    "name": "SubQ Savant 1.5",
@@ -2042,6 +2054,18 @@
    "releaseDate": "2026-12-18",
    "intelligence": 31,
    "engineering": 36,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "7a3ce728-c809-4c53-a207-720d0a24c114",
+   "slug": "kimi-k3-2-flash-medium",
+   "name": "Kimi K3.2 Flash (Medium)",
+   "creator": "Kimi",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 33,
+   "engineering": 34,
    "coding": null,
    "agentic": null
   },
@@ -2334,6 +2358,18 @@
    "agentic": null
   },
   {
+   "id": "8bcfc967-af28-48bc-b5a7-1ac3cc693d6e",
+   "slug": "kimi-k3-2-flash-high",
+   "name": "Kimi K3.2 Flash (High)",
+   "creator": "Kimi",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 39,
+   "engineering": 41,
+   "coding": null,
+   "agentic": null
+  },
+  {
    "id": "8c29d66d-bf98-4ea3-8572-5409353ecc66",
    "slug": "qwen3-6-27b",
    "name": "Qwen3.6 27B (Reasoning)",
@@ -2570,6 +2606,18 @@
    "releaseDate": "2026-07-09",
    "intelligence": null,
    "engineering": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+   "slug": "kimi-k3-2-flash",
+   "name": "Kimi K3.2 Flash (Max)",
+   "creator": "Kimi",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 44,
+   "engineering": 47,
    "coding": null,
    "agentic": null
   },
@@ -2906,6 +2954,18 @@
    "releaseDate": "2025-11-18",
    "intelligence": null,
    "engineering": null,
+   "coding": null,
+   "agentic": null
+  },
+  {
+   "id": "b36a1ebd-b5f3-439c-acd6-1384171db8ed",
+   "slug": "kimi-k3-2-flash-xhigh",
+   "name": "Kimi K3.2 Flash (Xhigh)",
+   "creator": "Kimi",
+   "creatorSlug": null,
+   "releaseDate": "2026-12-21",
+   "intelligence": 41,
+   "engineering": 43,
    "coding": null,
    "agentic": null
   },

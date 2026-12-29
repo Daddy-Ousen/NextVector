@@ -128,6 +128,7 @@
     {"id": "model-muse-glimmer-1-5", "released": "2026-12-18", "name": "Muse Glimmer 1.5", "dev": "Meta AI", "or": "meta/muse-glimmer-1.5", "params": "29.6B dense", "paramsSrc": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B", "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B", "aa": ["muse-glimmer-1-5"]},
     {"id": "model-muse-glimmer-30b", "name": "Muse Glimmer 30B", "dev": "Meta AI", "arena": "muse-glimmer", "or": "meta/muse-glimmer-30b", "aa": ["muse-glimmer"]},
 
+    {"id": "model-kimi-k3-2-flash", "released": "2026-12-21", "name": "Kimi K3.2 Flash", "dev": "Moonshot AI", "arena": "Kimi K3.2 Flash (Max)", "or": "moonshotai/kimi-k3.2-flash", "link": "https://www.kimi.ai/blog/kimi-k3-2-flash", "aa": ["kimi-k3-2-flash", "kimi-k3-2-flash-xhigh", "kimi-k3-2-flash-high", "kimi-k3-2-flash-medium", "kimi-k3-2-flash-low"]},
     {"id": "model-kimi-k3-1-pro", "name": "Kimi K3.1 Pro", "dev": "Moonshot AI", "arena": "Kimi K3.1 Pro (Max)", "or": "moonshotai/kimi-k3.1-pro", "aa": ["kimi-k3-1-pro"]},
     {"id": "model-kimi-k3", "name": "Kimi K3", "dev": "Moonshot AI", "arena": "kimi-k3-max", "or": "moonshotai/kimi-k3", "aa": ["kimi-k3", "kimi-k3-low"]},
     {"id": "model-kimi-k2-7-code", "name": "Kimi K2.7 Code", "dev": "Moonshot AI", "or": "moonshotai/kimi-k2.7-code", "aa": ["kimi-k2-7-code"]},

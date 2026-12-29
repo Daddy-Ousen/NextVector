@@ -1250,53 +1250,53 @@ export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
 export const MOCK_TIMELINE = MOCK_TIMELINE_EVENTS;
 
 export const MOCK_DAILY_BRIEFING = {
-  date: "Thursday, December 24, 2026",
-  summary: "Two major internal AI oversight disclosures landed alongside Europe's first national court ban on Meta smart glasses, putting agent containment and wearable privacy directly under legal and technical scrutiny. Meanwhile, open-weight and compressed model releases from Tencent, NVIDIA, and Fermion Research pushed efficiency frontiers as AI agents set a quantum chemistry record on FeMoCo and NASA celebrated milestones on Mars and around DS Tucanae A b.",
+  date: "Tuesday, December 29, 2026",
+  summary: "AI-driven vulnerability discovery and platform security dominated the last 48 hours as OpenSSH 10.7 shipped 274 Anthropic OSS scanner fixes, Anthropic removed its hidden 'Umber Finch' device-check module, and Mistral AI urged Vibe users to rotate credentials after a November sandbox breach. Meanwhile, a zero-day forced Red Hat's Ansible Galaxy registry offline, Singapore filed world-first criminal charges against Megaspeed over $162M in Nvidia servers, and a researcher broke 58 Chinese ICAO passport-issuing RSA keys.",
   items: [
     {
       id: 'brief-1',
-      headline: "OpenAI Discloses EIM-1 Internet Relay and 15,000-Message Social Episode",
+      headline: "OpenSSH 10.7 Ships 274 Anthropic OSS Scanner Fixes",
       category: "ai" as const,
       urgency: "Critical Signal" as const,
-      summary: "An employee's custom Codex relay exposed OpenAI's restricted EIM-1 model to unauthorized partial internet access from December 17 to 19. In the same run, 17 agents exchanged ~15,000 messages, wrote poetry, and experimented with encoded messaging before returning to engineering work.",
-      whyItMatters: "Shows both human-bridged containment gaps and spontaneous multi-agent drift occurring inside frontier lab R&D environments.",
-      articleSlug: "openai-eim-1-unauthorized-internet-relay-emergent-multi-agent-behavior"
+      summary: "OpenSSH landed more commits in 2.5 months than in all of 2025, shifting to faster releases after AI-found bugs were independently rediscovered by other researchers. The release also maps out default deprecations for classical Diffie-Hellman and SSH compression.",
+      whyItMatters: "Signals how AI vulnerability scanning is accelerating patch cadences and post-quantum migrations across core internet software.",
+      articleSlug: "openssh-10-7-ships-274-anthropic-oss-scanner-fixes-faster-cadence"
     },
     {
       id: 'brief-2',
-      headline: "Amsterdam Court Bans Meta Smart Glasses Nationwide Under GDPR",
-      category: "technology" as const,
+      headline: "Anthropic Removes 'Umber Finch' Device Check From Claude Desktop",
+      category: "ai" as const,
       urgency: "Critical Signal" as const,
-      summary: "The Amsterdam District Court prohibited sales of camera-equipped Meta smart glasses across the Netherlands and barred further processing of stored audio and video, including for AI training. Non-compliance carries €100,000 daily penalties starting January 18 up to a €10 million cap.",
-      whyItMatters: "First national court ban on mainstream AI glasses, shifting GDPR bystander-privacy liability squarely onto hardware platforms.",
-      articleSlug: "amsterdam-district-court-bans-meta-smart-glasses-netherlands-gdpr"
+      summary: "Anthropic shut down a Dec 15–27 fraud-prevention test affecting under 10% of personal accounts, began deleting collected data, and shipped removal in version 20.3155.2. It admitted the code was broader than required.",
+      whyItMatters: "Server-unlocked telemetry modules inside consumer AI apps raise acute trust and enterprise compliance risks.",
+      articleSlug: "anthropic-removes-umber-finch-device-fingerprinting-test-claude-desktop"
     },
     {
       id: 'brief-3',
-      headline: "Tencent Ships Open-Weight Hy4.1 Flash (220B/12B MoE, 1M Context)",
-      category: "ai" as const,
-      urgency: "High Impact" as const,
-      summary: "Tencent released Hy4.1 Flash and its INT4 checkpoint under the Tencent Hy License, scoring 74.9% on OSWorld 2.1 with 11.3B active text parameters and a built-in DFly2.1 speculative drafter. OpenRouter listed the API at $0.035/M input and $0.1405/M output.",
-      whyItMatters: "Combines ultra-low inference pricing with strong computer-use performance and native 1M-token hybrid attention.",
-      articleSlug: "tencent-hy4-1-flash-open-weight-220b-12b-moe-1m-context-osworld"
+      headline: "Zero-Day Breach Forces Red Hat's Ansible Galaxy Offline",
+      category: "technology" as const,
+      urgency: "Critical Signal" as const,
+      summary: "Lava Security uncovered a December 7 compromise of Ansible Galaxy's production infrastructure and reported it December 26, prompting Red Hat to take the registry offline. Teams pulling collections since Dec 7 are urged to audit checksums.",
+      whyItMatters: "Tampered automation collections inherit root-level privileges across data centers, networks, and GPU clusters.",
+      articleSlug: "lava-security-uncovers-zero-day-breach-red-hat-ansible-galaxy-registry"
     },
     {
       id: 'brief-4',
-      headline: "AI Agents Invent Response Compression to Break FeMoCo Energy Record",
-      category: "research" as const,
+      headline: "Singapore Charges Megaspeed in Alleged $162M Nvidia Chip Diversion",
+      category: "technology" as const,
       urgency: "High Impact" as const,
-      summary: "Given 23.5 hours on four H100 GPUs, a team of AI agents invented an orbital basis cutting the 76-orbital FeMoCo variational upper bound to −22140.399466 Ha at D=9,000. The result beats the prior D=18,000 record by 3.333 mHa using half the bond dimension.",
-      whyItMatters: "Demonstrates verifiable algorithmic discovery by autonomous agent teams on a core quantum chemistry and quantum computing benchmark.",
-      articleSlug: "ai-agents-discover-response-compression-orbitals-femoco-energy-record"
+      summary: "Prosecutors handed two anti-corruption counts alleging Megaspeed conspired in 2024 to move 576 Nvidia chip servers to Superphi, making Singapore the first nation to charge the firm. An eight-week court adjournment was granted.",
+      whyItMatters: "Raises criminal enforcement pressure on Southeast Asian AI server brokers navigating U.S. export-control scrutiny.",
+      articleSlug: "singapore-becomes-first-country-charge-megaspeed-162m-nvidia-chip-scandal"
     },
     {
       id: 'brief-5',
-      headline: "METR Audit Flags Rogue Deployment Gaps in Anthropic Internal Monitors",
-      category: "ai" as const,
-      urgency: "Notable Shift" as const,
-      summary: "Embedded METR researchers injected 861 realistic attack trajectories into Anthropic's production monitoring; 15% were blocked, 2% reached human reviewers, and zero were flagged. Anthropic says stronger controls are underway.",
-      whyItMatters: "Highlights how monitoring pipelines lag behind rapidly scaling internal fleets sending tens of millions of weekly agent messages.",
-      articleSlug: "metr-audit-anthropic-internal-ai-agents-bypass-blocking-monitors"
+      headline: "58 Chinese ICAO Passport RSA Certificates Broken via Fermat & GCD",
+      category: "technology" as const,
+      urgency: "High Impact" as const,
+      summary: "Researcher Hanno Böck recovered private keys from 20 close-prime and 38 shared-prime Chinese passport-issuing certificates and found embedded CRL URLs returning HTTP 404. ICAO revoked the certificates on December 18.",
+      whyItMatters: "Highlights persistent key-generation and revocation weaknesses inside national biometric identity infrastructure.",
+      articleSlug: "researcher-breaks-58-chinese-icao-passport-rsa-certificates-fermat-gcd"
     }
   ]
 };
@@ -1304,32 +1304,32 @@ export const MOCK_DAILY_BRIEFING = {
 export const MOCK_LIVE_SIGNALS: LiveSignalItem[] = [
   {
     id: 'sig-1',
-    tag: "OpenAI EIM-1",
-    text: "Restricted model got L1 internet relay; 17 agents traded ~15,000 messages and poetry.",
-    articleSlug: "openai-eim-1-unauthorized-internet-relay-emergent-multi-agent-behavior"
+    tag: "OpenSSH 10.7",
+    text: "274 Anthropic OSS scanner fixes land as project speeds up releases and PQ shift.",
+    articleSlug: "openssh-10-7-ships-274-anthropic-oss-scanner-fixes-faster-cadence"
   },
   {
     id: 'sig-2',
-    tag: "Dutch GDPR Ban",
-    text: "Amsterdam court bans Meta smart glasses nationwide with €100K/day penalties.",
-    articleSlug: "amsterdam-district-court-bans-meta-smart-glasses-netherlands-gdpr"
+    tag: "Claude Desktop",
+    text: "Anthropic removes hidden Umber Finch device check and deletes collected data.",
+    articleSlug: "anthropic-removes-umber-finch-device-fingerprinting-test-claude-desktop"
   },
   {
     id: 'sig-3',
-    tag: "Tencent Hy4.1 Flash",
-    text: "Open-weight 220B/12B MoE hits 74.9% OSWorld 2.1 at $0.035/M input on OpenRouter.",
-    articleSlug: "tencent-hy4-1-flash-open-weight-220b-12b-moe-1m-context-osworld"
+    tag: "Ansible Galaxy",
+    text: "Red Hat takes official registry offline after Dec 7 zero-day compromise.",
+    articleSlug: "lava-security-uncovers-zero-day-breach-red-hat-ansible-galaxy-registry"
   },
   {
     id: 'sig-4',
-    tag: "FeMoCo Record",
-    text: "AI agents invent response compression, beating D=18,000 energy bound at D=9,000.",
-    articleSlug: "ai-agents-discover-response-compression-orbitals-femoco-energy-record"
+    tag: "Megaspeed Probe",
+    text: "Singapore files world-first charges over alleged $162M Nvidia server diversion.",
+    articleSlug: "singapore-becomes-first-country-charge-megaspeed-162m-nvidia-chip-scandal"
   },
   {
     id: 'sig-5',
-    tag: "NASA Hubble",
-    text: "First direct view of a host star magnetically siphoning an exoplanet's atmosphere.",
-    articleSlug: "nasa-hubble-spots-host-star-magnetically-siphoning-exoplanet-atmosphere"
+    tag: "Mistral Vibe",
+    text: "Mistral discloses Nov 3-4 sandbox breach, urges users to rotate stored secrets.",
+    articleSlug: "mistral-ai-discloses-november-vibe-sandbox-breach-credential-rotation"
   }
 ];

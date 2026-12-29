@@ -1,3 +1,43 @@
+# Handoff — 2026-12-29 (Daily Intelligence Pipeline Run: art-472 to art-481)
+
+## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`441ba4d`, `43cd710`) — 10 Articles & 1 Model Added (185 Models)
+**By:** Antigravity (Gemini 4 Neon) · **Date:** Tuesday, December 29, 2026 (05:29 UTC)  
+**Repo:** `d:\AntigravityProjects\News` (Branch: `main`, Content Commit: `441ba4d`, Newsletter Commit: `43cd710`, **PUSHED** cleanly to `origin/main`)  
+**Catalog State:** 481 articles (`art-1` to `art-481`), **185 curated models** (Arena-ranked `135`, AA Intelligence `42`, AA Engineering `46`, OSWorld `24`, SWE-bench `42`, Pareto frontier `9` of `129` priced), **6 leaderboards**, **12 showdowns**, **96 timeline events**, Daily Briefing & Live Signals synced to `Tuesday, December 29, 2026`.
+
+### What Was Done
+1. **Live Intelligence Harvest & Official Newsroom Audit:** Ran `npm run harvest` (`pipeline_runs/harvest-2026-12-29.json`: HN 60, BBC 3, arXiv 30, OpenRouter 8 [8 untracked], HF 1) and audited `blog.google/rss/`, `blog.google/technology/ai/rss/`, `openai.com/news/rss.xml`, `nvidianews.nvidia.com/releases.xml`, `mistral.ai/news/rss`, `esa.int`, `nasa.gov`, `anthropic.com/news`, `x.ai/news`, and `deepmind.google/discover/blog/`.
+2. **Primary-Source Extraction & Self-Audit:** Opened and read primary disclosures directly (`openssh.org/releasenotes.html`; `support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude` + `github.com/LayoutXML/Umber-Finch-check`; `lava.security/blog/ansible-galaxy-compromise`; `bbc.co.uk/news/articles/c6wyy9080x2mo` and `bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/` via browser subagent; `blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html`; `events.ccc.de/.../40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/`; `stratosphereips.org/blog/2026/12/26/hunting-for-the-worm`; `nasa.gov/.../nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/`; `github.com/fastapi/fastapi/releases/tag/0.169.0` + `fastapi.tiangolo.com/tutorial/mcp/`). Automated numeric self-audit verified `missing=[]` on 6 plain-fetch articles (`29` HTML metadata on `art-473`; `58`=20+38 exact sum on `art-477`; `art-475` and `art-476` browser-verified).
+3. **Model Watch (`+1` added -> 185 curated models; all snapshots refreshed to 2026-12-29):**
+   - Added: `model-kimi-k3-2-flash` (`moonshotai/kimi-k3.2-flash`, Arena `#53` `1458.46`, `1,048,576` ctx, `$0.30/$1.20/$0.006` cache, 5 AA slugs `kimi-k3-2-flash{,-xhigh,-high,-medium,-low}`; launch already covered in `art-457`).
+   - **Audit exclusions / monitored:** `tencent/hy4.1-flash:tee` & `meta/muse-glimmer-1.5:tee` (TEE variants of tracked models), `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` (HF Dec 28 quantization of Dory 2.0 4B covered in `art-465`; still HF-only without OpenRouter/Arena/official price page), plus previously excluded `~google/gemini-helium-latest`, `nex-agi/nex-ic`, `google/lyria-4`, `juice/juice-1`, `scaledown/toolcall-fast`.
+   - **New Arena slugs spotted for already-curated models (for next update):** `Claude Opus 5.6 (Medium)` (`#43`, `1468.12`) and `Claude Sonnet 5.6 (Medium)` (`#52`, `1459.07`).
+   - Refreshed all snapshots (`arena_text.json`: 443, `openrouter.json`: 491, `osworld_verified.json`: 144, `swebench_verified.json`: 180, `google_pricing.json`: 39, `artificial_analysis_full.json`: 834, `artificial_analysis.json`: 355).
+4. **Ten New Articles (`art-472`..`art-481`) + Briefing + Ticker (0 timeline events; highest `signalRating` = 94):**
+   - `art-472` *(Hero, Featured, ai/breaking, 94)* — `OpenSSH 10.7 Ships 274 Anthropic OSS Scanner Fixes, Accelerates Release Cadence, and Phases Out Classical DH` (`openssh-10-7-ships-274-anthropic-oss-scanner-fixes-faster-cadence`)
+   - `art-473` *(Featured, ai/breaking, 93)* — `Anthropic Removes Hidden 'Umber Finch' Device-Fingerprinting Test From Claude Desktop and Deletes Collected Data` (`anthropic-removes-umber-finch-device-fingerprinting-test-claude-desktop`)
+   - `art-474` *(Featured, technology/breaking, 93)* — `Lava Security Uncovers Zero-Day Compromise of Red Hat's Ansible Galaxy Registry, Forcing Multi-Day Outage` (`lava-security-uncovers-zero-day-breach-red-hat-ansible-galaxy-registry`)
+   - `art-475` *(technology/breaking, 92)* — `Singapore Becomes First Country to Charge Megaspeed Over Alleged $162M Nvidia Chip Diversion` (`singapore-becomes-first-country-charge-megaspeed-162m-nvidia-chip-scandal`)
+   - `art-476` *(ai/breaking, 90)* — `Mistral AI Discloses November Vibe Sandbox Breach, Urging Developers to Rotate Credentials` (`mistral-ai-discloses-november-vibe-sandbox-breach-credential-rotation`)
+   - `art-477` *(technology/deep-dive, 91)* — `Researcher Breaks 58 Chinese ICAO Passport-Issuing RSA Certificates via Fermat Factorization and Shared Primes` (`researcher-breaks-58-chinese-icao-passport-rsa-certificates-fermat-gcd`)
+   - `art-478` *(technology/deep-dive, 89)* — `Researchers Unveil Local-Network Full-Chain Exploit Against SpaceX Starlink User Terminal at 40C3` (`40c3-researchers-unveil-local-network-full-chain-exploit-starlink-terminal`)
+   - `art-479` *(research/discovery, 88)* — `Original 1988 Morris Worm Source Code Recovered After 38 Years, Overturning the 1-in-7 Outage Myth` (`original-1988-morris-worm-source-code-recovered-after-38-years`)
+   - `art-480` *(science/industry-watch, 87)* — `NASA's Artemis Accords Hit Record 79 Nations as Partners Prepare 2027 Moon Base Payloads` (`nasa-artemis-accords-hit-79-nations-record-2026-moon-base-payloads`)
+   - `art-481` *(ai/breaking, 88)* — `FastAPI 0.169.0 Adds Native Model Context Protocol Support Powered by FastMCP` (`fastapi-0-169-0-adds-native-mcp-server-support-powered-by-fastmcp`)
+5. **Stories Audited & Dropped:**
+   - *Springer Nature websites offline after cyberattack (`science.org`)*: Blocked by HTTP 403 Cloudflare bot-verification challenge in browser; dropped per policy without bypassing.
+   - *Linux `man-pages` unmaintained (`lwn.net`)*: Mailing list email dated Dec 25, 2026 (outside 48h window).
+   - *ScienceDaily bees nutrients*: Dated Dec 21, 2026 (outside 48h window).
+   - *Meta Stem Fission (`arxiv:2612.27694`)*: Submitted Dec 17, 2026 (outside 48h window).
+6. **Checks Passed:** `add_articles.py --check/write` -> `npm run images` (`Saved 0.0 MB`) -> `npm run build` (`2377` modules, `697` static HTML files, `sitemap.xml` `695` URLs, `rss.xml` `60` items, `ai-summary.json` `2026-12-29`) -> `npm run verify` (`ALL 8 RELEASE GATES PASSED`, 0 briefing warnings) -> `npm run lint` (`0` errors, `112` pre-existing warnings). Cover photos verified (`min_vs_cat >= 14` bits vs catalog, `>= 24` bits pairwise). Newsletter saved & pushed at `newsletters/2026-12-29-the-morning-vector.md` (`43cd710`).
+
+### Open Items & Gotchas
+- **Arena Keys Available for Existing Models:** `Claude Opus 5.6 (Medium)` (`#43`, `1468.12`) and `Claude Sonnet 5.6 (Medium)` (`#52`, `1459.07`) are now live in `arena_text.json` — consider attaching `arena` keys to `model-claude-opus-5-6` and `model-claude-sonnet-5-6` in the next run.
+- **Monitored Models:** Track `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF` (and NVFP4 GGUF) for OpenRouter/Arena listing, `model-hy4-1-flash` for AA/Arena scores, and `gpt-ada` for public API pricing.
+- **Note on AA & Wikimedia:** Reuse `scripts/fetch_model_sources.py` for AA refreshes and `en.wikipedia.org` `prop=pageimages` for cover images (reliable vs `commons.wikimedia.org` search throttling).
+
+---
+
 # Handoff — 2026-12-24 (Daily Intelligence Pipeline Run: art-462 to art-471)
 
 ## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`09fb671`, `0b85653`) — 10 Articles & 1 Model Added / 1 OR Key Cleaned (184 Models)

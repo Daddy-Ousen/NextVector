@@ -5,13 +5,103 @@
     <link>https://nextvector.rhasan.online</link>
     <description>Real-time AI news, sourced model benchmarks and prices, arena.ai rankings, model showdowns, and high-signal research.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:00:00 +0000</lastBuildDate>
     <atom:link href="https://nextvector.rhasan.online/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://nextvector.rhasan.online/brand/nextvector-logo.jpg</url>
       <title>NextVector</title>
       <link>https://nextvector.rhasan.online</link>
     </image>
+    <item>
+      <title>NIST Deprecates P-256 and Ed25519 Immediately, Accelerates Post-Quantum Cutoff After Frontier AI Findings</title>
+      <link>https://nextvector.rhasan.online/article/nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026</guid>
+      <description>Updated federal transition timelines disallow sub-384-bit elliptic curves after December 31, 2027 and target all quantum-vulnerable public-key algorithms after 2032.</description>
+      <category>AI</category>
+      <pubDate>Thu, 31 Dec 2026 04:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Google Discloses Christmas Breach Stealing Gemini 4 Hydrogen and Carbon Code From Cloud Testing Environment</title>
+      <link>https://nextvector.rhasan.online/article/google-discloses-christmas-breach-gemini-4-hydrogen-carbon-code</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-discloses-christmas-breach-gemini-4-hydrogen-carbon-code</guid>
+      <description>An attacker exploited an employee credential on December 24 and 25 to exfiltrate source code from two flagship Gemini models while customer data remained untouched.</description>
+      <category>AI</category>
+      <pubDate>Thu, 31 Dec 2026 03:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Australian Supermarket Giant Woolworths Reports A$1 Billion ($647M) Losses Following December Cyber-Attack</title>
+      <link>https://nextvector.rhasan.online/article/woolworths-reports-1-billion-aud-losses-december-cyberattack</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/woolworths-reports-1-billion-aud-losses-december-cyberattack</guid>
+      <description>Outages across Woolworths, Big W, and Milkrun during peak pre-Christmas demand follow an earlier breach exposing 14 million customer records.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 31 Dec 2026 03:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Zoho Discloses Social-Engineering Breach Exposing Customer Records, Billing Details, and Support Histories</title>
+      <link>https://nextvector.rhasan.online/article/zoho-discloses-social-engineering-breach-customer-records</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/zoho-discloses-social-engineering-breach-customer-records</guid>
+      <description>Compromise of two employee accounts allowed attackers to copy CRM and contract records, though customer app data, bank details, and login credentials stayed unaffected.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 31 Dec 2026 03:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Spain Arrests 21-Year-Old Suspect Over Alleged AI-Powered Cyberattack Disrupting National Traffic Authority</title>
+      <link>https://nextvector.rhasan.online/article/spain-arrests-suspect-ai-powered-cyberattack-dgt-traffic-authority</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/spain-arrests-suspect-ai-powered-cyberattack-dgt-traffic-authority</guid>
+      <description>Guardia Civil seized evidence of an AI tool capable of automating multi-stage attacks after DGT vehicle-registration and driving-exam systems stayed disrupted for over a week.</description>
+      <category>AI</category>
+      <pubDate>Thu, 31 Dec 2026 03:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>ChemScientistBench Evaluates 14 AI Agents on 40 Open-Ended Chemistry Questions, Finding Top Score of 64.67</title>
+      <link>https://nextvector.rhasan.online/article/chemscientistbench-14-ai-agents-40-chemistry-tasks-top-score-64-67</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/chemscientistbench-14-ai-agents-40-chemistry-tasks-top-score-64-67</guid>
+      <description>An 82.45% computational job success rate correlated only weakly (Spearman ρ = 0.22) with scientific validity, revealing sharp gaps between running code and doing research.</description>
+      <category>RESEARCH</category>
+      <pubDate>Thu, 31 Dec 2026 02:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Meta Study Documents &#x27;Broken-Window Effect&#x27; as Safety Failures Persist Across Eight Benign Turns</title>
+      <link>https://nextvector.rhasan.online/article/meta-study-broken-window-effect-llm-safety-failures-persist</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/meta-study-broken-window-effect-llm-safety-failures-persist</guid>
+      <description>After an initial unsafe reply, follow-up attack success jumps 30.7 percentage points on average on the original goal, with 62% of the gap still present eight benign turns later.</description>
+      <category>AI</category>
+      <pubDate>Thu, 31 Dec 2026 02:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Snap Inc. Agrees to Pay Up to $500M Over Eight Years in 38-State U.S. Child Safety Settlement</title>
+      <link>https://nextvector.rhasan.online/article/snap-agrees-500m-us-child-safety-settlement-38-states</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/snap-agrees-500m-us-child-safety-settlement-38-states</guid>
+      <description>The pact imposes a 90-minute daily teen screen-time limit — dropping to one hour if rivals follow — and bans cosmetic-procedure filters for under-18 users.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 31 Dec 2026 02:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>NASA Details Artemis III SLS Short Stack Tanking Test Countdown Ahead of January 6 Pad 39B Trial</title>
+      <link>https://nextvector.rhasan.online/article/nasa-artemis-iii-short-stack-tanking-test-countdown-jan-6</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nasa-artemis-iii-short-stack-tanking-test-countdown-jan-6</guid>
+      <description>Teams will load super-cold liquid hydrogen and oxygen down to T-30 seconds to qualify redesigned quick disconnect interfaces before the multi-rocket LEO docking campaign.</description>
+      <category>SCIENCE</category>
+      <pubDate>Thu, 31 Dec 2026 02:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Ladybird Browser Alpha Ships Native Windows Build in Release 2026.53.0 With Direct3D and GPU Video</title>
+      <link>https://nextvector.rhasan.online/article/ladybird-browser-alpha-native-windows-build-2026-53-0</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/ladybird-browser-alpha-native-windows-build-2026-53-0</guid>
+      <description>The independent engine joins macOS and Linux on x64 Windows PCs with sandboxed web content, self-updates, screen sharing, and expanded MV3 extension APIs.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Thu, 31 Dec 2026 01:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
     <item>
       <title>OpenSSH 10.7 Ships 274 Anthropic OSS Scanner Fixes, Accelerates Release Cadence, and Phases Out Classical DH</title>
       <link>https://nextvector.rhasan.online/article/openssh-10-7-ships-274-anthropic-oss-scanner-fixes-faster-cadence</link>
@@ -460,96 +550,6 @@
       <description>The December 14 open-weight upgrade adds parallel tool calling, jumps 21.9 points on Terminal-Bench 4.1, and reaches 83.3 on OSWorld V2.1 at $0.15/$0.60 pricing.</description>
       <category>AI</category>
       <pubDate>Tue, 15 Dec 2026 23:32:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Cloudflare Signs Seven-Year, $8.6+ Billion CPU Compute Agreement With Leading U.S. AI Company</title>
-      <link>https://nextvector.rhasan.online/article/cloudflare-8-6-billion-cpu-compute-agreement-ai-company</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/cloudflare-8-6-billion-cpu-compute-agreement-ai-company</guid>
-      <description>The deal pairs $7.9B in dedicated CPU infrastructure with over $750M in cloud services as Cloudflare projects AI agents will outnumber humans online 1,000 to 1.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Tue, 15 Dec 2026 23:17:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Anthropic Reports 43,000 Concurrent Internal Agents Driving 99.3% of Company Channel Messages</title>
-      <link>https://nextvector.rhasan.online/article/anthropic-scaling-agents-43000-concurrent-internal-agents</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-scaling-agents-43000-concurrent-internal-agents</guid>
-      <description>Anthropic Institute telemetry shows agents outnumbering its 5,300 staff 8-to-1, accelerating model capability gains 2.2x above trend while introducing new oversight bottlenecks.</description>
-      <category>AI</category>
-      <pubDate>Tue, 15 Dec 2026 23:02:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Google DeepMind Launches Gemini Decision 2 With 120–170ms Latency and 79 AA Decision Index Score</title>
-      <link>https://nextvector.rhasan.online/article/google-deepmind-gemini-decision-2-frontier-decision-model</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/google-deepmind-gemini-decision-2-frontier-decision-model</guid>
-      <description>Up 13 points over Gemini Decision 1 at an unchanged $0.10 per 1M input tokens and $0 output fees, the multimodal classifier has surpassed 30 billion API decisions.</description>
-      <category>AI</category>
-      <pubDate>Tue, 15 Dec 2026 22:47:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>OpenAI Demonstrates Runtime Exploit Synthesis Against NGINX CVE-2026-123007 With GPT-6 Cyber</title>
-      <link>https://nextvector.rhasan.online/article/openai-gpt-6-cyber-dynamic-weird-machine-nginx-cve-2026-123007</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-gpt-6-cyber-dynamic-weird-machine-nginx-cve-2026-123007</guid>
-      <description>Operating live inside the exploit loop on a loaded Rocky Linux server, GPT-6 Cyber achieved RCE in every trial where a static exploit consistently failed.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Tue, 15 Dec 2026 22:32:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>European Union Approves Tesla Assisted Driving Bloc-Wide Amid ETSC Safety Warnings</title>
-      <link>https://nextvector.rhasan.online/article/eu-approves-tesla-assisted-driving-bloc-wide-etsc-warnings</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/eu-approves-tesla-assisted-driving-bloc-wide-etsc-warnings</guid>
-      <description>EU member states vote to expand Tesla&#x27;s hands-off supervised driving software beyond 12 countries after technical changes satisfied France, drawing criticism over Belgian test findings.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Tue, 15 Dec 2026 22:17:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Automated Experiment Design Discovers Squeezed-Light Quantum Telescope Reaching 72.1% Phase Efficiency</title>
-      <link>https://nextvector.rhasan.online/article/automated-discovery-squeezed-light-quantum-telescope-interferometry</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/automated-discovery-squeezed-light-quantum-telescope-interferometry</guid>
-      <description>Researchers at Feyer and the University of Tübingen surpass the 50% passive-measurement ceiling in shared-photon stellar interferometry without adding distributed entanglement.</description>
-      <category>SCIENCE</category>
-      <pubDate>Tue, 15 Dec 2026 22:02:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Anthropic Hits $1.76 Trillion Valuation in First-Day Nasdaq Trading Debut as Tech Indexes Slide</title>
-      <link>https://nextvector.rhasan.online/article/anthropic-debuts-nasdaq-ant-1-76-trillion-valuation</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-debuts-nasdaq-ant-1-76-trillion-valuation</guid>
-      <description>Shares spiked from $83 to $111.53 before closing at $97.17 (~17% day-one gain) while Alphabet fell 2.9% and Amazon dropped nearly 3.9%.</description>
-      <category>AI</category>
-      <pubDate>Fri, 20 Nov 2026 07:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>UK Scrambles to Isolate Tens of Thousands of Fridges Ahead of Feared Cyberattack Wave</title>
-      <link>https://nextvector.rhasan.online/article/uk-secures-tens-of-thousands-fridges-rdm-controller-flaw</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/uk-secures-tens-of-thousands-fridges-rdm-controller-flaw</guid>
-      <description>Grocers and cold-storage operators unplugged thousands of Resource Data Management (RDM) controllers after ethical hackers uncovered weak credentials mirroring prior European hacks.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Fri, 20 Nov 2026 07:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>OpenAI Details Codex &#x27;Performance Factory&#x27; Running 17 Daily Automated Root-Cause Probes</title>
-      <link>https://nextvector.rhasan.online/article/openai-codex-performance-factory-automated-debugging</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-codex-performance-factory-automated-debugging</guid>
-      <description>Over three months, OpenAI&#x27;s autonomous regression loop tracked &gt;1,700 investigations with 70% graded diagnosis accuracy alongside native OS Codex sandboxing across macOS, Linux, and MXC.</description>
-      <category>AI</category>
-      <pubDate>Fri, 20 Nov 2026 06:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>OpenSSL Discloses Critical CVSS 9.8 Buffer Overflow in EVP_EncodeBlock() Under CVE-2026-121481</title>
-      <link>https://nextvector.rhasan.online/article/openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openssl-cve-2026-121481-cvss-9-8-evp-encodeblock-overflow</guid>
-      <description>OpenSSL 4.0.x and 4.1.0 face CWE-122 heap corruption when near-INT_MAX inputs overflow encoded size arithmetic, with public fix PR #33652 pending merge.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Fri, 20 Nov 2026 06:30:00 +0000</pubDate>
       <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
     </item>
   </channel>

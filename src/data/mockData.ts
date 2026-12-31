@@ -190,6 +190,17 @@ export const MOCK_RESEARCH_PAPERS: ResearchPaper[] = [
 
 export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
   {
+    id: 'time-2026-12-30-nist-pqc-acceleration',
+    year: 2026,
+    month: 'Dec 30',
+    title: 'NIST Deprecates P-256 and Ed25519 Immediately, Accelerates Post-Quantum Cutoff',
+    category: 'Space & Quantum',
+    summary: 'Citing quantum progress and cryptanalytic advances disclosed by U.S. frontier SI labs, NIST updated its 78-algorithm portal to deprecate sub-384-bit elliptic curves immediately, disallow them after December 31, 2027, deprecate RSA and P-384+ after 2028, and target general disallowance after 2032.',
+    impactScore: 96,
+    keyShift: 'Supersedes SP 800-131A and NIST IR 8547 roadmaps with immediate deprecation of P-256/Ed25519 and live JSON/CSV deadlines migrating public-key infrastructure to ML-KEM (FIPS 203), ML-DSA (FIPS 204), and SLH-DSA (FIPS 205).',
+    articleSlug: 'nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026'
+  },
+  {
     id: 'time-2026-12-21-openai-voyager-gpt-ada',
     year: 2026,
     month: 'Dec 21',
@@ -1250,53 +1261,53 @@ export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
 export const MOCK_TIMELINE = MOCK_TIMELINE_EVENTS;
 
 export const MOCK_DAILY_BRIEFING = {
-  date: "Tuesday, December 29, 2026",
-  summary: "AI-driven vulnerability discovery and platform security dominated the last 48 hours as OpenSSH 10.7 shipped 274 Anthropic OSS scanner fixes, Anthropic removed its hidden 'Umber Finch' device-check module, and Mistral AI urged Vibe users to rotate credentials after a November sandbox breach. Meanwhile, a zero-day forced Red Hat's Ansible Galaxy registry offline, Singapore filed world-first criminal charges against Megaspeed over $162M in Nvidia servers, and a researcher broke 58 Chinese ICAO passport-issuing RSA keys.",
+  date: "Thursday, December 31, 2026",
+  summary: "NIST deprecated sub-384-bit elliptic curves including P-256 and Ed25519 immediately after frontier AI cryptanalytic disclosures, while Google confirmed hackers stole Gemini 4 Hydrogen and Carbon code from a testing environment and Woolworths tallied A$1 billion ($647M) in December cyberattack losses. Elsewhere, Zoho disclosed a social-engineering breach, Spain arrested a suspect in an AI-powered traffic-authority attack, Snap settled child-safety claims for up to $500M, NASA set a January 6 Artemis III tanking test, and Ladybird landed on Windows.",
   items: [
     {
       id: 'brief-1',
-      headline: "OpenSSH 10.7 Ships 274 Anthropic OSS Scanner Fixes",
+      headline: "NIST Deprecates P-256 and Ed25519 Immediately in Post-Quantum Push",
       category: "ai" as const,
       urgency: "Critical Signal" as const,
-      summary: "OpenSSH landed more commits in 2.5 months than in all of 2025, shifting to faster releases after AI-found bugs were independently rediscovered by other researchers. The release also maps out default deprecations for classical Diffie-Hellman and SSH compression.",
-      whyItMatters: "Signals how AI vulnerability scanning is accelerating patch cadences and post-quantum migrations across core internet software.",
-      articleSlug: "openssh-10-7-ships-274-anthropic-oss-scanner-fixes-faster-cadence"
+      summary: "NIST updated its transition portal on December 30 to deprecate sub-384-bit elliptic curves immediately and disallow them after December 31, 2027 except for legacy verification. Finite-field DH/MQV with FIPS 186-type parameters are disallowed now, with RSA and P-384+ deprecated after 2028.",
+      whyItMatters: "It supersedes SP 800-131A and NIST IR 8547 roadmaps, compressing TLS, SSH, and signing migrations to ML-KEM, ML-DSA, and SLH-DSA.",
+      articleSlug: "nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026"
     },
     {
       id: 'brief-2',
-      headline: "Anthropic Removes 'Umber Finch' Device Check From Claude Desktop",
+      headline: "Google Discloses Theft of Gemini 4 Hydrogen and Carbon Code",
       category: "ai" as const,
       urgency: "Critical Signal" as const,
-      summary: "Anthropic shut down a Dec 15–27 fraud-prevention test affecting under 10% of personal accounts, began deleting collected data, and shipped removal in version 20.3155.2. It admitted the code was broader than required.",
-      whyItMatters: "Server-unlocked telemetry modules inside consumer AI apps raise acute trust and enterprise compliance risks.",
-      articleSlug: "anthropic-removes-umber-finch-device-fingerprinting-test-claude-desktop"
+      summary: "An intruder used an employee credential on December 24–25 to breach a standalone cloud testing environment and copy code from Gemini 4 Hydrogen and Carbon. Google said customer data, training data, and unreleased models remained untouched and engaged the FBI.",
+      whyItMatters: "Security experts called it the first publicly disclosed theft of proprietary model code from a major AI lab ahead of February Congressional hearings.",
+      articleSlug: "google-discloses-christmas-breach-gemini-4-hydrogen-carbon-code"
     },
     {
       id: 'brief-3',
-      headline: "Zero-Day Breach Forces Red Hat's Ansible Galaxy Offline",
+      headline: "Woolworths Tallies A$1 Billion ($647M) Cyber-Attack Losses",
       category: "technology" as const,
-      urgency: "Critical Signal" as const,
-      summary: "Lava Security uncovered a December 7 compromise of Ansible Galaxy's production infrastructure and reported it December 26, prompting Red Hat to take the registry offline. Teams pulling collections since Dec 7 are urged to audit checksums.",
-      whyItMatters: "Tampered automation collections inherit root-level privileges across data centers, networks, and GPU clusters.",
-      articleSlug: "lava-security-uncovers-zero-day-breach-red-hat-ansible-galaxy-registry"
+      urgency: "High Impact" as const,
+      summary: "Australia's largest supermarket chain reported A$1 billion in December losses after an intrusion forced shutdowns of Woolworths online, Big W, and Milkrun during peak Christmas demand. Online shopping is not expected back until the end of January.",
+      whyItMatters: "It caps a wave of corporate and federal breaches in Australia that officials tie to AI compressing attack preparation from years to minutes.",
+      articleSlug: "woolworths-reports-1-billion-aud-losses-december-cyberattack"
     },
     {
       id: 'brief-4',
-      headline: "Singapore Charges Megaspeed in Alleged $162M Nvidia Chip Diversion",
-      category: "technology" as const,
-      urgency: "High Impact" as const,
-      summary: "Prosecutors handed two anti-corruption counts alleging Megaspeed conspired in 2024 to move 576 Nvidia chip servers to Superphi, making Singapore the first nation to charge the firm. An eight-week court adjournment was granted.",
-      whyItMatters: "Raises criminal enforcement pressure on Southeast Asian AI server brokers navigating U.S. export-control scrutiny.",
-      articleSlug: "singapore-becomes-first-country-charge-megaspeed-162m-nvidia-chip-scandal"
+      headline: "ChemScientistBench: Top Chemistry AI Agent Scores 64.67/100",
+      category: "research" as const,
+      urgency: "Notable Shift" as const,
+      summary: "Across 40 open-ended computational chemistry tasks, 14 agents scored 13.54 to 64.67 out of 100 despite an 82.45% computational job success rate. Mean job success correlated weakly with scientific quality (Spearman ρ = 0.22).",
+      whyItMatters: "Running simulations reliably does not guarantee valid research conclusions, key control calculations, or defensible scientific inference.",
+      articleSlug: "chemscientistbench-14-ai-agents-40-chemistry-tasks-top-score-64-67"
     },
     {
       id: 'brief-5',
-      headline: "58 Chinese ICAO Passport RSA Certificates Broken via Fermat & GCD",
-      category: "technology" as const,
-      urgency: "High Impact" as const,
-      summary: "Researcher Hanno Böck recovered private keys from 20 close-prime and 38 shared-prime Chinese passport-issuing certificates and found embedded CRL URLs returning HTTP 404. ICAO revoked the certificates on December 18.",
-      whyItMatters: "Highlights persistent key-generation and revocation weaknesses inside national biometric identity infrastructure.",
-      articleSlug: "researcher-breaks-58-chinese-icao-passport-rsa-certificates-fermat-gcd"
+      headline: "NASA Details Artemis III Short Stack Tanking Test for January 6",
+      category: "science" as const,
+      urgency: "Notable Shift" as const,
+      summary: "NASA released the full L-32H40M countdown for loading super-cold LH2 and LOX into the SLS short stack at Pad 39B down to T-30 seconds. Teams will evaluate redesigned quick disconnect interfaces ahead of Artemis III's multi-rocket docking campaign.",
+      whyItMatters: "Early verification of cryogenic interfaces and automated sequencer handovers reduces scrub risk for future lunar operations.",
+      articleSlug: "nasa-artemis-iii-short-stack-tanking-test-countdown-jan-6"
     }
   ]
 };
@@ -1304,32 +1315,32 @@ export const MOCK_DAILY_BRIEFING = {
 export const MOCK_LIVE_SIGNALS: LiveSignalItem[] = [
   {
     id: 'sig-1',
-    tag: "OpenSSH 10.7",
-    text: "274 Anthropic OSS scanner fixes land as project speeds up releases and PQ shift.",
-    articleSlug: "openssh-10-7-ships-274-anthropic-oss-scanner-fixes-faster-cadence"
+    tag: "NIST PQC",
+    text: "NIST deprecates P-256 and Ed25519 now, disallowing them after Dec 31, 2027.",
+    articleSlug: "nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026"
   },
   {
     id: 'sig-2',
-    tag: "Claude Desktop",
-    text: "Anthropic removes hidden Umber Finch device check and deletes collected data.",
-    articleSlug: "anthropic-removes-umber-finch-device-fingerprinting-test-claude-desktop"
+    tag: "Google Breach",
+    text: "Hackers stole Gemini 4 Hydrogen and Carbon code from a Google testing environment.",
+    articleSlug: "google-discloses-christmas-breach-gemini-4-hydrogen-carbon-code"
   },
   {
     id: 'sig-3',
-    tag: "Ansible Galaxy",
-    text: "Red Hat takes official registry offline after Dec 7 zero-day compromise.",
-    articleSlug: "lava-security-uncovers-zero-day-breach-red-hat-ansible-galaxy-registry"
+    tag: "Woolworths",
+    text: "Australian grocer Woolworths reports A$1B ($647M) loss from December cyber-attack.",
+    articleSlug: "woolworths-reports-1-billion-aud-losses-december-cyberattack"
   },
   {
     id: 'sig-4',
-    tag: "Megaspeed Probe",
-    text: "Singapore files world-first charges over alleged $162M Nvidia server diversion.",
-    articleSlug: "singapore-becomes-first-country-charge-megaspeed-162m-nvidia-chip-scandal"
+    tag: "Zoho Breach",
+    text: "Social engineering exposed Zoho customer records; app data and logins unaffected.",
+    articleSlug: "zoho-discloses-social-engineering-breach-customer-records"
   },
   {
     id: 'sig-5',
-    tag: "Mistral Vibe",
-    text: "Mistral discloses Nov 3-4 sandbox breach, urges users to rotate stored secrets.",
-    articleSlug: "mistral-ai-discloses-november-vibe-sandbox-breach-credential-rotation"
+    tag: "Artemis III",
+    text: "NASA targets Jan 6 for SLS short stack tanking test countdown down to T-30s.",
+    articleSlug: "nasa-artemis-iii-short-stack-tanking-test-countdown-jan-6"
   }
 ];

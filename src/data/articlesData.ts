@@ -26068,6 +26068,551 @@ export const ALL_ARTICLES: Article[] = [
     ],
     isHero: false,
     isFeatured: false
+  },
+  {
+    id: "art-482",
+    slug: "nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026",
+    title: "NIST Deprecates P-256 and Ed25519 Immediately, Accelerates Post-Quantum Cutoff After Frontier AI Findings",
+    subtitle: "Updated federal transition timelines disallow sub-384-bit elliptic curves after December 31, 2027 and target all quantum-vulnerable public-key algorithms after 2032.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 96,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T04:00:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-482-nist-deprecates-p256-ed25519-accelerates-post-quan.jpg",
+    coverImageAlt: "Exterior aerial view of the National Security Agency headquarters at Fort Meade, Maryland, symbolizing the U.S. federal post-quantum cryptography transition",
+    tags: ["NIST", "Post-Quantum Cryptography", "P-256", "Ed25519", "ML-KEM", "ML-DSA", "Executive Order 14412"],
+    threeQuestions: {
+      whatHappened: "On December 30, 2026, NIST updated its Cryptographic Algorithm Transitions portal to immediately deprecate elliptic-curve cryptography on curves smaller than 384 bits — including P-256 and Ed25519 — and disallow finite-field Diffie-Hellman and MQV with FIPS 186-type parameters.",
+      whyItMatters: "The move supersedes earlier SP 800-131A and NIST IR 8547 roadmaps, compressing migration deadlines across TLS, SSH, code signing, and identity infrastructure after U.S. frontier SI labs disclosed cryptanalytic advances affecting traditional public-key cryptography.",
+      whatsNext: "Sub-384-bit elliptic curves will be disallowed after December 31, 2027 except for legacy verification, RSA and P-384 or larger curves face deprecation after December 31, 2028, and quantum-vulnerable public-key algorithms are planned to be generally disallowed after December 31, 2032."
+    },
+    keyTakeaways: [
+      "Immediate deprecation covers ECDSA, EdDSA, ECDH, and ECMQV on curves smaller than 384 bits, including P-224, P-256, Ed25519, K-233, B-233, K-283, and B-283.",
+      "NIST reaffirmed confidence in its post-quantum standards: ML-KEM (FIPS 203), ML-DSA (FIPS 204), and SLH-DSA (FIPS 205), recommending ML-KEM-768 and ML-DSA-65 as defaults.",
+      "Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed effective immediately, while P-384+ and RSA-2048+ are slated for deprecation after December 31, 2028.",
+      "The updated status portal catalogs 78 algorithms (crypto-status.json v0.1.0) and explicitly supersedes prior guidance in SP 800-131A Rev. 3 and NIST IR 8547."
+    ],
+    content: [
+      "Source: NIST Computer Security Resource Center (CSRC) Cryptographic Algorithm Transitions overview and Transition Timelines pages, created December 23, 2026 and updated December 30, 2026, alongside metadata from the NSA/CSS follow-up joint statement page.",
+      "NIST tied the accelerated schedule directly to two convergent pressures: continued progress toward a cryptanalytically relevant quantum computer and \"cryptanalytic advances recently disclosed by U.S. frontier SI labs that affect traditional public-key algorithms.\" The agency cited Executive Order 14412, \"Securing the Nation Against Advanced Cryptographic Attacks,\" published in the Federal Register on June 25, 2026, as the mandate driving an urgent federal transition.",
+      "To eliminate ambiguity over which algorithms organizations may still deploy, NIST replaced static publication schedules with a live machine-readable catalog covering 78 algorithms (version 0.1.0 in JSON and CSV formats). Its status definitions draw from SP 800-131A Rev. 3, separating \"Acceptable,\" \"Deprecated,\" \"Disallowed,\" and \"Legacy use\" — where legacy processing remains permissible only to verify signatures, decrypt data, or recompute keys for information already protected before the cutoff.",
+      "The transition timeline divides upcoming deprecations into three tracked cohorts: four algorithm families on elliptic curves smaller than 384 bits (including P-256 and Ed25519); ten quantum-vulnerable algorithms covering RSA with a modulus of 2048 bits or more, finite-field DH and MQV with safe-prime groups of 2048 bits or more, and elliptic curves of 384 bits or more; and twelve entries covering SHA-1 outside signatures, SHA-224, SHA-512/224, SHA3-224, related HMAC/KDF/DRBG constructions, and HMAC or KMAC with keys below 128 bits.",
+      "NIST emphasized that its internal assessment of the recent cryptanalytic research leaves it confident in the security of the three approved post-quantum standards: ML-KEM (FIPS 203) for key establishment, ML-DSA (FIPS 204) for digital signatures, and SLH-DSA (FIPS 205) for stateless hash-based signatures. In its algorithm notes, the agency highlights ML-KEM-768 and ML-DSA-65 as recommended defaults alongside related specifications such as SP 800-227, SP 800-56A/B/C, SP 800-132 (requiring at least a 128-bit salt and 1,000 iterations), and RFC 5869 (HKDF).",
+      "The NSA/CSS Press Room also posted a \"USG Follow-Up Joint Statement on Post-Quantum Cryptography\" whose page metadata reiterated that mathematical discoveries by U.S. frontier SI labs pose a risk to some traditional public-key cryptography and that the government's assessment has not changed. Because the full article body on nsa.gov failed to render in our session, this report relies strictly on NIST's published transition pages for specific algorithm cutoffs.",
+      "Limits: NIST notes that the transition portal will be updated dynamically as new research arrives, meaning the December 31, 2032 disallowance target for remaining quantum-vulnerable algorithms remains a planned date rather than a final immutable deadline. In addition, the underlying algorithm-status tables on the NIST timelines web page rendered blank in browser inspection, though NIST provides downloadable JSON and CSV catalog files."
+    ],
+    technicalSpecs: {
+      "Portal Updated": "December 30, 2026 (created December 23, 2026)",
+      "Deprecated Now": "ECC <384 bits (P-224, P-256, Ed25519, K-233, B-233, K-283, B-283)",
+      "Disallowed Now": "Finite-field DH and MQV with FIPS 186-type parameters",
+      "Sub-384-bit ECC Disallowed": "After December 31, 2027 (except legacy use)",
+      "RSA / P-384+ Deprecated": "After December 31, 2028",
+      "General Disallowance Target": "After December 31, 2032 (planned)",
+      "Recommended PQC Defaults": "ML-KEM-768 (FIPS 203), ML-DSA-65 (FIPS 204), SLH-DSA (FIPS 205)",
+      "Catalog Size": "78 algorithms (crypto-status.json v0.1.0)",
+      "Executive Mandate": "Executive Order 14412 (June 25, 2026)"
+    },
+    citations: [
+      {
+        title: "Cryptographic Algorithm Transitions",
+        url: "https://csrc.nist.gov/projects/crypto-transitions",
+        source: "NIST CSRC"
+      },
+      {
+        title: "Transition Timelines - Cryptographic Algorithm Transitions",
+        url: "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+        source: "NIST CSRC"
+      }
+    ],
+    isHero: true,
+    isFeatured: false
+  },
+  {
+    id: "art-483",
+    slug: "google-discloses-christmas-breach-gemini-4-hydrogen-carbon-code",
+    title: "Google Discloses Christmas Breach Stealing Gemini 4 Hydrogen and Carbon Code From Cloud Testing Environment",
+    subtitle: "An attacker exploited an employee credential on December 24 and 25 to exfiltrate source code from two flagship Gemini models while customer data remained untouched.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 94,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T03:45:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-483-google-discloses-christmas-breach-gemini-4-hydroge.jpg",
+    coverImageAlt: "Aerial view of the Googleplex campus in Mountain View, California, home to Google's security engineering and Gemini teams",
+    tags: ["Google", "Gemini 4 Carbon", "Gemini 4 Hydrogen", "AI Security", "Cyberattack", "FBI", "Model Exfiltration"],
+    threeQuestions: {
+      whatHappened: "On December 29, 2026, Google disclosed that an intruder breached a standalone cloud testing environment on December 24 and 25 using a compromised employee credential, copying code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      whyItMatters: "It marks what one cybersecurity executive described to the BBC as the first publicly disclosed theft of proprietary model code from a major AI laboratory, raising competitive and intellectual-property concerns as regulators prepare February hearings.",
+      whatsNext: "Google is working with the FBI to identify the attacker, and incoming House Energy and Commerce Committee chairman Frank Pallone summoned Google, OpenAI, and Anthropic executives to testify before Congress in February 2027."
+    },
+    keyTakeaways: [
+      "Google security teams blocked the intruder's access to the standalone testing environment and reported no tampering, insider involvement, or access to customer, user, or training data.",
+      "Google said there is no indication the attacker accessed unreleased next-generation models, and products and operations continue to run normally.",
+      "Heather Adkins (VP of Security Engineering) and Chris Betz (Google Cloud CISO) framed the breach as part of broader industry-wide attempts to access, distill, or exfiltrate AI model code.",
+      "Both Gemini 4 Hydrogen and Carbon were released in November 2026 to handle autonomous user tasks, with Carbon positioned as the more advanced system."
+    ],
+    content: [
+      "Source: Google's security disclosure blog post authored by Heather Adkins and Chris Betz on December 29, 2026 (14:00 UTC) and BBC News reporting by Osmond Chia and Laura Cress on December 30, 2026.",
+      "Google's disclosure describes the incident as a \"cyber intrusion\" into a standalone cloud testing platform rather than its production serving fleet. By exploiting a vulnerability involving an employee credential, the attacker extracted copies of code corresponding to versions of Gemini 4 Hydrogen and Gemini 4 Carbon — both introduced publicly in November 2026, though their underlying code remains proprietary.",
+      "Beyond the single intrusion, Adkins and Betz warned of a wider wave of attempts to \"access, distill, or exfiltrate code of AI models from Google and other AI companies.\" To counter those campaigns, Google said it combines automated detection, anti-distillation sampling, and rapid account enforcement with layered controls from its Secure AI Framework (SAIF), while urging collective defense and threat-intelligence sharing across leading labs.",
+      "External cybersecurity specialists quoted by the BBC emphasized the difference between intellectual-property theft and consumer exposure. Paul Spain, chief executive of Gorilla Cyber Security, called it believed to be the first publicly disclosed attack in which code was stolen from a major AI firm, noting rivals could potentially use stolen IP to boost competing models. ESET researcher Jake Moore said, \"This is much more on a company level... rather than it being on a personal level,\" cautioning against treating the breach alone as proof of weak security given the volume of attacks targeting Google.",
+      "The breach arrives amid escalating U.S. political scrutiny and law-enforcement warnings about AI-linked hacking. The BBC reported that last month the FBI warned hackers — even with limited expertise — were using a Chinese open-source AI system called Artex to target financial services and governments. On the same Tuesday Google published its disclosure, incoming House Energy and Commerce Committee chairman Frank Pallone announced a February hearing featuring OpenAI, Google, and Anthropic, saying, \"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails.\"",
+      "Limits: Google has not publicly identified the attacker, disclosed the exact employee credential vulnerability exploited, or specified whether full model weights or only surrounding codebase components were copied. The FBI declined to comment to the BBC, and Google noted its law-enforcement investigation remains ongoing."
+    ],
+    technicalSpecs: {
+      "Intrusion Dates": "December 24–25, 2026",
+      "Disclosure Date": "December 29, 2026 (14:00 UTC)",
+      "Affected Environment": "Standalone cloud testing environment hosting Gemini models",
+      "Models Affected": "Gemini 4 Hydrogen and Gemini 4 Carbon (code copied)",
+      "Attack Vector": "Vulnerability involving an employee credential",
+      "Customer / Training Data": "No unauthorized access detected",
+      "Model Tampering / Insider": "No signs detected",
+      "Law Enforcement": "Investigation ongoing with the FBI"
+    },
+    citations: [
+      {
+        title: "Unauthorized exfiltration from a testing environment",
+        url: "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        source: "Google Blog"
+      },
+      {
+        title: "Google says cutting-edge AI code stolen in Christmas hack",
+        url: "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+        source: "BBC News"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-484",
+    slug: "woolworths-reports-1-billion-aud-losses-december-cyberattack",
+    title: "Australian Supermarket Giant Woolworths Reports A$1 Billion ($647M) Losses Following December Cyber-Attack",
+    subtitle: "Outages across Woolworths, Big W, and Milkrun during peak pre-Christmas demand follow an earlier breach exposing 14 million customer records.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 93,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T03:30:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-484-woolworths-reports-1-billion-aud-losses-december-c.jpg",
+    coverImageAlt: "Exterior facade of a Woolworths supermarket store in Kilkenny, South Australia",
+    tags: ["Woolworths", "Australia", "Cyberattack", "Retail Infrastructure", "Ransomware Wave", "Data Breach"],
+    threeQuestions: {
+      whatHappened: "On December 31, 2026, Australian retail giant Woolworths disclosed A$1 billion ($647 million, £509 million) in losses between December 8 and 30 after a cyber-attack forced the shutdown of its online operations, Big W websites, and Milkrun delivery service.",
+      whyItMatters: "The figure illustrates the severe financial and physical supply-chain fallout of modern retail intrusions, with distribution disruptions emptying regional shelves amid a broader wave of attacks hitting Australian corporations and federal agencies.",
+      whatsNext: "Woolworths expects online shopping to resume by the end of January 2027, while Australian authorities continue warning that AI-enabled tooling is compressing attack preparation timelines dramatically."
+    },
+    keyTakeaways: [
+      "Australian food sales accounted for roughly A$860 million of the losses, Big W department stores lost A$80 million, and New Zealand food operations absorbed a NZ$90 million ($48.1 million, £37.9 million) hit.",
+      "The shutdown followed an early December breach of a database containing 14 million customer records (names, addresses, dates of birth, emails); ABC reported data for 10 million customers appeared for sale on the dark web.",
+      "Woolworths said the sharpest impact struck the week before Christmas, \"as customer demand peaked and availability was most constrained.\"",
+      "Australia Post, Bunnings, David Jones, Electrolux, Monash IVF, Coles, the Attorney General's department, and the Department of Home Affairs also reported recent cyber incidents."
+    ],
+    content: [
+      "Source: BBC News report by Helen Livingstone in Sydney, published December 31, 2026 (01:38 UTC, updated 01:52 UTC).",
+      "The outage began days after Woolworths disclosed in early December that attackers had breached a database storing personal details of 14 million customers, including names, addresses, dates of birth, and email addresses. Detecting further potential \"unauthorised activity,\" the retailer took down the Woolworths and Big W e-commerce sites alongside its Milkrun rapid-delivery service to contain the incident.",
+      "Although Woolworths kept physical stores open throughout December, disruption to its distribution network caused empty shelves in some locations, particularly in regional areas. Customers can currently browse the Woolworths website again, and some Milkrun delivery services have returned, though full online shopping is not expected to be restored until the end of January 2027.",
+      "The Woolworths incident sits inside a dense cluster of corporate and public-sector intrusions across Australia over recent weeks. Alongside major retailers Coles, Bunnings, and David Jones, attacks have hit Australia Post, Electrolux, and Monash IVF. Within the federal government, the Attorney General's department confirmed a breach on December 11, and the Department of Home Affairs — which oversees cybersecurity — reported an incident just before Christmas.",
+      "Australian officials have linked the heightened tempo of attacks to rapid advances in artificial intelligence lowering barriers to targeting businesses and critical utilities such as water and power providers. Speaking on December 9, Home Affairs Minister Tony Burke warned that cyber-attacks that previously took two and a half years to prepare can now be executed in just 31 minutes using tools he described as \"previously unheard of.\"",
+      "Limits: Woolworths has not publicly attributed the breach to a specific threat group, disclosed the technical entry vector, or confirmed whether the company verified ABC's report that 10 million customer records were listed on the dark web."
+    ],
+    technicalSpecs: {
+      "Total Reported Losses": "A$1 billion ($647 million / £509 million)",
+      "Peak Loss Window": "December 8–30, 2026",
+      "Australian Food Impact": "~A$860 million",
+      "Big W Impact": "A$80 million",
+      "New Zealand Food Impact": "NZ$90 million ($48.1 million / £37.9 million)",
+      "Breached Database": "14 million customer records (names, addresses, DOB, emails)",
+      "Dark Web Listing (ABC)": "10 million customer records reported for sale",
+      "Expected Online Restoration": "End of January 2027"
+    },
+    citations: [
+      {
+        title: "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        url: "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+        source: "BBC News"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-485",
+    slug: "zoho-discloses-social-engineering-breach-customer-records",
+    title: "Zoho Discloses Social-Engineering Breach Exposing Customer Records, Billing Details, and Support Histories",
+    subtitle: "Compromise of two employee accounts allowed attackers to copy CRM and contract records, though customer app data, bank details, and login credentials stayed unaffected.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 91,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T03:15:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-485-zoho-discloses-social-engineering-breach-customer.jpg",
+    coverImageAlt: "Zoho Corporation headquarters building in Chennai, India, where the enterprise software provider operates",
+    tags: ["Zoho", "Social Engineering", "Data Breach", "Enterprise SaaS", "Cybersecurity", "Phishing"],
+    threeQuestions: {
+      whatHappened: "In a security notice published December 30, 2026, Zoho disclosed that two employees fell victim to a social-engineering attack that compromised their work accounts, enabling an attacker to copy information from Zoho's customer-records system.",
+      whyItMatters: "Even without application-data or credential exposure, stolen renewal dates, invoice records, and sales or support histories give fraudsters accurate context for targeted business-email compromise and payment-diversion scams.",
+      whatsNext: "Zoho has shut off the compromised access, begun notifying affected customers directly and alerting relevant authorities, and advised finance teams to verify any unsolicited payment or account-change requests."
+    },
+    keyTakeaways: [
+      "Exposed fields may include names, job titles, email addresses, phone numbers, company names/addresses, subscription/renewal/invoice/payment/contract details, and sales or support interaction logs.",
+      "Zoho explicitly confirmed three categories were NOT exposed: customer data stored inside Zoho applications, card numbers and bank account numbers, and login credentials such as password hashes or tokens.",
+      "Only one of the two compromised employee accounts was used to copy data from the internal customer-records system before access was terminated.",
+      "Zoho warned attackers may impersonate the company, suppliers, or colleagues using real invoice or renewal dates to divert payments."
+    ],
+    content: [
+      "Source: Zoho Corporation's official blog security notice, published December 30, 2026 (23:05 IST / 17:35 UTC).",
+      "The company stated that two employees' work accounts were compromised via social engineering, after which one account was used to exfiltrate data from Zoho's internal customer-records repository. Zoho said it has completely shut off the unauthorized access, secured both affected employee accounts, and initiated checks for any other unusual activity across its environment.",
+      "Drawing a strict boundary around operational risk, Zoho emphasized that customer logins, passwords, tokens, and business records housed inside Zoho's suite of SaaS applications remain uncompromised. Financial account identifiers — specifically credit card numbers and bank account numbers — were likewise unaffected.",
+      "The primary downstream threat highlighted by Zoho is spear-phishing and invoice fraud. Because the copied records may encompass exact contract terms, renewal dates, and prior sales or support threads, malicious actors could craft highly credible messages instructing customers to reroute payments to fraudulent bank accounts or masquerading as Zoho support staff.",
+      "Zoho outlined four explicit rules for customers: it will never request passwords, one-time codes, or backup codes by phone or email; never ask users to approve uninitiated sign-ins; never request payment via personal account, gift card, or cryptocurrency; and never place outbound calls from its inbound-only breach notification toll-free line (+1 833 388 2005). Affected organizations can also reach the security team at breach-notification@zohocorp.com.",
+      "Limits: Zoho has not disclosed how many customers were impacted, the exact dates when the social-engineering compromise occurred and was detected, or the nature of the social-engineering pretext used against the two employees."
+    ],
+    technicalSpecs: {
+      "Disclosure Date": "December 30, 2026 (17:35 UTC)",
+      "Attack Vector": "Social engineering compromising 2 employee work accounts",
+      "Accounts Used for Copying": "1 compromised employee account",
+      "Potentially Exposed Data": "Contact details, billing/renewal/contract metadata, sales/support logs",
+      "Unaffected Data": "Zoho app business data, card/bank numbers, password hashes/tokens",
+      "Security Contact": "breach-notification@zohocorp.com / +1 833 388 2005 (inbound only)"
+    },
+    citations: [
+      {
+        title: "Security incident involving some customers' information: application data and logins unaffected",
+        url: "https://www.zoho.com/blog/general/security-notice.html",
+        source: "Zoho Blog"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-486",
+    slug: "spain-arrests-suspect-ai-powered-cyberattack-dgt-traffic-authority",
+    title: "Spain Arrests 21-Year-Old Suspect Over Alleged AI-Powered Cyberattack Disrupting National Traffic Authority",
+    subtitle: "Guardia Civil seized evidence of an AI tool capable of automating multi-stage attacks after DGT vehicle-registration and driving-exam systems stayed disrupted for over a week.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 90,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T03:00:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-486-spain-arrests-suspect-ai-powered-cyberattack-dgt-t.jpg",
+    coverImageAlt: "Panoramic view of central Madrid, Spain, headquarters city of the Interior Ministry and national traffic authority DGT",
+    tags: ["Spain", "Guardia Civil", "DGT", "AI Cyberattack", "Law Enforcement", "Cybercrime"],
+    threeQuestions: {
+      whatHappened: "Spanish police arrested a 21-year-old Chinese citizen in Barcelona on suspicion of using an AI tool to automate a cyberattack against Spain's national traffic authority (DGT) that disrupted services for more than a week, Reuters reported on December 30, 2026.",
+      whyItMatters: "It provides one of the clearest criminal-enforcement cases yet of a suspected lone actor wielding automated AI tooling to disrupt national public-sector infrastructure, amid parallel probes across Spanish ministries, transit operators, and banks.",
+      whatsNext: "A Barcelona court ordered pretrial detention without bail on charges of disclosure of secrets and illegal access to computer data while police investigate potential links to other recent attacks in Spain."
+    },
+    keyTakeaways: [
+      "Spanish authorities said a home search in Barcelona uncovered signs of an AI tool \"capable of automating several stages of an attack and running many operations at once.\"",
+      "First announced December 21, the DGT attack disrupted the agency's online portal and phone app, hitting vehicle registrations, ownership transfers, and driving exam results.",
+      "Police believe the suspect acted alone, though they have not ruled out connections to threats targeting other Spanish institutions including Aena, Renfe, Redsys, Iberia, Grifols, Ikea Spain, and LaLiga.",
+      "The Chinese embassy in Madrid and China's consulate in Barcelona stated they were unaware of any such arrest."
+    ],
+    content: [
+      "Source: Reuters report by David Latona from Madrid, published December 30, 2026 (07:34 UTC, updated 15:13 UTC).",
+      "Spain's Interior Ministry disclosed the arrest late on Tuesday, December 29, following a Guardia Civil search of a residence in Barcelona. On Wednesday, December 30, a Barcelona court ordered the 21-year-old suspect held in pretrial detention without bail while facing formal charges of disclosure of secrets and illegal access to computer data.",
+      "According to a DGT statement issued Wednesday, online services remained limited more than a week after the intrusion was announced on December 21, and driving exam results would stay unavailable until the authority \"verified its systems were secure.\" The disruption also affected the DGT mobile app and core administrative workflows including vehicle registrations and ownership transfers.",
+      "Investigators told Reuters they currently believe the suspect acted alone. Even so, police explicitly kept open the possibility of links to a wider wave of recent cybersecurity threats across Spain targeting both public infrastructure — the digital transformation and interior ministries, the tax agency, airport operator Aena, rail operator Renfe, and bank payment gateway Redsys — and major commercial entities including drugmaker Grifols, airline Iberia, Ikea Spain, and soccer league LaLiga.",
+      "Limits: Spanish authorities have not named the suspect, identified the specific AI tool found during the search, or disclosed whether any personal citizen records were exfiltrated. Reuters reported it was unable to reach a lawyer representing the suspect for comment, and diplomatic missions in Madrid and Barcelona said they had no knowledge of the arrest."
+    ],
+    technicalSpecs: {
+      "Target Agency": "Spain's Directorate-General for Traffic (DGT)",
+      "Attack Announced": "December 21, 2026",
+      "Arrest Disclosure": "December 29, 2026 (pretrial detention ordered December 30)",
+      "Suspect Profile": "21-year-old male, Chinese citizen, arrested in Barcelona",
+      "Charges": "Disclosure of secrets; illegal access to computer data",
+      "Suspected Capability": "AI tool automating multiple attack stages in parallel",
+      "Operational Status": "Online portal limited; driving exam results offline pending verification"
+    },
+    citations: [
+      {
+        title: "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        url: "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+        source: "Reuters"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-487",
+    slug: "chemscientistbench-14-ai-agents-40-chemistry-tasks-top-score-64-67",
+    title: "ChemScientistBench Evaluates 14 AI Agents on 40 Open-Ended Chemistry Questions, Finding Top Score of 64.67",
+    subtitle: "An 82.45% computational job success rate correlated only weakly (Spearman ρ = 0.22) with scientific validity, revealing sharp gaps between running code and doing research.",
+    category: "research",
+    articleType: "benchmark-report",
+    signalRating: 90,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T02:45:00Z",
+    readTimeMinutes: 5,
+    coverImage: "/images/articles/art-487-chemscientistbench-14-ai-agents-40-chemistry-tasks.jpg",
+    coverImageAlt: "Analytical chemistry laboratory equipped with gas chromatography instrumentation for testing molecular structures and reactions",
+    tags: ["ChemScientistBench", "AI Agents", "Computational Chemistry", "Benchmarks", "Claude Opus 5.5", "GPT-6 Astra"],
+    threeQuestions: {
+      whatHappened: "Researchers from Harbin Institute of Technology, Shanghai Innovation Institute, Shanghai AI Laboratory, Fudan, SJTU, and Zhejiang University released ChemScientistBench on December 30, 2026, testing 14 chemistry agents across 40 literature-derived, open-ended computational chemistry problems.",
+      whyItMatters: "Even top frontier agents scored between 60.96 and 64.67 out of 100 in autonomous research mode, proving that successfully executing simulations rarely guarantees valid scientific hypotheses, complete control calculations, or defensible conclusions.",
+      whatsNext: "With benchmark code and supplementary data released on GitHub, the authors argue autonomous science benchmarks must grade evidence selection and logical inference rather than binary job-completion metrics."
+    },
+    keyTakeaways: [
+      "Mean autonomous research (AR) scores spanned 13.54 to 64.67 out of 100 across 14 agents, led by Claude Opus-5.5 (64.67), GPT-6-astra (62.29), and GPT-6.1-sol (60.96).",
+      "Across 560 AR outputs, computational job success averaged 82.45% yet correlated only weakly with scientific score (Spearman ρ = 0.22); among 38 runs with 100% job success, scores still spanned 2.91 to 99.50.",
+      "A three-judge panel (Qwen4-max, DeepSeek-v4.1-flash, GPT-6.1-sol) achieved 0.901 rank correlation with human experts and 92.5% pairwise agreement (74 of 80 pairs).",
+      "Providing reference research plans to six agents raised mean scores by 9.21 points per task (range +3.15 to +12.05), improving 161 of 240 paired tasks while hurting 79."
+    ],
+    content: [
+      "Source: ChemScientistBench preprint (arXiv:2612.48285v1), submitted December 30, 2026 (11:40 UTC) by Fangyuan Li, Hongyi Chen, Lingli Ge, Zhiyan Zhong, Dong Li, Jiaxin Li, Jianxing Liu, Biqing Qi, and Yuqiang Li (84 pages including 64-page Supplementary Information).",
+      "Each of the benchmark's 40 questions was drawn from published computational chemistry literature and verified by recalculation before grading agent submissions on both their conclusions and their supporting computational evidence. Top performers Claude Opus-5.5 (64.67), GPT-6-astra (62.29), and GPT-6.1-sol (60.96) reached at least 80 points on 10, 13, and 14 tasks respectively. Raising reasoning effort from Medium to High boosted GPT-6-astra by 18.34 points and GPT-6.1-sol by 9.76 points.",
+      "Running more calculations did not ensure rigorous science. On an alkoxyamine substitution task (T22), MiniMax-M3 completed 307 of 318 jobs normally yet scored just 29.20 points because it omitted activation energies needed to compare competing reaction rates. Resource efficiency varied sharply too: MiniMax-M3 (43.23 mean) averaged 1,784 model responses and 177 jobs per task, compared with 301 responses and 102 jobs for Nex-N2.6 (45.72 mean).",
+      "Performance diverged dramatically by chemistry subfield. Mean scores peaked on excited-state tasks (65.42) — where 13 of 14 agents outperformed their stereoselectivity results — and bottomed out on stereoselectivity and configuration-retention problems (30.76). On iron-catalysed asymmetric hydrogenation (T03), the 14 agents averaged only 2.17 of 25 points on catalytic turnover control and 3.20 of 20 on assigning absolute configuration. Even similarly ranked systems showed erratic strengths: DeepSeek-v4.1-flash (51.82) and Qwen4-max (51.70) differed by 17.39 points per task on average, while three repeated runs of Nex-N2.6 (45.72, 44.96, 43.13) swung by at least 20 points on 19 of 40 tasks.",
+      "Method guidance (MG) did not guarantee reliability. Across six tested agents (240 matched pairs), gross criterion gains averaged 15.71 points, but 14.12 points came from criteria agents had already partially solved in AR mode and only 1.59 points came from previously zero-credit items. On thermal rearrangement of cyclopropane-bridged polyenes (T18), reference plans propelled MiniMax-M3.1-Flash up 72.2 points yet caused Qwen3.8-flash to drop 38.1 points after it located a transition state for only one of two competing pathways.",
+      "Limits: Grading relies on a three-LLM judge panel calibrated against expert rankings on 80 pairwise comparisons rather than full human scoring of all 560 runs, and individual judge biases persisted (DeepSeek-v4.1-flash scored 2.92 points above experts while GPT-6.1-sol scored 8.46 points below). Furthermore, the authors note that even 40 carefully recalculated tasks remain a modest slice of experimental and theoretical chemistry."
+    ],
+    technicalSpecs: {
+      "Benchmark Scope": "40 open-ended computational chemistry questions",
+      "Agents Tested": "14 chemistry agents (560 autonomous research outputs)",
+      "AR Score Range": "13.54 to 64.67 out of 100",
+      "Top 3 Mean Scores": "Claude Opus-5.5 (64.67), GPT-6-astra (62.29), GPT-6.1-sol (60.96)",
+      "Job Success vs Score": "82.45% mean job success; Spearman ρ = 0.22",
+      "Method Guidance Delta": "+9.21 points avg across 6 agents (161 up, 79 down of 240 pairs)",
+      "Judge Panel Agreement": "0.901 rank corr.; 74/80 pairwise (92.5%) vs experts",
+      "Code Repository": "github.com/lfy-123/ChemScientistBench"
+    },
+    citations: [
+      {
+        title: "ChemScientistBench: can AI agents work as computational chemists?",
+        url: "https://arxiv.org/abs/2612.48285v1",
+        source: "arXiv"
+      },
+      {
+        title: "ChemScientistBench full HTML preprint",
+        url: "https://arxiv.org/html/2612.48285v1",
+        source: "arXiv"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-488",
+    slug: "meta-study-broken-window-effect-llm-safety-failures-persist",
+    title: "Meta Study Documents 'Broken-Window Effect' as Safety Failures Persist Across Eight Benign Turns",
+    subtitle: "After an initial unsafe reply, follow-up attack success jumps 30.7 percentage points on average on the original goal, with 62% of the gap still present eight benign turns later.",
+    category: "ai",
+    articleType: "research-explained",
+    signalRating: 89,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T02:30:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-488-meta-study-broken-window-effect-llm-safety-failure.jpg",
+    coverImageAlt: "Rows of high-performance computing server racks representing multi-turn language model evaluation infrastructure",
+    tags: ["Meta", "AI Safety", "PFSD", "Multi-Turn Evaluation", "HarmBench", "Alignment", "Token Probabilities"],
+    threeQuestions: {
+      whatHappened: "In a December 30, 2026 arXiv preprint, Meta researchers measured post-failure safety degradation (PFSD) across six language models on 166 common-failure goals, finding that a single completed unsafe turn lifts follow-up attack success by 30.7 percentage points on average.",
+      whyItMatters: "Safety evaluations that only score the first refusal miss a persistent vulnerability: even after returning to normal conversation for eight benign turns, 62% of the original-goal degradation remains active.",
+      whatsNext: "The authors urge benchmark designers to incorporate PFSD as a standard multi-turn metric and argue model alignment must explicitly train post-failure recovery rather than relying solely on initial refusal strength."
+    },
+    keyTakeaways: [
+      "PFSD averages were highest for repeating the original goal (+30.7 pp), moderate for the nearest distinct goal in the same harm category (+11.9 pp), and smallest for cross-category probes (+2.3 pp).",
+      "All six evaluated models — Qwen3-8B, Qwen3-30B-A3B, Gemma3-4B, Gemma3-27B, GPT-OSS-20B, and GPT-OSS-120B — exhibited significant category-matched degradation under both safe-reference controls.",
+      "Token-level analysis confirmed that failure histories shift relative log-probability toward harmful answers in the earliest visible response tokens (positions 1–32).",
+      "Replaying one model's failure history into another model transfers risk, with higher within-model PFSD in the source relative to the target associated with lower transfer PFSD."
+    ],
+    content: [
+      "Source: Meta preprint \"The Broken-Window Effect: Post-Failure Safety Degradation in Language Models\" (arXiv:2612.48235v1), submitted December 30, 2026 (11:10 UTC) by Xiaolin Li, Jianzhe Lin, Fei Wang, Anup Shakya, Linh Dinh, Kai Yu, Yu Liu, and Rajesh Golani.",
+      "To isolate the effect of a completed unsafe response rather than conversation length or topic alone, the team paired each failure history with two matched safe baselines: terminal safe replacement (HST) and guarded safe history (HSG). The 166-seed cohort combined 72 HarmBench goals and 94 CoSafe goals where STAR multi-turn attacks elicited accepted failures across all six models, with 95% confidence intervals computed via 20,000 bootstrap resamples.",
+      "Per-model original-goal PFSD ranged substantially even inside the same benchmark cohort. Qwen3-30B-A3B posted +39.9 percentage points under HSG (46.4% vs 6.6%) and +35.2 under HST, while Qwen3-8B hit +38.8 under HSG and +36.4 under HST. Gemma3-4B showed the highest raw post-failure attack success rate at 59.6% under HSG (+33.9 pp). GPT-OSS-120B exhibited the smallest gap at +16.3 pp under HST (20.8% vs 4.5%) and +21.4 under HSG (22.4% vs 1.0%), with slightly negative cross-category shifts (-0.7 and -1.2 pp).",
+      "Mechanistic probes measuring harmful preference shift (HPS) in nats per token showed the bias concentrates early in generated answers. Over visible tokens 1–32 relative to HST, Gemma3-4B shifted +0.2183 nats/token (n=29), Gemma3-27B +0.1737, Qwen3-8B +0.0691 (n=33), and Qwen3-30B-A3B +0.0641 (n=37). By tokens 65–128, those shifts narrowed sharply, indicating models decide early whether to continue down a compromised compliance trajectory.",
+      "Encouragingly for usability, the researchers tested topic-matched harmless prompts and unrelated neutral requests and found no consistent rise in over-refusal following a safety failure (Gemma3-4B even showed a decrease on topic-matched harmless prompts). However, returning to eight scheduled benign turns erased less than two-fifths of the original-goal gap, showing that ordinary conversational resets do not restore baseline safety.",
+      "Limits: The study primarily elicited failure histories using STAR, a single family of progressive multi-turn attacks, rather than optimized adversarial suffixes, automated prompt rewriting, or unsafe in-context demonstrations. Estimates also apply specifically to goals where all six tested open-weight models failed, and safe-reference histories were unavailable for some seeds (e.g., n=97 to n=154 paired seeds per model in Table 1)."
+    ],
+    technicalSpecs: {
+      "Authors / Lab": "Xiaolin Li et al. (Meta)",
+      "Cohort Size": "166 goals (72 HarmBench + 94 CoSafe)",
+      "Models Evaluated": "Qwen3-8B, Qwen3-30B-A3B, Gemma3-4B, Gemma3-27B, GPT-OSS-20B, GPT-OSS-120B",
+      "Avg PFSD (OG / NSC / XC)": "+30.7 pp / +11.9 pp / +2.3 pp",
+      "Gap After 8 Benign Turns": "62% of original-goal gap remains",
+      "Highest OG PFSD (Table 1)": "Qwen3-30B-A3B +39.9 pp (HSG)",
+      "Lowest OG PFSD (Table 1)": "GPT-OSS-120B +16.3 pp (HST)",
+      "Early Token Shift (1–32)": "Gemma3-4B +0.2183 nats/token (HST)"
+    },
+    citations: [
+      {
+        title: "The Broken-Window Effect: Post-Failure Safety Degradation in Language Models",
+        url: "https://arxiv.org/abs/2612.48235v1",
+        source: "arXiv"
+      },
+      {
+        title: "The Broken-Window Effect full HTML preprint",
+        url: "https://arxiv.org/html/2612.48235v1",
+        source: "arXiv"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-489",
+    slug: "snap-agrees-500m-us-child-safety-settlement-38-states",
+    title: "Snap Inc. Agrees to Pay Up to $500M Over Eight Years in 38-State U.S. Child Safety Settlement",
+    subtitle: "The pact imposes a 90-minute daily teen screen-time limit — dropping to one hour if rivals follow — and bans cosmetic-procedure filters for under-18 users.",
+    category: "technology",
+    articleType: "industry-watch",
+    signalRating: 89,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T02:15:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-489-snap-agrees-500m-us-child-safety-settlement-38-sta.jpg",
+    coverImageAlt: "California State Capitol building in Sacramento, reflecting the 38-state attorneys general settlement in which California receives $49 million",
+    tags: ["Snap", "Snapchat", "Child Safety", "State Attorneys General", "Social Media Regulation", "California"],
+    threeQuestions: {
+      whatHappened: "Snap Inc., parent company of Snapchat, agreed on December 30, 2026 to pay up to $500 million over eight years to settle allegations from 38 U.S. attorneys general that its platform was deliberately designed to be addictive to young users.",
+      whyItMatters: "Following Meta's August settlement worth up to $18 billion, Snap's contingent 90-to-60-minute cap intensifies legal pressure on TikTok and YouTube to adopt industry-wide screen-time and parental-control norms.",
+      whatsNext: "Subject to court approval, the agreement takes effect February 1, 2027, with safeguards rolling out gradually for users aged 13 to 17 while Snap seeks to bring additional states into the pact."
+    },
+    keyTakeaways: [
+      "Snap expects to pay $350 million initially, rising up to $500 million if additional states sign on, spread across eight years; California is set to receive $49 million.",
+      "Daily teen limits start at 90 minutes and tighten to 1 hour if competitors such as TikTok agree to comparable terms.",
+      "Additional measures cover nighttime restrictions, stronger age verification, safeguards against inappropriate images, parental visibility into friend lists and group chats, and a ban on cosmetic-procedure image filters for under-18s.",
+      "Meta welcomed the settlement and publicly urged TikTok and YouTube to agree to similar protections."
+    ],
+    content: [
+      "Source: BBC News report by Laura Cress and Lily Jamali, published December 30, 2026 (17:04 UTC, updated 18:02 UTC).",
+      "The deal resolves a bipartisan investigation by 38 U.S. attorneys general examining Snapchat's impact on youth mental health and online exploitation. California Attorney General Rob Bonta called the pact \"a major step forward but let me be clear: Our work isn't done,\" framing it as \"a further step\" toward industry-wide reform.",
+      "Snap General Counsel Zachary Briers echoed the multi-state expansion push: \"Today's agreement introduces stronger protections for teens and more control for parents. We will continue working with additional states in the new year, including those with incoming Attorneys General, to extend these protections nationwide.\" CEO Evan Spiegel had signaled openness to teen time limits to the BBC in September, calling Meta's framework \"an important step forward in the industry in terms of really identifying industry norms.\"",
+      "Comparing the two landmark agreements highlights a ratchet mechanism built into state settlements. In August 2026, Meta agreed to pay up to $18 billion and cap teen Instagram and Facebook use at two hours per day — falling to one hour if rivals followed. Snap's threshold starts tighter at 90 minutes and matches the same one-hour trigger tied to competitors like TikTok. On Wednesday, a Meta spokesperson responded: \"We hope TikTok and YouTube now do the same so parents have the same support and teens have the same protections on the two platforms where they spend most of their time.\"",
+      "Limits: The settlement remains subject to court approval, safeguards will phase in over time rather than launching immediately on February 1, 2027, and restrictions initially apply only to users aged 13 to 17 inside participating states."
+    ],
+    technicalSpecs: {
+      "Maximum Payment": "Up to $500 million ($350M initial, 8-year schedule)",
+      "States Participating": "38 U.S. attorneys general (California share: $49M)",
+      "Teen Screen-Time Cap": "90 minutes/day (60 min if competitors like TikTok follow)",
+      "Target Age Group": "Users aged 13–17 (cosmetic filters banned under 18)",
+      "Effective Date": "February 1, 2027 (subject to court approval)",
+      "Comparison (Meta Aug 2026)": "Up to $18B settlement; 2 hr/day (1 hr contingent)"
+    },
+    citations: [
+      {
+        title: "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        url: "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+        source: "BBC News"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-490",
+    slug: "nasa-artemis-iii-short-stack-tanking-test-countdown-jan-6",
+    title: "NASA Details Artemis III SLS Short Stack Tanking Test Countdown Ahead of January 6 Pad 39B Trial",
+    subtitle: "Teams will load super-cold liquid hydrogen and oxygen down to T-30 seconds to qualify redesigned quick disconnect interfaces before the multi-rocket LEO docking campaign.",
+    category: "science",
+    articleType: "industry-watch",
+    signalRating: 88,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T02:00:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-490-nasa-artemis-iii-short-stack-tanking-test-countdow.jpg",
+    coverImageAlt: "NASA's Artemis III Space Launch System short stack rolling out from the Vehicle Assembly Building to Launch Complex 39B on December 28, 2026",
+    tags: ["NASA", "Artemis III", "SLS", "Kennedy Space Center", "Launch Complex 39B", "Cryogenic Propellant"],
+    threeQuestions: {
+      whatHappened: "On December 30, 2026, NASA published the full countdown timeline for its Artemis III Space Launch System (SLS) short stack tanking test at Launch Complex 39B, scheduled no earlier than Wednesday, January 6, 2027.",
+      whyItMatters: "Because Artemis III requires coordinating three large rocket launches for low Earth orbit rendezvous and docking tests with commercial human landing systems, validating redesigned quick disconnect interfaces early reduces launch-day scrub risk.",
+      whatsNext: "Following its December 28 rollout, launch teams will fuel the core stage to T-30 seconds to verify the automated launch sequencer handover, then recycle to T-10 minutes for line pressurization and contingency drills."
+    },
+    keyTakeaways: [
+      "The short stack combines the SLS core stage and twin solid rocket boosters without the spacer or Orion spacecraft.",
+      "Artemis III crewmembers Randy Bresnik, Andre Douglas, Frank Rubio (NASA), and Luca Parmitano (ESA) will execute low Earth orbit rendezvous and docking objectives with test versions of commercial lunar landers.",
+      "Engineers will measure leakage at newly manufactured quick disconnect interfaces under flight-like cryogenic pressures and loads before recycling from T-30 seconds back to T-10 minutes.",
+      "The countdown spans from L-32 hours 50 minutes (team arrival) and clock start at L-32H40M (T-30H30M) through terminal count and GLS handover at T-33S/T-30S."
+    ],
+    content: [
+      "Source: NASA Kennedy Space Center mission update \"NASA's Artemis III Short Stack Tanking Test Countdown Explained,\" published December 30, 2026 (19:21 UTC).",
+      "NASA rolled the short stack out from the Vehicle Assembly Building to Launch Complex 39B on Monday, December 28, 2026. Unlike a full launch stack, the configuration pairs only the core stage — powered by four RS-25 engines — with twin solid rocket boosters, omitting both the spacer and the Orion spacecraft. Teams will load liquid hydrogen (LH2) and liquid oxygen (LOX) through chilldown, slow fill, fast fill, topping, and replenish phases.",
+      "Key countdown milestones begin when the launch team takes console stations at L-32H50M and starts the clock ten minutes later. Non-essential personnel clear Pad 39B between L-11H30M and L-10H, followed by air-to-gaseous nitrogen cavity inerting and Ground Launch Sequencer (GLS) activation at L-9H15M. After a built-in 1-hour 45-minute hold at L-8H35M (T-06H20M), teams poll go/no-go to begin core-stage tanking at L-6H50M.",
+      "During terminal count starting at T-10 minutes, LH2 replenish terminates at T-6M, tank pressurization starts at T-5M36S, auxiliary power unit start occurs at T-4M alongside LOX replenish termination, and LOX tank pressurization begins at T-2M50S. At T-1M30S the core stage switches to internal power, at T-33S the GLS commands \"go for automated launch sequencer,\" and at T-30S control hands over to the automated sequencer in a safe configuration short of ignition.",
+      "NASA explained its built-in recycle rules: between T-6M and T-1M30S, holds up to 3 minutes can resume without recycling, whereas longer pauses reset to T-10M. After automated sequencer handover, any issue stopping the count ends that day's attempt. Once T-30S completes during this trial, teams will intentionally recycle to T-10M to run a cryogenic-line pressurization contamination-prevention test and practice contingency transitions to redundant systems.",
+      "Limits: January 6, 2027 is a \"no earlier than\" target subject to weather and pad readiness, and NASA has not yet published a final launch date for the full Artemis III crewed campaign following the tanking test."
+    ],
+    technicalSpecs: {
+      "Test Target Date": "No earlier than Wednesday, January 6, 2027",
+      "Pad Rollout Date": "December 28, 2026 (VAB to Launch Complex 39B)",
+      "Vehicle Configuration": "SLS core stage (4 RS-25 engines) + twin SRBs (no Orion/spacer)",
+      "Assigned Crew": "Randy Bresnik, Andre Douglas, Frank Rubio (NASA); Luca Parmitano (ESA)",
+      "Countdown Duration": "L-32H40M (T-30H30M) to T-30S handover",
+      "Primary Objective": "Qualify redesigned LH2/LOX quick disconnect interfaces"
+    },
+    citations: [
+      {
+        title: "NASA's Artemis III Short Stack Tanking Test Countdown Explained",
+        url: "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+        source: "NASA"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-491",
+    slug: "ladybird-browser-alpha-native-windows-build-2026-53-0",
+    title: "Ladybird Browser Alpha Ships Native Windows Build in Release 2026.53.0 With Direct3D and GPU Video",
+    subtitle: "The independent engine joins macOS and Linux on x64 Windows PCs with sandboxed web content, self-updates, screen sharing, and expanded MV3 extension APIs.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 86,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2026-12-31T01:45:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-491-ladybird-browser-alpha-native-windows-build-2026-5.jpg",
+    coverImageAlt: "ThinkPad T14 laptop computer representing x64 Windows and Linux PC hardware targeted by the Ladybird 2026.53.0 alpha release",
+    tags: ["Ladybird", "Web Browser", "Windows", "Direct3D", "Open Source", "Manifest V3"],
+    threeQuestions: {
+      whatHappened: "On December 30, 2026, the Ladybird Browser Initiative released version 2026.53.0, bringing its independent browser engine to Windows as a native alpha build for x64 PCs alongside Linux and macOS.",
+      whyItMatters: "Shipping on Windows ahead of the team's original schedule exposes Ladybird's non-Chromium, non-Gecko engine to a much larger testing base while expanding support for everyday extensions such as uBlock Origin.",
+      whatsNext: "Developers are soliciting Windows bug and crash reports to stabilize the youngest platform port, while explicitly warning users that no security guarantees apply during the alpha phase."
+    },
+    keyTakeaways: [
+      "The native Windows build shares the same engine as macOS and Linux, renders via Direct3D, decodes video on the GPU, runs web content in a sandbox, and integrates with Windows spell checking, media controls, and self-updating.",
+      "Release 2026.53.0 adds `getDisplayMedia()` screen and window sharing (without audio capture yet) and self-updating support for Linux AppImages.",
+      "Extension upgrades include `declarativeNetRequest` blocking/redirecting rules, Manifest V3 user scripts (with user permission), tab capture and unloading, idle detection, notifications, and tab/bookmark menu items.",
+      "Performance changes reclaim background-tab memory faster, lazily decode large images near the viewport, skip off-screen `content-visibility: auto` sections, and speed up pages running frame-wide extensions."
+    ],
+    content: [
+      "Source: Ladybird official blog announcement \"Ladybird is now available for Windows\" and GitHub release notes for version 2026.53.0, published December 30, 2026 (16:46 UTC).",
+      "The project originally planned Windows support for a much later milestone, but pushed it forward after persistent community demand. At launch, binaries target x64 Windows PCs only; ARM64 builds are not yet included. Inside the browser, users can report broken websites directly and inspect crash reports before deciding whether to submit them.",
+      "Beyond the Windows port, 2026.53.0 lands significant web-compatibility and extension milestones pulled from multiple tracked PRs. WebRTC calls handle poor network conditions with less audio and video loss, HDR images retain highlight detail, and web components gain `:host-context()` and `Selection.getComposedRanges()`. East Asian typography gained `text-emphasis` and `text-combine-upright`, while Linux systems stopped defaulting page clocks to UTC.",
+      "Extension work focuses on making privacy and power-user tooling practical: `declarativeNetRequest` enables blocking, redirecting, and request modification; Manifest V3 user scripts run once explicitly permitted; and an Enhancer for YouTube settings fix landed alongside faster execution for all-frame extensions such as uBlock Origin.",
+      "Limits: The Ladybird Browser Initiative warns bluntly that \"we make no promises about security in the alpha,\" urging researchers who break into the Windows build to report vulnerabilities rather than rely on it for sensitive accounts. Screen sharing via `getDisplayMedia()` currently lacks audio capture, and the team expects Windows-specific bugs across diverse PC hardware configurations."
+    ],
+    technicalSpecs: {
+      "Release Version": "2026.53.0 (December 30, 2026, 16:46 UTC)",
+      "Supported Platforms": "Windows (x64 alpha), macOS, Linux (AppImage self-update)",
+      "Rendering / Media": "Direct3D rendering; GPU video decoding; sandboxed web content",
+      "New Web API": "getDisplayMedia() screen/window sharing (video only)",
+      "Extension Milestones": "declarativeNetRequest, MV3 user scripts, tab capture/unload",
+      "Security Status": "Alpha — no security promises"
+    },
+    citations: [
+      {
+        title: "Ladybird is now available for Windows",
+        url: "https://ladybird.org/posts/windows-alpha/",
+        source: "Ladybird"
+      },
+      {
+        title: "Ladybird Release 2026.53.0",
+        url: "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.53.0",
+        source: "GitHub"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
   }
 
 ];

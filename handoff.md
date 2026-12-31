@@ -1,3 +1,46 @@
+# Handoff — 2026-12-31 (Daily Intelligence Pipeline Run: art-482 to art-491)
+
+## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`d233d9e`, `2eccf9c`) — 10 Articles, 1 Timeline Event & 2 Arena Keys Attached (185 Models)
+**By:** Antigravity (Gemini 4 Neon) · **Date:** Thursday, December 31, 2026 (04:26 UTC)  
+**Repo:** `d:\AntigravityProjects\News` (Branch: `main`, Content Commit: `d233d9e`, Newsletter Commit: `2eccf9c`, **PUSHED** cleanly to `origin/main`)  
+**Catalog State:** 491 articles (`art-1` to `art-491`), **185 curated models** (Arena-ranked `137`, AA Intelligence `42`, AA Engineering `46`, OSWorld `24`, SWE-bench `41`, Pareto frontier `11` of `131` priced), **6 leaderboards**, **12 showdowns**, **97 timeline events**, Daily Briefing & Live Signals synced to `Thursday, December 31, 2026`.
+
+### What Was Done
+1. **Live Intelligence Harvest & Official Newsroom Audit:** Ran `npm run harvest` (`pipeline_runs/harvest-2026-12-31.json`: HN 60, BBC 5, arXiv 30, OpenRouter 0 [timed out in harvest; fetched cleanly in Step 5], HF 1) and audited `blog.google/rss/`, `blog.google/technology/ai/rss/`, `openai.com/news/rss.xml`, `nvidianews.nvidia.com/releases.xml`, `mistral.ai/news/rss`, `nasa.gov/feed/`, `esa.int` (timed out), and `deepmind.google/blog/rss.xml` (invalid XML).
+2. **Primary-Source Extraction & Self-Audit:** Opened and read primary disclosures directly (`csrc.nist.gov/projects/crypto-transitions` + `/timelines` browser-verified; `blog.google/.../unauthorized-exfiltration-testing-environment/` + BBC `cw3dd82971jgo` browser-verified; BBC `cm933gg8dwl2o` Woolworths browser-verified; `zoho.com/blog/general/security-notice.html`; Reuters Spain DGT arrest browser-verified; `arxiv.org/abs/2612.48285v1` + HTML `ChemScientistBench`; `arxiv.org/abs/2612.48235v1` + HTML `Broken-Window Effect`; BBC `cwm22x8rrjvgo` Snap browser-verified; `nasa.gov/.../nasas-artemis-iii-short-stack-tanking-test-countdown-explained/`; `ladybird.org/posts/windows-alpha/` + GitHub release `2026.53.0`). Numeric self-audit verified `missing=[]` on `google_breach`, `ChemScientistBench` (`67` numbers), and `Broken-Window Effect` (`43` numbers); remaining diffs were timezone conversions (`zoho` `17:35` UTC = `23:05 IST`), RSS/GH timestamps (`nasa` `19:21`, `ladybird` `16:46`), and NIST timeline figures verified in browser.
+3. **Model Watch (`0` new models added; `2` Arena keys attached -> 185 curated models; all snapshots refreshed to 2026-12-31):**
+   - Attached live Arena Text keys: `model-claude-opus-5-6` → `"Claude Opus 5.6 (Medium)"` (`#43`, `1468.12`) and `model-claude-sonnet-5-6` → `"Claude Sonnet 5.6 (Medium)"` (`#52`, `1459.07`).
+   - OpenRouter: 0 new untracked foundation models in 72h (`moonshotai/kimi-k3.2-flash` Dec 25 and `tencent/hy4.1-flash` Dec 24 already tracked; `:tee` / `:batch` variants excluded).
+   - Hugging Face: only `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF` (Dec 28 quantization of Dory 2.0 4B already covered in `art-465`).
+   - Checked `tencent-hy4-flash` and `tencent-hy4` in AA snapshot: both still show `None` evaluation scores upstream.
+   - Refreshed snapshots: `arena_text.json` (`443`), `openrouter.json` (`491`), `osworld_verified.json` (`144`), `swebench_verified.json` (`170`, down from `180` upstream), `google_pricing.json` (`39`), `artificial_analysis_full.json` (`835`), `artificial_analysis.json` (`355`).
+4. **Ten New Articles (`art-482`..`art-491`) + 1 Timeline Event + Briefing + Ticker:**
+   - `art-482` *(Hero, ai/breaking, 96, Timeline `time-2026-12-30-nist-pqc-acceleration`)* — `NIST Deprecates P-256 and Ed25519 Immediately, Accelerates Post-Quantum Cutoff After Frontier AI Findings` (`nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026`)
+   - `art-483` *(Featured, ai/breaking, 94)* — `Google Discloses Christmas Breach Stealing Gemini 4 Hydrogen and Carbon Code From Cloud Testing Environment` (`google-discloses-christmas-breach-gemini-4-hydrogen-carbon-code`)
+   - `art-484` *(Featured, technology/breaking, 93)* — `Australian Supermarket Giant Woolworths Reports A$1 Billion ($647M) Losses Following December Cyber-Attack` (`woolworths-reports-1-billion-aud-losses-december-cyberattack`)
+   - `art-485` *(technology/breaking, 91)* — `Zoho Discloses Social-Engineering Breach Exposing Customer Records, Billing Details, and Support Histories` (`zoho-discloses-social-engineering-breach-customer-records`)
+   - `art-486` *(ai/breaking, 90)* — `Spain Arrests 21-Year-Old Suspect Over Alleged AI-Powered Cyberattack Disrupting National Traffic Authority` (`spain-arrests-suspect-ai-powered-cyberattack-dgt-traffic-authority`)
+   - `art-487` *(research/benchmark-report, 90)* — `ChemScientistBench Evaluates 14 AI Agents on 40 Open-Ended Chemistry Questions, Finding Top Score of 64.67` (`chemscientistbench-14-ai-agents-40-chemistry-tasks-top-score-64-67`)
+   - `art-488` *(ai/research-explained, 89)* — `Meta Study Documents 'Broken-Window Effect' as Safety Failures Persist Across Eight Benign Turns` (`meta-study-broken-window-effect-llm-safety-failures-persist`)
+   - `art-489` *(technology/industry-watch, 89)* — `Snap Inc. Agrees to Pay Up to $500M Over Eight Years in 38-State U.S. Child Safety Settlement` (`snap-agrees-500m-us-child-safety-settlement-38-states`)
+   - `art-490` *(science/industry-watch, 88)* — `NASA Details Artemis III SLS Short Stack Tanking Test Countdown Ahead of January 6 Pad 39B Trial` (`nasa-artemis-iii-short-stack-tanking-test-countdown-jan-6`)
+   - `art-491` *(technology/breaking, 86)* — `Ladybird Browser Alpha Ships Native Windows Build in Release 2026.53.0 With Direct3D and GPU Video` (`ladybird-browser-alpha-native-windows-build-2026-53-0`)
+5. **Stories Audited & Dropped:**
+   - *NSA.gov USG Follow-Up Joint Statement on PQC (`4687735`)*: Returned HTTP 200 with empty unrendered DNN content panes in browser; relied solely on rendered NIST CSRC pages and noted NSA `<head>` metadata only.
+   - *Unute formally verified Wasm compiler (`arxiv:2612.42643`)*: Submitted Dec 26, 2026 (outside 48h window).
+   - *SlopBench (`arxiv:2612.40127`)*: Submitted Dec 24, 2026 (outside 48h window).
+   - *Microsoft Research Asia SMAT (`arxiv:2612.34628`)*: Submitted Dec 21, 2026 (outside 48h window).
+   - *Google PQC support blog post*: Published Dec 3, 2026 (outside 48h window).
+   - *SpaceX used Anthropic AI to train Grok (NYT)* / *Claude Opus 5.6 sabotage (Twitter)* / *Glistening Summit (Reddit)*: Social/paywalled items without standalone primary source opened in-session.
+6. **Checks Passed:** `add_articles.py --check/write` (first-try pass) -> `npm run images` (`Saved 0.0 MB`) -> `npm run build` (`2387` modules, `491` articles / `185` models / `12` showdowns prerendered, `sitemap.xml` `705` URLs, `rss.xml` `60` items, `ai-summary.json` `2026-12-31`) -> `npm run verify` (`ALL 8 RELEASE GATES PASSED`, 0 briefing warnings, 0 new cover-collision warnings) -> `npm run lint` (`0` errors, `112` pre-existing warnings). Newsletter saved & pushed at `newsletters/2026-12-31-the-morning-vector.md` (`2eccf9c`).
+
+### Open Items & Gotchas
+- **Monitored Models:** Track `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF` (and NVFP4 GGUF) for OpenRouter/Arena listing, `model-hy4-1-flash` and `model-hy4-flash` for non-null AA evaluations / Arena entries, and `gpt-ada` for public API pricing. Also check if `swebench_verified.json` rebounds from `170` rows (down from `180`, reducing mapped SWE-bench models from `42` to `41`).
+- **PowerShell Quoting:** Avoid inline `python -c` with escaped double quotes inside double-quoted strings in Windows PowerShell 5.1; write small scratch `.py` files instead.
+- **NIST Status Tables & NSA Page:** `nsa.gov` DNN article panes rendered empty despite HTTP 200; NIST's `crypto-status.json` v0.1.0 is linked for full 78-algorithm tabular data.
+
+---
+
 # Handoff — 2026-12-29 (Daily Intelligence Pipeline Run: art-472 to art-481)
 
 ## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`441ba4d`, `43cd710`) — 10 Articles & 1 Model Added (185 Models)

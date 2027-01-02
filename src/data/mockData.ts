@@ -1261,53 +1261,53 @@ export const MOCK_TIMELINE_EVENTS: TimelineEvent[] = [
 export const MOCK_TIMELINE = MOCK_TIMELINE_EVENTS;
 
 export const MOCK_DAILY_BRIEFING = {
-  date: "Thursday, December 31, 2026",
-  summary: "NIST deprecated sub-384-bit elliptic curves including P-256 and Ed25519 immediately after frontier AI cryptanalytic disclosures, while Google confirmed hackers stole Gemini 4 Hydrogen and Carbon code from a testing environment and Woolworths tallied A$1 billion ($647M) in December cyberattack losses. Elsewhere, Zoho disclosed a social-engineering breach, Spain arrested a suspect in an AI-powered traffic-authority attack, Snap settled child-safety claims for up to $500M, NASA set a January 6 Artemis III tanking test, and Ladybird landed on Windows.",
+  date: "Saturday, January 2, 2027",
+  summary: "River AI opened 2027 by releasing River-1 Base — a 2.66T-parameter MoE foundation model with 1M context — while Anthropic admitted sharing Claude chat titles with Sift for over two years and 37signals published a forensic post-mortem on 75,868 exposed billing accounts. Elsewhere, Congress and the White House enacted the NASA Authorization Act of 2026, UofT agent swarms evolved a code-based physics simulator beating Cosmos 3 Super (64B), and PersonalOSWorld found even GPT-6.3 Astra clears just 24.5% of multi-session personal tasks.",
   items: [
     {
       id: 'brief-1',
-      headline: "NIST Deprecates P-256 and Ed25519 Immediately in Post-Quantum Push",
+      headline: "River AI Launches 2.66T Open-Weight River-1 Base MoE Model",
       category: "ai" as const,
       urgency: "Critical Signal" as const,
-      summary: "NIST updated its transition portal on December 30 to deprecate sub-384-bit elliptic curves immediately and disallow them after December 31, 2027 except for legacy verification. Finite-field DH/MQV with FIPS 186-type parameters are disallowed now, with RSA and P-384+ deprecated after 2028.",
-      whyItMatters: "It supersedes SP 800-131A and NIST IR 8547 roadmaps, compressing TLS, SSH, and signing migrations to ML-KEM, ML-DSA, and SLH-DSA.",
-      articleSlug: "nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026"
+      summary: "Published on Hugging Face December 31 and listed on OpenRouter January 1 at $0.50/$2.50 per million tokens, River-1 Base activates 52.8B parameters per token across 1,536 routed experts with native 1M context and Engram conditional memory tables.",
+      whyItMatters: "It gives researchers a massive open-weight 1M-context base checkpoint combining extreme 50.4x sparsity with host-DRAM memory offloading.",
+      articleSlug: "river-ai-releases-2-66t-open-weight-river-1-base-moe-1m-context"
     },
     {
       id: 'brief-2',
-      headline: "Google Discloses Theft of Gemini 4 Hydrogen and Carbon Code",
+      headline: "Anthropic Discloses Two-Year Sift Sharing of Claude Chat Titles",
       category: "ai" as const,
-      urgency: "Critical Signal" as const,
-      summary: "An intruder used an employee credential on December 24–25 to breach a standalone cloud testing environment and copy code from Gemini 4 Hydrogen and Carbon. Google said customer data, training data, and unreleased models remained untouched and engaged the FBI.",
-      whyItMatters: "Security experts called it the first publicly disclosed theft of proprietary model code from a major AI lab ahead of February Congressional hearings.",
-      articleSlug: "google-discloses-christmas-breach-gemini-4-hydrogen-carbon-code"
+      urgency: "High Impact" as const,
+      summary: "Claude web and desktop apps sent chat, project, and artifact titles — which can quote prompts verbatim — to fraud-prevention vendor Sift from June 2024 to December 2026, plus limited mobile location data from September 2025 to July 2026.",
+      whyItMatters: "API, Bedrock, Vertex AI, Foundry, and CLI stayed unaffected, but consumer anti-fraud telemetry exposed sensitive metadata and prompted a CTO vendor audit.",
+      articleSlug: "anthropic-discloses-claude-chat-titles-location-data-sent-sift"
     },
     {
       id: 'brief-3',
-      headline: "Woolworths Tallies A$1 Billion ($647M) Cyber-Attack Losses",
+      headline: "37signals Details Public Key Leak Behind 75,868 Exposed Accounts",
       category: "technology" as const,
       urgency: "High Impact" as const,
-      summary: "Australia's largest supermarket chain reported A$1 billion in December losses after an intrusion forced shutdowns of Woolworths online, Big W, and Milkrun during peak Christmas demand. Online shopping is not expected back until the end of January.",
-      whyItMatters: "It caps a wave of corporate and federal breaches in Australia that officials tie to AI compressing attack preparation from years to minutes.",
-      articleSlug: "woolworths-reports-1-billion-aud-losses-december-cyberattack"
+      summary: "An unreviewed scanner-ignore comment left a shared Fizzy dev/prod billing key in public code for over a year until an outsider scraped 75,868 billing accounts on December 30, including 43,668 already-closed accounts.",
+      whyItMatters: "Compounding assumptions — public internet access, broad scoping, and missing data-deletion limits — turned one ignored warning into a global breach notification.",
+      articleSlug: "37signals-post-mortem-fizzy-public-key-75868-customer-accounts"
     },
     {
       id: 'brief-4',
-      headline: "ChemScientistBench: Top Chemistry AI Agent Scores 64.67/100",
+      headline: "UofT Agent Swarms Evolve Physics Simulator Beating Cosmos 64B",
       category: "research" as const,
       urgency: "Notable Shift" as const,
-      summary: "Across 40 open-ended computational chemistry tasks, 14 agents scored 13.54 to 64.67 out of 100 despite an 82.45% computational job success rate. Mean job success correlated weakly with scientific quality (Spearman ρ = 0.22).",
-      whyItMatters: "Running simulations reliably does not guarantee valid research conclusions, key control calculations, or defensible scientific inference.",
-      articleSlug: "chemscientistbench-14-ai-agents-40-chemistry-tasks-top-score-64-67"
+      summary: "After 9,482 agent hours optimizing next-frame prediction on robot videos, Evolved Sim beat Cosmos 3 Super (64B) by 1.2 dB PSNR (14.92 vs 13.72 dB) and surpassed MuJoCo and Newton on 16 of 20 published lab experiments.",
+      whyItMatters: "Storing learned dynamics as editable symbolic physics code yields verifiable world models rather than opaque neural weights.",
+      articleSlug: "uoft-agent-swarms-evolve-physics-simulator-beating-cosmos-3-super"
     },
     {
       id: 'brief-5',
-      headline: "NASA Details Artemis III Short Stack Tanking Test for January 6",
+      headline: "NASA Authorization Act of 2026 Sets 2030 Moon Base & Reactor Goals",
       category: "science" as const,
       urgency: "Notable Shift" as const,
-      summary: "NASA released the full L-32H40M countdown for loading super-cold LH2 and LOX into the SLS short stack at Pad 39B down to T-30 seconds. Teams will evaluate redesigned quick disconnect interfaces ahead of Artemis III's multi-rocket docking campaign.",
-      whyItMatters: "Early verification of cryogenic interfaces and automated sequencer handovers reduces scrub risk for future lunar operations.",
-      articleSlug: "nasa-artemis-iii-short-stack-tanking-test-countdown-jan-6"
+      summary: "Signed December 30 and announced January 1, the bipartisan FY 2027 act endorses Moon Base-1, directs initial Moon Base elements by December 31, 2030, backs a lunar surface reactor by 2030, and extends ISS policy through 2032.",
+      whyItMatters: "Statutory milestones anchor NASA's lunar, nuclear, X-plane, and commercial LEO transition plans across presidential budgets.",
+      articleSlug: "nasa-authorization-act-2026-moon-base-1-lunar-reactor-iss-2032"
     }
   ]
 };
@@ -1315,32 +1315,32 @@ export const MOCK_DAILY_BRIEFING = {
 export const MOCK_LIVE_SIGNALS: LiveSignalItem[] = [
   {
     id: 'sig-1',
-    tag: "NIST PQC",
-    text: "NIST deprecates P-256 and Ed25519 now, disallowing them after Dec 31, 2027.",
-    articleSlug: "nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026"
+    tag: "River-1 Base",
+    text: "River AI releases 2.66T-param open-weight MoE model (52.8B active, 1M ctx) on OpenRouter.",
+    articleSlug: "river-ai-releases-2-66t-open-weight-river-1-base-moe-1m-context"
   },
   {
     id: 'sig-2',
-    tag: "Google Breach",
-    text: "Hackers stole Gemini 4 Hydrogen and Carbon code from a Google testing environment.",
-    articleSlug: "google-discloses-christmas-breach-gemini-4-hydrogen-carbon-code"
+    tag: "Anthropic Sift",
+    text: "Claude web/desktop sent chat titles to Sift for 2+ years; API and CLI unaffected.",
+    articleSlug: "anthropic-discloses-claude-chat-titles-location-data-sent-sift"
   },
   {
     id: 'sig-3',
-    tag: "Woolworths",
-    text: "Australian grocer Woolworths reports A$1B ($647M) loss from December cyber-attack.",
-    articleSlug: "woolworths-reports-1-billion-aud-losses-december-cyberattack"
+    tag: "37signals Breach",
+    text: "Public Fizzy key exposed 75,868 customer billing accounts; full post-mortem published.",
+    articleSlug: "37signals-post-mortem-fizzy-public-key-75868-customer-accounts"
   },
   {
     id: 'sig-4',
-    tag: "Zoho Breach",
-    text: "Social engineering exposed Zoho customer records; app data and logins unaffected.",
-    articleSlug: "zoho-discloses-social-engineering-breach-customer-records"
+    tag: "Evolved Sim",
+    text: "UofT agent swarms beat Cosmos 3 Super (64B) by 1.2 dB PSNR in code-based physics.",
+    articleSlug: "uoft-agent-swarms-evolve-physics-simulator-beating-cosmos-3-super"
   },
   {
     id: 'sig-5',
-    tag: "Artemis III",
-    text: "NASA targets Jan 6 for SLS short stack tanking test countdown down to T-30s.",
-    articleSlug: "nasa-artemis-iii-short-stack-tanking-test-countdown-jan-6"
+    tag: "NASA 2026 Act",
+    text: "Bipartisan law backs Moon Base-1, 2030 lunar reactor, and ISS through 2032.",
+    articleSlug: "nasa-authorization-act-2026-moon-base-1-lunar-reactor-iss-2032"
   }
 ];

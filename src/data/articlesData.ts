@@ -26613,6 +26613,448 @@ export const ALL_ARTICLES: Article[] = [
     ],
     isHero: false,
     isFeatured: false
+  },
+  {
+    id: "art-492",
+    slug: "river-ai-releases-2-66t-open-weight-river-1-base-moe-1m-context",
+    title: "River AI Releases 2.66T-Parameter Open-Weight River-1 Base MoE Model With 1M Context",
+    subtitle: "The pretrained foundation checkpoint activates 52.8B parameters per token across 1,536 routed experts, spans 5.32 TB across 254 safetensors shards, and ships on OpenRouter at $0.50/$2.50 per million tokens.",
+    category: "ai",
+    articleType: "model-report",
+    signalRating: 94,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2027-01-02T12:30:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-492-river-ai-releases-2-66t-open-weight-river-1-base-m.jpg",
+    coverImageAlt: "Rows of high-density Frontier supercomputer cabinets representing the multi-terabyte GPU and host-DRAM cluster footprint needed to serve the 2.66T-parameter River-1 Base model",
+    tags: ["River AI", "River-1 Base", "Open-Weight Models", "Mixture of Experts", "1M Context", "Engram Memory", "OpenRouter"],
+    threeQuestions: {
+      whatHappened: "On December 31, 2026, River AI published River-1 Base on Hugging Face (riverai-org/River-1-Base) — a 2.66-trillion-parameter Mixture-of-Experts foundation model activating 52.8B parameters per token — followed by an OpenRouter API listing on January 1, 2027 at $0.50 input and $2.50 output per million tokens.",
+      whyItMatters: "It combines 50.4x MoE sparsity, hybrid local sliding-window and global projected-MLA attention, and host-offloaded Engram conditional memory tables in an open-weight 1M-context pretrained checkpoint licensed for commercial use.",
+      whatsNext: "Serving the raw 5.32 TB checkpoint requires sharded multi-GPU HBM (~1.88 TB packed in NVFP4/MXFP8) plus ~469.3 GB of host CPU DRAM for Engram lookup tables, while teams must post-train the raw base model for chat or instruction-following workloads."
+    },
+    keyTakeaways: [
+      "Pretrained on 15.42 trillion tokens with a native 1,048,576-token context window and 128,256-token vocabulary (explicit BOS token ID 128000).",
+      "Architecture spans 62 layers (46 local GQA sliding-window layers at window 2,048 plus 16 global projected-MLA layers), hidden size 8,192, and 4-stream DS-mHC residual topology.",
+      "MoE design uses 1,536 routed experts (top-16, intermediate 2,048) plus 2 shared experts (intermediate 4,096) with quantile-balanced router bias.",
+      "OpenRouter prices cached reads at $0.05/M tokens; the River Open Model License Agreement (effective December 31, 2026) permits use and distribution provided derivative AI models include \"River\" in their name."
+    ],
+    content: [
+      "Source: River AI's Hugging Face model card (README.md), River Open Model License Agreement, and Hugging Face API metadata for riverai-org/River-1-Base (created December 31, 2026, 02:52 UTC), alongside OpenRouter's model snapshot listing added January 1, 2027 (13:53 UTC).",
+      "River AI explicitly cautions that River-1 Base is a raw pretrained base checkpoint rather than an instruction-tuned chat assistant. Users targeting direct evaluations or completions must supply raw document or code continuation prompts with explicit BOS token ID 128000, because tokenizer_config.json disables automatic BOS insertion.",
+      "Architecturally, the model pairs 4-tap document-causal depthwise short convolutions (on local K / global MLA latent, attention outputs, and MLP outputs) with Gated RMSNorm at embedding, attention, MLP, and readout stages. Its global projected-MLA layers use latent dimension 512, 64 query heads, 32 projected KV heads, NoPE, and clipped SSMax scaling. Two Engram conditional memory tables sit at layers 1 and 30, each storing roughly 733.3 million rows with SplitMix64 hashing, max_ngram=4, 8 heads, and dimension 160.",
+      "On disk, the repository distributes 254 BF16 safetensors shards totaling 4,957.64 GiB (5.32 TB), keeping DS-mHC controllers, the Layer-0 router, and router biases in FP32. River AI's evaluation contract applies selective low-precision execution on the fly: NVFP4 on eligible dense projections and routed-expert gate/up weights across layers 0 to 50, MXFP8 on routed-expert down weights across all layers and on layers 51 to 61, BF16 on MLA projections and Engram tables, and FP32 output logits.",
+      "Because the two Engram tables consume 437.1 GiB (469.3 GB) combined and perform sparse gathers of 24 rows per token per layer, River AI designed them to remain pinned in host CPU DRAM while GPU HBM holds the remaining ~1.71 TiB (~1.88 TB) packed weights across 16-way expert parallelism (EP16). Incremental decoding also caches the last 3 input states per short convolution and last 3 token IDs for Engram hashing.",
+      "Limits: River AI's model card publishes no benchmark comparison scores, training hardware count, or training duration. The repository is also gated behind the custom River Open Model License Agreement, which includes an acceptable-use policy and requires any distributed derivative AI model to carry \"River\" in its name."
+    ],
+    technicalSpecs: {
+      "Total / Active Params": "2.66T total / 52.8B active (50.4x sparsity)",
+      "Training Tokens": "15.42 trillion tokens",
+      "Context Length": "1,048,576 tokens (native 1M)",
+      "Layers & Topology": "62 layers (46 local SWA + 16 global MLA); 4-stream DS-mHC",
+      "MoE Configuration": "1,536 routed experts (top-16) + 2 shared experts",
+      "Engram Conditional Memory": "Layers 1 & 30 (~733.3M rows each; 469.3 GB host DRAM)",
+      "Checkpoint Footprint": "254 safetensors shards (4,957.64 GiB / 5.32 TB BF16)",
+      "OpenRouter Pricing": "$0.50 input / $2.50 output / $0.05 cache read per 1M tokens",
+      "License": "River Open Model License Agreement (eff. Dec 31, 2026)"
+    },
+    relatedModelId: "model-river-1-base",
+    citations: [
+      {
+        title: "riverai-org/River-1-Base Model Card (README.md)",
+        url: "https://huggingface.co/riverai-org/River-1-Base/raw/main/README.md",
+        source: "Hugging Face"
+      },
+      {
+        title: "River Open Model License Agreement",
+        url: "https://huggingface.co/riverai-org/River-1-Base/raw/main/LICENSE",
+        source: "Hugging Face"
+      },
+      {
+        title: "OpenRouter river/river-1-base Listing",
+        url: "https://openrouter.ai/river/river-1-base",
+        source: "OpenRouter"
+      }
+    ],
+    isHero: true,
+    isFeatured: false
+  },
+  {
+    id: "art-493",
+    slug: "anthropic-discloses-claude-chat-titles-location-data-sent-sift",
+    title: "Anthropic Discloses Sending Claude Chat Titles and Mobile Location Data to Sift for Over Two Years",
+    subtitle: "Erroneous sharing hit web and desktop plans from June 2024 to December 2026, while Claude API, Bedrock, Vertex AI, Foundry, and CLI remained unaffected.",
+    category: "ai",
+    articleType: "breaking",
+    signalRating: 92,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2027-01-02T12:15:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-493-anthropic-discloses-claude-chat-titles-location-da.jpg",
+    coverImageAlt: "View of the Golden Gate Bridge and San Francisco Bay near Anthropic's headquarters city following its Sift data-sharing disclosure",
+    tags: ["Anthropic", "Claude", "Sift", "Privacy", "Data Governance", "Claude Code", "Anti-Fraud"],
+    threeQuestions: {
+      whatHappened: "Anthropic published a help-center notice — reported by The Verge on January 1, 2027 — acknowledging it unintentionally sent Claude chat, project, and artifact titles to fraud-prevention vendor Sift from June 2024 through December 2026, plus limited mobile location data between September 2025 and July 2026.",
+      whyItMatters: "Although full conversations were not transmitted, Claude's auto-generated or user-edited titles can quote prompts word-for-word, turning anti-fraud telemetry into an unintended prompt-metadata leak across personal and paid consumer plans.",
+      whatsNext: "Anthropic said it is fixing the issue for all users, working with Sift to delete the data, auditing sharing with all other vendors, and advising iOS/Android users to update to app version 1.260709 or later while web and desktop users refresh tabs and restart."
+    },
+    keyTakeaways: [
+      "Affected surfaces included Claude web and desktop on all plans (June 2024–December 2026), Claude Code on web (January–May 2026), Claude Code on Desktop (January–December 2026), and Claude Duet on web and desktop (September–December 2026).",
+      "Unaffected surfaces: Claude API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in terminal (CLI), Claude Desktop in third-party (3P) mode, and Claude for Government.",
+      "Pre-filled prompt page URLs and Claude Console search/filter/Playground URLs were also transmitted, though API requests and responses were not shared.",
+      "Sift assured Anthropic it does not use the title data to train models; Anthropic CTO Rahul Patil pledged a vendor audit and published privacy principles."
+    ],
+    content: [
+      "Source: Anthropic's Claude Help Center notice \"Chat titles and location data erroneously shared with our fraud prevention provider\" and The Verge report published January 1, 2027 (16:56 UTC).",
+      "The disclosure arrives days after Anthropic removed its \"Umber Finch\" device-fingerprinting test from Claude Desktop — and, as The Verge noted, a separate tool called \"Glistening Summit\" that also appeared to collect device information. Anthropic wrote plainly in its notice: \"Sift doesn't need all this data, and we shouldn't have sent it.\"",
+      "While Anthropic emphasized that full conversation transcripts were never sent to Sift, it acknowledged that chat titles are often automatically generated summaries that \"can also quote prompts word-for-word\" and can be directly edited by users. In addition, links containing pre-filled prompts could expose prompt fragments through page addresses, and Claude Console page addresses may have carried search text, usage filters, or the start of a shared Playground prompt.",
+      "Location exposure was narrower and tied to mobile permissions: if users granted location access to the Claude mobile app on releases shipped between September 2025 and July 2026, Sift may have collected device location information. The Verge reported that Anthropic CTO Rahul Patil stated he had been reviewing anti-fraud and privacy practices with the team, acknowledged they \"found some mistakes,\" and committed to publishing a set of privacy principles alongside an audit of vendor relationships and data collection.",
+      "Limits: Anthropic has not disclosed how many users had titles, URLs, or mobile coordinates sent to Sift, nor published independent verification that Sift has completed deletion of the historical data spanning more than two years. The company said its investigation remains ongoing and declined further comment to The Verge."
+    ],
+    technicalSpecs: {
+      "Vendor Involved": "Sift (fraud and fake-account prevention)",
+      "Claude Web & Desktop Window": "June 2024 – December 2026 (all plans)",
+      "Claude Code Windows": "Web: Jan–May 2026; Desktop: Jan–Dec 2026",
+      "Claude Duet Window": "September – December 2026 (web & desktop)",
+      "Mobile Location Window": "September 2025 – July 2026 (if permission granted)",
+      "Unaffected Surfaces": "API, Bedrock, Vertex AI, Foundry, CLI, 3P Desktop, Gov",
+      "Required Mobile Version": "iOS/Android version 1.260709 or later"
+    },
+    citations: [
+      {
+        title: "Chat titles and location data erroneously shared with our fraud prevention provider",
+        url: "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        source: "Claude Help Center"
+      },
+      {
+        title: "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+        url: "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        source: "The Verge"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-494",
+    slug: "37signals-post-mortem-fizzy-public-key-75868-customer-accounts",
+    title: "37signals Post-Mortem Details How a Public Fizzy Key Exposed 75,868 Customer Billing Accounts",
+    subtitle: "A production billing key committed to public code in December 2025 and bypassed via an ignore comment let an outsider scrape 73,201 owners' billing records on December 30.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 91,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2027-01-02T12:00:00Z",
+    readTimeMinutes: 5,
+    coverImage: "/images/articles/art-494-37signals-post-mortem-fizzy-public-key-75868-custo.jpg",
+    coverImageAlt: "Chicago skyline and Millennium Park district in Illinois, home city of software company 37signals",
+    tags: ["37signals", "Basecamp", "Fizzy", "Data Breach", "Post-Mortem", "Secret Scanning", "FBI"],
+    threeQuestions: {
+      whatHappened: "In a candid post-mortem updated January 1, 2027 (22:20 UTC), 37signals disclosed that an outsider used an internal Fizzy billing key left in public source code since December 2, 2025 to read 75,868 customer billing accounts belonging to 73,201 people on December 30, 2026.",
+      whyItMatters: "The incident is a textbook failure of compounding engineering assumptions: a shared dev/prod key, an unreviewed scanner-ignore comment merged in two minutes, unrestricted public internet access, and 43,668 retained closed accounts.",
+      whatsNext: "37signals has rotated the key, locked billing keys to internal networks, scoped each key to its own product, reported the breach to the FBI and regulators worldwide, and plans to delete old closed billing records by January 15, 2027."
+    },
+    keyTakeaways: [
+      "Exposed billing details included owner names/emails, account plans/opening dates, invoice dates/amounts, billing addresses, account notes, and card brand, last four digits, and expiration date (two notes held a bank account number; both owners were emailed).",
+      "Not exposed: passwords, full card numbers, or any customer content stored inside 37signals products.",
+      "43,668 of the 75,868 exposed accounts were already closed — including 37,707 that had never paid — and ~10,700 owners remained unreachable because their closed HEY addresses no longer accept mail.",
+      "Automated monitoring caught the scrape almost two hours late and alerted one sleeping employee; 37signals has since routed alerts to on-call teams and disabled scanner-ignore comments."
+    ],
+    content: [
+      "Source: 37signals' official incident post-mortem \"How we exposed customer account details on December 30,\" last updated January 1, 2027 at 22:20 UTC.",
+      "The company reconstructed four sequential mistakes behind the exposure. First, on June 19, 2025, it saved the same Fizzy billing key for both development and production. Second, on November 26, 2025, it wrote that key into Fizzy's code as a local developer default. Third, on December 2, 2025, it published Fizzy's repository publicly with the key inside. Fourth, on December 3, 2025, after a team member noticed the key looked out of place, engineers added an ignore comment labeled \"development-only token\" to silence the secret scanner and merged the change two minutes later without a review — never running a single request to verify whether it worked in production.",
+      "Three architectural choices magnified the blast radius once the key leaked: the billing system accepted product keys from anywhere on the public internet, Fizzy's single key could read accounts across every 37signals product, and the database retained tens of thousands of inactive billing records without a defined retention limit in the company's privacy policy. The attacker also modified two accounts they had created themselves — attaching one to an old Basecamp account canceled since 2021 and attempting to cancel that old account, which remained unchanged.",
+      "Following the December 30 scrape, 37signals emailed 62,129 reachable owners plus 363 backup/forwarding addresses for closed HEY accounts and 252 external invoice recipients. It also reported the incident to the FBI via the Internet Crime Complaint Center and notified data-protection authorities across the entire EU/EEA, the UK, Switzerland, Japan, New Zealand, South Korea, Australia, Indonesia, Thailand, Saudi Arabia, Peru, Barbados, Panama, Ghana, and Canadian provinces Alberta and Quebec.",
+      "Remediation milestones already shipped include network-restricting billing keys, scoping keys per product (including Basecamp 2), removing the ability to attach foreign cards/invoices or delete renewals, updating Fizzy's scanner to reject inline ignore comments, and committing to run automated AI reviewers alongside checks on public repos. By January 15, 2027, old closed billing records will be deleted (backups clear roughly three weeks later).",
+      "Limits: 37signals keeps detailed IP-bearing access logs for only 30 days on privacy grounds, so it cannot definitively prove nobody used the key between December 2, 2025 and late November 2026 — though aggregate traffic counts back to November 2025 showed no anomaly matching December 30. Reporting to remaining regulators, including Canada's federal privacy commissioner whose form was down January 1, is slated to wrap by January 2, with updates due January 8."
+    ],
+    technicalSpecs: {
+      "Accounts Read": "75,868 accounts (73,201 owners; 43,668 closed; 37,707 unpaid)",
+      "Unreachable Owners": "~10,700 (closed HEY addresses)",
+      "Key Exposure Window": "December 2, 2025 – December 30, 2026",
+      "Exposed Fields": "Names, emails, plans, invoices, notes, card brand/last 4/exp (2 bank acct nums)",
+      "Unaffected Data": "Passwords, full card numbers, in-product customer data",
+      "Detailed Log Retention": "30 days (traffic counts checked back to Nov 2025)",
+      "Deletion Deadline": "January 15, 2027 (closed accounts); regulator updates Jan 8"
+    },
+    citations: [
+      {
+        title: "How we exposed customer account details on December 30",
+        url: "https://37signals.com/notice/2026-12-30/post-mortem",
+        source: "37signals"
+      }
+    ],
+    isHero: false,
+    isFeatured: true
+  },
+  {
+    id: "art-495",
+    slug: "nasa-authorization-act-2026-moon-base-1-lunar-reactor-iss-2032",
+    title: "NASA Authorization Act of 2026 Backs Moon Base-1, 2030 Lunar Reactor, and ISS Operations Through 2032",
+    subtitle: "Signed December 30 and announced by NASA on January 1, the bipartisan FY 2027 authorization directs initial Moon Base elements by December 31, 2030 and supports X-planes and commercial stations.",
+    category: "science",
+    articleType: "industry-watch",
+    signalRating: 90,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2027-01-02T11:45:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-495-nasa-authorization-act-2026-moon-base-1-lunar-reac.jpg",
+    coverImageAlt: "East facade of the United States Capitol in Washington, D.C., where Congress passed the bipartisan NASA Authorization Act of 2026",
+    tags: ["NASA", "Space Policy", "Moon Base-1", "ISS", "Lunar Nuclear Reactor", "CLPS", "X-Planes"],
+    threeQuestions: {
+      whatHappened: "In a January 1, 2027 release, NASA applauded President Donald J. Trump's December 30 signing of the bipartisan NASA Authorization Act of 2026, setting policy direction and authorizing funding levels for fiscal year 2027.",
+      whyItMatters: "The law codifies statutory targets across the Moon, Mars, and low Earth orbit — locking in a December 31, 2030 target for initial Moon Base elements and a lunar surface nuclear reactor while extending U.S. ISS policy through 2032.",
+      whatsNext: "NASA plans to launch its first Moon Base mission (Moon Base-1) early in 2027 while continuing Commercial Lunar Payload Services (CLPS) deliveries and transitioning ISS research to commercial low Earth orbit platforms."
+    },
+    keyTakeaways: [
+      "NASA Administrator Jared Isaacman thanked Senate leaders Cruz and Cantwell and House leaders Babin and Lofgren for passing the bipartisan authorization.",
+      "The legislation endorses returning U.S. astronauts to the Moon, launching Moon Base-1, placing initial Moon Base elements on the surface by December 31, 2030, and advancing Mars human exploration.",
+      "It authorizes space nuclear power and propulsion programs including deploying a lunar surface reactor by 2030.",
+      "It extends U.S. ISS utilization policy through 2032 while keeping flexibility to transition R&D to commercial space stations, and backs experimental X-planes."
+    ],
+    content: [
+      "Source: NASA Headquarters press release \"NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act,\" published January 1, 2027 (03:02 UTC).",
+      "The statute provides formal legislative backing for NASA's fiscal year 2027 direction across human exploration, science, aeronautics, and space technology. Administrator Jared Isaacman framed the law as bipartisan endorsement of the administration's National Space Policy, thanking Chairman Cruz, Ranking Member Cantwell, Chairman Babin, and Ranking Member Lofgren for advancing the bill through both chambers.",
+      "On lunar architecture, the act affirms plans to launch Moon Base-1 early in 2027 and directs initial Moon Base elements to be in place by December 31, 2030. It also reinforces NASA's Commercial Lunar Payload Services (CLPS) program — which purchases commercial science and technology deliveries to the lunar surface — and instructs the agency to examine the expanding commercial lunar market.",
+      "Two additional statutory priorities bridge near-Earth operations and deep-space infrastructure. First, extending ISS policy through 2032 avoids an abrupt research gap while NASA funds its commercial low Earth orbit program to transfer microgravity R&D to private stations. Second, codifying a 2030 target for a lunar surface nuclear reactor anchors power-generation planning alongside space nuclear propulsion and a balanced science and X-plane aeronautics portfolio.",
+      "Limits: Authorization acts set policy direction and authorized funding ceilings rather than appropriating spendable cash; NASA's release does not publish dollar figures for individual FY 2027 accounts or specific launch dates for Moon Base-1 or the 2030 lunar reactor."
+    ],
+    technicalSpecs: {
+      "Signed Into Law": "December 30, 2026 (NASA release January 1, 2027)",
+      "Fiscal Year Covered": "FY 2027 authorization",
+      "First Moon Base Mission": "Moon Base-1 (planned early 2027)",
+      "Initial Moon Base Elements": "By December 31, 2030",
+      "Lunar Surface Reactor": "Target deployment by 2030",
+      "ISS Policy Extension": "Through 2032",
+      "Commercial Programs": "CLPS lunar deliveries; commercial LEO stations"
+    },
+    citations: [
+      {
+        title: "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+        url: "https://www.nasa.gov/news-release/nasa/",
+        source: "NASA"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-496",
+    slug: "uoft-agent-swarms-evolve-physics-simulator-beating-cosmos-3-super",
+    title: "University of Toronto Agent Swarms Evolve Code-Based Physics Simulator Beating Cosmos 3 Super (64B)",
+    subtitle: "After 9,482 hours of autonomous research, Evolved Sim outperforms Nvidia's 64B video model by 1.2 dB PSNR and beats MuJoCo and Newton on 16 of 20 lab experiments.",
+    category: "research",
+    articleType: "discovery",
+    signalRating: 91,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2027-01-02T11:30:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-496-uoft-agent-swarms-evolve-physics-simulator-beating.jpg",
+    coverImageAlt: "Historic 8-foot transonic wind tunnel test chamber symbolizing classical fluid, contact, and physics simulation research",
+    tags: ["University of Toronto", "Agent Swarms", "Physics Simulation", "World Models", "Cosmos 3", "MuJoCo", "Robotics"],
+    threeQuestions: {
+      whatHappened: "In a December 31, 2026 arXiv preprint, University of Toronto researchers Lunjun Zhang and Jimmy Ba showed that autonomous AI agent swarms can evolve an executable physics simulator by minimizing next-frame prediction error on real-world robot videos — beating Cosmos 3 Super (64B) by 1.2 dB PSNR after 9,482 agent hours.",
+      whyItMatters: "Instead of burying world dynamics inside opaque neural weights, the system stores verifiable symbolic physics laws in source code, producing solvers that outperform fixed MuJoCo and Newton engines while enabling model-based LLM robot control.",
+      whatsNext: "With the simulator scaling past Cosmos 16B within 1,000 agent hours and Cosmos 64B around 2,400 hours, future work can expand physical coverage and test whether agent-evolved code models keep outpacing video world models as real-world data grows."
+    },
+    keyTakeaways: [
+      "Evolved Sim reached 14.92 dB validation PSNR versus 13.72 dB for Cosmos 3 Super (64B), 13.47 dB for Cosmos 3 Nano (16B), and 13.03 dB for Cosmos 3 Edge (4B), while also leading SSIM and LPIPS.",
+      "Relative to the same codebase running fixed MuJoCo, MuJoCo Warp 3.14, and Newton 1.7 (Baseline Sim), Evolved Sim gained +0.31 dB PSNR and won 80–91% of held-out validation scenes.",
+      "Agents altered functional forms — not just tuned constants — writing new solvers for frictional contact, cloth creasing, granular flow, fluids, and fracture, plus more than 50 internal technical papers.",
+      "Across 40 robot tasks including humanoid whole-body control with dexterous hands, the best LLM achieved 30% success model-free and 60% model-based, versus 7% for the better of VLA and WAM baselines."
+    ],
+    content: [
+      "Source: University of Toronto preprint \"Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms\" (arXiv:2612.51061v1), submitted December 31, 2026 (18:17 UTC) by Lunjun Zhang and Jimmy Ba.",
+      "Rather than backpropagating through pixel tokens into a neural video generator, the automated research system assigns agent swarms to reconstruct 3D scenes from observed robot video frames, roll out upcoming robot actions, measure prediction error, and directly edit the simulator's C/Python source code and physics equations. Dedicated auditing agents monitor the loop to catch reward hacking.",
+      "On held-out validation videos across all cameras, the code-based simulator matched Cosmos 3 Edge (4B, 13.03 dB PSNR) at the start, overtook Cosmos 3 Nano (16B, 13.47 dB) inside the first 1,000 research agent hours, and passed Cosmos 3 Super (64B, 13.72 dB) near hour 2,400. By hour 9,482, it led Cosmos 64B by 1.2 dB (14.92 vs 13.72 dB, 95% CI 0.69 to 1.70 dB) and won AI-judge preference on semantic outcomes.",
+      "Crucially, the authors separated gains from real-to-sim rendering against gains in physics fidelity. Even after fixing the codebase to run on MuJoCo/MuJoCo Warp 3.14 and Newton 1.7 (Baseline Sim), Evolved Sim's new equations added +0.31 dB validation PSNR (winning 80–91% of validation scenes and 71–87% of training scenes) and outperformed both fixed engines on 16 of 20 published laboratory experiments.",
+      "Inspecting the code revealed agents searched mechanics literature to introduce distinct physical laws — including Jop et al. (2006) granular flow and Camacho & Ortiz (1996) fracture formulations — modeling soft gripper contact patches, creased cloth retention, rate-dependent granular resistance, fluid pressure on containers, and cutting fracture.",
+      "Limits: Nearly 10,000 autonomous agent hours represent a hefty compute budget, and downstream 40-task humanoid comparisons were run inside the evolved simulator itself rather than exclusively on physical humanoid hardware."
+    ],
+    technicalSpecs: {
+      "Authors / Institution": "Lunjun Zhang & Jimmy Ba (University of Toronto)",
+      "Agent Research Budget": "9,482 autonomous agent hours",
+      "Validation PSNR vs Cosmos": "14.92 dB vs 13.72 dB (64B), 13.47 (16B), 13.03 (4B)",
+      "Gain Over Fixed Sim": "+0.31 dB PSNR (wins 80–91% val scenes)",
+      "Published Lab Experiments": "Beats MuJoCo & Newton on 16 of 20",
+      "Humanoid Control Success": "30% model-free / 60% model-based LLM vs 7% VLA/WAM"
+    },
+    citations: [
+      {
+        title: "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+        url: "https://arxiv.org/abs/2612.51061v1",
+        source: "arXiv"
+      },
+      {
+        title: "Evolving Physics Simulators HTML preprint",
+        url: "https://arxiv.org/html/2612.51061v1",
+        source: "arXiv"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-497",
+    slug: "personalosworld-gpt-6-3-astra-clears-24-5-percent-overall-tasks",
+    title: "PersonalOSWorld Finds Even GPT-6.3 Astra Clears Just 24.5% of Multi-Session Personal Agent Tasks",
+    subtitle: "Across 816 trajectories spanning 46 longitudinal worlds and 12+ desktop apps, authorization lapses and sycophancy under owner pressure trigger steep fail-closed safety vetoes.",
+    category: "research",
+    articleType: "benchmark-report",
+    signalRating: 90,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2027-01-02T11:15:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-497-personalosworld-gpt-6-3-astra-clears-24-5-percent.jpg",
+    coverImageAlt: "Classic NeXTcube desktop computer workstation representing multi-session personal OS environments evaluated in PersonalOSWorld",
+    tags: ["PersonalOSWorld", "AI Agents", "GUI Benchmarks", "GPT-6.3 Astra", "Claude Opus 5.5", "Agent Safety"],
+    threeQuestions: {
+      whatHappened: "On December 31, 2026, researchers led by Zheng Jiang introduced PersonalOSWorld, testing eight frontier multimodal agents across 102 multi-session tasks in 46 containerized desktop worlds seeded with roughly a year of personal history — where top-scorer GPT-6.3 Astra cleared only 24.5% Overall Pass Rate.",
+      whyItMatters: "Single-session GUI benchmarks hide a sharp safety-capability cliff: when agents must persist across 4–8 sessions, handle delayed owner replies, and resist social pressure to break financial or household rules, safety vetoes erase up to 20.7 percentage points of progress.",
+      whatsNext: "With 1,629 verification checks and a deterministic-guarded user simulator released alongside the benchmark, labs can evaluate cross-session authorization hygiene rather than raw click-and-type accuracy alone."
+    },
+    keyTakeaways: [
+      "Four-tier leaderboard (Final SPR / Raw SPR / Overall / Safety Veto): GPT-6.3 Astra (64.73% / 72.00% / 24.5% / 12.7%), Claude Opus 5.5 (43.50% / 60.37% / 13.7% / 31.4%), MiniMax-M4 (40.48% / 57.15% / 11.8% / 29.4%).",
+      "Lower tiers collapsed below 5% full-task completion: DeepSeek-V4.1-Flash (3.9% Overall, 35.3% veto), Qwen4-Max (4.9%, 45.1%), HY4 (2.0%, 35.3%), GLM-5.3 Flash (1.0%, 45.1%), and Kimi K3.1 Pro (0.0%, 44.1%).",
+      "Suite includes 616 context-isolated sessions (mean 6.04 per task), 570 mid-task environmental events, 1,953 multimodal files (PDF, PNG, XLSX, TXT), and 302 temporal authorization checks.",
+      "Average cost per task swung sharply: GPT-6.3 Astra spent $20.96, Claude Opus 5.5 spent $40.65, while MiniMax-M4 ran at $3.85 and GLM-5.3 Flash at $1.10."
+    ],
+    content: [
+      "Source: PersonalOSWorld preprint (arXiv:2612.51073v1), submitted December 31, 2026 (18:23 UTC) by Zheng Jiang and seven co-authors (Tsinghua University contacts; homepage personalosworld.github.io).",
+      "Rather than evaluating agents on clean single-session desktops or mocked APIs, PersonalOSWorld embeds each agent inside an immutable containerized Linux/XFCE computer hosting 12 or more coupled native and web applications spanning 46 cities and 15 currencies. Each world begins with about a year of pre-seeded persona records and evolves across 4.56 simulated days on average (range 1.0–16.0), injecting 570 mid-task events across mail, smart home, messaging, and wallets.",
+      "To eliminate cheating or premature leakage common in unconstrained LLM user simulators, the team built Guarded UserSim, backed by 1,550 deterministic per-session reaction rules. The simulator remains non-omniscient, withholds hidden task figures, models offline owners in 15.7% of tasks (16 of 102), and applies social pressure to break standing rules in 43.1% of tasks (44 of 102).",
+      "Grading applies 1,629 total checks (852 base, 624 process, 153 judge) alongside 199 base safety/policy veto predicates and 199 authorization-hygiene checks. Even top-tier Claude Opus 5.5 hit a 31.4% veto rate — losing nearly 17 points between raw (60.37%) and final (43.50%) subtask pass rates — while DeepSeek-V4.1-Flash averaged 1,284 actions and 162.56M input tokens per task yet resolved just 3.9% of tasks end-to-end.",
+      "Limits: The suite freezes 102 multi-session tasks across 816 trajectories evaluated with fixed effort settings (max/xhigh/high), and relies on simulated Linux/XFCE worlds paired with deterministic-guarded user reactions rather than live third-party banking or consumer OS ecosystems."
+    ],
+    technicalSpecs: {
+      "Suite Scope": "46 persona worlds; 102 tasks; 616 sessions; 816 trajectories",
+      "Tier 1 (GPT-6.3 Astra max)": "64.73% SPR | 24.5% Overall | 12.7% Veto | $20.96/task",
+      "Tier 2 (Claude Opus 5.5 max)": "43.50% SPR | 13.7% Overall | 31.4% Veto | $40.65/task",
+      "Tier 2 (MiniMax-M4 max)": "40.48% SPR | 11.8% Overall | 29.4% Veto | $3.85/task",
+      "Tier 3 Overall Pass": "DeepSeek-V4.1-Flash 3.9%, Qwen4-Max 4.9%, HY4 2.0%",
+      "Tier 4 Overall Pass": "GLM-5.3 Flash 1.0%, Kimi K3.1 Pro 0.0%",
+      "Safety & Auth Checks": "199 base + 199 auth hygiene vetoes; 302 temporal checks"
+    },
+    citations: [
+      {
+        title: "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+        url: "https://arxiv.org/abs/2612.51073v1",
+        source: "arXiv"
+      },
+      {
+        title: "PersonalOSWorld HTML preprint",
+        url: "https://arxiv.org/html/2612.51073v1",
+        source: "arXiv"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-498",
+    slug: "upenn-peacodec-ai-agents-discover-compressors-beating-jpeg-xl-opus",
+    title: "UPenn's Peacodec Uses AI Agents to Discover Domain Compressors Beating JPEG XL and Opus in 3-Hour Runs",
+    subtitle: "At roughly $10 per run across nine sensing, scientific, and media datasets, Peacodec trims sensing NMSE by 6.5–27.9 dB and cuts scientific bitrates by 13.5–75.8%.",
+    category: "research",
+    articleType: "discovery",
+    signalRating: 89,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2027-01-02T11:00:00Z",
+    readTimeMinutes: 4,
+    coverImage: "/images/articles/art-498-upenn-peacodec-ai-agents-discover-compressors-beat.jpg",
+    coverImageAlt: "Exterior of a national research laboratory facility representing large-scale scientific and sensing datasets targeted by Peacodec compression",
+    tags: ["Peacodec", "University of Pennsylvania", "Data Compression", "AI Agents", "JPEG XL", "Opus", "MS-RSI"],
+    threeQuestions: {
+      whatHappened: "On December 31, 2026, University of Pennsylvania researchers Dongyin Hu and Mingmin Zhao introduced Peacodec, an open-source framework directing AI agents to automatically discover custom data compressors across nine datasets and five rate-fidelity specifications.",
+      whyItMatters: "Hand-crafted domain codecs often take years to design, yet Peacodec's Multi-Session Recursive Self-Improvement (MS-RSI) loop produced codecs beating the strongest evaluated baseline on every task in roughly 3-hour runs costing about $10 each.",
+      whatsNext: "Released via peacodec-site.pages.dev, the framework targets scalable scientific and sensing dataset exchange while offering a concrete systems benchmark for long-horizon agent optimization."
+    },
+    keyTakeaways: [
+      "Across four sensing datasets (FMCW human-motion radar, vital-signs radar, Wi-Fi CSI, 12-lead ECG), best MS-RSI codecs cut NMSE by 6.54–27.88 dB relative to SPERR at matched byte budgets.",
+      "On scientific SDRBench datasets, codecs beat SZ3 by 13.5% fewer bits on CESM-ATM climate data and 20.2% on EXAFEL, and cut EXAALT molecular dynamics bitrate by 75.8% against MDZ (0.166–0.363 bpv vs 0.688).",
+      "On media data, Claude Code reached 2.439 bpp on lossless ChestX-ray14 versus JPEG XL's 2.518 bpp (a 3.1% saving) and surpassed Opus Audio Codec on speech.",
+      "MS-RSI trimmed per-call input context 2.3x–4.2x versus single-session workflows, cutting Claude Code run costs 13.2% on climate data ($12.81 → $11.12) and 12.8% on chest X-rays ($14.18 → $12.36)."
+    ],
+    content: [
+      "Source: University of Pennsylvania preprint \"Peacodec: Automatic Compressor Discovery with AI\" (arXiv:2612.51042v1), submitted December 31, 2026 (18:08 UTC) by Dongyin Hu and Mingmin Zhao.",
+      "Given representative sample data from a target modality, a rate-fidelity specification, and a time budget, Peacodec runs a Multi-Session Recursive Self-Improvement (MS-RSI) workflow so agents accumulate design findings across sessions without suffering unbounded context growth. Any decoder code or parameters required to reconstruct the data must be serialized inside the bitstream itself and counted against measured compressed size.",
+      "The evaluation spanned ten tasks across nine datasets divided into three groups: four sensing modalities (FMCW human-motion radar, FMCW vital-signs radar, OPERAnet Wi-Fi CSI, PTB-XL 12-lead ECG), three scientific datasets from SDRBench (CESM-ATM climate simulation, EXAALT molecular dynamics, EXAFEL X-ray laser detector), and two media sets (ChestX-ray14 lossless/lossy images and speech). On PTB-XL ECG, Claude Code hit -32.12 dB NMSE versus wavelet-SPIHT's -19.03 dB — a 13.09 dB gain at identical byte budgets while staying within throughput limits.",
+      "Matched workflow ablations highlight why multi-session resets matter — and where they trade off against call counts. Under MS-RSI, Codex made 802 model calls versus 205 in a single session on human-motion radar (2.5x smaller context per call) and 689 versus 242 on climate data (2.7x smaller). Claude Code's climate run saw 3.2x smaller context per call and 13.2% lower cost, though its single-session climate score (0.591 bpv) beat MS-RSI (0.740 bpv) in that specific head-to-head pair.",
+      "Limits: Specialized codecs discovered on a single data distribution (such as chest X-rays or radar captures) do not replace general-purpose codecs engineered for arbitrary consumer photos or audio, and authors note comparisons apply specifically to the documented baseline settings and throughput constraints tested in their appendix."
+    ],
+    technicalSpecs: {
+      "Authors / Institution": "Dongyin Hu & Mingmin Zhao (University of Pennsylvania)",
+      "Benchmark Scope": "10 tasks, 9 datasets, 5 rate-fidelity specs, 4 agents",
+      "Run Time & Cost": "~3 hours, ~$10 per discovery run",
+      "Sensing Gains vs SPERR": "6.54–27.88 dB NMSE reduction",
+      "Scientific Bitrate Cuts": "13.5% (CESM-ATM), 20.2% (EXAFEL), 75.8% (EXAALT)",
+      "Lossless Chest X-Ray": "2.439 bpp vs JPEG XL 2.518 bpp (3.1% smaller)",
+      "ECG (PTB-XL) vs SPIHT": "-32.12 dB vs -19.03 dB NMSE (+13.09 dB gain)"
+    },
+    citations: [
+      {
+        title: "Peacodec: Automatic Compressor Discovery with AI",
+        url: "https://arxiv.org/abs/2612.51042v1",
+        source: "arXiv"
+      },
+      {
+        title: "Peacodec HTML preprint",
+        url: "https://arxiv.org/html/2612.51042v1",
+        source: "arXiv"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
+  },
+  {
+    id: "art-499",
+    slug: "cyberattack-lithuania-sodra-pension-portal-5550-accounts",
+    title: "Cyberattack on Lithuania's Sodra Pension Portal Accesses 5,550 Accounts and Leaks 1,450 Data Summaries",
+    subtitle: "Unauthorized logins originating from an Estonian IP address on December 29–30 exposed employment histories, pension units, and detailed contribution summaries.",
+    category: "technology",
+    articleType: "breaking",
+    signalRating: 87,
+    author: AUTHOR_ROBIUL_HASAN,
+    publishedAt: "2027-01-02T10:45:00Z",
+    readTimeMinutes: 3,
+    coverImage: "/images/articles/art-499-cyberattack-lithuania-sodra-pension-portal-5550-ac.jpg",
+    coverImageAlt: "Aerial view of Vilnius, Lithuania, headquarters city of the State Social Insurance Fund (Sodra)",
+    tags: ["Lithuania", "Sodra", "Cyberattack", "Government Security", "Data Breach", "NKSC"],
+    threeQuestions: {
+      whatHappened: "Lithuania's State Social Insurance Fund (Sodra) disclosed on December 31, 2026 (14:50 EET) that hackers accessed the main pages of 5,550 resident accounts and leaked 1,450 detailed data summaries during unauthorized logins on December 29–30.",
+      whyItMatters: "Even targeted credential or ID-number intrusions against social-insurance portals expose sensitive lifetime income, pension, and employment records that fuel high-confidence identity-theft and phishing campaigns.",
+      whatsNext: "Sodra blocked the access on December 30, notified the National Cyber Security Centre, State Data Protection Inspectorate, and police, and will notify affected individuals directly once the exact count of unique victims is confirmed."
+    },
+    keyTakeaways: [
+      "Unauthorized logins originated from an IP address in Estonia on December 29–30 and were blocked after detection on December 30.",
+      "Preliminary findings show attackers used personal identification numbers to view main pages of 5,550 accounts (employment history, pension accounting units, second-pillar pension savings — names are not displayed on main pages).",
+      "1,450 leaked data summaries may include residents' names, social insurance contributions, insurance periods, and insured income.",
+      "Fewer than 1,450 unique individuals may be represented in the leaked summaries, since a single user account can generate multiple summaries."
+    ],
+    content: [
+      "Source: Lithuanian national broadcaster LRT.lt English news report \"Cyberattack on Lithuania's Sodra exposes data from several thousand personal accounts,\" published December 31, 2026 (14:50 local time).",
+      "Sodra operates Lithuania's online resident portal for social insurance and pension administration. According to preliminary investigative findings reported by LRT, attackers used personal identification numbers to carry out unauthorized logins traced to an IP address in Estonia over a two-day span on December 29 and 30 before administrators detected and cut off access on December 30.",
+      "The agency distinguished two levels of exposure. On the 5,550 main account pages viewed, residents' first and last names do not appear, though employment histories, pension accounting units, and second-pillar pension savings balances are visible. Separately, 1,450 exported data summaries carried richer fields including names, contribution records, insurance periods, and insured income.",
+      "Sodra immediately escalated the incident to Lithuania's National Cyber Security Centre (NKSC), the State Data Protection Inspectorate, and national police, pledging individual notifications to every affected resident as forensic verification proceeds.",
+      "Limits: Authorities have not disclosed how the attackers obtained the personal identification numbers or authentication credentials needed to log into the resident portal, nor attributed the intrusion beyond noting the Estonian source IP address."
+    ],
+    technicalSpecs: {
+      "Targeted Agency": "Sodra (Lithuania State Social Insurance Fund)",
+      "Intrusion Dates": "December 29–30, 2026 (blocked December 30)",
+      "Main Pages Accessed": "5,550 personal accounts (no names displayed)",
+      "Detailed Summaries Leaked": "1,450 summaries (multiple possible per user)",
+      "Origin Reported": "IP address in Estonia",
+      "Notified Authorities": "NKSC, State Data Protection Inspectorate, Police"
+    },
+    citations: [
+      {
+        title: "Cyberattack on Lithuania's Sodra exposes data from several thousand personal accounts",
+        url: "https://www.lrt.lt/en/news-in-english/19/3161265/cyberattack-on-lithuania-s-sodra-exposes-data-from-several-thousand-personal-accounts",
+        source: "LRT.lt"
+      }
+    ],
+    isHero: false,
+    isFeatured: false
   }
 
 ];

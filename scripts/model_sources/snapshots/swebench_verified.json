@@ -1,8 +1,35 @@
 {
  "source": "https://www.swebench.com/",
- "fetchedAt": "2026-12-31T04:18:53Z",
- "count": 170,
+ "fetchedAt": "2027-01-02T12:53:40Z",
+ "count": 177,
  "data": [
+  {
+   "name": "Lingxi v2.0 x Minimax-m2.5",
+   "agent": "Lingxi",
+   "model_display": "MiniMax-M2.5",
+   "model_org": "MiniMax",
+   "model_release_date": null,
+   "date": "2026-03-27",
+   "resolved": 81.2,
+   "os_model": true,
+   "reasoning_effort": null,
+   "site": "https://github.com/lingxi-agent/Lingxi/tree/master"
+  },
+  {
+   "name": "InfCode",
+   "agent": "InfCode",
+   "model_display": "Claude 4.5 Sonnet",
+   "model_org": "Anthropic",
+   "model_release_date": null,
+   "date": "2025-10-29",
+   "resolved": 79.4,
+   "os_model": false,
+   "reasoning_effort": null,
+   "site": [
+    "www.tokfinity.com",
+    "https://github.com/Tokfinity/InfCode"
+   ]
+  },
   {
    "name": "Sonar Foundation Agent + Claude 4.5 Opus",
    "agent": "Sonar Foundation Agent",
@@ -113,6 +140,18 @@
    "os_model": false,
    "reasoning_effort": null,
    "site": "https://github.com/ACoder-AI/ACoder"
+  },
+  {
+   "name": "KAT-Coder + TTS",
+   "agent": "SWE-agent",
+   "model_display": "KAT-Coder",
+   "model_org": "Kwaipilot",
+   "model_release_date": null,
+   "date": "2025-09-16",
+   "resolved": 76.4,
+   "os_model": false,
+   "reasoning_effort": null,
+   "site": "https://kwaipilot.github.io/KAT-Coder/"
   },
   {
    "name": "Gemini 3 Flash (high)",
@@ -367,18 +406,6 @@
    "site": "https://all-hands.dev/"
   },
   {
-   "name": "GPT 5.2 (2025-12-11) (high)",
-   "agent": "mini-SWE-agent",
-   "model_display": "GPT 5.2",
-   "model_org": "OpenAI",
-   "model_release_date": 20251211,
-   "date": "2025-12-11",
-   "resolved": 71.8,
-   "os_model": false,
-   "reasoning_effort": "high",
-   "site": "https://platform.openai.com/docs/models/gpt-5"
-  },
-  {
    "name": "Gemini 3.5 Flash",
    "agent": "mini-SWE-agent",
    "model_display": "Gemini 3.5 Flash",
@@ -619,6 +646,18 @@
    "site": "https://platform.openai.com/docs/models/"
   },
   {
+   "name": "Qwen3-Coder-Next + mini-swe-agent",
+   "agent": "mini-SWE-agent",
+   "model_display": "Qwen3-Coder-Next",
+   "model_org": "Qwen",
+   "model_release_date": null,
+   "date": "2026-02-06",
+   "resolved": 68.6,
+   "os_model": true,
+   "reasoning_effort": null,
+   "site": "https://github.com/mrguo6221/swe-bench-submission"
+  },
+  {
    "name": "Nemotron-CORTEXA",
    "agent": "Nemotron-CORTEXA",
    "model_display": "Multiple",
@@ -713,6 +752,18 @@
    "os_model": false,
    "reasoning_effort": "medium",
    "site": "https://platform.openai.com/docs/models/gpt-5"
+  },
+  {
+   "name": "Kozuchi mini-swe-agent + Qwen3.5-27B",
+   "agent": "Kozuchi mini-swe-agent",
+   "model_display": "Qwen3.5-27B",
+   "model_org": "Qwen",
+   "model_release_date": null,
+   "date": "2026-03-26",
+   "resolved": 66.0,
+   "os_model": true,
+   "reasoning_effort": null,
+   "site": "https://marscod.github.io/kozuchi-agent-artifact/"
   },
   {
    "name": "OpenHands",
@@ -907,6 +958,18 @@
    "site": "https://all-hands.dev/"
   },
   {
+   "name": "Tingly + Qwen-Plus",
+   "agent": "Tingly",
+   "model_display": "Qwen-Plus",
+   "model_org": "Qwen",
+   "model_release_date": null,
+   "date": "2025-09-30",
+   "resolved": 60.8,
+   "os_model": false,
+   "reasoning_effort": null,
+   "site": "https://tingly.dev/"
+  },
+  {
    "name": "EntroPO + R2E + Qwen3-Coder-30B-A3B-Instruct",
    "agent": "EntroPO + R2E",
    "model_display": "Qwen3-Coder-30B-A3B-Instruct",
@@ -917,6 +980,18 @@
    "os_model": true,
    "reasoning_effort": null,
    "site": "https://github.com/sherdencooper/R2E-Gym"
+  },
+  {
+   "name": "harmony-agent + gpt-oss-20b (high reasoning)",
+   "agent": "harmony-agent",
+   "model_display": "gpt-oss-20b",
+   "model_org": "OpenAI",
+   "model_release_date": null,
+   "date": "2026-03-31",
+   "resolved": 60.4,
+   "os_model": true,
+   "reasoning_effort": "high",
+   "site": "https://github.com/borislavmavrin/harmonyagent"
   },
   {
    "name": "Learn-by-interact",
@@ -1181,6 +1256,18 @@
    "os_model": true,
    "reasoning_effort": null,
    "site": "https://codesweep.ai/"
+  },
+  {
+   "name": "harmony-agent + gpt-oss-20b (medium reasoning)",
+   "agent": "harmony-agent",
+   "model_display": "gpt-oss-20b",
+   "model_org": "OpenAI",
+   "model_release_date": null,
+   "date": "2026-03-31",
+   "resolved": 53.2,
+   "os_model": true,
+   "reasoning_effort": "medium",
+   "site": "https://github.com/borislavmavrin/harmonyagent"
   },
   {
    "name": "OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)",

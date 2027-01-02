@@ -5,13 +5,85 @@
     <link>https://nextvector.rhasan.online</link>
     <description>Real-time AI news, sourced model benchmarks and prices, arena.ai rankings, model showdowns, and high-signal research.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:30:00 +0000</lastBuildDate>
     <atom:link href="https://nextvector.rhasan.online/rss.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://nextvector.rhasan.online/brand/nextvector-logo.jpg</url>
       <title>NextVector</title>
       <link>https://nextvector.rhasan.online</link>
     </image>
+    <item>
+      <title>River AI Releases 2.66T-Parameter Open-Weight River-1 Base MoE Model With 1M Context</title>
+      <link>https://nextvector.rhasan.online/article/river-ai-releases-2-66t-open-weight-river-1-base-moe-1m-context</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/river-ai-releases-2-66t-open-weight-river-1-base-moe-1m-context</guid>
+      <description>The pretrained foundation checkpoint activates 52.8B parameters per token across 1,536 routed experts, spans 5.32 TB across 254 safetensors shards, and ships on OpenRouter at $0.50/$2.50 per million tokens.</description>
+      <category>AI</category>
+      <pubDate>Sat, 02 Jan 2027 12:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Anthropic Discloses Sending Claude Chat Titles and Mobile Location Data to Sift for Over Two Years</title>
+      <link>https://nextvector.rhasan.online/article/anthropic-discloses-claude-chat-titles-location-data-sent-sift</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-discloses-claude-chat-titles-location-data-sent-sift</guid>
+      <description>Erroneous sharing hit web and desktop plans from June 2024 to December 2026, while Claude API, Bedrock, Vertex AI, Foundry, and CLI remained unaffected.</description>
+      <category>AI</category>
+      <pubDate>Sat, 02 Jan 2027 12:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>37signals Post-Mortem Details How a Public Fizzy Key Exposed 75,868 Customer Billing Accounts</title>
+      <link>https://nextvector.rhasan.online/article/37signals-post-mortem-fizzy-public-key-75868-customer-accounts</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/37signals-post-mortem-fizzy-public-key-75868-customer-accounts</guid>
+      <description>A production billing key committed to public code in December 2025 and bypassed via an ignore comment let an outsider scrape 73,201 owners&#x27; billing records on December 30.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>NASA Authorization Act of 2026 Backs Moon Base-1, 2030 Lunar Reactor, and ISS Operations Through 2032</title>
+      <link>https://nextvector.rhasan.online/article/nasa-authorization-act-2026-moon-base-1-lunar-reactor-iss-2032</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/nasa-authorization-act-2026-moon-base-1-lunar-reactor-iss-2032</guid>
+      <description>Signed December 30 and announced by NASA on January 1, the bipartisan FY 2027 authorization directs initial Moon Base elements by December 31, 2030 and supports X-planes and commercial stations.</description>
+      <category>SCIENCE</category>
+      <pubDate>Sat, 02 Jan 2027 11:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>University of Toronto Agent Swarms Evolve Code-Based Physics Simulator Beating Cosmos 3 Super (64B)</title>
+      <link>https://nextvector.rhasan.online/article/uoft-agent-swarms-evolve-physics-simulator-beating-cosmos-3-super</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/uoft-agent-swarms-evolve-physics-simulator-beating-cosmos-3-super</guid>
+      <description>After 9,482 hours of autonomous research, Evolved Sim outperforms Nvidia&#x27;s 64B video model by 1.2 dB PSNR and beats MuJoCo and Newton on 16 of 20 lab experiments.</description>
+      <category>RESEARCH</category>
+      <pubDate>Sat, 02 Jan 2027 11:30:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>PersonalOSWorld Finds Even GPT-6.3 Astra Clears Just 24.5% of Multi-Session Personal Agent Tasks</title>
+      <link>https://nextvector.rhasan.online/article/personalosworld-gpt-6-3-astra-clears-24-5-percent-overall-tasks</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/personalosworld-gpt-6-3-astra-clears-24-5-percent-overall-tasks</guid>
+      <description>Across 816 trajectories spanning 46 longitudinal worlds and 12+ desktop apps, authorization lapses and sycophancy under owner pressure trigger steep fail-closed safety vetoes.</description>
+      <category>RESEARCH</category>
+      <pubDate>Sat, 02 Jan 2027 11:15:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>UPenn&#x27;s Peacodec Uses AI Agents to Discover Domain Compressors Beating JPEG XL and Opus in 3-Hour Runs</title>
+      <link>https://nextvector.rhasan.online/article/upenn-peacodec-ai-agents-discover-compressors-beating-jpeg-xl-opus</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/upenn-peacodec-ai-agents-discover-compressors-beating-jpeg-xl-opus</guid>
+      <description>At roughly $10 per run across nine sensing, scientific, and media datasets, Peacodec trims sensing NMSE by 6.5–27.9 dB and cuts scientific bitrates by 13.5–75.8%.</description>
+      <category>RESEARCH</category>
+      <pubDate>Sat, 02 Jan 2027 11:00:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
+    <item>
+      <title>Cyberattack on Lithuania&#x27;s Sodra Pension Portal Accesses 5,550 Accounts and Leaks 1,450 Data Summaries</title>
+      <link>https://nextvector.rhasan.online/article/cyberattack-lithuania-sodra-pension-portal-5550-accounts</link>
+      <guid isPermaLink="true">https://nextvector.rhasan.online/article/cyberattack-lithuania-sodra-pension-portal-5550-accounts</guid>
+      <description>Unauthorized logins originating from an Estonian IP address on December 29–30 exposed employment histories, pension units, and detailed contribution summaries.</description>
+      <category>TECHNOLOGY</category>
+      <pubDate>Sat, 02 Jan 2027 10:45:00 +0000</pubDate>
+      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
+    </item>
     <item>
       <title>NIST Deprecates P-256 and Ed25519 Immediately, Accelerates Post-Quantum Cutoff After Frontier AI Findings</title>
       <link>https://nextvector.rhasan.online/article/nist-deprecates-p256-ed25519-accelerates-post-quantum-cutoff-2026</link>
@@ -478,78 +550,6 @@
       <description>Ranked #1 and #3 on Artificial Analysis&#x27;s Speech-to-Speech Index, Duplex 1 processes simultaneous audio, live video, and speech at $0.09–$0.105/min while Live 1 reaches 88.0% on Tau-Bench 3.0 Voice.</description>
       <category>AI</category>
       <pubDate>Thu, 17 Dec 2026 02:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Apple and Micron Sign $8.5B Agreement for First U.S.-Made LPDDR5X Modem Memory in Virginia</title>
-      <link>https://nextvector.rhasan.online/article/apple-micron-8-5-billion-us-lpddr5x-memory-virginia-fab</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/apple-micron-8-5-billion-us-lpddr5x-memory-virginia-fab</guid>
-      <description>Micron will invest over $1 billion to expand its Manassas fab on 1-alpha DRAM technology, targeting 2028 production for Apple&#x27;s in-house 5G cellular modems.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Thu, 17 Dec 2026 02:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>RadAIBench Finds Frontier and Medical AI Models Produce Major Errors in 81% to 96% of Full CT Reports</title>
-      <link>https://nextvector.rhasan.online/article/radaibench-frontier-ai-fails-81-to-96-percent-full-ct-reports</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/radaibench-frontier-ai-fails-81-to-96-percent-full-ct-reports</guid>
-      <description>Tested across 70 chest and abdominal CTs and 42 real radiologist dictations, GPT-6.3 Astra led with just 18.6% error-free reports while speech clinical errors jumped up to 22.2x on real voices.</description>
-      <category>RESEARCH</category>
-      <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Anthropic and Arm Expand Model Hardware Standard Across Industrial Robots, Sensors, and Cloud Toolkits</title>
-      <link>https://nextvector.rhasan.online/article/anthropic-arm-model-hardware-standard-ai-agents-physical-devices</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/anthropic-arm-model-hardware-standard-ai-agents-physical-devices</guid>
-      <description>Built with HHMI Janelia and partners including Infineon, Universal Robots, and AWS Strands Agents, the specification is preparing to go open source.</description>
-      <category>AI</category>
-      <pubDate>Thu, 17 Dec 2026 01:45:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>Redis Confirms CI/CD Breach Exposing 26 Customer Backups and Prompts APT/RPM Key Rotation</title>
-      <link>https://nextvector.rhasan.online/article/redis-confirms-github-actions-breach-208-repos-26-customer-backups</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/redis-confirms-github-actions-breach-208-repos-26-customer-backups</guid>
-      <description>After an attacker pushed malicious GitHub Actions workflows to 9 public repositories and stole 8.4 MB of entry-level backups, Redis moved open-source package signing keys to AWS KMS.</description>
-      <category>TECHNOLOGY</category>
-      <pubDate>Thu, 17 Dec 2026 01:30:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>CU Boulder Scientists Discover Miipʉvʉchi Shrew, First New U.S. Land Mammal From Fresh Specimens in Over 80 Years</title>
-      <link>https://nextvector.rhasan.online/article/cu-boulder-discovers-miipuvuchi-shrew-first-new-us-mammal-80-years</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/cu-boulder-discovers-miipuvuchi-shrew-first-new-us-mammal-80-years</guid>
-      <description>Identified via micro-CT scans and genome sequencing from just nine specimens at 7,600–8,500 feet in Colorado&#x27;s San Juan Mountains, Sorex miipuvuchi measures 3 inches and weighs less than a nickel.</description>
-      <category>SCIENCE</category>
-      <pubDate>Thu, 17 Dec 2026 01:15:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>MIT Mathematician Verifies All 41 Alpöge–Anonymous–Claude Lean Proofs Across 14.58M Lines</title>
-      <link>https://nextvector.rhasan.online/article/mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/mit-sutherland-verifies-41-alpoge-anonymous-claude-lean-proofs</guid>
-      <description>Andrew Sutherland confirms Lean&#x27;s kernel accepts all 41 published statements—including ERH, abc, and Vojta&#x27;s Conjecture—using only standard axioms across 100,327 modules.</description>
-      <category>RESEARCH</category>
-      <pubDate>Wed, 16 Dec 2026 00:02:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>OpenAI Publishes Manuscript and Lean Proof of Beal&#x27;s Conjecture Inside 752-Paper Math Catalog</title>
-      <link>https://nextvector.rhasan.online/article/openai-beals-conjecture-preprint-lean-formalization</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/openai-beals-conjecture-preprint-lean-formalization</guid>
-      <description>Merged December 15, the 45-page preprint and Lean formalization prove x^i + y^j = z^k shares a common prime factor and yield a new proof of Fermat&#x27;s Last Theorem.</description>
-      <category>RESEARCH</category>
-      <pubDate>Tue, 15 Dec 2026 23:47:00 +0000</pubDate>
-      <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
-    </item>
-    <item>
-      <title>DeepSeek Ships MIT-Licensed V4.1-Flash-1214 Jointly Trained on NVIDIA and Ascend 950DT GPUs</title>
-      <link>https://nextvector.rhasan.online/article/deepseek-v4-1-flash-1214-open-weights-nvidia-ascend-950dt</link>
-      <guid isPermaLink="true">https://nextvector.rhasan.online/article/deepseek-v4-1-flash-1214-open-weights-nvidia-ascend-950dt</guid>
-      <description>The December 14 open-weight upgrade adds parallel tool calling, jumps 21.9 points on Terminal-Bench 4.1, and reaches 83.3 on OSWorld V2.1 at $0.15/$0.60 pricing.</description>
-      <category>AI</category>
-      <pubDate>Tue, 15 Dec 2026 23:32:00 +0000</pubDate>
       <author>editor@nextvector.rhasan.online (Robiul Hasan)</author>
     </item>
   </channel>

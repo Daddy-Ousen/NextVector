@@ -1,3 +1,42 @@
+# Handoff — 2027-01-02 (Daily Intelligence Pipeline Run: art-492 to art-499)
+
+## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`b2c255f`, `d2bf859`) — 8 Articles & 1 Model Added (`model-river-1-base`, 186 Models)
+**By:** Antigravity (Gemini 4 Neon) · **Date:** Saturday, January 2, 2027 (13:01 UTC)  
+**Repo:** `d:\AntigravityProjects\News` (Branch: `main`, Content Commit: `b2c255f`, Newsletter Commit: `d2bf859`, **PUSHED** cleanly to `origin/main`)  
+**Catalog State:** 499 articles (`art-1` to `art-499`), **186 curated models** (Arena-ranked `137`, AA Intelligence `42`, AA Engineering `46`, OSWorld `24`, SWE-bench `42`, Pareto frontier `12` of `131` priced), **6 leaderboards**, **12 showdowns**, **97 timeline events**, Daily Briefing & Live Signals synced to `Saturday, January 2, 2027`.
+
+### What Was Done
+1. **Live Intelligence Harvest & Official Newsroom Audit:** Ran `npm run harvest` (`pipeline_runs/harvest-2027-01-02.json`: HN 60, BBC 0, arXiv 30, OpenRouter 2 [2 untracked], HF 1) and audited `blog.google/rss/`, `blog.google/technology/ai/rss/`, `openai.com/news/rss.xml` (timed out), `nvidianews.nvidia.com/releases.xml`, `mistral.ai/news/rss`, `nasa.gov/feed/`, `esa.int` (404), and `deepmind.google/blog/rss.xml`.
+2. **Primary-Source Extraction & Self-Audit:** All 8 articles used plain-HTTP-200 primary sources verified directly in-session (`huggingface.co/riverai-org/River-1-Base/raw/main/README.md` + `LICENSE` + HF API + OpenRouter snapshot; `support.claude.com/en/articles/19350237-...` + `theverge.com/.../1063985/...`; `37signals.com/notice/2026-12-30/post-mortem`; `nasa.gov/news-release/nasa/`; `arxiv.org/abs/2612.51061v1` + HTML; `arxiv.org/abs/2612.51073v1` + HTML; `arxiv.org/abs/2612.51042v1` + HTML; `lrt.lt/en/news-in-english/19/3161265/...`). Numeric self-audit confirmed `missing=[]` on `37signals` (`23` nums), `Evolved Sim` (`35` nums), `Peacodec` (`40` nums), and `Sodra` (`8` nums), with remaining 4 articles checked for formatting/timezone (`0.5`/`0.50`, `2.5`/`2.50`, `4:56 PM`/`16:56`, `03:02` RSS).
+3. **Model Watch (`+1` added -> 186 curated models; all snapshots refreshed to 2027-01-02):**
+   - Added: `model-river-1-base` (`river/river-1-base`, `2.66T` total / `52.8B` active MoE, `1,048,576` ctx, `$0.50/$2.50/$0.05` cache on OpenRouter, HF `riverai-org/River-1-Base`, released `2026-12-31`). Dedicated report: `art-492`.
+   - **Audit exclusions:** `tencent/hy4.1-flash:tee` (TEE variant of tracked `model-hy4-1-flash`), `nvidia/gr00t2-robodojo` (robotics checkpoint).
+   - Refreshed snapshots: `arena_text.json` (`443`), `openrouter.json` (`491`), `osworld_verified.json` (`144`), `swebench_verified.json` (`177`, rebounded from `170` -> `42` mapped SWE-bench models), `google_pricing.json` (`39`), `artificial_analysis_full.json` (`839`, +4 rows), `artificial_analysis.json` (`355`).
+4. **Eight New Articles (`art-492`..`art-499`) + Briefing + Ticker (0 timeline events; highest `signalRating` = 94):**
+   - `art-492` *(Hero, ai/model-report, 94, `relatedModelId: "model-river-1-base"`)* — `River AI Releases 2.66T-Parameter Open-Weight River-1 Base MoE Model With 1M Context` (`river-ai-releases-2-66t-open-weight-river-1-base-moe-1m-context`)
+   - `art-493` *(Featured, ai/breaking, 92)* — `Anthropic Discloses Sending Claude Chat Titles and Mobile Location Data to Sift for Over Two Years` (`anthropic-discloses-claude-chat-titles-location-data-sent-sift`)
+   - `art-494` *(Featured, technology/breaking, 91)* — `37signals Post-Mortem Details How a Public Fizzy Key Exposed 75,868 Customer Billing Accounts` (`37signals-post-mortem-fizzy-public-key-75868-customer-accounts`)
+   - `art-495` *(science/industry-watch, 90)* — `NASA Authorization Act of 2026 Backs Moon Base-1, 2030 Lunar Reactor, and ISS Operations Through 2032` (`nasa-authorization-act-2026-moon-base-1-lunar-reactor-iss-2032`)
+   - `art-496` *(research/discovery, 91)* — `University of Toronto Agent Swarms Evolve Code-Based Physics Simulator Beating Cosmos 3 Super (64B)` (`uoft-agent-swarms-evolve-physics-simulator-beating-cosmos-3-super`)
+   - `art-497` *(research/benchmark-report, 90)* — `PersonalOSWorld Finds Even GPT-6.3 Astra Clears Just 24.5% of Multi-Session Personal Agent Tasks` (`personalosworld-gpt-6-3-astra-clears-24-5-percent-overall-tasks`)
+   - `art-498` *(research/discovery, 89)* — `UPenn's Peacodec Uses AI Agents to Discover Domain Compressors Beating JPEG XL and Opus in 3-Hour Runs` (`upenn-peacodec-ai-agents-discover-compressors-beating-jpeg-xl-opus`)
+   - `art-499` *(technology/breaking, 87)* — `Cyberattack on Lithuania's Sodra Pension Portal Accesses 5,550 Accounts and Leaks 1,450 Data Summaries` (`cyberattack-lithuania-sodra-pension-portal-5550-accounts`)
+5. **Stories Audited & Dropped:**
+   - *Lithuania E-Government Gateway (VIISP) 2.9M breach*: Chrome DevTools remote debugging unavailable; LRT.lt search/index did not surface an English VIISP primary report via plain HTTP (Cybernews URL returned 404). Covered LRT's verified Dec 31 Sodra breach instead (`art-499`).
+   - *SpaceXSI / Grok Terms of Service (`spacexsi.com/legal/terms-of-service`)*: `Last Updated: October 27, 2026` (outside 48h window).
+   - *Microsoft `TRELLIS.3` (`arxiv:2612.49085`)*: Submitted Dec 30, 2026 (outside 48h window starting Dec 31 12:52 UTC).
+   - *`code-vad` 18 KiB speech detector (`arxiv:2612.49265`)*: Submitted Dec 30, 2026 19:44 UTC (outside 48h window).
+   - *`Gandi.net` ongoing incident*: Status page lacks root-cause confirmation or timestamps in plain HTML.
+6. **Checks Passed:** `add_articles.py --check` (fixed 2 covers after timeout + `art-472` duplicate) -> `write` -> `npm run images` (`Saved 0.0 MB`) -> `npm run build` (`2395` modules, `499` articles / `186` models / `12` showdowns prerendered, `sitemap.xml` `714` URLs, `rss.xml` `60` items, `ai-summary.json` `2027-01-02`) -> `npm run verify` (`ALL 8 RELEASE GATES PASSED`, 0 briefing warnings, 0 new cover-collision warnings) -> `npm run lint` (`0` errors, `112` pre-existing warnings). Newsletter saved & pushed at `newsletters/2027-01-02-the-morning-vector.md` (`d2bf859`).
+
+### Open Items & Gotchas
+- **Catalog Milestone:** Next run will hit **`art-500`**!
+- **Monitored Models:** Watch `model-river-1-base` (and any post-trained River-1 chat derivatives) for Arena/AA scores; `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF` for OpenRouter/Arena listing; `model-hy4-1-flash` and `model-hy4-flash` for non-null AA evaluations.
+- **Browser Subagent / Chrome DevTools:** Chrome remote debugging (`DevToolsActivePort`) was unavailable after the server restart — re-enable `chrome://inspect/#remote-debugging` if you want future runs to inspect BBC/Reuters/OpenAI JS-only pages.
+- **Year-Rollover Note:** Pipeline scripts handled `2026` → `2027` cleanly with zero errors.
+
+---
+
 # Handoff — 2026-12-31 (Daily Intelligence Pipeline Run: art-482 to art-491)
 
 ## Latest: Daily Pipeline Built, Verified (8/8 Gates Passed), Committed & Pushed (`d233d9e`, `2eccf9c`) — 10 Articles, 1 Timeline Event & 2 Arena Keys Attached (185 Models)
